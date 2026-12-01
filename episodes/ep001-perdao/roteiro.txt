@@ -1,0 +1,99 @@
+titulo: E se fosse o último segundo?
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Perdão no *último segundo* vale?
+marca: MIGUEL & DEUS
+expressao_final: comovido
+cauda: 5
+
+# Vozes: base mais lenta (perfil de cada personagem); ajustes por fala com [voz: ...]
+
+[voz: estabilidade=0.5, estilo=0.35, velocidade=0.9]
+Miguel (curioso): Pai, se eu pedir perdão um segundo antes de morrer, vale?
+
+[voz: estabilidade=0.75, estilo=0.1, velocidade=0.86]
+Deus: Se for de coração, vale. {Miguel: surpresa}
+
+[voz: estabilidade=0.35, estilo=0.5, velocidade=0.95]
+Miguel (surpresa): Sério?
+
+[voz: estabilidade=0.45, estilo=0.4, velocidade=0.9]
+Miguel (esperto): Então eu vivo do meu jeito e antes de morrer eu peço.
+
+# risinho leve: modelo v4 entende a direção [chuckles softly]
+[voz: modelo=eleven_v4, estabilidade=0.5, similaridade=0.8]
+Deus: (risos) Você é bem esperto, não é? Mas deixa eu te fazer uma pergunta. {Miguel: vergonha}
+
+# Flashback: a lembrança é encenada enquanto eles falam
+[cena: rua-bicicleta]
+[voz: estabilidade=0.7, estilo=0.15, velocidade=0.86]
+Deus: Você se lembra daquele dia que você caiu de bicicleta na rua?
+
+[acao: queda]
+[voz: estabilidade=0.45, estilo=0.4, velocidade=0.88]
+Miguel (lembrando): Lembro sim. Nossa, foi tão rápido.
+
+[acao: carro-passa]
+[voz: estabilidade=0.4, estilo=0.45, velocidade=0.86]
+Miguel (assustado): Aquele carro que vinha atrás de mim passou tão perto.
+
+# O instante congelado: o carro a centímetros dele
+[cena: rua-ultimo-segundo]
+[voz: estabilidade=0.75, estilo=0.2, velocidade=0.82]
+Deus: Pois é Miguel. E se aquele fosse o último segundo?
+
+# De volta para a conversa
+[cena: ilha-flutuante]
+[voz: estabilidade=0.45, estilo=0.35, velocidade=0.88]
+Miguel (preocupacao): Tá Pai, eu já entendi. Mas…
+
+[voz: estabilidade=0.72, estilo=0.15, velocidade=0.86]
+Deus: Me responda uma coisa. Você quer o céu ou quer a mim? {Miguel: confuso}
+
+[voz: estabilidade=0.45, estilo=0.4, velocidade=0.92]
+Miguel (determinacao): Ah, o céu, ué. Eu não quero ir pro inferno.
+
+[voz: estabilidade=0.75, estilo=0.2, velocidade=0.84]
+Deus: E se o inferno não existisse, você ainda falaria comigo? {Miguel: pensativo}
+
+[voz: estabilidade=0.5, estilo=0.3, velocidade=0.9]
+Miguel (pensativo): Acho que sim pra pedir as coisas.
+
+# Imaginação: a lâmpada mágica
+[cena: lampada-magica]
+[voz: estabilidade=0.65, estilo=0.25, velocidade=0.88]
+Deus: Para pedir. Como uma lâmpada mágica que você esfrega, faz 3 pedidos e depois deixa de lado.
+
+[cena: ilha-flutuante]
+[voz: estabilidade=0.78, estilo=0.2, velocidade=0.84]
+Deus: Você ainda não conhece o meu coração Miguel. {Miguel: tristeza}
+
+# Lembrança: ele chorando à noite
+[cena: quarto-noite]
+[voz: estabilidade=0.8, estilo=0.25, velocidade=0.82]
+Deus: E ainda não sabe a resposta do porquê você chora toda noite.
+
+[cena: ilha-flutuante]
+[voz: estabilidade=0.35, estilo=0.55, velocidade=0.95]
+Miguel (preocupacao): Mas é que se eu chegar perto do Senhor, eu vou ter que largar tudo que tem de bom nessa vida!
+
+[voz: estabilidade=0.7, estilo=0.15, velocidade=0.86]
+Deus: E qual coisa boa Jesus mandou você largar? {Miguel: pensativo}
+
+[voz: estabilidade=0.45, estilo=0.4, velocidade=0.9]
+Miguel (vergonha): Ah sei lá, talvez contar umas mentirinhas.
+
+[voz: estabilidade=0.7, estilo=0.2, velocidade=0.86]
+Deus: E isso é bom? {Miguel: vergonha}
+
+[voz: estabilidade=0.8, estilo=0.2, velocidade=0.84]
+Deus: O que Jesus ensina não tira coisas boas da sua vida meu filho, tira aquilo que estava roubando ela. {Miguel: pensativo}
+
+[voz: estabilidade=0.5, estilo=0.35, velocidade=0.9]
+Miguel (curioso): Mas eu já aceitei Jesus. Isso já é o suficiente, não é?
+
+[voz: estabilidade=0.78, estilo=0.15, velocidade=0.84]
+Deus: Aceitar é deixar Ele te salvar, é dizer sim. Seguir o que Ele ensinou é ficar perto de mim. {Miguel: pensativo}
+
+[voz: estabilidade=0.82, estilo=0.3, velocidade=0.82]
+Deus: Eu não quero ser só a sua última saída no seu último segundo. Eu quero ser a sua casa e cuidar de você de perto todos os dias até te trazer para mim. {Miguel: comovido}

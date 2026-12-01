@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] Você é bem esperto, não é? Mas deixa eu te fazer uma pergunta.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.5,"similaridade":0.8,"estilo":0.12,"velocidade":0.88}

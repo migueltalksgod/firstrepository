@@ -1,0 +1,1 @@
+{"texto":"Pai, se eu pedir perdão um segundo antes de morrer, vale?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.5,"similaridade":0.8,"estilo":0.35,"velocidade":0.9}

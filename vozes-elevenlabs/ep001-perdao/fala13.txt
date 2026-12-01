@@ -1,0 +1,1 @@
+{"texto":"E se o inferno não existisse, você ainda falaria comigo?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_multilingual_v2","estabilidade":0.75,"similaridade":0.8,"estilo":0.2,"velocidade":0.84}

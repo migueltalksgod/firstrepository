@@ -1,0 +1,83 @@
+// Parser do roteiro (.txt simples).
+//
+// Formato:
+//   titulo: Perdão no último segundo         <- cabeçalho "chave: valor" (opcional)
+//   cenario: ilha-flutuante
+//   musica: assets/musica/musica-do-nilo.mp3
+//
+//   Miguel (curioso): Pai, se eu pedir perdão...   <- Personagem (emoção): fala
+//   Deus: (risos) Você é bem esperto, não é?       <- (risos) no início = ação
+//   Deus: Se for de coração, vale. {Miguel: surpresa}   <- {Quem: reação} de quem escuta
+//   [camera: close]                                <- força o plano da PRÓXIMA fala
+//   [pausa: 1.2]                                   <- silêncio extra antes da próxima fala
+//   [voz: velocidade=0.85, estabilidade=0.5]       <- ajusta a voz (ElevenLabs) só da próxima fala
+//   [cena: rua-bicicleta]                          <- troca de cenário a partir da próxima fala
+//   [acao: queda]                                  <- marca um momento da coreografia da cena de ação
+//   [cena: ilha-flutuante]  (depois da última fala) <- volta para esse cenário no final
+//   # comentário
+const CABECALHO = /^([a-zà-ú_ ]+):\s*(.+)$/i;
+const FALA = /^([A-Za-zÀ-ú][\wÀ-ú ]*?)\s*(?:\(([^)]+)\))?\s*:\s*(.+)$/;
+const DIRETIVA = /^\[(\w+)\s*:\s*([^\]]+)\]$/;
+
+export function lerRoteiro(texto, personagensConhecidos) {
+  const conhecidos = new Map(personagensConhecidos.map((p) => [p.nome.toLowerCase(), p.id]));
+  const meta = {};
+  const falas = [];
+  let pendente = {};
+  let corpoComecou = false;
+  for (const bruta of texto.split(/\r?\n/)) {
+    const linha = bruta.trim();
+    if (!linha || linha.startsWith("#")) continue;
+    const d = linha.match(DIRETIVA);
+    if (d) {
+      pendente[d[1].toLowerCase()] = d[2].trim();
+      continue;
+    }
+    const f = linha.match(FALA);
+    if (f && conhecidos.has(f[1].trim().toLowerCase())) {
+      corpoComecou = true;
+      let fala = f[3].trim();
+      let acao = null;
+      const a = fala.match(/^\(([^)]+)\)\s*(.*)$/);
+      if (a) {
+        acao = a[1].trim().toLowerCase();
+        fala = a[2].trim();
+      }
+      const reacao = {};
+      fala = fala
+        .replace(/\{([^:}]+):\s*([^}]+)\}/g, (_, quem, emo) => {
+          const id = conhecidos.get(quem.trim().toLowerCase());
+          if (id) reacao[id] = emo.trim();
+          return "";
+        })
+        .trim();
+      falas.push({
+        personagem: conhecidos.get(f[1].trim().toLowerCase()),
+        emocao: f[2]?.trim() || (acao === "risos" ? "risada" : null),
+        acao,
+        texto: fala,
+        reacao: Object.keys(reacao).length ? reacao : null,
+        camera: pendente.camera || null,
+        cena: pendente.cena || null, // troca de cenário a partir desta fala
+        marco: pendente.acao || pendente.marco || null, // momento da coreografia da cena de ação
+        gesto: pendente.gesto || null,
+        // [voz: velocidade=0.85, estabilidade=0.5, estilo=0.3, modelo=eleven_v4]
+        vozAjuste: pendente.voz
+          ? Object.fromEntries(pendente.voz.split(",").map((kv) => kv.split("=").map((x) => x.trim())).map(([k, v]) => [k, isNaN(+v) ? v : +v]))
+          : null,
+        pausa: pendente.pausa ? parseFloat(pendente.pausa) : 0,
+      });
+      pendente = {};
+      continue;
+    }
+    const c = linha.match(CABECALHO);
+    if (c && !corpoComecou) {
+      meta[c[1].trim().toLowerCase().replace(/ /g, "_")] = c[2].trim();
+      continue;
+    }
+    throw new Error(`Linha não reconhecida no roteiro: "${linha}"\n(personagens conhecidos: ${[...conhecidos.keys()].join(", ")})`);
+  }
+  // diretivas depois da última fala (ex.: [cena: ilha-flutuante] para voltar no final)
+  if (pendente.cena) meta.cena_final = pendente.cena;
+  return { meta, falas };
+}

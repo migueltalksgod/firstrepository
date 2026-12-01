@@ -1,0 +1,1 @@
+{"texto":"Então eu vivo do meu jeito e antes de morrer eu peço.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.45,"similaridade":0.8,"estilo":0.4,"velocidade":0.9}

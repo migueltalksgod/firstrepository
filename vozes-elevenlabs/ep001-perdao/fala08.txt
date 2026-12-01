@@ -1,0 +1,1 @@
+{"texto":"Aquele carro que vinha atrás de mim passou tão perto.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.4,"similaridade":0.8,"estilo":0.45,"velocidade":0.86}

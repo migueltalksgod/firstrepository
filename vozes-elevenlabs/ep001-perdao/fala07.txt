@@ -1,0 +1,1 @@
+{"texto":"Lembro sim. Nossa, foi tão rápido.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.8,"similaridade":0.8}

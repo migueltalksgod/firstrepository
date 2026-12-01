@@ -1,0 +1,1 @@
+{"texto":"Você se lembra daquele dia que você caiu de bicicleta na rua?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_multilingual_v2","estabilidade":0.7,"similaridade":0.8,"estilo":0.15,"velocidade":0.86}

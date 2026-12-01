@@ -1,0 +1,334 @@
+// Personagem: Miguel
+// Visual canônico (brief): moletom amarelo, calça azul-escura, cabelo castanho
+// cacheado em voxels, rosto quase quadrado, olhos/sobrancelhas retangulares,
+// boca mínima em blocos (sorriso em "W").
+//
+// Este arquivo exporta:
+//   perfil      -> nome, cores e VOZ (lido pelo compilador de episódios em Node)
+//   construir() -> monta o boneco em Three.js (usado no navegador)
+
+export const perfil = {
+  id: "miguel",
+  nome: "Miguel",
+  corLegenda: "#FFC93C",
+  // Voz jovem: mistura de duas vozes Kokoro pt-BR + leve subida de tom.
+  // Voz do ElevenLabs (escolhida pelo usuário).
+  voz: {
+    provedor: "elevenlabs",
+    voice_id: "VCgLBmBjldJmfphyB8sZ",
+    modelo: "eleven_multilingual_v2",
+    idioma: "pt",
+    estabilidade: 0.6, // base; cada fala pode ajustar com [voz: ...] no roteiro
+    similaridade: 0.8,
+    estilo: 0.25,
+    velocidade: 0.9, // um pouco mais lento que o normal (1.0)
+    lang: "pt-br",
+  },
+  // Reserva offline (Kokoro), usada se trocar provedor por "kokoro":
+  vozKokoro: {
+    mistura: [["pm_alex", 0.3], ["pf_dora", 0.7]],
+    lang: "pt-br",
+    velocidade: 1.0,
+    tom: 1.28, // >1 mais agudo (e trato vocal menor = soa mais novo). Alvo ~220 Hz, como a referência
+    efeitos: "highpass=f=90,equalizer=f=3200:t=q:w=1.2:g=2",
+  },
+  tipo: "corpo", // tem corpo visível em cena
+  lipsync: false, // boca NÃO acompanha a fala; só muda com as expressões
+};
+
+const COR = {
+  pele: 0xf2b88c,
+  peleSombra: 0xe3a273,
+  moletom: 0xf6b52b,
+  moletomEscuro: 0xe39b1a,
+  calca: 0x2c3f9c,
+  tenis: 0xece4ec,
+  sola: 0xb8aebb,
+  cordao: 0xf7f2ea,
+  olho: 0x121016,
+  brilho: 0xffffff,
+  sobrancelha: 0x6a3519,
+  boca: 0x8a3524,
+  bocaDentro: 0x5a1b14,
+  cabelo: [0x6e3b1f, 0x7c4526, 0x5e2f16, 0x8a512c, 0x734022],
+  rubor: 0xff8a8a,
+};
+
+// Sentado com as pernas ESTICADAS para frente (levemente inclinadas para baixo).
+// coxa: inclinação da perna; joelho = -90° deixa a canela alinhada com a coxa.
+const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };
+
+export function construir(THREE, kit) {
+  const { box, Batch, rng, jitter, mat } = kit;
+  const root = new THREE.Group();
+  root.name = "miguel";
+
+  // ---------------- quadril / pernas (sentado) ----------------
+  const quadril = new THREE.Group();
+  root.add(quadril);
+  const pernas = [];
+  for (const lado of [1, -1]) {
+    const coxa = new THREE.Group();
+    coxa.position.set(0.22 * lado, 0.17, 0.02);
+    quadril.add(coxa);
+    const c = box(0.38, 0.33, 0.66, COR.calca, { radius: 0.06 });
+    c.position.set(0, 0, 0.3);
+    coxa.add(c);
+    const joelho = new THREE.Group();
+    joelho.position.set(0, -0.02, 0.6);
+    coxa.add(joelho);
+    const canela = box(0.36, 0.5, 0.36, COR.calca, { radius: 0.06 });
+    canela.position.set(0, -0.26, 0);
+    joelho.add(canela);
+    const tenis = box(0.42, 0.24, 0.56, COR.tenis, { radius: 0.07 });
+    tenis.position.set(0, -0.6, 0.07);
+    joelho.add(tenis);
+    const sola = box(0.44, 0.07, 0.58, COR.sola, { radius: 0.03 });
+    sola.position.set(0, -0.73, 0.07);
+    joelho.add(sola);
+    pernas.push({ coxa, joelho, lado });
+  }
+
+  // ---------------- tronco (moletom) ----------------
+  const tronco = new THREE.Group();
+  tronco.position.set(0, 0.05, -0.05);
+  quadril.add(tronco);
+  const corpo = box(0.92, 0.84, 0.52, COR.moletom, { radius: 0.08 });
+  corpo.position.set(0, 0.42, 0);
+  tronco.add(corpo);
+  const barra = box(0.94, 0.1, 0.54, COR.moletomEscuro, { radius: 0.04 });
+  barra.position.set(0, 0.05, 0);
+  tronco.add(barra);
+  const bolso = box(0.52, 0.2, 0.04, COR.moletomEscuro, { radius: 0.03 });
+  bolso.position.set(0, 0.26, 0.26);
+  tronco.add(bolso);
+  // capuz (atrás do pescoço) e gola em V
+  const capuz = box(0.74, 0.26, 0.3, COR.moletom, { radius: 0.08 });
+  capuz.position.set(0, 0.84, -0.17);
+  tronco.add(capuz);
+  for (const lado of [1, -1]) {
+    const gola = box(0.2, 0.12, 0.2, COR.moletom, { radius: 0.05 });
+    gola.position.set(0.22 * lado, 0.86, 0.08);
+    gola.rotation.z = 0.25 * lado;
+    tronco.add(gola);
+    const cordao = box(0.05, 0.3, 0.04, COR.cordao, { radius: 0.015 });
+    cordao.position.set(0.1 * lado, 0.64, 0.27);
+    tronco.add(cordao);
+  }
+  const pescoco = box(0.3, 0.14, 0.26, COR.peleSombra, { radius: 0.04 });
+  pescoco.position.set(0, 0.88, 0);
+  tronco.add(pescoco);
+
+  // ---------------- braços ----------------
+  const bracos = [];
+  for (const lado of [1, -1]) {
+    const ombro = new THREE.Group();
+    ombro.position.set(0.56 * lado, 0.74, 0);
+    tronco.add(ombro);
+    const manga = box(0.3, 0.46, 0.32, COR.moletom, { radius: 0.07 });
+    manga.position.set(0, -0.17, 0);
+    ombro.add(manga);
+    const cotovelo = new THREE.Group();
+    cotovelo.position.set(0, -0.38, 0);
+    ombro.add(cotovelo);
+    const ante = box(0.29, 0.3, 0.31, COR.moletom, { radius: 0.07 });
+    ante.position.set(0, -0.12, 0);
+    cotovelo.add(ante);
+    const punho = box(0.31, 0.08, 0.33, COR.moletomEscuro, { radius: 0.03 });
+    punho.position.set(0, -0.27, 0);
+    cotovelo.add(punho);
+    const mao = box(0.27, 0.24, 0.27, COR.pele, { radius: 0.06 });
+    mao.position.set(0, -0.42, 0);
+    cotovelo.add(mao);
+    bracos.push({ ombro, cotovelo, lado });
+  }
+
+  // ---------------- cabeça ----------------
+  const pescocoPivo = new THREE.Group();
+  pescocoPivo.position.set(0, 0.92, 0);
+  tronco.add(pescocoPivo);
+  const cabeca = new THREE.Group();
+  pescocoPivo.add(cabeca);
+  const HW = 1.0, HH = 1.04, HD = 0.96;
+  const cranio = box(HW, HH, HD, COR.pele, { radius: 0.07 });
+  cranio.position.set(0, HH / 2, 0);
+  cabeca.add(cranio);
+  for (const lado of [1, -1]) {
+    const orelha = box(0.07, 0.18, 0.14, COR.peleSombra, { radius: 0.02 });
+    orelha.position.set((HW / 2 + 0.02) * lado, HH * 0.47, -0.02);
+    cabeca.add(orelha);
+  }
+
+  // cabelo cacheado em voxels (determinístico)
+  const r = rng(20261201);
+  const cabelo = new Batch({ radius: 0.035, roughness: 0.9 });
+  const v = 0.17;
+  const topo = HH;
+  const cor = () => COR.cabelo[Math.floor(r() * COR.cabelo.length)];
+  // topo: várias camadas irregulares
+  for (let x = -HW / 2 - 0.04; x <= HW / 2 + 0.05; x += v * 0.82)
+    for (let z = -HD / 2 - 0.06; z <= HD / 2 + 0.02; z += v * 0.82) {
+      const alt = 1 + Math.floor(r() * 2.4) + (Math.abs(x) < 0.3 && z < 0.2 ? 1 : 0);
+      for (let k = 0; k < alt; k++) {
+        const s = v * (0.95 + r() * 0.45);
+        cabelo.cube(x + (r() - 0.5) * 0.05, topo + 0.02 + k * v * 0.7 + (r() - 0.5) * 0.05, z + (r() - 0.5) * 0.05, s, cor());
+      }
+    }
+  // nuca e laterais
+  for (let y = topo; y > HH * 0.25; y -= v * 0.8)
+    for (let x = -HW / 2; x <= HW / 2 + 0.01; x += v * 0.8) {
+      const s = v * (0.95 + r() * 0.4);
+      cabelo.cube(x + (r() - 0.5) * 0.04, y, -HD / 2 - 0.05 - r() * 0.05, s, cor());
+    }
+  for (const lado of [1, -1])
+    for (let y = topo; y > HH * (0.58 + 0.0); y -= v * 0.8)
+      for (let z = -HD / 2; z <= HD / 2 - 0.16; z += v * 0.8) {
+        const desce = z > 0.1 ? 0.12 : 0; // costeleta mais curta na frente
+        if (y < HH * 0.62 + desce) continue;
+        const s = v * (0.95 + r() * 0.4);
+        cabelo.cube((HW / 2 + 0.05 + r() * 0.05) * lado, y, z + (r() - 0.5) * 0.04, s, cor());
+      }
+  // franja: tufos caindo sobre a testa
+  for (let x = -HW / 2 + 0.02; x <= HW / 2 - 0.02; x += v * 0.72) {
+    const borda = Math.abs(x) > 0.3 ? 0.05 : 0;
+    const comp = 1 + Math.floor(r() * 2);
+    for (let k = 0; k < comp; k++) {
+      const s = v * (0.9 + r() * 0.4);
+      cabelo.cube(x + (r() - 0.5) * 0.05, HH * 0.94 - k * v * 0.75 - borda - r() * 0.05, HD / 2 + 0.03 + r() * 0.05, s, cor());
+    }
+  }
+  const cabeloMesh = cabelo.build();
+  cabeca.add(cabeloMesh);
+
+  // ---------------- rosto ----------------
+  const rosto = new THREE.Group();
+  rosto.position.set(0, HH * 0.43, HD / 2 + 0.005);
+  cabeca.add(rosto);
+  const matOlho = new THREE.MeshBasicMaterial({ color: 0x0b0a0e }); // preto chapado, como nas referências
+  const olhos = [];
+  for (const lado of [1, -1]) {
+    const g = new THREE.Group();
+    g.position.set(0.2 * lado, 0, 0);
+    rosto.add(g);
+    const olho = box(0.17, 0.22, 0.03, COR.olho, { material: matOlho, radius: 0.012, castShadow: false });
+    g.add(olho);
+    const brilho = box(0.06, 0.06, 0.02, COR.brilho, { radius: 0.01, castShadow: false, emissive: 0x777777 });
+    brilho.position.set(0.035, 0.05, 0.02);
+    g.add(brilho);
+    // olhos felizes "^": duas barrinhas
+    const arco = new THREE.Group();
+    const a1 = box(0.11, 0.04, 0.03, COR.olho, { material: matOlho, radius: 0.01, castShadow: false });
+    a1.position.set(-0.045, 0, 0);
+    a1.rotation.z = 0.55;
+    const a2 = a1.clone();
+    a2.position.x = 0.045;
+    a2.rotation.z = -0.55;
+    arco.add(a1, a2);
+    g.add(arco);
+    const sob = box(0.25, 0.065, 0.045, COR.sobrancelha, { radius: 0.015, castShadow: false });
+    sob.position.set(0.21 * lado, 0.2, 0.012);
+    rosto.add(sob);
+    const rub = new THREE.Mesh(
+      new THREE.PlaneGeometry(0.17, 0.07),
+      new THREE.MeshBasicMaterial({ color: COR.rubor, transparent: true, opacity: 0, depthWrite: false })
+    );
+    rub.position.set(0.27 * lado, -0.15, 0.012);
+    rosto.add(rub);
+    // lágrima: escorre do olho para baixo (aparece com e.tear)
+    const lag = box(0.05, 1, 0.02, 0x6fc3ff, { radius: 0.01, castShadow: false, emissive: 0x1d5fa8, emissiveIntensity: 0.6 });
+    lag.position.set(0.2 * lado + 0.03 * lado, -0.12, 0.016);
+    rosto.add(lag);
+    olhos.push({ g, olho, brilho, arco, sob, rub, lado, lag });
+  }
+  const boca = new THREE.Group();
+  boca.position.set(0, -0.25, 0.01);
+  rosto.add(boca);
+  const bocaMeio = box(0.1, 0.035, 0.03, COR.boca, { radius: 0.008, castShadow: false });
+  const bocaDentro = box(0.08, 0.02, 0.031, COR.bocaDentro, { radius: 0.006, castShadow: false });
+  const cantoE = box(0.04, 0.035, 0.03, COR.boca, { radius: 0.008, castShadow: false });
+  const cantoD = cantoE.clone();
+  boca.add(bocaMeio, bocaDentro, cantoE, cantoD);
+
+  root.traverse((o) => {
+    if (o.isMesh && o !== cabeloMesh) o.castShadow = o.castShadow !== false;
+  });
+
+  // ---------------- âncoras para câmeras ----------------
+  const tmp = new THREE.Vector3();
+  const ancoras = {
+    rosto: () => rosto.getWorldPosition(tmp).clone(),
+    cabeca: () => cabeca.localToWorld(tmp.set(0, HH / 2, 0)).clone(),
+    peito: () => tronco.localToWorld(tmp.set(0, 0.5, 0)).clone(),
+    corpo: () => tronco.localToWorld(tmp.set(0, 0.1, 0.2)).clone(),
+  };
+
+  // ---------------- atualização por quadro ----------------
+  // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
+  function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null }) {
+    // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
+    if (pose?.bracos) g = { ...g, ...pose.bracos };
+    if (pose?.lean !== undefined) g = { ...g, lean: pose.lean };
+    const resp = Math.sin((t / 3.6) * Math.PI * 2);
+    const rindo = risada * Math.max(0, Math.sin(t * 22));
+    tronco.scale.set(1, 1 + resp * 0.012, 1);
+    tronco.rotation.x = g.lean + resp * 0.01 + rindo * 0.03;
+    tronco.position.y = 0.05 + g.shrug * 0.4 + rindo * 0.015;
+
+    // cabeça: olhar + expressão + leve balanço ao falar
+    const falaBob = fala * 0.035 * Math.sin(t * 8.3);
+    cabeca.rotation.set(
+      e.nod + olhar.pitch + falaBob + rindo * 0.04,
+      e.turn + olhar.yaw + Math.sin(t * 0.7) * 0.02,
+      e.tilt + Math.sin(t * 0.53 + 1) * 0.015
+    );
+
+    // braços (cada lado com fase diferente — nunca em uníssono)
+    for (const b of bracos) {
+      const L = b.lado === 1;
+      const fase = L ? 0 : 1.7;
+      const idle = Math.sin(t * 1.1 + fase) * 0.025;
+      b.ombro.rotation.set((L ? g.lx : g.rx) + idle + rindo * 0.05, 0, L ? g.lz : g.rz);
+      b.cotovelo.rotation.set(-(L ? g.le : g.re) - idle * 0.5, 0, 0);
+    }
+    pernas.forEach((p, i) => {
+      const pp = pose?.pernas?.[i];
+      p.coxa.rotation.x = pp ? pp.coxa : PERNA_ESTICADA.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
+      p.joelho.rotation.x = pp ? pp.joelho : PERNA_ESTICADA.joelho;
+    });
+
+    // olhos
+    const abre = Math.max(0.05, e.eye * (1 - piscada)) * (1 + e.wide * 0.25);
+    for (const o of olhos) {
+      const feliz = e.happy;
+      o.olho.scale.set(0.17 * (1 + e.wide * 0.15), 0.22 * abre * (1 - feliz) + 0.0001, 0.03);
+      o.brilho.visible = abre * (1 - feliz) > 0.5;
+      o.arco.scale.setScalar(Math.max(0.0001, feliz));
+      o.arco.position.y = -0.02;
+      o.sob.position.y = 0.2 + (o.lado === 1 ? e.bLy : e.bRy) + e.wide * 0.02;
+      // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
+      const rr = o.lado === 1 ? e.bLr : e.bRr;
+      o.sob.rotation.z = -rr * o.lado;
+      o.rub.material.opacity = e.blush * 0.6;
+      const comp = Math.max(0.0001, e.tear * (0.16 + 0.05 * Math.sin(t * 2.3 + o.lado)));
+      o.lag.scale.set(0.05, comp, 0.02);
+      o.lag.position.y = -0.11 - comp / 2;
+      o.lag.visible = e.tear > 0.02;
+    }
+
+    // boca: largura, sorriso em W e abertura pela fala
+    const abertura = Math.min(1, e.open + (perfil.lipsync ? fala * 0.85 : 0));
+    const w = 0.1 * e.mouthW;
+    bocaMeio.scale.set(w, 0.035 + abertura * 0.09, 0.03);
+    bocaMeio.position.y = -abertura * 0.04 - Math.max(0, e.smile) * 0.012 + Math.max(0, -e.smile) * 0.012;
+    bocaDentro.scale.set(w * 0.75, 0.0001 + abertura * 0.07, 0.031);
+    bocaDentro.position.y = bocaMeio.position.y;
+    bocaDentro.position.z = 0.002;
+    const sobe = e.smile * 0.03;
+    for (const [c, s] of [[cantoE, 1], [cantoD, -1]]) {
+      c.position.set(s * (w / 2 + 0.018), sobe + bocaMeio.position.y * 0.5, 0);
+      c.scale.set(0.04, 0.035, 0.03);
+    }
+  }
+
+  return { root, atualizar, ancoras, cabeca };
+}

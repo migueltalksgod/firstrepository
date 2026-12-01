@@ -1,0 +1,1 @@
+{"texto":"Me responda uma coisa. Você quer o céu ou quer a mim?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_multilingual_v2","estabilidade":0.72,"similaridade":0.8,"estilo":0.15,"velocidade":0.86}

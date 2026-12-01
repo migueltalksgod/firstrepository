@@ -1,0 +1,214 @@
+// Runtime da engine (navegador). Lê o episódio compilado (window.__EPISODIO),
+// monta cada cenário usado, os personagens e as câmeras, e desenha qualquer
+// instante t. render(t) é uma função pura do tempo: o HyperFrames pode pedir
+// os quadros em qualquer ordem e o resultado é sempre o mesmo.
+//
+// Dois tipos de cenário:
+//  - "dialogo" (padrão): personagem no lugar fixo, expressões vêm das falas,
+//    câmeras do diretor automático (cameras/cameras.js).
+//  - "acao": o próprio cenário coreografa atores e câmeras a partir dos
+//    "marcos" do roteiro (ex.: flashback da bicicleta).
+import * as THREE from "three";
+import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+import * as kit from "./lib/kit.js";
+import { expressao, gesto, nomeExpressao, GESTO_DA_EXPRESSAO, amostrar, piscar, amplitude } from "./lib/acting.js";
+import { PLANOS, dirigir, tremor } from "../cameras/cameras.js";
+
+export async function iniciar(ep, canvas, base) {
+  const W = ep.largura, H = ep.altura;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance" });
+  renderer.setPixelRatio(1);
+  renderer.setSize(W, H, false);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const camera = new THREE.PerspectiveCamera(40, W / H, 0.05, 1000);
+
+  const falas = ep.falas;
+  const marcos = ep.marcos || {};
+  const modsPersonagem = {};
+  for (const p of ep.personagens) modsPersonagem[p.id] = await import(`${base}characters/${p.id}.js`);
+  const corpos = ep.personagens.filter((p) => p.tipo === "corpo").map((p) => p.id);
+  const presencas = ep.personagens.filter((p) => p.tipo === "presenca").map((p) => p.id);
+  // quem fala sem corpo em cena (presença ou só voz, ex.: Deus)
+  const semCorpo = ep.personagens.filter((p) => p.tipo !== "corpo").map((p) => p.id);
+
+  const falaDe = (id, t) => {
+    for (const f of falas) if (f.personagem === id && t >= f.inicio && t <= f.fim) return amplitude(f, t);
+    return 0;
+  };
+
+  // ---------- trilhas de atuação vindas das falas (cenas de diálogo) ----------
+  const trilhasDialogo = {};
+  for (const id of corpos) {
+    const te = [{ t: 0, v: expressao(nomeExpressao(ep.expressaoInicial) || "atento") }];
+    const tg = [{ t: 0, v: gesto("repouso") }];
+    const risos = [];
+    falas.forEach((f, i) => {
+      const prox = falas[i + 1];
+      if (f.personagem === id) {
+        const e = nomeExpressao(f.emocao) || "neutro";
+        te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e) });
+        tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
+        if (e === "risada") risos.push([f.inicio, f.fim]);
+        const fimSegurar = f.fim + 0.7;
+        if (!prox || prox.personagem !== id || prox.inicio > fimSegurar) {
+          const depois = !prox ? ep.expressaoFinal || "pensativo" : f.depois || "atento";
+          te.push({ t: fimSegurar, v: expressao(nomeExpressao(depois) || "atento"), transicao: 0.7 });
+          tg.push({ t: f.fim + 0.3, v: gesto(!prox ? GESTO_DA_EXPRESSAO[nomeExpressao(depois)] || "repouso" : "repouso"), transicao: 0.8 });
+        }
+      } else if (f.reacao && f.reacao[id]) {
+        const e = nomeExpressao(f.reacao[id]) || "atento";
+        te.push({ t: f.inicio + 0.35, v: expressao(e), transicao: 0.45 });
+        const g = GESTO_DA_EXPRESSAO[e];
+        if (g) tg.push({ t: f.inicio + 0.45, v: gesto(g), transicao: 0.6 });
+      }
+    });
+    te.sort((a, b) => a.t - b.t);
+    tg.sort((a, b) => a.t - b.t);
+    trilhasDialogo[id] = { te, tg, risos };
+  }
+
+  function nivelPresenca(id, t) {
+    let n = 0.45;
+    for (const f of falas) {
+      if (f.personagem !== id) continue;
+      const entra = kit.smooth(f.inicio - 0.9, f.inicio - 0.1, t);
+      const sai = 1 - kit.smooth(f.fim + 0.2, f.fim + 1.4, t);
+      n = Math.max(n, 0.45 + 0.55 * Math.min(entra, sai));
+    }
+    return n;
+  }
+
+  // ---------- montar cada cenário usado ----------
+  const mundos = {};
+  for (const idCena of [...new Set(ep.cenas.map((c) => c.id))]) {
+    const mod = await import(`${base}scenes/${idCena}.js`);
+    const cena = mod.construir(THREE, kit);
+    const tipo = mod.perfil.tipo || "dialogo";
+    const scene = new THREE.Scene();
+    scene.add(cena.root);
+    if (cena.nevoa) scene.fog = new THREE.FogExp2(cena.nevoa.cor, cena.nevoa.densidade);
+    const atores = {};
+    for (const id of corpos) {
+      const ator = modsPersonagem[id].construir(THREE, kit, cena);
+      const lugar = cena.lugares[ep.personagens.find((p) => p.id === id).lugar || "principal"];
+      ator.root.position.fromArray(lugar.pos);
+      ator.root.rotation.y = lugar.rotY || 0;
+      scene.add(ator.root);
+      atores[id] = ator;
+    }
+    if (tipo === "dialogo")
+      for (const id of presencas) {
+        const ator = modsPersonagem[id].construir(THREE, kit, cena);
+        scene.add(ator.root);
+        atores[id] = ator;
+      }
+    const mundo = { id: idCena, mod, cena, tipo, scene, atores, exposicao: cena.exposicao ?? ep.exposicao ?? 0.95 };
+
+    // trilha de expressões da cena de ação
+    if (tipo === "acao" && mod.expressoes) {
+      const c0 = ep.cenas.find((c) => c.id === idCena);
+      const lista = mod.expressoes(marcos, c0);
+      mundo.trilhaAcao = lista.map((k) => ({ t: k.t, v: expressao(nomeExpressao(k.expr) || "neutro"), transicao: k.transicao ?? 0.25 }));
+    }
+
+    // âncoras de câmera (pose de repouso) para cenas de diálogo
+    if (tipo === "dialogo") {
+      const atorP = atores[corpos[0]];
+      atorP.atualizar(0, { e: expressao("neutro"), g: gesto("repouso") });
+      scene.updateMatrixWorld(true);
+      // para onde o Miguel olha quando fala com Deus (o céu)
+      const fonte = presencas.length ? atores[presencas[0]].ancoras.fonte() : (cena.ancoras.ceu ? cena.ancoras.ceu() : new THREE.Vector3(-3, 8, 3));
+      mundo.A = {
+        rosto: atorP.ancoras.rosto(), cabeca: atorP.ancoras.cabeca(), peito: atorP.ancoras.peito(),
+        corpo: atorP.ancoras.corpo(), centro: cena.ancoras.centro(), fonte,
+      };
+      const d = fonte.clone().sub(mundo.A.cabeca);
+      mundo.yawLuz = Math.atan2(d.x, d.z);
+      mundo.pitchLuz = -Math.atan2(d.y, Math.hypot(d.x, d.z));
+    }
+    mundos[idCena] = mundo;
+  }
+
+  // ---------- planos de câmera por trecho de cena ----------
+  const trechos = ep.cenas.map((c, i) => {
+    const mundo = mundos[c.id];
+    let planos;
+    if (mundo.tipo === "acao") {
+      planos = mundo.cena.planos(marcos, c.fim, c.inicio).map((p) => ({ ...p, inicio: Math.max(p.inicio, c.inicio) }));
+    } else {
+      const falasTrecho = falas.filter((f) => f.inicio >= c.inicio - 0.3 && f.inicio < c.fim);
+      planos = dirigir(
+        falasTrecho.map((f) => ({ ...f, presenca: semCorpo.includes(f.personagem) })),
+        c.fim,
+        { inicio: c.inicio, abertura: i === 0, ultimaGeral: falas[falas.length - 1].id }
+      );
+    }
+    return { ...c, mundo, planos };
+  });
+
+  // ---------- pós-processamento ----------
+  const composer = new EffectComposer(renderer);
+  composer.setPixelRatio(1);
+  composer.setSize(W, H);
+  const passo = new RenderPass(trechos[0].mundo.scene, camera);
+  composer.addPass(passo);
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.4, 0.5, 0.9));
+  composer.addPass(new OutputPass());
+
+  // ---------- desenhar o instante t ----------
+  function render(t) {
+    let tr = trechos[0];
+    for (const q of trechos) if (t >= q.inicio) tr = q;
+    const m = tr.mundo;
+    let poses = {};
+    if (m.tipo === "acao") poses = m.cena.atualizar(t, { marcos, inicio: tr.inicio }) || {};
+    else m.cena.atualizar(t, {});
+    for (const id of presencas) if (m.atores[id]) m.atores[id].atualizar(t, { presenca: nivelPresenca(id, t), fala: falaDe(id, t) });
+
+    for (const id of corpos) {
+      const ator = m.atores[id];
+      const td = trilhasDialogo[id];
+      const pz = poses[id];
+      let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35);
+      const g = amostrar(td.tg, t, 0.45);
+      const risada = !m.trilhaAcao && td.risos.some(([a, b]) => t >= a && t <= b) ? 1 : 0;
+      let olhar;
+      if (pz) {
+        ator.root.position.copy(pz.pos);
+        ator.root.rotation.set(pz.rot[0], pz.rot[1], pz.rot[2]);
+        olhar = pz.olhar || { yaw: 0, pitch: 0 };
+      } else {
+        const deusFalando = semCorpo.some((p) => falas.some((f) => f.personagem === p && t > f.inicio - 0.3 && t < f.fim + 0.3));
+        const k = deusFalando ? 0.9 : 0.72;
+        olhar = { yaw: m.yawLuz * k + Math.sin(t * 0.37) * 0.04, pitch: m.pitchLuz * k * 0.75 + Math.sin(t * 0.29 + 1) * 0.025 };
+      }
+      // na cena de ação o personagem é a "lembrança": não fala, só age
+      const fala = m.tipo === "acao" ? 0 : falaDe(id, t);
+      ator.atualizar(t, { e, g, fala, piscada: piscar(t, id.length), olhar, risada, pose: pz?.pose || null });
+    }
+
+    // câmera
+    let p = tr.planos[0];
+    for (const q of tr.planos) if (t >= q.inicio) p = q;
+    const u = kit.clamp01((t - p.inicio) / Math.max(0.01, p.fim - p.inicio));
+    const uu = kit.ease.inOut(u) * 0.6 + u * 0.4;
+    const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu);
+    const tre = tremor(t, m.tipo === "acao" ? 1.6 : 1);
+    camera.position.copy(c.pos).add(new THREE.Vector3(tre.x, tre.y, 0));
+    camera.fov = c.fov;
+    camera.updateProjectionMatrix();
+    camera.lookAt(c.alvo);
+
+    renderer.toneMappingExposure = m.exposicao;
+    passo.scene = m.scene;
+    composer.render();
+  }
+
+  return { render, trechos, renderer, camera };
+}

@@ -1,0 +1,432 @@
+#!/usr/bin/env node
+// Compilador de episódios: roteiro.txt -> projeto HyperFrames -> MP4 vertical.
+//
+//   node tools/build.mjs episodes/ep001-perdao            # gera e renderiza
+//   node tools/build.mjs episodes/ep001-perdao --sem-render
+//   node tools/build.mjs episodes/ep001-perdao --qualidade draft
+//
+// Etapas: lê o roteiro -> vozes (ElevenLabs já baixadas, ou Kokoro offline) ->
+// linha do tempo e cenas -> efeitos sonoros -> música com "ducking" sob as vozes ->
+// index.html (HyperFrames) com legendas e o palco 3D -> renderiza.
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import { execFileSync, spawnSync } from "node:child_process";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { lerRoteiro } from "./roteiro.mjs";
+import { garantirSons } from "./sfx.mjs";
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const args = process.argv.slice(2);
+const qualidade = args.includes("--qualidade") ? args[args.indexOf("--qualidade") + 1] : "looks";
+const epDir = path.resolve(args.find((a) => !a.startsWith("--") && a !== qualidade) || "episodes/ep001-perdao");
+const semRender = args.includes("--sem-render");
+const epId = path.basename(epDir);
+const OUT = path.join(RAIZ, "out", epId);
+const FPS = 30;
+const W = 1080, H = 1920;
+
+const log = (...m) => console.log("▸", ...m);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+// ---------- 1. personagens disponíveis ----------
+const personagens = [];
+for (const f of fs.readdirSync(path.join(RAIZ, "characters")).filter((f) => f.endsWith(".js"))) {
+  const mod = await import(pathToFileURL(path.join(RAIZ, "characters", f)).href);
+  personagens.push(mod.perfil);
+}
+const perfilDe = Object.fromEntries(personagens.map((p) => [p.id, p]));
+
+// ---------- 2. roteiro ----------
+const roteiroTxt = fs.readFileSync(path.join(epDir, "roteiro.txt"), "utf8");
+const { meta, falas } = lerRoteiro(roteiroTxt, personagens);
+const usados = [...new Set(falas.map((f) => f.personagem))];
+const cenario = meta.cenario || "ilha-flutuante";
+log(`Episódio ${epId}: ${falas.length} falas, personagens: ${usados.join(", ")}`);
+
+// ---------- 3. vozes ----------
+const RISADA = { "pt-br": "Rá, rá, rá!", en: "Ha ha ha!" };
+const RISADA_LEGENDA = "(risos)";
+// risada no ElevenLabs: modelos v3/v4 entendem a direção entre colchetes
+const risadaEL = (modelo) => (/v3|v4/.test(modelo || "") ? "[chuckles softly]" : "Hahaha!");
+const pendentesEL = [];
+// texto FALADO (com direções de voz) por fala, opcional: episodes/<ep>/falado-elevenlabs.json
+const faladoArq = path.join(epDir, "falado-elevenlabs.json");
+const falado = fs.existsSync(faladoArq) ? JSON.parse(fs.readFileSync(faladoArq, "utf8")) : null;
+const dividirFrases = (t) => t.split(/(?<=[.?!…])\s+/).map((s) => s.trim()).filter(Boolean);
+fs.mkdirSync(path.join(OUT, "assets", "audio"), { recursive: true });
+const cacheArq = path.join(OUT, ".cache-vozes.json");
+const cache = fs.existsSync(cacheArq) ? JSON.parse(fs.readFileSync(cacheArq, "utf8")) : {};
+const jobs = [];
+falas.forEach((f, i) => {
+  f.id = "fala" + String(i + 1).padStart(2, "0");
+  // ajustes de voz por fala: [voz: velocidade=0.85, estabilidade=0.5, estilo=0.3, modelo=eleven_v4]
+  let voz = { ...perfilDe[f.personagem].voz, ...(f.vozAjuste || {}) };
+  if (falado?.[f.id]) {
+    const pad = falado._padrao || {};
+    voz = { ...perfilDe[f.personagem].voz, modelo: pad.modelo || voz.modelo, estilo: undefined, velocidade: undefined, ...(pad[f.personagem] || {}) };
+  }
+  f.frasesLegenda = dividirFrases(f.texto);
+  f.frasesFaladas = [...f.frasesLegenda];
+  if (f.acao === "risos") {
+    f.frasesFaladas.unshift(RISADA[voz.lang] || RISADA.en);
+    f.frasesLegenda.unshift(RISADA_LEGENDA);
+  }
+  f.arquivo = `assets/audio/${f.id}.wav`;
+  let job = { id: f.id, frases: f.frasesFaladas, saida: path.join(OUT, f.arquivo), voz };
+  if (voz.provedor === "elevenlabs") {
+    // ElevenLabs: o áudio é gerado fora (conector do ElevenLabs) e salvo em
+    // vozes-elevenlabs/<episodio>/<fala>.mp3 com um .txt ao lado (texto + voz + ajustes).
+    const textoEL = falado?.[f.id] || (f.acao === "risos" ? risadaEL(voz.modelo) + " " : "") + f.texto;
+    const ajustes = { estabilidade: voz.estabilidade, similaridade: voz.similaridade, estilo: voz.estilo, velocidade: voz.velocidade };
+    const assinatura = JSON.stringify({ texto: textoEL, voice_id: voz.voice_id, modelo: voz.modelo, ...ajustes });
+    const base = path.join(RAIZ, "vozes-elevenlabs", epId, f.id);
+    if (!fs.existsSync(base + ".mp3") || !fs.existsSync(base + ".txt") || fs.readFileSync(base + ".txt", "utf8") !== assinatura) {
+      pendentesEL.push({ id: f.id, personagem: f.personagem, texto: textoEL, voice_id: voz.voice_id, modelo: voz.modelo, idioma: voz.idioma,
+        ...ajustes, arquivo: base + ".mp3", assinatura });
+      return;
+    }
+    job = { ...job, arquivo: base + ".mp3" };
+    f.chave = crypto.createHash("md5").update(assinatura + fs.statSync(base + ".mp3").size + JSON.stringify(voz) + "v2").digest("hex");
+  } else {
+    f.chave = crypto.createHash("md5").update(JSON.stringify([f.frasesFaladas, voz])).digest("hex");
+  }
+  if (cache[f.id]?.chave === f.chave && fs.existsSync(path.join(OUT, f.arquivo))) return;
+  jobs.push(job);
+});
+if (pendentesEL.length) {
+  const arq = path.join(RAIZ, "vozes-elevenlabs", epId, "pendentes.json");
+  fs.mkdirSync(path.dirname(arq), { recursive: true });
+  fs.writeFileSync(arq, JSON.stringify(pendentesEL, null, 2));
+  log(`Faltam ${pendentesEL.length} falas do ElevenLabs. Lista: ${path.relative(RAIZ, arq)}`);
+  log("Gere cada uma no ElevenLabs e baixe com tools/baixar_el.py; depois rode de novo.");
+  process.exit(2);
+}
+const MODELO = path.join(process.env.HOME, ".cache/hyperframes/tts/models/kokoro-v1.0.onnx");
+const VOZES = path.join(process.env.HOME, ".cache/hyperframes/tts/voices/voices-v1.0.bin");
+if (jobs.length) {
+  if (jobs.some((j) => !j.arquivo) && !fs.existsSync(MODELO)) {
+    log("Baixando modelo de voz Kokoro (uma vez só)...");
+    execFileSync("npx", ["hyperframes", "tts", "teste", "-o", path.join(OUT, ".teste.wav")], { cwd: RAIZ, stdio: "inherit" });
+  }
+  log(`Processando ${jobs.length} vozes...`);
+  const r = spawnSync("python3", [path.join(RAIZ, "tools", "voz.py")], {
+    input: JSON.stringify({ modelo: MODELO, vozes: VOZES, envFps: FPS, falas: jobs }),
+    encoding: "utf8",
+    stdio: ["pipe", "pipe", "inherit"],
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  if (r.status !== 0) throw new Error("Falha ao gerar vozes");
+  for (const res of JSON.parse(r.stdout)) cache[res.id] = { ...res, chave: falas.find((f) => f.id === res.id).chave };
+  fs.writeFileSync(cacheArq, JSON.stringify(cache));
+}
+
+// ---------- 4. linha do tempo ----------
+const INICIO = 0.35, GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
+let t = INICIO;
+falas.forEach((f, i) => {
+  const v = cache[f.id];
+  t += f.pausa || 0;
+  f.inicio = +t.toFixed(3);
+  f.fim = +(t + v.duracaoFala).toFixed(3);
+  f.duracaoAudio = v.duracao;
+  f.envelope = v.envelope;
+  f.envFps = v.envFps;
+  f.frasesInicio = v.frases.map((x) => +(f.inicio + x).toFixed(3));
+  f.corte = v.corte || 0;
+  const txArq = path.join(RAIZ, "vozes-elevenlabs", epId, f.id + ".palavras.json");
+  if (fs.existsSync(txArq)) f.palavrasTx = JSON.parse(fs.readFileSync(txArq, "utf8"));
+  const prox = falas[i + 1];
+  t = f.fim + (prox && prox.personagem === f.personagem ? GAP_MESMO : GAP_TROCA);
+});
+const duracao = +(falas[falas.length - 1].fim + CAUDA + (meta.cena_final ? 0.6 : 0)).toFixed(2);
+log(`Duração: ${duracao}s`);
+
+// ---------- 4b. cenas (trocas de cenário) e marcos das cenas de ação ----------
+const cenas = [{ id: cenario, inicio: 0 }];
+const marcos = {};
+falas.forEach((f) => {
+  if (f.cena && f.cena !== cenas[cenas.length - 1].id) cenas.push({ id: f.cena, inicio: +Math.max(0, f.inicio - 0.3).toFixed(3) });
+  if (f.marco) marcos[f.marco] = f.inicio;
+});
+if (meta.cena_final) cenas.push({ id: meta.cena_final, inicio: +(falas[falas.length - 1].fim + 0.45).toFixed(3) });
+cenas.forEach((c, i) => (c.fim = i + 1 < cenas.length ? cenas[i + 1].inicio : duracao));
+const modsCena = {};
+for (const c of cenas) {
+  const arq = path.join(RAIZ, "scenes", c.id + ".js");
+  if (!fs.existsSync(arq)) throw new Error("Cenário não existe: scenes/" + c.id + ".js");
+  modsCena[c.id] ??= await import(pathToFileURL(arq).href);
+  if ((modsCena[c.id].perfil.tipo || "dialogo") === "acao" && marcos.inicio === undefined) marcos.inicio = c.inicio;
+}
+log("Cenas: " + cenas.map((c) => `${c.id} [${c.inicio.toFixed(1)}–${c.fim.toFixed(1)}s]`).join(" → "));
+
+// ---------- 4c. efeitos sonoros ----------
+const durSons = garantirSons(path.join(RAIZ, "assets", "sfx"));
+const sons = [];
+cenas.forEach((c, i) => {
+  if (i > 0) sons.push({ som: "transicao", t: Math.max(0, c.inicio - 0.42), vol: 0.5 });
+  const mod = modsCena[c.id];
+  if (mod.sons) for (const s of mod.sons(marcos, c)) if (s.t < c.fim + 2 && s.t > c.inicio - 1.5) sons.push({ ...s });
+});
+sons.forEach((s, i) => {
+  const total = durSons[s.som];
+  s.id = `som${String(i + 1).padStart(2, "0")}-${s.som}`;
+  s.dur = Math.min(total, s.dur ?? total);
+  // sons que "crescem" (motor) tocam o FINAL do arquivo, para o pico cair na hora certa
+  s.mediaInicio = s.som === "motor-aproxima" ? total - s.dur : 0;
+  s.t = +Math.max(0, s.t).toFixed(3);
+});
+
+// ---------- 5a. alinhamento com a transcrição (tempo real de cada palavra) ----------
+const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+function alinhar(ws, tx, f) {
+  // tx: [{texto, inicio, fim}] em segundos do arquivo original; f.corte = trecho cortado no início
+  let j = f.txIdx || 0;
+  const out = ws.map((w) => {
+    const alvo = norm(w.texto);
+    if (!alvo) return { ...w, ok: false };
+    for (let k = j; k < Math.min(tx.length, j + 5); k++) {
+      if (norm(tx[k].texto) === alvo) {
+        j = k + 1;
+        return { ...w, inicio: +(f.inicio + tx[k].inicio - f.corte).toFixed(3), fim: +(f.inicio + tx[k].fim - f.corte).toFixed(3), ok: true };
+      }
+    }
+    return { ...w, ok: false };
+  });
+  f.txIdx = j;
+  out.forEach((w, k) => {
+    if (w.ok) return;
+    const ant = out.slice(0, k).reverse().find((x) => x.ok), prox = out.slice(k + 1).find((x) => x.ok);
+    if (ant && prox) { w.inicio = ant.fim; w.fim = prox.inicio; } else if (ant) { w.inicio = ant.fim; w.fim = ant.fim + 0.3; }
+  });
+  return out;
+}
+
+// ---------- 5. legendas (frases curtas, até ~6 palavras / 2 linhas) ----------
+const legendas = [];
+falas.forEach((f) => {
+  f.frasesLegenda.forEach((frase, j) => {
+    const ini = f.frasesInicio[j] ?? f.inicio;
+    const fimFrase = j + 1 < f.frasesInicio.length ? f.frasesInicio[j + 1] - 0.28 : f.fim;
+    const palavras = frase.split(/\s+/);
+    const peso = palavras.map((p) => p.replace(/[^\wÀ-ú]/g, "").length + 1.5);
+    const total = peso.reduce((a, b) => a + b, 0);
+    let acc = ini;
+    let ws = palavras.map((p, k) => {
+      const d = ((fimFrase - ini) * peso[k]) / total;
+      const w = { texto: p, inicio: +acc.toFixed(3), fim: +(acc + d).toFixed(3) };
+      acc += d;
+      return w;
+    });
+    if (f.palavrasTx && frase !== RISADA_LEGENDA) ws = alinhar(ws, f.palavrasTx, f);
+    let grupo = [];
+    const fechar = () => {
+      if (grupo.length) legendas.push({ personagem: f.personagem, palavras: grupo });
+      grupo = [];
+    };
+    ws.forEach((w, k) => {
+      grupo.push(w);
+      const chars = grupo.map((g) => g.texto).join(" ").length;
+      const restante = ws.length - 1 - k;
+      if ((grupo.length >= 6 || chars >= 24) && restante !== 1) fechar();
+    });
+    fechar();
+  });
+});
+legendas.forEach((g, i) => {
+  g.inicio = Math.max(0.15, g.palavras[0].inicio - 0.08);
+  const prox = legendas[i + 1];
+  const fimNatural = g.palavras[g.palavras.length - 1].fim + 0.45;
+  g.fim = +(prox ? Math.min(fimNatural, prox.palavras[0].inicio - 0.1) : fimNatural).toFixed(3);
+  g.fim = Math.max(g.fim, g.inicio + 0.4);
+});
+
+// ---------- 6. música com ducking ----------
+const musicaSrc = path.resolve(RAIZ, meta.musica || "assets/musica/musica-do-nilo.mp3");
+// normaliza a música para um "colchão" de ~-25 LUFS (ajustável: musica_lufs no roteiro)
+const alvoLufs = parseFloat(meta.musica_lufs || "-25");
+const medida = spawnSync("ffmpeg", ["-hide_banner", "-t", String(Math.ceil(duracao) + 1), "-i", musicaSrc, "-af", "ebur128", "-f", "null", "-"], { encoding: "utf8" }).stderr;
+const todasI = [...medida.matchAll(/I:\s+(-?[\d.]+) LUFS/g)];
+const lufs = todasI.length ? parseFloat(todasI[todasI.length - 1][1]) : alvoLufs;
+const volMusica = Math.pow(10, (alvoLufs - lufs) / 20).toFixed(3);
+log("Mixando trilha (música abaixa sob as vozes)...");
+const entradas = [], filtrosVoz = [];
+falas.forEach((f, i) => {
+  entradas.push("-i", path.join(OUT, f.arquivo));
+  const ms = Math.round(f.inicio * 1000);
+  filtrosVoz.push(`[${i}:a]adelay=${ms}|${ms},aformat=channel_layouts=stereo[v${i}]`);
+});
+const mixVozes = falas.map((_, i) => `[v${i}]`).join("");
+execFileSync("ffmpeg", [
+  "-y", "-loglevel", "error", ...entradas,
+  "-filter_complex", `${filtrosVoz.join(";")};${mixVozes}amix=inputs=${falas.length}:normalize=0,apad,atrim=0:${duracao}[out]`,
+  "-map", "[out]", "-ar", "48000", path.join(OUT, "assets/audio/vozes.wav"),
+]);
+execFileSync("ffmpeg", [
+  "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"),
+  "-filter_complex",
+  `[0:a]atrim=0:${duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=1.2,afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6[m];` +
+    `[1:a]asplit=2[sc][vz];[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=80:release=900:makeup=1[md];` +
+    `[md]asplit=2[mo][mm];[mm][vz]amix=inputs=2:normalize=0[mix]`,
+  "-map", "[mo]", path.join(OUT, "assets/audio/musica.wav"),
+  "-map", "[mix]", path.join(OUT, "mix-referencia.wav"),
+]);
+
+// ---------- 7. copiar engine + bibliotecas para o projeto ----------
+const copiar = (de, para) => fs.cpSync(path.join(RAIZ, de), path.join(OUT, para), { recursive: true });
+for (const d of ["engine", "characters", "scenes", "cameras", "props"]) {
+  fs.rmSync(path.join(OUT, "assets", d), { recursive: true, force: true });
+  copiar(d, `assets/${d}`);
+}
+fs.mkdirSync(path.join(OUT, "assets/sfx"), { recursive: true });
+for (const n of new Set(sons.map((s) => s.som))) copiar(`assets/sfx/${n}.wav`, `assets/sfx/${n}.wav`);
+const T = "node_modules/three";
+fs.mkdirSync(path.join(OUT, "assets/lib/three/addons"), { recursive: true });
+copiar(`${T}/build/three.module.js`, "assets/lib/three/three.module.js");
+for (const d of ["postprocessing", "shaders", "geometries"]) copiar(`${T}/examples/jsm/${d}`, `assets/lib/three/addons/${d}`);
+copiar("node_modules/gsap/dist/gsap.min.js", "assets/lib/gsap.min.js");
+
+// ---------- 8. index.html (composição HyperFrames) ----------
+const episodio = {
+  titulo: meta.titulo || epId,
+  largura: W, altura: H, fps: FPS, duracao,
+  cenario, cenas, marcos,
+  expressaoInicial: meta.expressao_inicial || "curioso",
+  expressaoFinal: meta.expressao_final || "pensativo",
+  personagens: usados.map((id) => ({ id, tipo: perfilDe[id].tipo })),
+  falas: falas.map((f) => ({
+    id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera,
+    reacao: f.reacao, inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
+  })),
+};
+
+const audios = [
+  `<audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="${duracao}" data-track-index="10" data-volume="1"></audio>`,
+  ...falas.map((f) => `<audio id="${f.id}" class="clip" src="${f.arquivo}" data-start="${f.inicio}" data-duration="${f.duracaoAudio}" data-track-index="11" data-volume="1"></audio>`),
+  ...sons.map((s) => `<audio id="${s.id}" class="clip" src="assets/sfx/${s.som}.wav" data-start="${s.t}" data-duration="${s.dur.toFixed(2)}" data-media-start="${s.mediaInicio.toFixed(2)}" data-track-index="12" data-volume="${s.vol}"></audio>`),
+].join("\n    ");
+
+// Legenda: etiqueta de quem fala + frase em "karaokê" (estilo da referência)
+const grupos = legendas.map((g, i) => {
+  const p = perfilDe[g.personagem];
+  const ws = g.palavras.map((w, k) => `<span class="w" id="l${i}w${k}">${esc(w.texto)}</span>`).join(" ");
+  return `<div id="leg${i}" class="clip legenda" data-start="${g.inicio.toFixed(2)}" data-duration="${(g.fim - g.inicio).toFixed(2)}" data-track-index="3"><div class="caixa"><span class="quem">${esc(p.nome.toUpperCase())}</span><span class="t">${ws}</span></div></div>`;
+}).join("\n    ");
+
+// Título-gancho do começo: *palavra* = destaque vermelho
+const gancho = meta.gancho || "";
+const ganchoFim = Math.min(3.2, (falas[1]?.inicio ?? 3.2) - 0.3);
+const ganchoHtml = gancho
+  ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
+  : "";
+const marca = meta.marca || "MIGUEL & DEUS";
+const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
+
+// clarão rápido nas trocas de cena (entrada/saída do flashback)
+const flashes = cenas.slice(1).map((c, i) =>
+  `<div id="flash${i}" class="clip flash" data-start="${Math.max(0, c.inicio - 0.06).toFixed(2)}" data-duration="0.4" data-track-index="6"><div class="luz"></div></div>`
+).join("\n    ");
+
+const finalTxt = meta.final || "";
+const fimIni = +(falas[falas.length - 1].fim + 1.0).toFixed(2);
+const finalHtml = finalTxt
+  ? `<div id="fim" class="clip" data-start="${fimIni}" data-duration="${(duracao - fimIni).toFixed(2)}" data-track-index="4"><span class="t">${esc(finalTxt)}</span></div>`
+  : "";
+
+const tweens = [];
+legendas.forEach((g, i) => {
+  tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:14},{opacity:1,y:0,duration:0.16,ease:"power2.out"},${g.inicio.toFixed(3)});`);
+  // karaokê: palavra futura apagada, acende quando é falada
+  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0.32},{opacity:1,duration:0.1},${w.inicio.toFixed(3)});`));
+  tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.12,ease:"power2.in"},${(g.fim - 0.13).toFixed(3)});`);
+});
+if (gancho) {
+  tweens.push(`tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`);
+  tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFim - 0.27).toFixed(3)});`);
+}
+cenas.slice(1).forEach((c, i) => {
+  tweens.push(`tl.fromTo("#flash${i} .luz",{opacity:0.85},{opacity:0,duration:0.36,ease:"power2.out"},${Math.max(0, c.inicio - 0.06).toFixed(3)});`);
+});
+if (finalTxt) tweens.push(`tl.fromTo("#fim .t",{opacity:0,y:16},{opacity:1,y:0,duration:0.9,ease:"power3.out"},${fimIni});`);
+
+const html = `<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=${W}, height=${H}" />
+  <title>${esc(episodio.titulo)}</title>
+  <script src="assets/lib/gsap.min.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }
+  </script>
+  <style>
+    html, body { margin: 0; background: #0b0820; }
+    #root { position: relative; width: ${W}px; height: ${H}px; overflow: hidden; background: #0b0820; font-family: "Roboto", sans-serif; }
+    #palco { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; display: block; }
+    .legenda { position: absolute; left: 0; top: 1060px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 5; }
+    .legenda .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; }
+    .legenda .quem { display: inline-block; font-weight: 700; font-size: 24px; letter-spacing: 0.12em;
+      color: #1a1405; background: #f2c230; padding: 4px 12px 3px; border-radius: 4px; }
+    .legenda .t { display: block; font-weight: 700; font-size: 60px; line-height: 1.16; color: #fff;
+      text-shadow: 0 3px 0 rgba(0,0,0,0.35), 0 6px 22px rgba(0,0,0,0.55); }
+    .legenda .w { display: inline-block; }
+    #marca { position: absolute; left: 0; top: 165px; width: ${W}px; text-align: center; z-index: 6; }
+    #marca span { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.42em; color: #e9c77a;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+    #gancho { position: absolute; left: 0; top: 300px; width: ${W}px; padding: 0 90px; box-sizing: border-box; text-align: center; z-index: 6; }
+    #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.08; color: #fff; text-transform: uppercase;
+      text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }
+    #gancho em { font-style: normal; color: #ff3b30; }
+    .flash { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; z-index: 8; pointer-events: none; }
+    .flash .luz { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; background: #fff; opacity: 0; }
+    #fim { position: absolute; left: 0; top: 1300px; width: ${W}px; text-align: center; z-index: 6; }
+    #fim .t { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 54px; letter-spacing: 0.08em; color: #ffe7a3;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.6); }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="root" data-width="${W}" data-height="${H}" data-start="0" data-duration="${duracao}" data-fps="${FPS}">
+    <canvas id="palco" width="${W}" height="${H}"></canvas>
+    ${audios}
+    ${marcaHtml}
+    ${ganchoHtml}
+    ${grupos}
+    ${flashes}
+    ${finalHtml}
+  </div>
+  <script>
+    window.__EPISODIO = ${JSON.stringify(episodio)};
+    window.__hf = window.__hf || {};
+    window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady["palco3d"] = new Promise(function (ok) { window.__palcoPronto = ok; });
+    var tl = gsap.timeline({ paused: true });
+    ${tweens.join("\n    ")}
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  </script>
+  <script type="module">
+    import { iniciar } from "./assets/engine/runtime.js";
+    const motor = await iniciar(window.__EPISODIO, document.getElementById("palco"), "../");
+    window.__motor = motor;
+    window.addEventListener("hf-seek", (e) => motor.render(e.detail.time));
+    motor.render(0);
+    window.__palcoPronto();
+  </script>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(OUT, "index.html"), html);
+fs.writeFileSync(
+  path.join(OUT, "linha-do-tempo.json"),
+  JSON.stringify({ duracao, cenas, marcos, sons, falas: episodio.falas.map(({ envelope, ...f }) => f), legendas }, null, 2)
+);
+log(`Projeto HyperFrames: ${path.relative(RAIZ, OUT)}/index.html`);
+
+// ---------- 9. render ----------
+if (!semRender) {
+  const saida = path.join(RAIZ, "out", `${epId}.mp4`);
+  log(`Renderizando (${qualidade}) -> ${path.relative(RAIZ, saida)}`);
+  const r = spawnSync("npx", ["--prefix", RAIZ, "hyperframes", "render", "-o", saida, "-q", qualidade, "-f", String(FPS)], { cwd: OUT, stdio: "inherit" });
+  if (r.status !== 0) process.exit(r.status || 1);
+  log("Pronto:", saida);
+}
