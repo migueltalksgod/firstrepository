@@ -1,0 +1,1 @@
+{"texto":"[frustrated] Mas é que se eu chegar perto do Senhor… eu vou ter que largar tudo que tem de bom nessa vida!","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

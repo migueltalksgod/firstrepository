@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] Eu não quero ser só a sua última saída… no seu último segundo. [pause] Eu quero ser a sua casa… e cuidar de você de perto, todos os dias… até te trazer para mim.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

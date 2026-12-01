@@ -1,1 +1,1 @@
-{"texto":"Pois é Miguel. E se aquele fosse o último segundo?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_multilingual_v2","estabilidade":0.75,"similaridade":0.8,"estilo":0.2,"velocidade":0.82}
+{"texto":"[softly] [slowly] Pois é, Miguel. [pause] E se aquele fosse o último segundo?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

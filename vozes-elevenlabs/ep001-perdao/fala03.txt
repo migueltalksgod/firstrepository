@@ -1,1 +1,1 @@
-{"texto":"Sério?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.35,"similaridade":0.8,"estilo":0.5,"velocidade":0.95}
+{"texto":"[surprised] Sério?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

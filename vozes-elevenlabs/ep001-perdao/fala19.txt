@@ -1,0 +1,1 @@
+{"texto":"[gently] E qual coisa boa Jesus mandou você largar?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

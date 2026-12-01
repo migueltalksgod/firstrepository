@@ -43,10 +43,10 @@ export function construir(THREE, kit) {
   cama.add(0, 0.25, -0.2, 1.5, 0.5, 2.9, 0x8a5a2e);
   cama.add(0, 0.6, -1.7, 1.6, 1.2, 0.15, 0x7a4b22); // cabeceira
   cama.add(0, 0.58, -0.2, 1.4, 0.18, 2.8, 0xf1ece2); // colchão
-  cama.add(0, 0.78, -1.32, 1.0, 0.22, 0.55, 0xffffff); // travesseiro
+  cama.add(0, 1.0, -1.52, 1.0, 0.6, 0.22, 0xffffff); // travesseiro (em pé, nas costas dele)
   root.add(cama.build());
-  const cobertor = box(1.46, 0.36, 2.0, 0x3c6fd1, { radius: 0.08 });
-  cobertor.position.set(0, 0.86, 0.32);
+  const cobertor = box(1.46, 0.55, 1.45, 0x3c6fd1, { radius: 0.1 });
+  cobertor.position.set(0, 0.93, 0.05);
   root.add(cobertor);
   // criado-mudo + abajur apagado + ursinho
   const mov = new Batch({ radius: 0.03 });
@@ -58,7 +58,7 @@ export function construir(THREE, kit) {
   root.add(mov.build());
 
   // luzes: lua (azul) + ambiente bem baixo
-  root.add(new THREE.HemisphereLight(0x5a6fb0, 0x1a1a28, 0.7));
+  root.add(new THREE.HemisphereLight(0x7a8fd0, 0x2a2a3c, 1.2));
   const luzLua = new THREE.DirectionalLight(0x9fb6ff, 1.9);
   luzLua.position.set(1.2, 4, -6);
   luzLua.target.position.set(0, 0.8, -0.8);
@@ -66,8 +66,8 @@ export function construir(THREE, kit) {
   luzLua.shadow.mapSize.set(1024, 1024);
   Object.assign(luzLua.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3 });
   root.add(luzLua, luzLua.target);
-  const preench = new THREE.PointLight(0x7f95ff, 3, 6, 1.6);
-  preench.position.set(1.5, 2.2, 1.0);
+  const preench = new THREE.PointLight(0x9fb2ff, 9, 8, 1.4);
+  preench.position.set(1.4, 2.6, 1.2);
   root.add(preench);
 
   let C = { inicio: 0, fim: 4 };
@@ -76,22 +76,22 @@ export function construir(THREE, kit) {
     const resp = Math.sin((t - C.inicio) * 2.2) * 0.008; // soluço/respiração
     return {
       miguel: {
-        // deitado de costas, cabeça no travesseiro
-        pos: v3(0, 0.98 + resp, 0.05),
-        rot: [-Math.PI / 2, 0, 0],
+        // sentado na cama, encostado no travesseiro, pernas esticadas sob o cobertor
+        pos: v3(0, 0.69, -1.04),
+        rot: [0, 0, 0],
         pose: {
           pernas: [{ coxa: 0, joelho: -Math.PI / 2 }, { coxa: 0, joelho: -Math.PI / 2 }],
-          bracos: { lx: 0, lz: 0.1, le: 0.1, rx: 0, rz: -0.1, re: 0.1 },
-          lean: 0,
+          bracos: { lx: -0.55, lz: 0.15, le: 0.6, rx: -0.55, rz: -0.15, re: 0.6 },
+          lean: 0.12 + resp * 4,
         },
-        // cabeça virada para a câmera
-        olhar: { yaw: -0.55, pitch: 0 },
+        // cabeça baixa, olhando para as mãos
+        olhar: { yaw: 0.1, pitch: 0.3 },
       },
     };
   }
   function planos(marcos, fim, inicio) {
     C = { inicio, fim };
-    return [{ inicio, fim, fn: (t, u) => ({ pos: v3(-2.0 + u * 0.4, 2.7 - u * 0.3, -0.2 - u * 0.2), alvo: v3(0, 0.95, -1.25), fov: 42 - u * 4 }) }];
+    return [{ inicio, fim, fn: (t, u) => ({ pos: v3(2.4 - u * 0.5, 2.6 - u * 0.15, 3.6 - u * 0.7), alvo: v3(0, 1.45, -0.9), fov: 42 - u * 3 }) }];
   }
-  return { root, atualizar, planos, ancoras: { centro: () => v3(0, 0.8, -0.8) }, lugares: { principal: { pos: [0, 0.98, 0.05], rotY: 0 } }, nevoa: { cor: 0x0c1022, densidade: 0.02 }, exposicao: 1.0 };
+  return { root, atualizar, planos, ancoras: { centro: () => v3(0, 0.8, -0.8) }, lugares: { principal: { pos: [0, 0.69, -1.04], rotY: 0 } }, nevoa: { cor: 0x0c1022, densidade: 0.02 }, exposicao: 1.2 };
 }

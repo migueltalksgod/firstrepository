@@ -1,1 +1,1 @@
-{"texto":"Ah, o céu, ué. Eu não quero ir pro inferno.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_multilingual_v2","estabilidade":0.45,"similaridade":0.8,"estilo":0.4,"velocidade":0.92}
+{"texto":"[casually] Ah, o céu, ué. [short pause] Eu não quero ir pro inferno.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

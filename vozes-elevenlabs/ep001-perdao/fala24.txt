@@ -1,0 +1,1 @@
+{"texto":"[warmly] [slowly] Aceitar é deixar Ele te salvar… é dizer sim. [pause] Seguir o que Ele ensinou… é ficar perto de mim.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
