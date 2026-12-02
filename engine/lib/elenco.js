@@ -36,6 +36,12 @@ export const FIGURINOS = {
     cabelo: { estilo: "longo", cor: PRETO },
     roupa: { tunica: true, tronco: 0xd8c39a, cinto: 0x8a5a34, sandalia: 0x7a4a26 },
   },
+  // Adão (o primeiro homem), túnica simples
+  adao: { adulto: true, pele: "media", semente: 15, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, barba: [0x3e2311, 0x4a2a16], roupa: { tunica: true, tronco: 0xcdb48a, cinto: 0x7a5a34, sandalia: 0x7a4a26 } },
+  // mulheres (Marta, Maria, a mãe da menina): véu colorido e túnica
+  marta: { adulto: true, pele: "media", semente: 16, cabelo: { estilo: "veu" }, veu: 0x7a9ac8, roupa: { tunica: true, tronco: 0xe6d6b8, colete: 0x5a7ab0, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  maria: { adulto: true, pele: "media", semente: 17, cabelo: { estilo: "veu" }, veu: 0xc87a6a, roupa: { tunica: true, tronco: 0xeadcc0, colete: 0xa85a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  mae: { adulto: true, pele: "media", semente: 18, cabelo: { estilo: "veu" }, veu: 0x8a6aa8, roupa: { tunica: true, tronco: 0xe0d0b0, colete: 0x6a5a8a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   // John (referência): boné azul virado para trás, moletom azul, bermuda escura, mochila preta
   john: {
     pele: "clara", semente: 21,
