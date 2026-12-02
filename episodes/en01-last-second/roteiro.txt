@@ -1,7 +1,7 @@
 titulo: What if it were your last second?
 idioma: en
 cenario: ilha-flutuante
-musica: assets/musica/musica-2.mp3
+musica: assets/musica/musica-tema-suave.mp3
 gancho: Does forgiveness in the *last second* count?
 marca: MIGUEL & GOD
 expressao_final: comovido
