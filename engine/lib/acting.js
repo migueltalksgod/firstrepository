@@ -6,11 +6,12 @@ import { ease, clamp01, lerp, noise1 } from "./kit.js";
 // b = sobrancelha (y: altura, r: inclinação; r>0 = pontas internas sobem = preocupado)
 // eye: abertura 0..1, happy: olhos em "^", wide: olhos arregalados
 // smile: -1 (triste) .. 1 (sorriso W), open: boca aberta base, blush: rubor
+// tear: lágrimas (SÓ tristeza de verdade), shine: olhos brilhando (emoção boa, revelações de Deus)
 const BASE = {
   bLy: 0, bRy: 0, bLr: 0, bRr: 0,
   eye: 1, happy: 0, wide: 0,
   smile: 0, open: 0, mouthW: 1,
-  blush: 0, tear: 0,
+  blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
 };
 
@@ -34,7 +35,9 @@ export const EXPRESSOES = {
   vergonha: { bLr: 0.2, bRr: 0.2, blush: 1, smile: 0.2, eye: 0.85, nod: 0.06 },
   lembrando: { bLr: 0.12, bRr: 0.18, bLy: 0.03, bRy: 0.05, eye: 0.9, smile: -0.15, turn: 0.12, nod: -0.06 },
   choro: { bLr: 0.38, bRr: 0.38, bLy: 0.02, bRy: 0.02, smile: -0.7, eye: 0.6, tear: 1, mouthW: 0.8, open: 0.12 },
-  comovido: { bLr: 0.25, bRr: 0.25, happy: 0.6, smile: 0.45, tear: 0.6, eye: 0.8 },
+  // comovido = revelação BOA: olhos brilhando, sem lágrimas (pedido do usuário)
+  comovido: { bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, smile: 0.55, shine: 1, wide: 0.25 },
+  brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
   assustado: { bLr: 0.35, bRr: 0.35, bLy: 0.1, bRy: 0.1, wide: 1, open: 0.3, smile: -0.4, mouthW: 0.75, nod: -0.04 },
 };
 // sinônimos aceitos no roteiro

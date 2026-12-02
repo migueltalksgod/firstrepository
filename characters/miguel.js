@@ -217,6 +217,10 @@ export function construir(THREE, kit) {
     const brilho = box(0.06, 0.06, 0.02, COR.brilho, { radius: 0.01, castShadow: false, emissive: 0x777777 });
     brilho.position.set(0.035, 0.05, 0.02);
     g.add(brilho);
+    // olhos brilhando (e.shine): brilho grande + segundo brilho pequeno embaixo
+    const brilho2 = box(0.035, 0.035, 0.02, COR.brilho, { radius: 0.008, castShadow: false, emissive: 0x999999 });
+    brilho2.position.set(-0.04, -0.055, 0.02);
+    g.add(brilho2);
     // olhos felizes "^": duas barrinhas
     const arco = new THREE.Group();
     const a1 = box(0.11, 0.04, 0.03, COR.olho, { material: matOlho, radius: 0.01, castShadow: false });
@@ -240,7 +244,7 @@ export function construir(THREE, kit) {
     const lag = box(0.05, 1, 0.02, 0x6fc3ff, { radius: 0.01, castShadow: false, emissive: 0x1d5fa8, emissiveIntensity: 0.6 });
     lag.position.set(0.2 * lado + 0.03 * lado, -0.12, 0.016);
     rosto.add(lag);
-    olhos.push({ g, olho, brilho, arco, sob, rub, lado, lag });
+    olhos.push({ g, olho, brilho, brilho2, arco, sob, rub, lado, lag });
   }
   const boca = new THREE.Group();
   boca.position.set(0, -0.25, 0.01);
@@ -304,6 +308,14 @@ export function construir(THREE, kit) {
       const feliz = e.happy;
       o.olho.scale.set(0.17 * (1 + e.wide * 0.15), 0.22 * abre * (1 - feliz) + 0.0001, 0.03);
       o.brilho.visible = abre * (1 - feliz) > 0.5;
+      // olhos brilhando: o brilho cresce e "cintila" de leve; aparece o segundo brilho
+      const cint = 1 + 0.12 * Math.sin(t * 5.2 + o.lado * 1.3);
+      const tb = 0.06 * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
+      o.brilho.scale.set(tb, tb, 0.02);
+      o.brilho.position.set(0.035 - e.shine * 0.005, 0.05 + e.shine * 0.005, 0.02);
+      o.brilho2.visible = o.brilho.visible && e.shine > 0.15;
+      const tb2 = 0.035 * Math.max(0.0001, e.shine) * (1 + 0.15 * Math.sin(t * 4.1 + o.lado));
+      o.brilho2.scale.set(tb2, tb2, 0.02);
       o.arco.scale.setScalar(Math.max(0.0001, feliz));
       o.arco.position.y = -0.02;
       o.sob.position.y = 0.2 + (o.lado === 1 ? e.bLy : e.bRy) + e.wide * 0.02;

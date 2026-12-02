@@ -81,7 +81,11 @@ out/          gerado (projeto HyperFrames por episódio + mp4). Ignorado no git.
 
 Expressões disponíveis: neutro, atento, sorriso, alegria, risada, surpresa, espanto, tristeza,
 preocupacao, medo, curioso, pensativo, esperto, confuso, determinacao, paz, vergonha, lembrando,
-assustado, choro (com lágrimas), comovido (sorriso com lágrimas).
+assustado, choro (com lágrimas), comovido (sorriso com **olhos brilhando**), brilho (olhos brilhando).
+
+**Regra de emoção (pedido do usuário):** em revelações BOAS de Deus, o Miguel fica com os **olhos brilhando**
+(`comovido` ou `brilho`, parâmetro `shine`) — **não chora**. Lágrimas (`choro`, parâmetro `tear`) **só** em
+fatos/revelações realmente tristes.
 
 ---
 
