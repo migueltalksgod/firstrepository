@@ -16,7 +16,7 @@ const P = {
   madeira: [0x8a5a2e, 0x7a4b22, 0x9c6a38],
 };
 
-export function construir(THREE, kit) {
+export function construir(THREE, kit, opcoes = {}) {
   const { Batch, rng, jitter, box, mat, voxelSphere, miniIsland, noise1 } = kit;
   const root = new THREE.Group();
   root.name = "ilha";
@@ -211,7 +211,7 @@ export function construir(THREE, kit) {
     pg.position.set(0.03, 0, 0.02);
     livros.add(l);
   });
-  root.add(livros);
+  if (!opcoes.semLivros) root.add(livros); // pedido do usuário (ep. 2 e 3): sem os livros, que piscavam
 
   // ---------------- baú e estrela dourada ----------------
   const bau = new THREE.Group();

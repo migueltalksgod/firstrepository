@@ -7,6 +7,7 @@ marca: MIGUEL & GOD
 expressao_inicial: tristeza
 expressao_final: comovido
 cauda: 5
+sem_livros: sim
 
 Miguel (tristeza): Father, if You are good, why do good people suffer and die?
 

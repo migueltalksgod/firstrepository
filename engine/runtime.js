@@ -89,7 +89,7 @@ export async function iniciar(ep, canvas, base) {
   const mundos = {};
   for (const idCena of [...new Set(ep.cenas.map((c) => c.id))]) {
     const mod = await import(`${base}scenes/${idCena}.js`);
-    const cena = mod.construir(THREE, kit);
+    const cena = mod.construir(THREE, kit, { semLivros: !!ep.semLivros });
     const tipo = mod.perfil.tipo || "dialogo";
     const scene = new THREE.Scene();
     scene.add(cena.root);

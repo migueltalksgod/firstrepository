@@ -7,6 +7,7 @@ marca: MIGUEL & GOD
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5
+sem_livros: sim
 
 [gesto: cruzados]
 Miguel (ironico): God, aren’t You a bit… selfish?
