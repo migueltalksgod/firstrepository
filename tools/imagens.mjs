@@ -231,9 +231,9 @@ const mC = Miguel.construir(THREE, kit, { ancoras: {} });
 mC.root.position.set(0, 0.62, -0.42);
 cosmos.add(mC.root);
 [
-  ["10-perfil2-a", "sorriso", { yaw: 0.35, pitch: -0.3 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
-  ["10-perfil2-b", "curioso", { yaw: 0.4, pitch: -0.35 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
-  ["10-perfil2-c", "paz", { yaw: 0.3, pitch: -0.3 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
+  ["10-perfil2-a", "atento", { yaw: 0.12, pitch: -0.22 }, V(-3.7, 2.35, 2.4), V(0.5, 2.42, -0.3), 36],
+  ["10-perfil2-b", "pensativo", { yaw: 0.15, pitch: -0.25 }, V(-4.0, 2.3, 1.6), V(0.5, 2.42, -0.35), 36],
+  ["10-perfil2-c", "neutro", { yaw: 0.2, pitch: -0.3 }, V(-3.4, 2.2, 3.0), V(0.5, 2.42, -0.3), 36],
 ].forEach(([n, e, o, pos, alvo, fov]) => {
   window.TOMADAS[n] = () => {
     mC.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o });
@@ -241,7 +241,7 @@ cosmos.add(mC.root);
     // objetos do céu posicionados na tela (x,y de -1 a 1) a uma distância da câmera
     cam.updateMatrixWorld();
     const naTela = (obj, x, y, d) => { const q = new THREE.Vector3(x, y, 0.5).unproject(cam).sub(cam.position).normalize(); obj.position.copy(cam.position).addScaledVector(q, d); };
-    naTela(window.__T, -0.6, 0.6, 10.5); naTela(window.__G, 0.45, 0.58, 11); naTela(window.__P, 0.62, -0.15, 8.5); window.__A.position.copy(window.__P.position);
+    naTela(window.__T, 0.62, -0.38, 10); naTela(window.__G, 0.45, 0.5, 11); naTela(window.__P, 0.8, 0.08, 12); window.__A.position.copy(window.__P.position);
     compor(cosmos, 1080, 1080, 1.0).render();
   };
 });
