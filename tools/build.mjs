@@ -310,7 +310,7 @@ const audios = [
 const grupos = legendas.map((g, i) => {
   const p = perfilDe[g.personagem];
   const ws = g.palavras.map((w, k) => `<span class="w" id="l${i}w${k}">${esc(w.texto)}</span>`).join(" ");
-  return `<div id="leg${i}" class="clip legenda" data-start="${g.inicio.toFixed(2)}" data-duration="${(g.fim - g.inicio).toFixed(2)}" data-track-index="3"><div class="caixa"><span class="quem">${esc(p.nome.toUpperCase())}</span><span class="t">${ws}</span></div></div>`;
+  return `<div id="leg${i}" class="clip legenda" data-start="${g.inicio.toFixed(2)}" data-duration="${(g.fim - g.inicio).toFixed(2)}" data-track-index="3"><div class="caixa"><span class="quem"${p.etiqueta ? ` style="background:${p.etiqueta.fundo};color:${p.etiqueta.texto}"` : ""}>${esc(p.nome.toUpperCase())}</span><span class="t">${ws}</span></div></div>`;
 }).join("\n    ");
 
 // Título-gancho do começo: *palavra* = destaque vermelho

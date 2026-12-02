@@ -11,6 +11,8 @@ export const perfil = {
   id: "miguel",
   nome: "Miguel",
   corLegenda: "#FFC93C",
+  // Etiqueta do nome na legenda (aprovado pelo usuário): fundo azul + texto branco.
+  etiqueta: { fundo: "#2F7BEB", texto: "#FFFFFF" },
   // Voz jovem: mistura de duas vozes Kokoro pt-BR + leve subida de tom.
   // Voz do ElevenLabs (escolhida pelo usuário).
   voz: {

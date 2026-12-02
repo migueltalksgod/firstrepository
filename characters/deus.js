@@ -9,6 +9,8 @@ export const perfil = {
   id: "deus",
   nome: "Deus",
   corLegenda: "#FFE7A3",
+  // Etiqueta do nome na legenda (aprovado pelo usuário): fundo amarelo + texto preto.
+  etiqueta: { fundo: "#F2C230", texto: "#000000" },
   // Voz do ElevenLabs (escolhida pelo usuário).
   voz: {
     provedor: "elevenlabs",
