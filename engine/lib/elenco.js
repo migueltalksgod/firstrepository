@@ -42,6 +42,28 @@ export const FIGURINOS = {
   marta: { adulto: true, pele: "media", semente: 16, cabelo: { estilo: "veu" }, veu: 0x7a9ac8, roupa: { tunica: true, tronco: 0xe6d6b8, colete: 0x5a7ab0, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   maria: { adulto: true, pele: "media", semente: 17, cabelo: { estilo: "veu" }, veu: 0xc87a6a, roupa: { tunica: true, tronco: 0xeadcc0, colete: 0xa85a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   mae: { adulto: true, pele: "media", semente: 18, cabelo: { estilo: "veu" }, veu: 0x8a6aa8, roupa: { tunica: true, tronco: 0xe0d0b0, colete: 0x6a5a8a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  // médico (jaleco branco, estetoscópio), enfermeira, menina paciente (gorrinho), pais
+  medico: { adulto: true, pele: "clara", semente: 51, cabelo: { estilo: "curto", cor: [0x5a3a22, 0x4a2c17] }, roupa: { tronco: 0x8ac8d8, calca: 0x3a5a8a, sapato: 0xffffff, jaleco: 0xf6f6f6 }, expr: { smile: 0.5 } },
+  enfermeira: { adulto: true, pele: "morena", semente: 52, cabelo: { estilo: "rabo", cor: PRETO }, roupa: { tronco: 0x6ac0b0, calca: 0x6ac0b0, sapato: 0xffffff } },
+  paciente: { pele: "clara", semente: 53, gorro: 0xf08ab8, cabelo: { estilo: "careca" }, roupa: { tronco: 0xbfe0f0, calca: 0xbfe0f0, sapato: 0xffffff } },
+  pai: { adulto: true, pele: "clara", semente: 54, cabelo: { estilo: "curto", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tronco: 0x6a8a4a, calca: 0x3a3a48, sapato: 0x5a3a22 } },
+  mae2: { adulto: true, pele: "clara", semente: 55, cabelo: { estilo: "longo", cor: [0xc8934a, 0xb5823a] }, roupa: { tronco: 0xe07a8a, calca: 0x4a5f9a, sapato: 0xffffff } },
+  // o "assassino disfarçado de médico": jaleco cinza-escuro, óculos escuros, sorriso torto (cena leve)
+  impostor: { adulto: true, pele: "clara", semente: 56, oculos: 0x111111, cabelo: { estilo: "curto", cor: [0x1a1a1a, 0x222222] }, roupa: { tronco: 0x3a3a44, calca: 0x22222a, sapato: 0x111111, jaleco: 0x5a5a66 }, expr: { smile: 0.6 } },
+  // gente comum (louvor, multidão, pacientes)
+  povo1: { adulto: true, pele: "media", semente: 61, cabelo: { estilo: "curto", cor: PRETO }, roupa: { tronco: 0xd8a04a, calca: 0x3a4a6a, sapato: 0x5a3a22 } },
+  povo2: { adulto: true, pele: "clara", semente: 62, cabelo: { estilo: "longo", cor: CAST }, roupa: { tronco: 0x8a6ab8, calca: 0x3a3a48, sapato: 0xffffff } },
+  povo3: { adulto: true, pele: "escura", semente: 63, cabelo: { estilo: "cacheado", cor: PRETO }, roupa: { tronco: 0x4a9a8a, calca: 0x2a3a5a, sapato: 0x222222 } },
+  povo4: { adulto: true, pele: "clara", semente: 64, cabelo: { estilo: "rabo", cor: [0xd9a45a, 0xc8934a] }, roupa: { tronco: 0xe0605a, calca: 0x4a5f9a, sapato: 0xffffff } },
+  // povo bíblico (mar aberto, pães e peixes)
+  hebreu1: { adulto: true, pele: "media", semente: 71, cabelo: { estilo: "veu" }, veu: 0xc8b088, barba: [0x3e2311], roupa: { tunica: true, tronco: 0xb8946a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  hebreu2: { adulto: true, pele: "media", semente: 72, cabelo: { estilo: "veu" }, veu: 0x9a6a5a, roupa: { tunica: true, tronco: 0xd8c4a0, colete: 0x8a5a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  hebreu3: { adulto: true, pele: "media", semente: 73, cabelo: { estilo: "cacheado", cor: PRETO }, barba: [0x241a14], roupa: { tunica: true, tronco: 0x8a9ab0, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  menino: { pele: "media", semente: 74, cabelo: { estilo: "cacheado", cor: PRETO }, roupa: { tunica: true, tronco: 0xe0d0a8, cinto: 0x8a5a34, sandalia: 0x7a4a26 } },
+  moises: { adulto: true, pele: "media", semente: 75, cabelo: { estilo: "volumoso", cor: [0xd8d8d8, 0xc4c4c4, 0xeeeeee] }, barba: [0xdcdcdc, 0xc4c4c4], sobrancelha: 0xb8b8b8, roupa: { tunica: true, tronco: 0x8a4a3a, colete: 0xc8a878, cinto: 0x3e2a18, sandalia: 0x6b4022 } },
+  // ladrões (referência): tanguinha de pano, cordas — cena leve
+  ladraoEsq: { adulto: true, pele: "media", semente: 81, cabelo: { estilo: "cacheado", cor: PRETO }, barba: [0x241a14, 0x2a1d16], roupa: { tronco: 0xd99a6c, troncoEscuro: 0xd99a6c, manga: 0xd99a6c, mangaCurta: true, calca: 0xe8dcc4, shorts: true } },
+  ladraoDir: { adulto: true, pele: "media", semente: 82, cabelo: { estilo: "cacheado", cor: [0x4a2a16, 0x3e2311] }, roupa: { tronco: 0xd99a6c, troncoEscuro: 0xd99a6c, manga: 0xd99a6c, mangaCurta: true, calca: 0xe8dcc4, shorts: true } },
   // John (referência): boné azul virado para trás, moletom azul, bermuda escura, mochila preta
   john: {
     pele: "clara", semente: 21,

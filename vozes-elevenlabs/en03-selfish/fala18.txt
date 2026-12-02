@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] Telling you to take another path wouldn’t be humility on my part… it would be handing you over to complete destruction.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

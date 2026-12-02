@@ -1,0 +1,90 @@
+titulo: Aren't you a little selfish, God?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Is God a little *selfish*?
+marca: MIGUEL & GOD
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): God, can I ask you something?
+
+God: I’m all ears, Miguel! {Miguel: sorriso}
+
+Miguel (esperto): Aren’t you a little selfish?
+
+God: (light laughter) Selfish? Me? {Miguel: determinacao}
+
+# pessoas aplaudindo e cantando
+[cena: louvor]
+Miguel (determinacao): Yes! You want everyone clapping and singing just for you.
+
+# o amigo que não divide o lanche
+[cena: escola-lanche]
+Miguel (esperto): It’s just like my friend who won’t share his snack with anyone.
+
+[cena: ilha-flutuante]
+God: (light laughter) Fair enough! {Miguel: sorriso}
+
+# o vídeo do médico que tratou a menina com câncer
+[cena: hospital]
+God: Remember that video of the doctor who treated the girl with cancer?
+
+[acao: cura]
+Miguel (alegria): I do! There were lots of people clapping and crying when she got better!
+
+[cena: ilha-flutuante]
+God: And did the doctor need that applause? {Miguel: pensativo}
+
+Miguel (determinacao): No, of course not. He saved her life.
+
+God: Exactly! Thanking me and singing to me is that applause. {Miguel: surpresa}
+
+God: I don’t need it; it comes from those who were saved. {Miguel: pensativo}
+
+Miguel (curioso): Okay, but why do You tell us to look only to You?
+
+# o médico de verdade e o assassino disfarçado de médico
+[cena: dois-medicos]
+God: If a doctor in one city knew that another doctor was actually a murderer in disguise, should he warn the patients or keep quiet?
+
+[cena: ilha-flutuante]
+Miguel (determinacao): Warn them!
+
+God: Yes! To you and to the world, I am that doctor. {Miguel: surpresa}
+
+God: Telling you to take another path wouldn’t be humility on my part… it would be handing you over to complete destruction. {Miguel: pensativo}
+
+Miguel (confuso): But if the world belongs to You, why did You allow an impostor to appear?
+
+God: I wasn’t the one who opened the door for him, Miguel. {Miguel: pensativo}
+
+# alguém abre a porta e o impostor entra
+[cena: porta-impostor]
+God: When you decided to live far from Me, the murderer simply accepted your invitation to be the new doctor… even though his intention isn’t to heal you.
+
+[cena: ilha-flutuante]
+Miguel (espanto): Wow…
+
+God: But don’t worry… that doesn’t mean I’ve stopped loving you. That’s why I’ve been calling out to you and warning you for so long… {Miguel: brilho}
+
+[cena: mar-aberto]
+God: through the vast sea I parted so my people could cross,
+
+[cena: paes-peixes]
+God: through the five loaves and two fish that multiplied to feed 5,000 people,
+
+[cena: ilha-flutuante]
+God: and my final call was Jesus. {Miguel: surpresa}
+
+Miguel (surpresa): Was it Jesus?
+
+# a cruz (cena leve)
+[cena: cruz]
+God: Jesus, on that cross, allowed the murderer to strike him in your place so that today you no longer have to die.
+
+[cena: ilha-flutuante]
+God: That is the extent of my love. And despite all the wrong paths you’ve taken, I want to welcome you back. {Miguel: brilho}
+
+God: And my healing is not temporary. Whoever comes to me is healed forever. {Miguel: comovido}
