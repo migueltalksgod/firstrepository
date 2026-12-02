@@ -119,6 +119,60 @@ EXPR.forEach((e, i) => {
     olhar(V(0.25, 2.15, 2.9), V(0, 1.75, -0.42), 40, 600, 600); compor(estudio, 600, 600, 1.0).render();
   };
 });
+// foto de perfil (Instagram): Miguel sozinho no espaço, quadrada, rosto no centro (cabe no recorte redondo)
+const espaco = new THREE.Scene();
+{
+  const cv = document.createElement("canvas"); cv.width = cv.height = 1024;
+  const g = cv.getContext("2d");
+  const fundo = g.createRadialGradient(330, 300, 40, 512, 512, 760);
+  fundo.addColorStop(0, "#5b3f9a"); fundo.addColorStop(0.45, "#241a5c"); fundo.addColorStop(1, "#0b0b26");
+  g.fillStyle = fundo; g.fillRect(0, 0, 1024, 1024);
+  // nebulosa: manchas suaves rosa/azul
+  for (const [x, y, r, c] of [[300, 260, 260, "rgba(255,140,190,0.22)"], [700, 700, 320, "rgba(90,150,255,0.18)"], [220, 760, 220, "rgba(160,110,255,0.18)"], [760, 260, 200, "rgba(255,200,120,0.12)"]]) {
+    const n = g.createRadialGradient(x, y, 0, x, y, r); n.addColorStop(0, c); n.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = n; g.fillRect(0, 0, 1024, 1024);
+  }
+  // estrelas
+  let sd = 7; const rr = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 700; i++) { const a = 0.3 + rr() * 0.7; g.fillStyle = "rgba(255,255,255," + a + ")"; const t = rr() < 0.08 ? 3 : rr() < 0.3 ? 2 : 1; g.fillRect(rr() * 1024, rr() * 1024, t, t); }
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  espaco.background = tex;
+  // brilho dourado (estrela) no alto à esquerda
+  const glow = new THREE.Mesh(new THREE.SphereGeometry(0.22, 24, 24), new THREE.MeshBasicMaterial({ color: 0xffe9a0 }));
+  glow.position.set(-1.25, 3.35, -5.5); espaco.add(glow);
+  const hc = document.createElement("canvas"); hc.width = hc.height = 256; const hg = hc.getContext("2d");
+  const hr = hg.createRadialGradient(128, 128, 0, 128, 128, 128); hr.addColorStop(0, "rgba(255,230,150,0.9)"); hr.addColorStop(0.25, "rgba(255,200,110,0.35)"); hr.addColorStop(1, "rgba(255,180,90,0)");
+  hg.fillStyle = hr; hg.fillRect(0, 0, 256, 256);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(hc), transparent: true, depthWrite: false }));
+  halo.scale.set(1.8, 1.8, 1); halo.position.copy(glow.position); espaco.add(halo);
+  // planeta voxel com anel à direita
+  const pl = new kit.Batch({ radius: 0.03 });
+  for (let x = -4; x <= 4; x++) for (let y = -4; y <= 4; y++) for (let z = -4; z <= 4; z++) {
+    const d = Math.hypot(x, y, z); if (d > 4.2 || d < 3.2) continue;
+    pl.add(x * 0.16, y * 0.16, z * 0.16, 0.16, 0.16, 0.16, (x + y * 2 + z) % 5 === 0 ? 0x3fae6a : (y > 1 ? 0x4f7ee8 : 0x3a62c8));
+  }
+  const planeta = pl.build(); planeta.position.set(2.35, 2.75, -4.5); planeta.scale.setScalar(0.62); planeta.rotation.set(0.3, 0.5, 0.2); espaco.add(planeta);
+  const anel = new THREE.Mesh(new THREE.TorusGeometry(1.05, 0.06, 6, 40), new THREE.MeshStandardMaterial({ color: 0xf2c94a, roughness: 0.6 }));
+  anel.position.copy(planeta.position); anel.scale.setScalar(0.62); anel.rotation.set(1.25, 0.2, 0.35); espaco.add(anel);
+  espaco.add(new THREE.HemisphereLight(0xe6dcff, 0x2a2350, 1.25));
+  const key = new THREE.DirectionalLight(0xfff0dc, 2.4); key.position.set(-3, 4, 6); espaco.add(key);
+  const aro = new THREE.DirectionalLight(0xa0b4ff, 1.8); aro.position.set(4, 3, -5); espaco.add(aro);
+  const quente = new THREE.PointLight(0xffd890, 6, 8, 1.5); quente.position.set(-2.2, 3.2, -2.5); espaco.add(quente);
+}
+const mP = Miguel.construir(THREE, kit, { ancoras: {} });
+mP.root.position.set(0, 0.62, -0.42);
+espaco.add(mP.root);
+const PERFIS = [
+  ["09-perfil-a", "sorriso", { yaw: -0.3, pitch: -0.28 }, V(-1.0, 1.75, 4.8), V(-0.05, 2.1, -0.4), 32],
+  ["09-perfil-b", "sorriso", { yaw: -0.5, pitch: -0.45 }, V(-1.0, 1.6, 4.8), V(-0.05, 2.1, -0.4), 32],
+  ["09-perfil-c", "alegria", { yaw: -0.2, pitch: -0.15 }, V(-0.7, 1.9, 4.9), V(0, 2.08, -0.4), 32],
+];
+PERFIS.forEach(([n, e, o, pos, alvo, fov]) => {
+  window.TOMADAS[n] = () => {
+    mP.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o });
+    olhar(pos, alvo, fov, 1080, 1080); compor(espaco, 1080, 1080, 1.0).render();
+  };
+});
 // novas expressões e gestos (rosto + braços)
 const NOVOS = [["desconfiado"], ["ironico", "cruzados"], ["emburrado", "cruzados"], ["duvida", "cocar"], ["admirado"], ["aliviado"], ["timido"], ["indignado", "protesto"],
   ["alegria", "abrir"], ["curioso", "apontar"], ["esperto", "cruzados"], ["vergonha", "maoboca"]];
