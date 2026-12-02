@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fala06",
+    "personagem": "deus",
+    "texto": "[warmly] [slowly] Você se lembra daquele dia… que você caiu de bicicleta na rua?",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala06.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [slowly] Você se lembra daquele dia… que você caiu de bicicleta na rua?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala09",
+    "personagem": "deus",
+    "texto": "[calmly] [slowly] Pois é, Miguel. [pause] E se aquele fosse o último segundo?",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala09.mp3",
+    "assinatura": "{\"texto\":\"[calmly] [slowly] Pois é, Miguel. [pause] E se aquele fosse o último segundo?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala13",
+    "personagem": "deus",
+    "texto": "[gently] [slowly] E se o inferno não existisse… você ainda falaria comigo?",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala13.mp3",
+    "assinatura": "{\"texto\":\"[gently] [slowly] E se o inferno não existisse… você ainda falaria comigo?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala16",
+    "personagem": "deus",
+    "texto": "[tenderly] [slowly] Você ainda não conhece o meu coração, Miguel.",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala16.mp3",
+    "assinatura": "{\"texto\":\"[tenderly] [slowly] Você ainda não conhece o meu coração, Miguel.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala17",
+    "personagem": "deus",
+    "texto": "[calmly] [sad] E ainda não sabe a resposta… do porquê você chora toda noite.",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala17.mp3",
+    "assinatura": "{\"texto\":\"[calmly] [sad] E ainda não sabe a resposta… do porquê você chora toda noite.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala21",
+    "personagem": "deus",
+    "texto": "[gently] E isso é bom?",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/ep001-perdao/fala21.mp3",
+    "assinatura": "{\"texto\":\"[gently] E isso é bom?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  }
+]
