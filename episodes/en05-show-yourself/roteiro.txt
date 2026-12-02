@@ -1,0 +1,77 @@
+titulo: Why don't You show Yourself?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why doesn't God *show Himself*?
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, why don’t You show Yourself so people can believe in You more easily?
+
+God: Is that your question or João’s? {Miguel: vergonha}
+
+# João na escola: "Deus não existe, ninguém nunca viu"
+[cena: escola-joao]
+Miguel (preocupacao): It’s his. He said You don’t exist because no one has ever seen You.
+
+[cena: ilha-flutuante]
+God: And what did you want to say to him? {Miguel: pensativo}
+
+# Miguel tenta responder; João pergunta "por que Ele não aparece?" e Miguel trava
+[cena: escola-joao-2]
+Miguel (preocupacao): I wanted to say that You do exist, but then he said, “So why doesn’t He show Himself? If He showed Himself, no one would have any doubts!” And I froze.
+
+[cena: ilha-flutuante]
+God: (light laughter) Would you like Me to show Myself? {Miguel: surpresa}
+
+Miguel (alegria): Yes! That way, no one would have any doubts.
+
+God: Do you remember the people who crossed the sea while fleeing? {Miguel: lembrando}
+
+Miguel (lembrando): I remember!
+
+# o mar aberto, o maná, a coluna de fogo e o bezerro de ouro
+[cena: mar-aberto]
+God: They saw Me part the sea so they could cross; they saw the miracles I performed;
+
+[cena: deserto]
+God: they received bread that fell from heaven;
+
+[acao: noite]
+God: and they saw the immense pillar of fire that warmed them at night and guided them through the desert by day.
+
+[acao: bezerro]
+God: And even after all that, they doubted and didn’t trust Me.
+
+[cena: ilha-flutuante]
+Miguel (espanto): Wow…
+
+God: Seeing with your eyes doesn’t mean your heart is willing to believe, Miguel. {Miguel: pensativo}
+
+# Jesus andando entre o povo, curando, e muitos virando as costas
+[cena: jesus-caminha]
+God: Jesus walked the earth for 33 years, performed miracles, and spoke the truth, and yet many still didn’t believe in Me.
+
+[acao: luz]
+God: When Jesus walked the earth, it was I Myself walking among everyone.
+
+[cena: ilha-flutuante]
+Miguel (curioso): But then how do we know the Lord is near if we can’t see You?
+
+# o quarto do Miguel: a Bíblia, o choro que vira alívio, a força
+[cena: quarto-biblia]
+God: I’m never far away. Every word of Mine that you read in the Bible and knew was meant for you… that was Me.
+
+[acao: alivio]
+God: Every feeling of relief after you cried… that was Me.
+
+[acao: forca]
+God: And every moment you found strength without even knowing where it came from… that was My care.
+
+[cena: ilha-flutuante]
+Miguel (comovido): So You’re never far away?
+
+God: I’ve never been far away, My son. Even if you can’t see Me, you can talk to Me, trust Me, and rest. I will never leave you nor forsake you. {Miguel: comovido}

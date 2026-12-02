@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] I’ve never been far away, My son. [short pause] Even if you can’t see Me, you can talk to Me… trust Me… and rest. [pause] I will never leave you… nor forsake you.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

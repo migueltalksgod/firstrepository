@@ -367,8 +367,8 @@ const finalHtml = finalTxt
 const tweens = [];
 legendas.forEach((g, i) => {
   tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:14},{opacity:1,y:0,duration:0.16,ease:"power2.out"},${g.inicio.toFixed(3)});`);
-  // karaokê: palavra futura apagada, acende quando é falada
-  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0.32},{opacity:1,duration:0.1},${w.inicio.toFixed(3)});`));
+  // pedido do usuário: a palavra só APARECE quando é falada (antes fica invisível), com um pequeno "pulo"
+  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.12,ease:"back.out(2.5)"},${w.inicio.toFixed(3)});`));
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.12,ease:"power2.in"},${(g.fim - 0.13).toFixed(3)});`);
 });
 if (gancho) {
@@ -394,12 +394,13 @@ const html = `<!doctype html>
     html, body { margin: 0; background: #0b0820; }
     #root { position: relative; width: ${W}px; height: ${H}px; overflow: hidden; background: #0b0820; font-family: "Roboto", sans-serif; }
     #palco { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; display: block; }
-    .legenda { position: absolute; left: 0; top: 1060px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 5; }
+    .legenda { position: absolute; left: 0; top: 1040px; width: ${W}px; padding: 0 70px; box-sizing: border-box; text-align: center; z-index: 5; }
     .legenda .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; }
     .legenda .quem { display: inline-block; font-weight: 700; font-size: 30px; letter-spacing: 0.12em;
       color: #1a1405; background: #f2c230; padding: 6px 16px 5px; border-radius: 5px; }
-    .legenda .t { display: block; font-weight: 700; font-size: 60px; line-height: 1.16; color: #fff;
-      text-shadow: 0 3px 0 rgba(0,0,0,0.35), 0 6px 22px rgba(0,0,0,0.55); }
+    .legenda .t { display: block; font-weight: 900; font-size: 74px; line-height: 1.14; color: #fff;
+      -webkit-text-stroke: 9px #0d0a14; paint-order: stroke fill;
+      text-shadow: 0 5px 0 rgba(0,0,0,0.55), 0 8px 26px rgba(0,0,0,0.6); }
     .legenda .w { display: inline-block; }
     #marca { position: absolute; left: 0; top: 165px; width: ${W}px; text-align: center; z-index: 6; }
     #marca span { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.42em; color: #e9c77a;

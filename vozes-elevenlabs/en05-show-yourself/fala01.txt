@@ -1,0 +1,1 @@
+{"texto":"[curious] Dad… why don’t You show Yourself… so people can believe in You more easily?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[worried] I wanted to say that You do exist… but then he said, “So why doesn’t He show Himself? If He showed Himself, no one would have any doubts!” [pause] And I froze.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

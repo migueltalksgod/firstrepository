@@ -1,0 +1,1 @@
+{"texto":"[sheepishly] It’s his. [short pause] He said You don’t exist… because no one has ever seen You.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[warmly] And every moment you found strength… without even knowing where it came from… that was My care.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

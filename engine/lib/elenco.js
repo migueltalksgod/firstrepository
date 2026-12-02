@@ -87,6 +87,22 @@ export const FIGURINOS = {
     roupa: { tronco: 0x3f9a5a, capuz: true, calca: 0x333338, shorts: true, meia: 0xffffff, sapato: 0x3f9a5a },
     mochila: 0x2e2e33,
   },
+  // ---- eps. 5 a 8 ----
+  // João (ep5): o colega que diz que Deus não existe — camiseta vermelha, bermuda jeans
+  joao: { pele: "morena", semente: 24, cabelo: { estilo: "curto", cor: PRETO }, roupa: { tronco: 0xd8453a, mangaCurta: true, calca: 0x4a6aa0, shorts: true, meia: 0xffffff, sapato: 0xffffff }, mochila: 0x2e5a3a },
+  // Emma (ep6): colega gentil que não acredita — rabo de cavalo loiro, moletom lilás
+  emma: { pele: "clara", semente: 25, cabelo: { estilo: "rabo", cor: [0xe0b860, 0xd4a84e, 0xecc674] }, laco: 0x6ac0e0, roupa: { tronco: 0xb8a0e8, capuz: true, calca: 0x4a5f9a, meia: 0xffffff, sapato: 0xffffff }, mochila: 0x6ac0e0 },
+  // James (ep7): o menino que provoca — boné vermelho, moletom verde-escuro
+  james: { pele: "clara", semente: 26, cabelo: { estilo: "curto", cor: [0xc8742a, 0xb8642a] }, bone: { cor: 0xc8302a, virado: false }, roupa: { tronco: 0x2f6a44, capuz: true, calca: 0x2a2a33, meia: 0xffffff, sapato: 0x222222 }, mochila: 0x2e2e33 },
+  // jovem rico (ep6): túnica roxa com faixa dourada
+  jovemRico: { adulto: true, pele: "media", semente: 27, cabelo: { estilo: "curto", cor: CAST_ESCURO }, roupa: { tunica: true, tronco: 0x6a3a9a, faixa: 0xe8b84a, cinto: 0xe8b84a, sandalia: 0x7a4a26 } },
+  // ladrão do mercado (ep7)
+  ladrao: { adulto: true, pele: "media", semente: 28, cabelo: { estilo: "veu" }, veu: 0x3a3a3a, barba: [0x241a14], roupa: { tunica: true, tronco: 0x5a4a3a, colete: 0x2a2220, cinto: 0x1a1410, sandalia: 0x4a3020 } },
+  // filho pródigo (ep8): jovem; roupa rica ao sair, depois suja/rasgada
+  filho: { adulto: true, pele: "media", semente: 29, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, roupa: { tunica: true, tronco: 0x2a6ab8, faixa: 0xe8b84a, cinto: 0x6b3e1e, sandalia: 0x7a4a26 } },
+  filhoSujo: { adulto: true, pele: "media", semente: 29, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tunica: true, tronco: 0x8a7a5a, colete: 0x5a4a32, cinto: 0x3e2a18, sandalia: 0x4a3020 } },
+  // o pai (ep8): mais velho, barba grisalha, manto vinho
+  paiVelho: { adulto: true, pele: "media", semente: 30, cabelo: { estilo: "volumoso", cor: [0xcfcfcf, 0xbdbdbd, 0xe0e0e0] }, barba: [0xdcdcdc, 0xc4c4c4], sobrancelha: 0xb8b8b8, roupa: { tunica: true, tronco: 0xe8dcc4, colete: 0x8a2a3a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
   // figurantes da escola (imagem de referência)
   aluno1: { pele: "clara", semente: 31, oculos: 0x222222, cabelo: { estilo: "cacheado", cor: [0xb5561e, 0xc4632a, 0xa44a18] }, roupa: { tronco: 0xe9dcc6, capuz: true, calca: 0x8a5a34, sapato: 0xd8d0c8 }, mochila: 0x2e2e33 },
   aluno2: { pele: "clara", semente: 32, cabelo: { estilo: "rabo", cor: CAST_ESCURO }, roupa: { tronco: 0xb89ae0, capuz: true, calca: 0x7b97c4, sapato: 0xb89ae0 }, mochila: 0x2e2e33 },

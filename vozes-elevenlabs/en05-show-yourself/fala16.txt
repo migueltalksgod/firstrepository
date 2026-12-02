@@ -1,0 +1,1 @@
+{"texto":"[calmly] Jesus walked the earth for thirty-three years… performed miracles… and spoke the truth… and yet many still didn’t believe in Me.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
