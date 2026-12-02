@@ -46,8 +46,8 @@ export const PLANOS = {
   },
   // Contra-plongée frontal: Miguel olhando para cima, céu atrás
   contraplongee: (THREE, a, u) => ({
-    pos: a.cabeca.clone().add(v(THREE, -1.8 + u * 0.3, -1.4, 4.8 - u * 0.3)),
-    alvo: a.cabeca.clone().add(v(THREE, 0, 0.3, 0)),
+    pos: a.cabeca.clone().add(v(THREE, -1.8 + u * 0.3, -1.2, 5.0 - u * 0.3)),
+    alvo: a.cabeca.clone().add(v(THREE, 0, -0.75, 0)), // rosto no terço de cima (longe da legenda)
     fov: 44,
   }),
   // Perfil 3/4 mais baixo, do lado para onde ele olha (para variar nas respostas de Deus)
@@ -58,8 +58,8 @@ export const PLANOS = {
   }),
   // Plongée suave: câmera um pouco acima, Miguel ouvindo
   alto: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.7 + u * 0.25, 2.3 - u * 0.15, 4.4 - u * 0.3)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.75, 0)),
+    pos: a.rosto.clone().add(v(THREE, -1.8 + u * 0.25, 2.0 - u * 0.15, 5.2 - u * 0.3)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)), // rosto no terço de cima (longe da legenda)
     fov: 40,
   }),
   // Plano aberto: a ilha inteira flutuando no espaço

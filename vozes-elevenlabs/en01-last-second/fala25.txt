@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] I don’t want to be just your last resort… in your final second. [pause] I want to be your home… and take care of you up close, every day… until I bring you to Me.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

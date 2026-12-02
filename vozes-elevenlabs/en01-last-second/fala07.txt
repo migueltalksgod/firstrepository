@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] Yeah, I remember. [short pause] Wow… it happened so fast.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

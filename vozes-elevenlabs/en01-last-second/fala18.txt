@@ -1,0 +1,1 @@
+{"texto":"[frustrated] But the thing is… if I get close to You, I’ll have to give up everything good in this life!","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

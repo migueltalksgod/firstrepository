@@ -1,0 +1,1 @@
+{"texto":"[warmly] [slowly] What Jesus teaches doesn’t take the good things out of your life, my son… it takes away what was stealing it.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

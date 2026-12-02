@@ -1,0 +1,1 @@
+{"texto":"[nervous] That car coming up behind me… passed so close.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

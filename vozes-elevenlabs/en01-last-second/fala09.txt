@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] That’s right, Miguel. [pause] What if that had been your last second?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

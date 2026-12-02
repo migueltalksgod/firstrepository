@@ -178,6 +178,9 @@ export async function iniciar(ep, canvas, base) {
       let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35);
       const g = amostrar(td.tg, t, 0.45);
       const risada = !m.trilhaAcao && td.risos.some(([a, b]) => t >= a && t <= b) ? 1 : 0;
+      // cena de ação pode esconder o personagem (ex.: flashback sem o Miguel): { visivel: false }
+      ator.root.visible = !(pz && pz.visivel === false);
+      if (pz && pz.visivel === false) continue;
       let olhar;
       if (pz) {
         ator.root.position.copy(pz.pos);
