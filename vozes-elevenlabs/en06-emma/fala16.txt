@@ -1,0 +1,1 @@
+{"texto":"[calmly] So Jesus asked him to give up everything he had… and follow only Jesus. [short pause] The young man refused… and walked away.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

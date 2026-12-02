@@ -1,0 +1,1 @@
+{"texto":"[cheerfully] I did! But I like her… she’s so nice.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

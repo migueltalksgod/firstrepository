@@ -1,0 +1,1 @@
+{"texto":"[curious] But if You can do anything… why don’t You make them believe in You, and take everyone to heaven?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

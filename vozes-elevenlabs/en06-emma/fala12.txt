@@ -1,0 +1,1 @@
+{"texto":"[tenderly] She already misses Me. [short pause] Every human being has a space in their heart just big enough for Me… a space that only I can fill.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

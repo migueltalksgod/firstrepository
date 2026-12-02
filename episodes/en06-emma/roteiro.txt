@@ -1,0 +1,66 @@
+titulo: Why did You create people who won't believe?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why create people who will *never believe*?
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, if You already know everything, why did You create people who will never believe in You?
+
+God: Are you asking this because of Emma? {Miguel: vergonha}
+
+# Miguel tenta falar de Deus para a Emma; ela sorri, mas balança a cabeça
+[cena: escola-emma]
+Miguel (preocupacao): Yes! I try to tell her about You, but she never believes me. Did You already know she would be like this?
+
+[cena: ilha-flutuante]
+God: Yes, I knew. {Miguel: tristeza}
+
+Miguel (confuso): Then why did You create her?
+
+God: Answer Me this: When you met Emma at school, did you already know she didn’t believe in Me? {Miguel: pensativo}
+
+# a Emma ajuda o Miguel a juntar os livros que caíram; os dois riem
+[cena: escola-emma-2]
+Miguel (alegria): I did! But I like her… she’s so nice.
+
+[cena: ilha-flutuante]
+God: Then you’ve arrived at the answer. I created Emma because I love her, even though I knew she wouldn’t love Me back. {Miguel: comovido}
+
+Miguel (preocupacao): Father, is she going to burn in hell?
+
+God: That is not My will, Miguel. And that tightness you’re feeling… I’m the one who put it there. It’s the same feeling I have for Emma. And her story isn’t over yet. {Miguel: comovido}
+
+Miguel (curioso): Will she ever miss You?
+
+# o coração com um espaço do tamanho de Deus: nada mais encaixa
+[cena: coracao-vazio]
+God: She already misses Me. Every human being has a space in their heart just big enough for Me… a space that only I can fill.
+
+[acao: nada]
+God: Nothing else can fill it. Not even people who don’t believe in Me.
+
+[cena: ilha-flutuante]
+Miguel (duvida): But if You can do anything, why don’t You make them believe in You and take everyone to heaven?
+
+# o jovem rico
+[cena: jovem-rico]
+God: Once, a rich young man came to Jesus saying, “I want eternal life.”
+
+[acao: recusa]
+God: So Jesus asked him to give up everything he had and follow only Jesus. The young man refused… and walked away.
+
+[cena: ilha-flutuante]
+Miguel (indignado): But couldn’t Jesus have forced him to say yes?
+
+God: I could have! But I let him go. If I were to force everyone into heaven, I would break the hearts of those who never wanted Me. {Miguel: pensativo}
+
+God: My desire is for them to know Me… and to know that I care for and love those who trust in Me, every day and for all eternity. {Miguel: atento}
+
+Miguel (preocupacao): But Emma won’t change without knowing You… she’s never seen You.
+
+God: Then let her see Me… and get to know Me through you. {Miguel: comovido}

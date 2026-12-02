@@ -1,0 +1,1 @@
+{"texto":"[calmly] Once, a rich young man came to Jesus saying, “I want eternal life.”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

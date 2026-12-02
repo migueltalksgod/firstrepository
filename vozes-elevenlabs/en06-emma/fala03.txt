@@ -1,0 +1,1 @@
+{"texto":"[frustrated] Yes! I try to tell her about You, but she never believes me. [short pause] Did You already know she would be like this?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

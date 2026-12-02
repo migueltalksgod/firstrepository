@@ -1,0 +1,1 @@
+{"texto":"[warmly] I could have! [short pause] But I let him go. If I were to force everyone into heaven… I would break the hearts of those who never wanted Me.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

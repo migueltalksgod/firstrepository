@@ -1,0 +1,1 @@
+{"texto":"[tenderly] Then you’ve arrived at the answer. [short pause] I created Emma because I love her… even though I knew she wouldn’t love Me back.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
