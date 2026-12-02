@@ -225,7 +225,7 @@ export function boneco(THREE, kit, cfg = {}) {
     fechado.position.y = -0.02;
     g.add(fechado);
     const sob = box(0.22, 0.06, 0.04, cfg.sobrancelha ?? shade(cfg.cabelo?.cor?.[0] ?? 0x3a2414, -0.1), { radius: 0.015, castShadow: false });
-    sob.position.set(0.02 * lado, 0.19, 0.012);
+    sob.position.set(0.2 * lado, 0.19, 0.012); // uma sobrancelha sobre cada olho
     rosto.add(sob);
     olhos.push({ g, olho, brilho, fechado, sob, lado });
   }
