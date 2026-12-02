@@ -1,0 +1,218 @@
+# CLAUDE.md — Miguel & Deus (engine de animação 3D voxel)
+
+> Leia este arquivo inteiro antes de qualquer coisa. Ele resume tudo o que foi
+> decidido e aprovado pelo usuário na produção do episódio 001. Siga as regras
+> como estão; só mude algo se o usuário pedir.
+
+Fale com o usuário em **português do Brasil**. Ele é o criador do canal
+(Miguel's Library / @migueltalksgod): vídeos curtos verticais em que o menino
+**Miguel** conversa com **Deus**.
+
+---
+
+## 1. O que este projeto faz
+
+Uma engine em **Three.js + HyperFrames** que transforma um **roteiro em texto**
+em um **vídeo 9:16 (1080×1920, 30 fps)** com:
+- personagem voxel 3D (Miguel), cenários voxel, câmeras automáticas;
+- vozes do **ElevenLabs** (Miguel e Deus), legenda sincronizada palavra por palavra;
+- música de fundo com "ducking" (abaixa quando alguém fala) e efeitos sonoros;
+- cenas encenadas (flashbacks, imaginação) quando a fala descreve algo, **sempre voltando para a conversa**.
+
+Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-elevenlabs.json`).
+
+---
+
+## 2. Regras aprovadas pelo usuário (NÃO quebrar)
+
+### Visual
+- Estilo: voxel 3D "massinha", como as imagens aprovadas (`entregas/imagens-aprovacao/` se existir; ou gere com `node tools/imagens.mjs`).
+- **Miguel**: moletom amarelo, calça azul-escura, tênis brancos, **cabelo castanho cacheado volumoso** (o cacheado original — o usuário testou um corte curto e REJEITOU), rosto quase quadrado, olhos pretos chapados com brilho branco, sobrancelhas em bloco.
+- **Sentado com as pernas ESTICADAS para frente** (sola do tênis virada para a câmera) — nunca joelhos dobrados (`PERNA_ESTICADA` em `characters/miguel.js`).
+- **A boca NÃO mexe com a fala** (sem lipsync). Ela só muda com as expressões (`lipsync: false`).
+- **Deus é SÓ VOZ**: não aparece, sem luz vindo do céu, sem raios, sem luz no rosto do Miguel. Quando Deus fala, a câmera fica no Miguel ouvindo/reagindo, e a fala aparece na legenda.
+- Cenário da ilha: **sem gramas altas** (só relevos rentes), árvore com lanterna, laguinho com vitórias-régias, arco de pedra com trepadeiras e lanterna, livros, baú, estrela dourada, cogumelos, luzinhas, céu com via-láctea, planetas e ilhas voxel ao fundo.
+- Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
+
+### Câmera / edição
+- **Abertura**: começa LONGE (ilha inteira) e faz um **zoom lento** até bem perto do Miguel, com o título-gancho no topo.
+- Final: a câmera se afasta devagar até mostrar a ilha inteira.
+- Quando alguém descreve algo (lembrança, exemplo), **mostrar a cena encenada** e depois **voltar para a conversa**.
+- 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo. *(PENDENTE de implementar — ver §9)*
+
+### Legenda / texto na tela (estilo do vídeo de referência)
+- Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
+- Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
+- 🆕 **Etiquetas de nome com cores diferentes**: DEUS = fundo amarelo com texto preto; MIGUEL = outra cor (o usuário ainda vai definir). *(PENDENTE — ver §9)*
+
+### Vozes (ElevenLabs)
+- Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will").
+- Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
+- Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
+- Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.
+- **Risada de Deus = risinho leve**: `[chuckles softly]`.
+- 🆕 **NUNCA deixar a voz virar sussurro.** Não use `[whispers]` nem `[softly]` (o `[softly] [slowly]` deixou Deus sussurrando em "Você se lembra daquele dia…"). Para calma, use `[warmly]`, `[gently]`, `[calmly]`, `[tenderly]` — e confira.
+- **Cortar respirações** (feito automaticamente em `tools/voz.py`, função `sem_respiracao`).
+
+### Música
+- Episódio 001 usa `assets/musica/musica-2.mp3` (música enviada pelo usuário). A música entra em loop se o vídeo for maior e abaixa sob as vozes.
+
+---
+
+## 3. Estrutura do projeto
+
+```
+characters/   miguel.js (corpo, rosto, expressões, voz) · deus.js (só voz)
+scenes/       ilha-flutuante.js (diálogo) · rua-bicicleta.js · rua-ultimo-segundo.js
+              lampada-magica.js · quarto-noite.js (cenas de AÇÃO com coreografia própria)
+props/        bicicleta.js · carro.js
+cameras/      cameras.js — planos (gancho, close, close2, medio, contraplongee, aberto, lento, afastar) + diretor automático
+engine/       runtime.js (monta tudo e desenha o instante t) · lib/kit.js (voxels) · lib/acting.js (expressões/gestos)
+tools/        build.mjs (roteiro → vídeo) · roteiro.mjs (parser) · voz.py (processa vozes, corta respiração)
+              sfx.mjs (efeitos sintetizados) · imagens.mjs (imagens de aprovação)
+              baixar_el.py (baixa falas do ElevenLabs) · baixar_palavras.py (tempos das palavras p/ legenda)
+episodes/     <ep>/roteiro.txt + falado-elevenlabs.json
+vozes-elevenlabs/<ep>/  faXX.mp3 + faXX.txt (assinatura) + faXX.palavras.json (tempos)
+assets/       musica/ · sfx/
+out/          gerado (projeto HyperFrames por episódio + mp4). Ignorado no git.
+```
+
+Expressões disponíveis: neutro, atento, sorriso, alegria, risada, surpresa, espanto, tristeza,
+preocupacao, medo, curioso, pensativo, esperto, confuso, determinacao, paz, vergonha, lembrando,
+assustado, choro (com lágrimas), comovido (sorriso com lágrimas).
+
+---
+
+## 4. Formato do roteiro (`episodes/<ep>/roteiro.txt`)
+
+```
+titulo: E se fosse o último segundo?
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Perdão no *último segundo* vale?
+marca: MIGUEL & DEUS
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Pai, se eu pedir perdão um segundo antes de morrer, vale?
+Deus: Se for de coração, vale. {Miguel: surpresa}
+Deus: (risos) Você é bem esperto, não é?
+[cena: rua-bicicleta]
+Deus: Você se lembra daquele dia que você caiu de bicicleta na rua?
+[acao: queda]
+Miguel (lembrando): Lembro sim. Nossa, foi tão rápido.
+[cena: ilha-flutuante]
+Miguel (preocupacao): Tá Pai, eu já entendi. Mas…
+```
+- `Nome (emoção): fala` · `{Miguel: reação}` = reação de quem ouve · `(risos)` no começo = risada.
+- `[cena: x]` troca de cenário a partir da próxima fala · `[acao: x]` marca um momento da coreografia.
+- `[camera: close]` força o plano · `[pausa: 1.0]` silêncio extra · `[gesto: queixo]`.
+- Falas longas que mudam de cena no meio: **dividir em linhas** (ex.: a fala da lâmpada e a do choro foram separadas).
+
+### Texto falado (`episodes/<ep>/falado-elevenlabs.json`)
+A legenda usa o texto do roteiro; a VOZ usa este texto, com direções do v4:
+```json
+{
+  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 },
+               "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "fala01": "[curious] [slowly] Pai… se eu pedir perdão um segundo antes de morrer… vale?",
+  "fala05": "[chuckles softly] [warmly] Você é bem esperto, não é? [short pause] Mas deixa eu te fazer uma pergunta."
+}
+```
+`faXX` = posição da fala no roteiro (fala01, fala02…).
+
+---
+
+## 5. Fluxo de produção de um episódio
+
+1. **Preparar o ambiente** (container novo):
+   ```bash
+   npm install
+   pip install kokoro-onnx soundfile numpy
+   ```
+   O conector do ElevenLabs precisa estar ligado na sessão (ferramentas `mcp__ElevenLabs_completo__*`).
+   A rede precisa liberar **`elevenlabsusercontent.com`** (de onde se baixam os áudios). Se o download
+   der 403 do proxy, peça para liberar esse host no ambiente.
+
+2. **Escrever** `roteiro.txt` e `falado-elevenlabs.json`.
+
+3. **Listar falas pendentes**: `node tools/build.mjs episodes/<ep> --sem-render`
+   → gera `vozes-elevenlabs/<ep>/pendentes.json` (texto, voz, ajustes, `assinatura`).
+
+4. **Gerar vozes no ElevenLabs (via MCP)**:
+   - `creative_create_flow` (um flow por episódio);
+   - para cada fala: `creative_add_flow_node` com `node_type: "tts"`, `model_id: "eleven_v4"`,
+     `prompt` = texto falado, `model_parameters: {"voice_id": ..., "language_code": "pt",
+     "voice_settings": {"stability": X, "similarity": 0.85}}` (no v4 a chave é `similarity`;
+     no multilingual_v2 é `similarity_boost` e existe `speed`);
+   - `creative_run_flow_nodes` em lotes (máx. 20 nós por chamada), `generations_count: 1`;
+   - `creative_get_flow_run_status` até `all_completed`;
+   - baixar: `python3 tools/baixar_el.py <ep> '{"fala01": "<content_url>", ...}'`
+     (grava o mp3 e a assinatura certa). Guarde o mapa fala→nó em `vozes-elevenlabs/<ep>/nos-elevenlabs.json`.
+
+5. **Tempos das palavras (legenda sincronizada)**: para cada fala, `creative_transcribe_audio` com
+   `model_id: "eleven_scribe_v1"` e `connect_from: [<nó tts>]` (custa 0 créditos). Depois
+   `python3 tools/baixar_palavras.py <ep> '{"fala01": "<words_download_url>", ...}'`.
+   Obs.: o Scribe aqui devolve o próprio texto com tempos (alinhamento), não serve para checar pronúncia.
+
+6. **Conferir quadros antes de renderizar**:
+   `node tools/build.mjs episodes/<ep> --sem-render` e depois, dentro de `out/<ep>/`:
+   `npx --prefix <raiz> hyperframes snapshot --at 1,10,20 --no-end -o <pasta>` → ver o contact sheet.
+   Verifique: câmera não atravessando objetos, rosto visível, cena legível, legenda ok.
+
+7. **Render final** (sem GPU é lento: ~1 min de render por segundo de vídeo). Para vídeos longos,
+   rodar destacado para não ser interrompido:
+   ```bash
+   cd out/<ep> && setsid bash -c 'HYPERFRAMES_RENDER_DETACHED=1 npx --prefix <raiz> hyperframes render -o <raiz>/out/<ep>.mp4 -q looks -f 30 < /dev/null > render.log 2>&1; echo FIM $? >> render.log' &
+   ```
+   Progresso: `grep -o '"done":[0-9]*,"total":[0-9]*' render.log | tail -1`.
+
+8. **Entregar** o mp4 (cópia em `entregas/`) com `SendUserFile`.
+
+Imagens de aprovação (cenário + Miguel em 4 ângulos + 16 expressões): `node tools/imagens.mjs` → `out/imagens/`.
+
+---
+
+## 6. Como criar coisas novas
+
+- **Cena de ação nova** (flashback/imaginação): copiar `scenes/lampada-magica.js` (mais simples) ou
+  `scenes/rua-bicicleta.js` (com marcos). Exporta `perfil {tipo:"acao"}`, `sons(marcos, cena)`,
+  `expressoes(marcos, cena)` e `construir()` → `{ root, atualizar(t, {marcos, inicio}) → {miguel:{pos,rot,pose,olhar}}, planos(marcos, fim, inicio) }`.
+  A coreografia pode ser proporcional à duração da cena (como a lâmpada) para caber em qualquer fala.
+- **Objeto novo**: `props/<nome>.js` com voxels (`kit.box`, `kit.Batch`).
+- **Plano de câmera novo**: função em `PLANOS` (`cameras/cameras.js`); regras do diretor em `dirigir()`.
+- **Som novo**: entrada em `tools/sfx.mjs` (ffmpeg) ou um `.wav` gravado em `assets/sfx/<nome>.wav`.
+- **Expressão nova**: `EXPRESSOES` em `engine/lib/acting.js`.
+
+---
+
+## 7. Armadilhas já conhecidas (evite)
+
+- **NUNCA** editar arquivo com `open(p,'w').write(open(p).read())` em Python — isso APAGA o arquivo
+  (aconteceu duas vezes com `tools/build.mjs`). Use a ferramenta Edit ou leia antes de abrir para escrita.
+  Faça `git commit` depois de cada etapa que funcionar.
+- Plano gratuito do ElevenLabs tem limite por minuto; o usuário já está num plano pago, mas a fila
+  ainda faz "concurrency limit" e tenta de novo sozinha — é só continuar consultando o status.
+- Não gere a mesma fala duas vezes para "tentar de novo": cobra de novo.
+- Câmeras de cena de ação: cuidado com árvores/postes/casas na frente (já aconteceu na rua). Sempre confira por snapshot.
+- Personagem deitado ficou ruim (rosto escondido); prefira sentado.
+- O sol/luz de uma cena deve iluminar o rosto do Miguel (na rua, o sol veio de trás e o rosto ficou escuro).
+
+---
+
+## 8. Estado atual
+
+- Episódio 001 ("E se fosse o último segundo?") pronto: `out/ep001-perdao.mp4` (2 min 12 s), 25 falas,
+  8 trechos de cena. Flow do ElevenLabs desse episódio: `6fr5liUcrB2sSYV237z5`.
+
+## 9. 🆕 Pendências pedidas pelo usuário (fazer no próximo vídeo)
+
+1. **Cores das etiquetas de nome**: hoje DEUS e MIGUEL usam o mesmo fundo amarelo (`.legenda .quem` em
+   `tools/build.mjs`). Mudar para: **DEUS = fundo amarelo + texto preto**; **MIGUEL = outra cor**
+   (o usuário começou a frase "Miguel deve…" e não terminou — **pergunte a cor**). Usar a cor do
+   personagem (`perfil.corLegenda`) por etiqueta.
+2. **Proibido sussurro**: revisar `falado-elevenlabs.json` — trocar `[softly]`/`[whispers]` por
+   `[warmly]`/`[gently]`/`[calmly]`. Regerar a fala 06 do ep001 ("Você se lembra daquele dia…") se for refazer o ep001.
+3. **Mais dinamismo de câmera**: no diretor (`dirigir()` em `cameras/cameras.js`), trocar de ângulo a
+   cada troca de quem fala (pergunta do Miguel → foco nele; resposta de Deus → outro ângulo) e
+   **dividir falas longas (> ~4 s) em 2+ planos**. Evitar planos parados longos.
