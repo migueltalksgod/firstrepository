@@ -173,6 +173,78 @@ PERFIS.forEach(([n, e, o, pos, alvo, fov]) => {
     olhar(pos, alvo, fov, 1080, 1080); compor(espaco, 1080, 1080, 1.0).render();
   };
 });
+// foto de perfil v2 (refeita a partir do desenho do usuário): galáxia espiral, Terra, planeta com anel, rochas voando
+const cosmos = new THREE.Scene();
+{
+  const mkTex = (w, h, fn) => { const c = document.createElement("canvas"); c.width = w; c.height = h; fn(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  let sd = 11; const rr = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
+  cosmos.background = mkTex(1024, 1024, (g) => {
+    const f = g.createLinearGradient(0, 0, 0, 1024); f.addColorStop(0, "#0d1240"); f.addColorStop(0.55, "#1b1650"); f.addColorStop(1, "#0a0a26");
+    g.fillStyle = f; g.fillRect(0, 0, 1024, 1024);
+    for (const [x, y, r, c] of [[780, 230, 380, "rgba(255,100,200,0.45)"], [200, 260, 340, "rgba(60,190,255,0.38)"], [520, 640, 420, "rgba(150,80,255,0.42)"], [920, 780, 300, "rgba(255,150,70,0.32)"], [110, 840, 280, "rgba(40,220,190,0.30)"]]) {
+      const n = g.createRadialGradient(x, y, 0, x, y, r); n.addColorStop(0, c); n.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = n; g.fillRect(0, 0, 1024, 1024);
+    }
+    for (let i = 0; i < 900; i++) { const a = 0.25 + rr() * 0.75; g.fillStyle = "rgba(255,255,255," + a + ")"; const t = rr() < 0.06 ? 3 : rr() < 0.3 ? 2 : 1; g.fillRect(rr() * 1024, rr() * 1024, t, t); }
+  });
+  // galáxia espiral (sprite)
+  const gal = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, depthWrite: false, map: mkTex(512, 512, (g) => {
+    const cx = 256, cy = 256;
+    const core = g.createRadialGradient(cx, cy, 0, cx, cy, 70); core.addColorStop(0, "rgba(255,245,220,1)"); core.addColorStop(0.4, "rgba(255,200,150,0.7)"); core.addColorStop(1, "rgba(255,150,200,0)");
+    g.fillStyle = core; g.fillRect(0, 0, 512, 512);
+    for (let arm = 0; arm < 2; arm++) for (let i = 0; i < 2600; i++) {
+      const t = rr() * 3.6, ang = arm * Math.PI + t * 1.9, rad = 18 + t * 62;
+      const x = cx + Math.cos(ang) * rad + (rr() - 0.5) * 26, y = cy + Math.sin(ang) * rad * 0.55 + (rr() - 0.5) * 16;
+      const k = t / 3.6; g.fillStyle = k < 0.4 ? "rgba(255,210,170,0.55)" : (rr() < 0.5 ? "rgba(255,130,210,0.45)" : "rgba(140,170,255,0.5)");
+      g.fillRect(x, y, rr() < 0.1 ? 2.5 : 1.5, rr() < 0.1 ? 2.5 : 1.5);
+    }
+  }) }));
+  gal.scale.set(3.6, 3.6, 1); gal.material.rotation = -0.35; gal.position.set(2.1, 3.7, -5); cosmos.add(gal);
+  // Terra voxel
+  const terra = new kit.Batch({ radius: 0.02 });
+  for (let x = -5; x <= 5; x++) for (let y = -5; y <= 5; y++) for (let z = -5; z <= 5; z++) {
+    const d = Math.hypot(x, y, z); if (d > 5.2 || d < 4.2) continue;
+    const n = Math.sin(x * 1.3 + z * 0.7) + Math.cos(y * 1.1 - x * 0.5);
+    const cor = Math.abs(y) >= 5 ? 0xffffff : n > 0.8 ? 0x4caf50 : n > 0.55 ? 0x8bc34a : (rr() < 0.08 ? 0xffffff : 0x2f6fe0);
+    terra.add(x * 0.1, y * 0.1, z * 0.1, 0.1, 0.1, 0.1, cor);
+  }
+  const T = terra.build(); window.__T = T; T.position.set(-2.0, 3.55, -4.6); T.rotation.set(0.4, 0.9, 0.1); cosmos.add(T);
+  // planeta com anel (laranja)
+  const pl = new kit.Batch({ radius: 0.02 });
+  for (let x = -4; x <= 4; x++) for (let y = -4; y <= 4; y++) for (let z = -4; z <= 4; z++) {
+    const d = Math.hypot(x, y, z); if (d > 4.2 || d < 3.2) continue;
+    pl.add(x * 0.09, y * 0.09, z * 0.09, 0.09, 0.09, 0.09, [0xf0a04b, 0xe07a3a, 0xf5c26b][(y + 9) % 3]);
+  }
+  const P = pl.build(); window.__P = P; P.position.set(2.6, 2.1, -4.2); cosmos.add(P); window.__G = gal;
+  const anel = new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.045, 6, 48), new THREE.MeshStandardMaterial({ color: 0xffe0a0, roughness: 0.5, emissive: 0x332200 }));
+  anel.rotation.set(1.2, 0.25, 0.3); window.__A = anel; cosmos.add(anel);
+  // rochas voxel flutuando
+  const rochas = new kit.Batch({ radius: 0.03 });
+  for (const [x, y, z, s] of [[-2.3, 1.2, -2.5, 0.28], [-1.9, 0.75, -1.6, 0.18], [2.0, 1.1, -2.2, 0.24], [1.55, 0.55, -1.2, 0.16], [-1.4, 2.6, -3.5, 0.14], [1.2, 3.3, -3.8, 0.12], [-2.7, 2.2, -3.2, 0.2], [2.6, 3.0, -3.0, 0.15]])
+    for (let k = 0; k < 4; k++) rochas.add(x + (rr() - 0.5) * s, y + (rr() - 0.5) * s, z + (rr() - 0.5) * s, s, s, s, [0x7a5a8a, 0x5a4a7a, 0x8a6a5a][k % 3], rr() * 2);
+  cosmos.add(rochas.build());
+  cosmos.add(new THREE.HemisphereLight(0xe8dcff, 0x2a2350, 1.3));
+  const key = new THREE.DirectionalLight(0xfff0dc, 2.4); key.position.set(-3, 4, 6); cosmos.add(key);
+  const aro = new THREE.DirectionalLight(0xff9ad8, 1.6); aro.position.set(4, 3, -5); cosmos.add(aro);
+  const aro2 = new THREE.DirectionalLight(0x7fd8ff, 1.2); aro2.position.set(-5, 2, -4); cosmos.add(aro2);
+}
+const mC = Miguel.construir(THREE, kit, { ancoras: {} });
+mC.root.position.set(0, 0.62, -0.42);
+cosmos.add(mC.root);
+[
+  ["10-perfil2-a", "sorriso", { yaw: 0.35, pitch: -0.3 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
+  ["10-perfil2-b", "curioso", { yaw: 0.4, pitch: -0.35 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
+  ["10-perfil2-c", "paz", { yaw: 0.3, pitch: -0.3 }, V(-1.3, 1.55, 4.8), V(0.45, 2.1, -0.4), 44],
+].forEach(([n, e, o, pos, alvo, fov]) => {
+  window.TOMADAS[n] = () => {
+    mC.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o });
+    olhar(pos, alvo, fov, 1080, 1080);
+    // objetos do céu posicionados na tela (x,y de -1 a 1) a uma distância da câmera
+    cam.updateMatrixWorld();
+    const naTela = (obj, x, y, d) => { const q = new THREE.Vector3(x, y, 0.5).unproject(cam).sub(cam.position).normalize(); obj.position.copy(cam.position).addScaledVector(q, d); };
+    naTela(window.__T, -0.6, 0.6, 10.5); naTela(window.__G, 0.45, 0.58, 11); naTela(window.__P, 0.62, -0.15, 8.5); window.__A.position.copy(window.__P.position);
+    compor(cosmos, 1080, 1080, 1.0).render();
+  };
+});
 // novas expressões e gestos (rosto + braços)
 const NOVOS = [["desconfiado"], ["ironico", "cruzados"], ["emburrado", "cruzados"], ["duvida", "cocar"], ["admirado"], ["aliviado"], ["timido"], ["indignado", "protesto"],
   ["alegria", "abrir"], ["curioso", "apontar"], ["esperto", "cruzados"], ["vergonha", "maoboca"]];
