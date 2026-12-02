@@ -42,11 +42,14 @@ const roteiroTxt = fs.readFileSync(path.join(epDir, "roteiro.txt"), "utf8");
 const { meta, falas } = lerRoteiro(roteiroTxt, personagens);
 const usados = [...new Set(falas.map((f) => f.personagem))];
 const cenario = meta.cenario || "ilha-flutuante";
+// idioma do episódio (cabeçalho "idioma: en"). Padrão: inglês (pedido do usuário: todos os vídeos em inglês).
+const IDIOMA = (meta.idioma || "en").toLowerCase();
+const nomeDe = (p) => p.nomes?.[IDIOMA] || p.nome;
 log(`Episódio ${epId}: ${falas.length} falas, personagens: ${usados.join(", ")}`);
 
 // ---------- 3. vozes ----------
 const RISADA = { "pt-br": "Rá, rá, rá!", en: "Ha ha ha!" };
-const RISADA_LEGENDA = "(risos)";
+const RISADA_LEGENDA = IDIOMA === "pt" ? "(risos)" : "(laughs)";
 // risada no ElevenLabs: modelos v3/v4 entendem a direção entre colchetes
 const risadaEL = (modelo) => (/v3|v4/.test(modelo || "") ? "[chuckles softly]" : "Hahaha!");
 const pendentesEL = [];
@@ -71,10 +74,10 @@ const jobs = [];
 falas.forEach((f, i) => {
   f.id = "fala" + String(i + 1).padStart(2, "0");
   // ajustes de voz por fala: [voz: velocidade=0.85, estabilidade=0.5, estilo=0.3, modelo=eleven_v4]
-  let voz = { ...perfilDe[f.personagem].voz, ...(f.vozAjuste || {}) };
+  let voz = { ...perfilDe[f.personagem].voz, ...(f.vozAjuste || {}), idioma: IDIOMA, lang: IDIOMA === "pt" ? "pt-br" : IDIOMA };
   if (falado?.[f.id]) {
     const pad = falado._padrao || {};
-    voz = { ...perfilDe[f.personagem].voz, modelo: pad.modelo || voz.modelo, estilo: undefined, velocidade: undefined, ...(pad[f.personagem] || {}) };
+    voz = { ...perfilDe[f.personagem].voz, modelo: pad.modelo || voz.modelo, estilo: undefined, velocidade: undefined, ...(pad[f.personagem] || {}), idioma: IDIOMA, lang: voz.lang };
   }
   f.frasesLegenda = dividirFrases(f.texto);
   f.frasesFaladas = [...f.frasesLegenda];
@@ -322,7 +325,7 @@ const audios = [
 const grupos = legendas.map((g, i) => {
   const p = perfilDe[g.personagem];
   const ws = g.palavras.map((w, k) => `<span class="w" id="l${i}w${k}">${esc(w.texto)}</span>`).join(" ");
-  return `<div id="leg${i}" class="clip legenda" data-start="${g.inicio.toFixed(2)}" data-duration="${(g.fim - g.inicio).toFixed(2)}" data-track-index="3"><div class="caixa"><span class="quem"${p.etiqueta ? ` style="background:${p.etiqueta.fundo};color:${p.etiqueta.texto}"` : ""}>${esc(p.nome.toUpperCase())}</span><span class="t">${ws}</span></div></div>`;
+  return `<div id="leg${i}" class="clip legenda" data-start="${g.inicio.toFixed(2)}" data-duration="${(g.fim - g.inicio).toFixed(2)}" data-track-index="3"><div class="caixa"><span class="quem"${p.etiqueta ? ` style="background:${p.etiqueta.fundo};color:${p.etiqueta.texto}"` : ""}>${esc(nomeDe(p).toUpperCase())}</span><span class="t">${ws}</span></div></div>`;
 }).join("\n    ");
 
 // Título-gancho do começo: *palavra* = destaque vermelho
@@ -331,7 +334,7 @@ const ganchoFim = Math.min(3.2, (falas[1]?.inicio ?? 3.2) - 0.3);
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";
-const marca = meta.marca || "MIGUEL & DEUS";
+const marca = meta.marca || (IDIOMA === "pt" ? "MIGUEL & DEUS" : "MIGUEL & GOD");
 const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
 
 // clarão rápido nas trocas de cena (entrada/saída do flashback)
@@ -362,7 +365,7 @@ cenas.slice(1).forEach((c, i) => {
 if (finalTxt) tweens.push(`tl.fromTo("#fim .t",{opacity:0,y:16},{opacity:1,y:0,duration:0.9,ease:"power3.out"},${fimIni});`);
 
 const html = `<!doctype html>
-<html lang="pt-BR">
+<html lang="${IDIOMA === "pt" ? "pt-BR" : IDIOMA}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=${W}, height=${H}" />

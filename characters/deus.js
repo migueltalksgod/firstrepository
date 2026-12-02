@@ -8,6 +8,8 @@
 export const perfil = {
   id: "deus",
   nome: "Deus",
+  nomes: { pt: "Deus", en: "God" },
+  aliases: ["God", "Father", "Pai"],
   corLegenda: "#FFE7A3",
   // Etiqueta do nome na legenda (aprovado pelo usuário): fundo amarelo + texto preto.
   etiqueta: { fundo: "#F2C230", texto: "#000000" },

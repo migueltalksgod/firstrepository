@@ -20,7 +20,7 @@ const FALA = /^([A-Za-zÀ-ú][\wÀ-ú ]*?)\s*(?:\(([^)]+)\))?\s*:\s*(.+)$/;
 const DIRETIVA = /^\[(\w+)\s*:\s*([^\]]+)\]$/;
 
 export function lerRoteiro(texto, personagensConhecidos) {
-  const conhecidos = new Map(personagensConhecidos.map((p) => [p.nome.toLowerCase(), p.id]));
+  const conhecidos = new Map(personagensConhecidos.flatMap((p) => [p.nome, ...(p.aliases || []), ...Object.values(p.nomes || {})].map((n) => [n.toLowerCase(), p.id])));
   const meta = {};
   const falas = [];
   let pendente = {};
@@ -41,6 +41,8 @@ export function lerRoteiro(texto, personagensConhecidos) {
       const a = fala.match(/^\(([^)]+)\)\s*(.*)$/);
       if (a) {
         acao = a[1].trim().toLowerCase();
+        // risada em inglês: (laughs), (light laughter), (chuckles)…
+        if (/^(laughs?|light laughter|laughter|chuckles?|risos?)$/.test(acao)) acao = "risos";
         fala = a[2].trim();
       }
       const reacao = {};

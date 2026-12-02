@@ -10,6 +10,7 @@
 export const perfil = {
   id: "miguel",
   nome: "Miguel",
+  nomes: { pt: "Miguel", en: "Miguel" },
   corLegenda: "#FFC93C",
   // Etiqueta do nome na legenda (aprovado pelo usuário): fundo azul + texto branco.
   etiqueta: { fundo: "#2F7BEB", texto: "#FFFFFF" },
@@ -150,6 +151,8 @@ export function construir(THREE, kit) {
   pescocoPivo.position.set(0, 0.92, 0);
   tronco.add(pescocoPivo);
   const cabeca = new THREE.Group();
+  // ordem YXZ: virar (yaw) e olhar para cima (pitch) NÃO inclinam a cabeça para o lado
+  cabeca.rotation.order = "YXZ";
   pescocoPivo.add(cabeca);
   const HW = 1.0, HH = 1.04, HD = 0.96;
   const cranio = box(HW, HH, HD, COR.pele, { radius: 0.07 });
@@ -285,7 +288,8 @@ export function construir(THREE, kit) {
     cabeca.rotation.set(
       e.nod + olhar.pitch + falaBob + rindo * 0.04,
       e.turn + olhar.yaw + Math.sin(t * 0.7) * 0.02,
-      e.tilt + Math.sin(t * 0.53 + 1) * 0.015
+      // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
+      e.tilt * 0.3 + Math.sin(t * 0.53 + 1) * 0.005
     );
 
     // braços (cada lado com fase diferente — nunca em uníssono)

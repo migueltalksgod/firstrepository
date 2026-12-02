@@ -1,0 +1,68 @@
+titulo: What if it were your last second?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Does forgiveness in the *last second* count?
+marca: MIGUEL & GOD
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, if I ask for forgiveness a second before I die, will that count?
+
+God: If it comes from the heart, it’ll count. {Miguel: surpresa}
+
+Miguel (surpresa): Really?
+
+Miguel (esperto): Then I’ll live my life my way, and I’ll ask for forgiveness right before I die.
+
+God: (laughs) You’re pretty smart, aren’t you? But let me ask you a question. {Miguel: vergonha}
+
+# Flashback: a lembrança é encenada enquanto eles falam
+[cena: rua-bicicleta]
+God: Do you remember that day you fell off your bike on the street?
+
+[acao: queda]
+Miguel (lembrando): Yeah, I remember. Wow, it happened so fast.
+
+[acao: carro-passa]
+Miguel (assustado): That car coming up behind me passed so close.
+
+[cena: rua-ultimo-segundo]
+God: That’s right, Miguel. What if that had been your last second?
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Okay, Dad, I get it. But…
+
+God: Answer me one thing. Do you want heaven, or do you want me? {Miguel: confuso}
+
+Miguel (determinacao): Oh, heaven, of course. I don’t want to go to hell.
+
+God: And if hell didn’t exist, would you still talk to me? {Miguel: pensativo}
+
+Miguel (pensativo): I think so… to ask for things.
+
+[cena: lampada-magica]
+God: To ask. Like a magic lamp you rub, make three wishes, and then set aside.
+
+[cena: ilha-flutuante]
+God: You still don’t know my heart, Miguel. {Miguel: tristeza}
+
+[cena: quarto-noite]
+God: And you still don’t know the answer to why you cry every night.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): But the thing is, if I get close to You, I’ll have to give up everything good in this life!
+
+God: And what good thing did Jesus tell you to give up? {Miguel: pensativo}
+
+Miguel (vergonha): Oh, I don’t know, maybe telling a few little white lies.
+
+God: And is that a good thing? {Miguel: vergonha}
+
+God: What Jesus teaches doesn’t take the good things out of your life, my son; it takes away what was stealing it. {Miguel: pensativo}
+
+Miguel (curioso): But I’ve already accepted Jesus. That’s enough, isn’t it?
+
+God: To accept Him is to let Him save you… it’s saying yes. To follow what He taught is to stay close to Me. {Miguel: brilho}
+
+God: I don’t want to be just your last resort in your final second. I want to be your home and take care of you up close every day until I bring you to Me. {Miguel: comovido}

@@ -3,6 +3,7 @@ cenario: ilha-flutuante
 musica: assets/musica/musica-2.mp3
 gancho: Perdão no *último segundo* vale?
 marca: MIGUEL & DEUS
+idioma: pt
 expressao_final: comovido
 cauda: 5
 
