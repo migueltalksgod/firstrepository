@@ -53,6 +53,16 @@ const pendentesEL = [];
 // texto FALADO (com direções de voz) por fala, opcional: episodes/<ep>/falado-elevenlabs.json
 const faladoArq = path.join(epDir, "falado-elevenlabs.json");
 const falado = fs.existsSync(faladoArq) ? JSON.parse(fs.readFileSync(faladoArq, "utf8")) : null;
+// REGRA do usuário: NUNCA deixar a voz virar sussurro. Bloqueia direções que causam isso
+// ([softly], [whispers], [quietly]…). Use [warmly], [gently], [calmly], [tenderly]. ([chuckles softly] é permitido.)
+if (falado) {
+  const proibidas = /\[(?!chuckles softly\])[^\]]*\b(softly|soft|whisper\w*|quietly|hushed|murmur\w*|under (his|her) breath)\b[^\]]*\]/i;
+  const ruins = Object.entries(falado).filter(([k, v]) => k.startsWith("fala") && proibidas.test(v));
+  if (ruins.length) {
+    for (const [k, v] of ruins) console.error(`✗ ${k}: direção de sussurro proibida -> ${v.match(proibidas)[0]}  (use [warmly]/[gently]/[calmly]/[tenderly])`);
+    process.exit(1);
+  }
+}
 const dividirFrases = (t) => t.split(/(?<=[.?!…])\s+/).map((s) => s.trim()).filter(Boolean);
 fs.mkdirSync(path.join(OUT, "assets", "audio"), { recursive: true });
 const cacheArq = path.join(OUT, ".cache-vozes.json");
