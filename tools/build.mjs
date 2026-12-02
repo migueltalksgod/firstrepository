@@ -309,11 +309,25 @@ const episodio = {
   personagens: usados.map((id) => ({ id, tipo: perfilDe[id].tipo })),
   falas: falas.map((f) => ({
     id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera,
-    reacao: f.reacao, inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
+    reacao: f.reacao, reacaoT: tempoDaReacao(f), inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
     // pontos bons para trocar de ângulo dentro da fala (quando a legenda muda de frase)
     cortes: legendas.filter((g) => g.fala === f.id).slice(1).map((g) => g.palavras[0].inicio),
   })),
 };
+
+// instante em que a reação começa, quando marcada numa palavra ({Miguel: comovido @want})
+function tempoDaReacao(f) {
+  if (!f.reacaoPalavra) return null;
+  const norm = (x) => x.toLowerCase().replace(/[^a-zà-ú0-9]/g, "");
+  const ws = legendas.filter((g) => g.fala === f.id).flatMap((g) => g.palavras);
+  const r = {};
+  for (const [id, w] of Object.entries(f.reacaoPalavra)) {
+    const achou = ws.find((x) => norm(x.texto) === norm(w));
+    if (!achou) { console.error(`✗ ${f.id}: palavra "${w}" da reação não encontrada`); process.exit(1); }
+    r[id] = +achou.inicio.toFixed(3);
+  }
+  return r;
+}
 
 const audios = [
   `<audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="${duracao}" data-track-index="10" data-volume="1"></audio>`,

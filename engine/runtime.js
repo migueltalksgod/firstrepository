@@ -63,9 +63,10 @@ export async function iniciar(ep, canvas, base) {
         }
       } else if (f.reacao && f.reacao[id]) {
         const e = nomeExpressao(f.reacao[id]) || "atento";
-        te.push({ t: f.inicio + 0.35, v: expressao(e), transicao: 0.45 });
+        const tr = f.reacaoT?.[id] ?? f.inicio + 0.35; // na palavra marcada, ou logo no começo da fala
+        te.push({ t: tr, v: expressao(e), transicao: 0.45 });
         const g = GESTO_DA_EXPRESSAO[e];
-        if (g) tg.push({ t: f.inicio + 0.45, v: gesto(g), transicao: 0.6 });
+        if (g) tg.push({ t: tr + 0.1, v: gesto(g), transicao: 0.6 });
       }
     });
     te.sort((a, b) => a.t - b.t);

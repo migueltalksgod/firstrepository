@@ -46,10 +46,15 @@ export function lerRoteiro(texto, personagensConhecidos) {
         fala = a[2].trim();
       }
       const reacao = {};
+      const reacaoPalavra = {}; // {Miguel: comovido @want} -> a reação começa na palavra "want"
       fala = fala
         .replace(/\{([^:}]+):\s*([^}]+)\}/g, (_, quem, emo) => {
           const id = conhecidos.get(quem.trim().toLowerCase());
-          if (id) reacao[id] = emo.trim();
+          if (id) {
+            const [e, w] = emo.split("@");
+            reacao[id] = e.trim();
+            if (w) reacaoPalavra[id] = w.trim().toLowerCase();
+          }
           return "";
         })
         .trim();
@@ -59,6 +64,7 @@ export function lerRoteiro(texto, personagensConhecidos) {
         acao,
         texto: fala,
         reacao: Object.keys(reacao).length ? reacao : null,
+        reacaoPalavra: Object.keys(reacaoPalavra).length ? reacaoPalavra : null,
         camera: pendente.camera || null,
         cena: pendente.cena || null, // troca de cenário a partir desta fala
         marco: pendente.acao || pendente.marco || null, // momento da coreografia da cena de ação
