@@ -1,0 +1,1 @@
+{"texto":"[sad] But if You could have healed my friend… why did You let him die?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

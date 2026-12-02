@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] I didn’t create death or pain as a punishment, Miguel… [pause] Death came into the world… when the world turned away from Me.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

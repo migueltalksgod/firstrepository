@@ -1,0 +1,1 @@
+{"texto":"[calmly] I brought a child back to life through my servant Elijah. [short pause] And years later… she, too, died again.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

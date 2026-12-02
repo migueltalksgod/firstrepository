@@ -1,0 +1,82 @@
+titulo: Why do good people die?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Why do *good people* die so soon?
+marca: MIGUEL & GOD
+expressao_inicial: tristeza
+expressao_final: comovido
+cauda: 5
+
+Miguel (tristeza): Father, if You are good, why do good people suffer and die?
+
+God: You’re asking this because of Vitor, aren’t you? {Miguel: tristeza}
+
+Miguel (tristeza): Yes… it’s because of him.
+
+God: I didn’t create death or pain as a punishment, Miguel… Death came into the world when the world turned away from Me. {Miguel: pensativo}
+
+Miguel (preocupacao): Yes, but… Why do good people leave so soon, while the bad ones seem to stay here on earth longer?
+
+God: Do you think that’s unfair? {Miguel: bravo}
+
+Miguel (bravo): Yes, Father, it’s unfair!
+
+# Lembrança: Vitor dividindo o lanche com o Miguel no recreio
+[cena: escola-vitor]
+Miguel (tristeza): Vitor was a good kid… he’d share his snack with me, he never hit anyone… and he’s gone.
+
+# John empurrando e rindo dos colegas
+[cena: escola-john]
+Miguel (bravo): Meanwhile, John, who pushes and insults everyone at school, is still there, strong and laughing every day.
+
+[cena: ilha-flutuante]
+God: Can I tell you something that’s hard to hear? {Miguel: bravo}
+
+Miguel (bravo): Sure… But I’m mad.
+
+God: I don’t measure a person’s time on earth by how good or bad they were. {Miguel: pensativo}
+
+God: I don’t take the good ones because they’re good, or leave the bad ones because they’re bad. {Miguel: pensativo}
+
+# O começo: o jardim perfeito; depois o pecado e o mundo em ruínas
+[cena: eden]
+God: In the beginning, the world wasn’t as you see it today. There was no death, no suffering.
+
+[acao: queda]
+God: But when man sinned, he turned away from me, and death entered him and all mankind, leaving the world in ruins as it is now.
+
+[cena: ilha-flutuante]
+Miguel (tristeza): But if You could have healed my friend, why did You let him die?
+
+# Jesus chama Lázaro para fora do túmulo
+[cena: lazaro]
+God: I could have. Just as when I raised Lazarus from the grave, but after a few years he died again.
+
+# Elias e a criança que voltou a viver
+[cena: elias]
+God: I brought a child back to life through my servant Elijah. And years later, she, too, died again.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): I see… so that means that even though the Lord wants to give life, in this world everything is temporary.
+
+God: Death has never been my desire for any of you. {Miguel: atento}
+
+God: This world is ruined forever because of it, and I don’t just want to postpone it so you can stay here longer… I want to put an end to it once and for all. {Miguel: pensativo}
+
+# Vitor feliz, em paz, com Jesus
+[cena: vitor-ceu]
+God: For Vitor, I didn’t postpone it; I resolved it once and for all.
+
+# Miguel, Lily e John juntos
+[cena: escola-amigos]
+God: That’s what I want for you, for Lily, and for John, too.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): Even John?
+
+God: Yes, especially John. {Miguel: surpresa}
+
+God: To me, all of you are my creatures, equal, with no difference whatsoever. {Miguel: pensativo}
+
+God: It is not my desire that any of you be lost, but that all may come to me, and whoever comes to me, I will by no means cast him out. I promise. {Miguel: comovido}

@@ -38,6 +38,7 @@ export const EXPRESSOES = {
   // comovido = revelação BOA: olhos brilhando, sem lágrimas (pedido do usuário)
   comovido: { bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, smile: 0.55, shine: 1, wide: 0.25 },
   brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
+  bravo: { bLr: -0.35, bRr: -0.35, bLy: -0.03, bRy: -0.03, smile: -0.45, mouthW: 0.85, eye: 0.9 },
   assustado: { bLr: 0.35, bRr: 0.35, bLy: 0.1, bRy: 0.1, wide: 1, open: 0.3, smile: -0.4, mouthW: 0.75, nod: -0.04 },
 };
 // sinônimos aceitos no roteiro

@@ -1,0 +1,1 @@
+{"texto":"[sad] Vitor was a good kid… he’d share his snack with me, he never hit anyone… [short pause] and he’s gone.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

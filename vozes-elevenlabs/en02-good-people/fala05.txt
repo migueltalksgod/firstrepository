@@ -1,0 +1,1 @@
+{"texto":"[hesitant] Yes, but… [short pause] Why do good people leave so soon… while the bad ones seem to stay here on earth longer?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

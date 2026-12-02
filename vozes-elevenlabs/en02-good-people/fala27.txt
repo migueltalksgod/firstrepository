@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] It is not my desire that any of you be lost… but that all may come to me. [pause] And whoever comes to me… I will by no means cast him out. [short pause] I promise.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

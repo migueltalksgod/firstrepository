@@ -1,0 +1,1 @@
+{"texto":"[calmly] This world is ruined forever because of it… and I don’t just want to postpone it so you can stay here longer… [short pause] I want to put an end to it, once and for all.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

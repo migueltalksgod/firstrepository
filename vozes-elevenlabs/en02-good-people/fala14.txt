@@ -1,0 +1,1 @@
+{"texto":"[warmly] [slowly] In the beginning… the world wasn’t as you see it today. [short pause] There was no death… no suffering.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
