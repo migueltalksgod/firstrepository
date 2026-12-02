@@ -50,6 +50,18 @@ export const PLANOS = {
     alvo: a.cabeca.clone().add(v(THREE, 0, 0.3, 0)),
     fov: 44,
   }),
+  // Perfil 3/4 mais baixo, do lado para onde ele olha (para variar nas respostas de Deus)
+  perfil: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -3.5 + u * 0.25, 0.0, 4.6 - u * 0.25)),
+    alvo: a.rosto.clone().add(v(THREE, -0.55, -0.55, 0.3)),
+    fov: 38,
+  }),
+  // Plongée suave: câmera um pouco acima, Miguel ouvindo
+  alto: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -1.7 + u * 0.25, 2.3 - u * 0.15, 4.4 - u * 0.3)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.75, 0)),
+    fov: 40,
+  }),
   // Plano aberto: a ilha inteira flutuando no espaço
   aberto: (THREE, a, u) => {
     const ang = 0.4 - u * 0.15;
@@ -71,37 +83,84 @@ export const PLANOS = {
   },
 };
 
-// Diretor automático: escolhe o plano de cada fala quando o roteiro não diz.
-// Regras simples: abre no gancho (corpo inteiro + espaço para o título);
-// Deus (só voz) -> câmera continua no Miguel (close/médio); falas seguidas do Miguel alternam
-// close/médio/close2; a última fala do episódio -> lento. Trecho sem falas
-// (ex.: volta do flashback) -> lento.
+// Diretor automático: escolhe os planos quando o roteiro não diz.
+// Regras (pedido do usuário: NENHUM plano parado muito tempo, isso perde retenção):
+//  - Miguel fala/pergunta -> foco nele (close / close2, alternando);
+//  - Deus responde (só voz) -> TROCA de ângulo, sempre no Miguel ouvindo (medio / contraplongee / perfil / alto);
+//  - nunca dois planos iguais seguidos;
+//  - fala longa (> FALA_LONGA s) é dividida em 2+ planos, cortando de preferência quando a legenda troca de frase;
+//  - abertura: zoom lento (gancho); última fala: termina no "lento" e depois "afastar".
+const FALA_LONGA = 4.0, PLANO_MAX = 3.6, PLANO_MIN = 1.6;
+const CICLO_MIGUEL = ["close", "close2"];
+const CICLO_DEUS = ["medio", "contraplongee", "perfil", "alto"];
+
+// tempos de corte dentro de uma fala [s, e]
+function cortesDaFala(f, s, e) {
+  const dur = e - s;
+  if (dur <= FALA_LONGA) return [];
+  const n = Math.ceil(dur / PLANO_MAX);
+  const bons = (f.cortes || []).filter((c) => c > s + PLANO_MIN && c < e - PLANO_MIN);
+  const out = [];
+  let ultimo = s;
+  for (let k = 1; k < n; k++) {
+    const alvo = s + (k * dur) / n;
+    let c = alvo;
+    let melhor = Infinity;
+    for (const b of bons) if (b - ultimo >= PLANO_MIN && Math.abs(b - alvo) < Math.min(melhor, 1.2)) { melhor = Math.abs(b - alvo); c = b; }
+    if (c - ultimo < PLANO_MIN || e - c < PLANO_MIN) continue;
+    out.push(c);
+    ultimo = c;
+  }
+  return out;
+}
+
 export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral = null } = {}) {
-  const planos = [];
-  let ultimoMiguel = 0;
-  let deusCount = 0;
-  const ciclo = ["close", "medio", "close2"];
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
-  falas.forEach((f, i) => {
-    let tipo = f.camera;
-    if (!tipo) {
-      if (i === 0 && abertura) tipo = "gancho";
-      else if (f.id === ultimaGeral) tipo = "lento";
-      // Deus é só voz: a câmera continua no Miguel, que ouve e reage.
-      // Logo depois da abertura, Deus responde sem corte (o zoom lento continua).
-      else if (f.presenca && i === 1 && abertura) tipo = "gancho";
-      else if (f.presenca) tipo = ["close2", "medio", "close"][deusCount++ % 3];
-      else tipo = ciclo[ultimoMiguel++ % ciclo.length];
+  const out = [];
+  const idx = { miguel: 0, deus: 0 };
+  const anterior = () => out[out.length - 1]?.tipo;
+  const proximo = (ciclo, chave) => {
+    for (let k = 0; k < ciclo.length; k++) {
+      const t = ciclo[idx[chave]++ % ciclo.length];
+      if (t !== anterior()) return t;
     }
+    return ciclo[0];
+  };
+  const add = (tipo, ini) => {
+    if (out.length && anterior() === tipo) return;
+    if (out.length && ini - out[out.length - 1].inicio < 0.5) out.pop(); // evita plano "piscando"
+    out.push({ tipo, inicio: ini });
+  };
+
+  falas.forEach((f, i) => {
+    const chave = f.presenca ? "deus" : "miguel";
+    const ciclo = f.presenca ? CICLO_DEUS : CICLO_MIGUEL;
     // o plano começa um pouco antes da fala (o corte antecipa a voz)
     const ini = i === 0 ? inicio : Math.max(inicio, f.inicio - 0.25);
-    planos.push({ tipo, inicio: ini });
+    const ultima = f.id === ultimaGeral;
+    const cortes = cortesDaFala(f, f.inicio, f.fim);
+
+    if (f.camera) { add(f.camera, ini); return; }
+    // abertura: o zoom lento cobre a 1ª fala (e a resposta curta de Deus logo depois)
+    if (abertura && (i === 0 || (i === 1 && f.presenca && out.length === 1 && out[0].tipo === "gancho" && f.fim - f.inicio <= FALA_LONGA))) {
+      if (i === 0) add("gancho", ini);
+      return;
+    }
+    if (ultima) {
+      // última fala: troca de ângulo nos primeiros trechos e termina na aproximação lenta
+      if (cortes.length) {
+        add(proximo(ciclo, chave), ini);
+        cortes.slice(0, -1).forEach((c) => add(proximo(ciclo, chave), c));
+        add("lento", cortes[cortes.length - 1]);
+      } else add("lento", ini);
+      return;
+    }
+    add(proximo(ciclo, chave), ini);
+    // fala longa: mais ângulos. Miguel continua em foco (close/close2/perfil), Deus segue o ciclo dele.
+    const cicloLongo = f.presenca ? CICLO_DEUS : [...CICLO_MIGUEL, "perfil"];
+    cortes.forEach((c) => add(proximo(cicloLongo, chave), c));
   });
-  const out = [];
-  for (const p of planos) {
-    if (out.length && out[out.length - 1].tipo === p.tipo) continue;
-    out.push(p);
-  }
+
   // última fala do episódio: depois dela, a câmera se afasta até o fim
   const ultima = falas.find((f) => f.id === ultimaGeral);
   if (ultima && ultima.fim + 0.3 < fim) out.push({ tipo: "afastar", inicio: ultima.fim + 0.3 });

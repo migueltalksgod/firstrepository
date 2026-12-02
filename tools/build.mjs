@@ -221,7 +221,7 @@ falas.forEach((f) => {
     if (f.palavrasTx && frase !== RISADA_LEGENDA) ws = alinhar(ws, f.palavrasTx, f);
     let grupo = [];
     const fechar = () => {
-      if (grupo.length) legendas.push({ personagem: f.personagem, palavras: grupo });
+      if (grupo.length) legendas.push({ personagem: f.personagem, fala: f.id, palavras: grupo });
       grupo = [];
     };
     ws.forEach((w, k) => {
@@ -297,6 +297,8 @@ const episodio = {
   falas: falas.map((f) => ({
     id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera,
     reacao: f.reacao, inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
+    // pontos bons para trocar de ângulo dentro da fala (quando a legenda muda de frase)
+    cortes: legendas.filter((g) => g.fala === f.id).slice(1).map((g) => g.palavras[0].inicio),
   })),
 };
 
