@@ -43,7 +43,8 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 ### Legenda / texto na tela (estilo do vídeo de referência)
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
-- **Etiquetas de nome com cores diferentes**: **DEUS = fundo amarelo (`#F2C230`) + texto preto**; **MIGUEL = fundo azul (`#2F7BEB`) + texto branco**. Definido em `perfil.etiqueta` de cada personagem (`characters/*.js`) e aplicado em `tools/build.mjs`. ✅ feito
+- **Etiquetas de nome com cores diferentes**: **DEUS = fundo amarelo (`#F2C230`) + texto preto**; **MIGUEL = fundo azul (`#2F7BEB`) + texto branco**. Cores em `perfil.etiqueta` de cada personagem (`characters/*.js`), aplicadas em `tools/build.mjs`. Personagem novo: definir `etiqueta: { fundo, texto }`.
+- Tamanho da etiqueta: nome em **30px** (o usuário pediu maior que os 24px originais), `.legenda .quem` em `tools/build.mjs`.
 
 ### Vozes (ElevenLabs)
 - Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will").
@@ -203,10 +204,12 @@ Imagens de aprovação (cenário + Miguel em 4 ângulos + 16 expressões): `node
 ## 8. Estado atual
 
 - Episódio 001 ("E se fosse o último segundo?") pronto: `out/ep001-perdao.mp4` (2 min 12 s), 25 falas,
-  8 trechos de cena. Flow do ElevenLabs desse1. ✅ **Cores das etiquetas de nome** — FEITO: DEUS = amarelo + texto preto; MIGUEL = **azul** + texto branco
-   (`perfil.etiqueta` em `characters/miguel.js` e `characters/deus.js`). Personagem novo: definir `etiqueta: { fundo, texto }`.
-e não terminou — **pergunte a cor**). Usar a cor do
-   personagem (`perfil.corLegenda`) por etiqueta.
+  8 trechos de cena. Flow do ElevenLabs desse episódio: `6fr5liUcrB2sSYV237z5`.
+
+## 9. 🆕 Pendências pedidas pelo usuário (fazer no próximo vídeo)
+
+1. ✅ **Cores das etiquetas de nome** — FEITO: DEUS = amarelo + texto preto; MIGUEL = azul + texto branco;
+   etiqueta aumentada (nome 24px → 30px). Ver §2 "Legenda".
 2. **Proibido sussurro**: revisar `falado-elevenlabs.json` — trocar `[softly]`/`[whispers]` por
    `[warmly]`/`[gently]`/`[calmly]`. Regerar a fala 06 do ep001 ("Você se lembra daquele dia…") se for refazer o ep001.
 3. **Mais dinamismo de câmera**: no diretor (`dirigir()` em `cameras/cameras.js`), trocar de ângulo a

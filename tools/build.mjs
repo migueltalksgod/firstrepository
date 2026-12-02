@@ -365,8 +365,8 @@ const html = `<!doctype html>
     #palco { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; display: block; }
     .legenda { position: absolute; left: 0; top: 1060px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 5; }
     .legenda .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; }
-    .legenda .quem { display: inline-block; font-weight: 700; font-size: 24px; letter-spacing: 0.12em;
-      color: #1a1405; background: #f2c230; padding: 4px 12px 3px; border-radius: 4px; }
+    .legenda .quem { display: inline-block; font-weight: 700; font-size: 30px; letter-spacing: 0.12em;
+      color: #1a1405; background: #f2c230; padding: 6px 16px 5px; border-radius: 5px; }
     .legenda .t { display: block; font-weight: 700; font-size: 60px; line-height: 1.16; color: #fff;
       text-shadow: 0 3px 0 rgba(0,0,0,0.35), 0 6px 22px rgba(0,0,0,0.55); }
     .legenda .w { display: inline-block; }
