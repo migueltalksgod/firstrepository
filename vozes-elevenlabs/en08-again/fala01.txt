@@ -1,0 +1,1 @@
+{"texto":"[ashamed] Dad… I said I wouldn’t do it… and I did it again…","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

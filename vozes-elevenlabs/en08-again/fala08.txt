@@ -1,0 +1,1 @@
+{"texto":"[calmly] Once, a son asked his father for his share of the inheritance… and left home.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

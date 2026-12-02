@@ -1,0 +1,1 @@
+{"texto":"[calmly] That’s right. He thought that away from his father he could do whatever he wanted… so he spent his entire inheritance…","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

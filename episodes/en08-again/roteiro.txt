@@ -1,0 +1,93 @@
+titulo: I did it again
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: I said I wouldn't… and I *did it again*
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: vergonha
+expressao_final: comovido
+cauda: 5
+
+Miguel (vergonha): Dad, I said I wouldn’t do it, and I did it again…
+
+God: Did what? {Miguel: vergonha}
+
+Miguel (timido): I think You already know.
+
+God: I do. Do you want Me to describe it? {Miguel: espanto}
+
+Miguel (espanto): No!
+
+# os dois desejos brigando dentro do Miguel
+[cena: dois-desejos]
+God: (light laughter) Well, listen: there are two desires fighting inside you. One wants Me close by; the other thinks only of the pleasure of the moment.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Yeah, but then that bad feeling comes, and I regret it. It’s really hard to resist… it seems like the wrong thing is always more fun to do…
+
+# o filho pede a herança e vai embora
+[cena: prodigo]
+God: Once, a son asked his father for his share of the inheritance and left home.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): He must have wanted to enjoy life.
+
+# a festa, o dinheiro acabando, e os porcos
+[cena: prodigo-festa]
+God: That’s right. He thought that away from his father he could do whatever he wanted, so he spent his entire inheritance…
+
+[acao: porcos]
+God: and ended up having to stay on a farm tending pigs.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): Pigs?
+
+[cena: porcos]
+God: Yes. And he was so hungry that he started eating the food meant for the pigs he was tending.
+
+[cena: ilha-flutuante]
+Miguel (confuso): Yuck!
+
+God: That’s right. What seemed so good at first didn’t make him happy. And that’s how sin works: it promises a lot, but it doesn’t deliver what you really need. {Miguel: pensativo}
+
+Miguel (preocupacao): Sometimes the urge to do that wrong thing is so strong.
+
+[cena: dois-desejos]
+[acao: ruim]
+God: That’s why you need to be careful which of the two urges you feed, Miguel. When you feed the wrong urge, it grows and begins to dominate your choices.
+
+[cena: ilha-flutuante]
+Miguel (duvida): But, Father, why is doing the right thing harder?
+
+[cena: dois-desejos]
+[acao: bom]
+God: It’s not that it’s harder. When you feed the wrong desire, it grows stronger. But when you feed the good desire, it also grows stronger.
+
+[cena: ilha-flutuante]
+Miguel (curioso): And how do I do that?
+
+# o Miguel lendo a Bíblia e orando
+[cena: quarto-ora]
+God: Seek My Word and talk to Me every day. Call on Me the very moment that wrong desire arises.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): I see… I can’t wait until later to repent and only then try to change.
+
+God: Yes, My son. Sin drives you away from Me, but the more you call on Me, the less it drives you away from Me. {Miguel: atento}
+
+# a volta do filho: o pai corre para abraçá-lo
+[cena: prodigo-volta]
+God: The beautiful part of that story about the son is that when he decided to return, his father ran to welcome him.
+
+[cena: ilha-flutuante]
+Miguel (admirado): Even though he was all dirty and smelled like a pig?
+
+God: (light laughter) Even though he was all dirty and smelled like a pig! {Miguel: risada}
+
+[cena: prodigo-volta]
+[acao: abraco]
+God: The father never stopped loving him. He was just waiting for his son to return so he could run and embrace him.
+
+[cena: ilha-flutuante]
+God: And just as that father is toward his son… so am I toward you. {Miguel: comovido}

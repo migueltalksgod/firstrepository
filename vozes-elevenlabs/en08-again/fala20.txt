@@ -1,0 +1,1 @@
+{"texto":"[curious] And how do I do that?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

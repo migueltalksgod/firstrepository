@@ -1,0 +1,1 @@
+{"texto":"[tenderly] The father never stopped loving him. [short pause] He was just waiting for his son to return… so he could run and embrace him.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[warmly] It’s not that it’s harder. When you feed the wrong desire, it grows stronger. [short pause] But when you feed the good desire… it also grows stronger.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [warmly] Well, listen… there are two desires fighting inside you. [short pause] One wants Me close by… the other thinks only of the pleasure of the moment.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

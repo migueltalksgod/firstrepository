@@ -1,0 +1,1 @@
+{"texto":"[warmly] Seek My Word… and talk to Me every day. [short pause] Call on Me the very moment that wrong desire arises.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

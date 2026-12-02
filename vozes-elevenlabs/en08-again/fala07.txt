@@ -1,0 +1,1 @@
+{"texto":"[sad] Yeah, but then that bad feeling comes… and I regret it. [short pause] It’s really hard to resist… it seems like the wrong thing is always more fun to do…","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

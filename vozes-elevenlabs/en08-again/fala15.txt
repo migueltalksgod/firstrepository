@@ -1,0 +1,1 @@
+{"texto":"[gently] That’s right. What seemed so good at first didn’t make him happy. [short pause] And that’s how sin works: it promises a lot… but it doesn’t deliver what you really need.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
