@@ -245,6 +245,34 @@ cosmos.add(mC.root);
     compor(cosmos, 1080, 1080, 1.0).render();
   };
 });
+// thumb do vídeo 1: Miguel na ilha com uma ampulheta dourada quase no fim (o "último segundo")
+{
+  const amp = new THREE.Group();
+  const madeira = 0x6b3f22, vidro = new THREE.MeshPhysicalMaterial({ color: 0xcfe8ff, transparent: true, opacity: 0.16, roughness: 0.05, metalness: 0, depthWrite: false });
+  for (const y of [0, 1.25]) { const b = kit.box(0.78, 0.12, 0.78, madeira, { radius: 0.03 }); b.position.y = y; amp.add(b); }
+  for (const [x, z] of [[-0.32, -0.32], [0.32, -0.32], [-0.32, 0.32], [0.32, 0.32]]) { const p = kit.box(0.07, 1.25, 0.07, 0x8a5a30, { radius: 0.02 }); p.position.set(x, 0.62, z); amp.add(p); }
+  for (let i = 0; i < 10; i++) {
+    const t = i / 9, w = 0.12 + Math.abs(t - 0.5) * 0.9;
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, 0.11, w), vidro); m.position.y = 0.12 + t * 1.0; amp.add(m);
+  }
+  const areia = new kit.Batch({ radius: 0.01, emissive: 0x6a4a10 });
+  for (let i = 0; i < 4; i++) { const w = 0.5 - i * 0.11; areia.add(0, 0.12 + i * 0.07, 0, w, 0.07, w, 0xf2c14a); }   // embaixo: quase tudo
+  areia.add(0, 1.08, 0, 0.12, 0.05, 0.12, 0xf2c14a);                                                                   // em cima: só um restinho
+  areia.add(0, 0.75, 0, 0.025, 0.4, 0.025, 0xffd56a);                                                                  // fio caindo
+  amp.add(areia.build());
+  const luzA = new THREE.PointLight(0xffb850, 2.2, 3.5, 1.5); luzA.position.set(0, 0.6, 0.4); amp.add(luzA);
+  amp.scale.setScalar(0.42); amp.position.set(-1.2, 1.3, 0.55); amp.rotation.y = 0.5; amp.visible = false;
+  ilha.scene.add(amp);
+  window.__amp = amp;
+}
+[["11-thumb-ep1-a", "espanto", { yaw: -0.55, pitch: 0.3 }], ["11-thumb-ep1-b", "preocupacao", { yaw: -0.55, pitch: 0.28 }]].forEach(([n, e, o]) => {
+  window.TOMADAS[n] = () => {
+    window.__amp.visible = true;
+    ilha.cena.atualizar(2, {}); ilha.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { ...o, ex: -0.035, ey: -0.035 }, piscada: 0 });
+    olhar(V(-1.8, 1.75, 4.1), V(-0.5, 2.62, -0.2), 46, 1080, 1920); compor(ilha.scene, 1080, 1920, 1.0).render();
+    window.__amp.visible = false;
+  };
+});
 // novas expressões e gestos (rosto + braços)
 const NOVOS = [["desconfiado"], ["ironico", "cruzados"], ["emburrado", "cruzados"], ["duvida", "cocar"], ["admirado"], ["aliviado"], ["timido"], ["indignado", "protesto"],
   ["alegria", "abrir"], ["curioso", "apontar"], ["esperto", "cruzados"], ["vergonha", "maoboca"]];
