@@ -273,6 +273,7 @@ export function construir(THREE, kit) {
 
   // ---------------- atualização por quadro ----------------
   // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
+  const MAO_BOCA = { rx: -1.52, rz: 0.42, re: 0.55, ry: 0 };
   function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null }) {
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
     if (pose?.bracos) g = { ...g, ...pose.bracos };
@@ -293,11 +294,14 @@ export function construir(THREE, kit) {
     );
 
     // braços (cada lado com fase diferente — nunca em uníssono)
+    // vergonha: mão direita perto da boca (pedido do usuário; único gesto da conversa com o cotovelo dobrado)
+    const mao = olhar.mao || 0;
+    if (mao > 0) g = { ...g, rx: g.rx + (MAO_BOCA.rx - g.rx) * mao, rz: g.rz + (MAO_BOCA.rz - g.rz) * mao, re: g.re + (MAO_BOCA.re - g.re) * mao, ry: MAO_BOCA.ry * mao };
     for (const b of bracos) {
       const L = b.lado === 1;
       const fase = L ? 0 : 1.7;
-      const idle = Math.sin(t * 1.1 + fase) * 0.025;
-      b.ombro.rotation.set((L ? g.lx : g.rx) + idle + rindo * 0.05, 0, L ? g.lz : g.rz);
+      const idle = Math.sin(t * 1.1 + fase) * 0.025 * (L ? 1 : 1 - mao * 0.7);
+      b.ombro.rotation.set((L ? g.lx : g.rx) + idle + rindo * 0.05, L ? 0 : g.ry || 0, L ? g.lz : g.rz);
       b.cotovelo.rotation.set(-(L ? g.le : g.re) - idle * 0.5, 0, 0);
     }
     pernas.forEach((p, i) => {
@@ -310,6 +314,7 @@ export function construir(THREE, kit) {
     const abre = Math.max(0.05, e.eye * (1 - piscada)) * (1 + e.wide * 0.25);
     for (const o of olhos) {
       const feliz = e.happy;
+      o.g.position.set(0.2 * o.lado + (olhar.ex || 0), olhar.ey || 0, 0); // os olhos acompanham o olhar
       o.olho.scale.set(0.17 * (1 + e.wide * 0.15), 0.22 * abre * (1 - feliz) + 0.0001, 0.03);
       o.brilho.visible = abre * (1 - feliz) > 0.5;
       // olhos brilhando: o brilho cresce e "cintila" de leve; aparece o segundo brilho

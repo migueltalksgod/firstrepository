@@ -308,7 +308,7 @@ const episodio = {
   expressaoFinal: meta.expressao_final || "pensativo",
   personagens: usados.map((id) => ({ id, tipo: perfilDe[id].tipo })),
   falas: falas.map((f) => ({
-    id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera,
+    id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera, olhar: f.olhar,
     reacao: f.reacao, reacaoT: tempoDaReacao(f), inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
     // pontos bons para trocar de ângulo dentro da fala (quando a legenda muda de frase)
     cortes: legendas.filter((g) => g.fala === f.id).slice(1).map((g) => g.palavras[0].inicio),

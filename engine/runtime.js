@@ -14,7 +14,7 @@ import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import * as kit from "./lib/kit.js";
-import { expressao, gesto, nomeExpressao, GESTO_DA_EXPRESSAO, amostrar, piscar, amplitude } from "./lib/acting.js";
+import { expressao, gesto, nomeExpressao, GESTO_DA_EXPRESSAO, amostrar, piscar, amplitude, trilhaOlhar, respeitarCortes } from "./lib/acting.js";
 import { PLANOS, dirigir, tremor } from "../cameras/cameras.js";
 
 export async function iniciar(ep, canvas, base) {
@@ -71,7 +71,7 @@ export async function iniciar(ep, canvas, base) {
     });
     te.sort((a, b) => a.t - b.t);
     tg.sort((a, b) => a.t - b.t);
-    trilhasDialogo[id] = { te, tg, risos };
+    trilhasDialogo[id] = { te, tg, risos, to: trilhaOlhar(falas, id) };
   }
 
   function nivelPresenca(id, t) {
@@ -153,6 +153,19 @@ export async function iniciar(ep, canvas, base) {
     return { ...c, mundo, planos };
   });
 
+  // cortes de câmera (troca de plano ou de cena): os movimentos do Miguel começam depois deles
+  const cortes = [];
+  trechos.forEach((tr, i) => {
+    if (i > 0) cortes.push(tr.inicio);
+    tr.planos.forEach((p, j) => { if (j > 0) cortes.push(p.inicio); });
+  });
+  for (const id of corpos) {
+    const td = trilhasDialogo[id];
+    td.to = respeitarCortes(td.to, cortes, { padrao: 0.55 });
+    td.te = respeitarCortes(td.te, cortes, { padrao: 0.35 });
+    td.tg = respeitarCortes(td.tg, cortes, { padrao: 0.45 });
+  }
+
   // ---------- pós-processamento ----------
   const composer = new EffectComposer(renderer);
   composer.setPixelRatio(1);
@@ -190,7 +203,15 @@ export async function iniciar(ep, canvas, base) {
       } else {
         const deusFalando = semCorpo.some((p) => falas.some((f) => f.personagem === p && t > f.inicio - 0.3 && t < f.fim + 0.3));
         const k = deusFalando ? 0.9 : 0.72;
-        olhar = { yaw: m.yawLuz * k + Math.sin(t * 0.37) * 0.04, pitch: m.pitchLuz * k * 0.75 + Math.sin(t * 0.29 + 1) * 0.025 };
+        // olhar variado (pedido do usuário): mistura "para Deus" com frente/lado/baixo
+        const o = amostrar(td.to, t, 0.55);
+        const w = o.deus, nw = 1 - w;
+        const vai = o.vai * nw * (Math.sin(t * 0.47) * 0.09 + Math.sin(t * 0.83 + 2) * 0.04); // cabeça de um lado pro outro
+        olhar = {
+          yaw: w * m.yawLuz * k + nw * o.yaw + vai + Math.sin(t * 0.37) * 0.04,
+          pitch: w * m.pitchLuz * k * 0.75 + nw * o.pitch + Math.sin(t * 0.29 + 1) * 0.025,
+          ex: o.ex + vai * 0.12, ey: o.ey, mao: o.mao,
+        };
       }
       // na cena de ação o personagem é a "lembrança": não fala, só age
       const fala = m.tipo === "acao" ? 0 : falaDe(id, t);

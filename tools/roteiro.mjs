@@ -69,6 +69,8 @@ export function lerRoteiro(texto, personagensConhecidos) {
         cena: pendente.cena || null, // troca de cenário a partir desta fala
         marco: pendente.acao || pendente.marco || null, // momento da coreografia da cena de ação
         gesto: pendente.gesto || null,
+        // [olhar: frente>deus] -> para onde o Miguel olha nesta fala (sequência dividida no tempo)
+        olhar: pendente.olhar || null,
         // [voz: velocidade=0.85, estabilidade=0.5, estilo=0.3, modelo=eleven_v4]
         vozAjuste: pendente.voz
           ? Object.fromEntries(pendente.voz.split(",").map((kv) => kv.split("=").map((x) => x.trim())).map(([k, v]) => [k, isNaN(+v) ? v : +v]))

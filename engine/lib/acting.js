@@ -125,3 +125,94 @@ export function amplitude(fala, t) {
   const a = env[i] ?? 0, b = env[i + 1] ?? 0;
   return a + (b - a) * f;
 }
+
+// ---------------- Olhar do Miguel nas cenas de diálogo ----------------
+// Pedido do usuário: o Miguel NÃO fica o tempo todo com o rosto virado para cima (onde Deus está).
+// Ele alterna: fala com Deus olhando para cima; às vezes responde olhando para frente, um pouco de lado
+// (nunca direto para a câmera — as câmeras ficam do lado -x, então "frente" vira para +x ou para baixo);
+// com vergonha olha para baixo, cora e leva a mão perto da boca; pensando, olha para o lado/alto.
+// O vídeo sempre termina com ele olhando para Deus.
+// deus: peso do olhar para Deus (0..1); yaw/pitch: olhar quando não é para Deus (pitch>0 = para baixo);
+// ex/ey: desvio dos olhos no rosto; mao: mão direita perto da boca (0..1); vai: balanço lateral da cabeça.
+const O0 = { deus: 0, yaw: 0, pitch: 0, ex: 0, ey: 0, mao: 0, vai: 0 };
+export const OLHARES = {
+  deus: { ...O0, deus: 1, ex: -0.02, ey: 0.015 },
+  frente: { ...O0, yaw: 0.34, pitch: 0.06, ex: 0.022, ey: -0.005, vai: 1 },
+  frente2: { ...O0, yaw: 0.27, pitch: 0.17, ex: 0.024, ey: -0.018, vai: 1 },
+  lado: { ...O0, yaw: 0.42, pitch: 0.02, ex: 0.028, ey: 0, vai: 0.7 },
+  pensando: { ...O0, yaw: 0.36, pitch: -0.2, ex: 0.028, ey: 0.028, vai: 0.5 },
+  baixo: { ...O0, yaw: 0.18, pitch: 0.3, ex: 0.012, ey: -0.03, vai: 0.6 },
+  vergonha: { ...O0, yaw: -0.2, pitch: 0.24, ex: -0.015, ey: -0.03, mao: 1, vai: 0.4 },
+};
+const ALIAS_OLHAR = { god: "deus", ceu: "deus", cima: "deus", ahead: "frente", forward: "frente", down: "baixo", shy: "vergonha", thinking: "pensando" };
+export function olharModo(n) {
+  const k = ALIAS_OLHAR[n] || n;
+  return { ...(OLHARES[k] || OLHARES.deus) };
+}
+
+// Monta a trilha de olhar a partir das falas. `ehDele(f)` = a fala é do personagem.
+export function trilhaOlhar(falas, id) {
+  const tr = [{ t: 0, v: olharModo("deus") }];
+  let alterna = 0;
+  const frente = () => (alterna++ % 2 ? "frente2" : "frente");
+  const seq = (ini, fim, modos, transicao = 0.55) =>
+    modos.forEach(([m, frac]) => tr.push({ t: ini + (fim - ini) * frac, v: olharModo(m), transicao }));
+  falas.forEach((f, i) => {
+    const prox = falas[i + 1];
+    const ultima = !prox;
+    const dur = f.fim - f.inicio;
+    const ini = Math.max(0.001, f.inicio - 0.2);
+    // direção explícita no roteiro: [olhar: frente>deus] (dividida igualmente no tempo da fala)
+    if (f.olhar) {
+      const ms = f.olhar.split(">").map((x) => x.trim().toLowerCase());
+      ms.forEach((m, k) => tr.push({ t: k === 0 ? ini : f.inicio + (dur * k) / ms.length, v: olharModo(m), transicao: 0.55 }));
+      return;
+    }
+    if (ultima) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
+    if (f.personagem === id) {
+      const e = nomeExpressao(f.emocao) || "neutro";
+      const pergunta = /\?\s*$/.test(f.texto);
+      if (e === "vergonha") seq(ini, f.fim, [["vergonha", 0]]);
+      else if (["surpresa", "espanto", "comovido", "brilho", "alegria"].includes(e)) seq(ini, f.fim, [["deus", 0]]);
+      else if (e === "pensativo" || e === "lembrando") seq(ini, f.fim, dur > 2.5 ? [["pensando", 0], ["deus", 0.62]] : [["pensando", 0]]);
+      else if (e === "tristeza") seq(ini, f.fim, pergunta || dur > 3 ? [["baixo", 0], ["deus", 0.5]] : [["baixo", 0]]);
+      else if (e === "bravo" || e === "determinacao") seq(ini, f.fim, dur > 2.2 ? [["lado", 0], ["deus", 0.55]] : [[alterna++ % 2 ? "deus" : "lado", 0]]);
+      else if (e === "esperto") seq(ini, f.fim, dur > 2 ? [["frente", 0], ["deus", 0.55]] : [["frente", 0]]);
+      else if (pergunta) seq(ini, f.fim, dur > 3.2 ? [[frente(), 0], ["deus", 0.45]] : [["deus", 0]]);
+      else seq(ini, f.fim, dur > 3 ? [[frente(), 0], ["deus", 0.6]] : [[frente(), 0]]);
+    } else {
+      // Deus fala: o Miguel escuta olhando para cima; a reação muda o olhar
+      const r = f.reacao?.[id] ? nomeExpressao(f.reacao[id]) : null;
+      const tr0 = f.reacaoT?.[id] ?? f.inicio + 0.35;
+      tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 });
+      if (r === "vergonha") tr.push({ t: tr0 + 0.3, v: olharModo("vergonha"), transicao: 0.6 });
+      else if (r === "tristeza") tr.push({ t: Math.max(tr0, f.inicio + dur * 0.35), v: olharModo("baixo"), transicao: 0.7 });
+      else if (r === "bravo") tr.push({ t: Math.max(tr0, f.inicio + dur * 0.4), v: olharModo("lado"), transicao: 0.6 });
+      else if (r === "pensativo" && dur > 3) {
+        tr.push({ t: f.inicio + dur * 0.42, v: olharModo(alterna++ % 2 ? "pensando" : "frente2"), transicao: 0.7 });
+        if (dur > 5.5) tr.push({ t: f.inicio + dur * 0.8, v: olharModo("deus"), transicao: 0.7 });
+      } else if (!r && dur > 6) {
+        // fala longa de Deus: ele desvia o olhar um pouco (pensando) e volta a olhar para cima
+        tr.push({ t: f.inicio + dur * 0.4, v: olharModo(alterna++ % 2 ? "frente2" : "pensando"), transicao: 0.7 });
+        tr.push({ t: f.inicio + dur * 0.75, v: olharModo("deus"), transicao: 0.7 });
+      }
+    }
+  });
+  tr.sort((a, b) => a.t - b.t);
+  return tr;
+}
+
+// Pedido do usuário: o corte de câmera NÃO pode "engolir" um movimento de cabeça ou uma reação.
+// Se um corte cai logo antes, durante ou logo depois do começo de uma mudança, a mudança é
+// empurrada para começar um pouco DEPOIS do corte, inteira dentro do plano novo.
+export function respeitarCortes(trilha, cortes, { antes = 0.3, padrao = 0.45 } = {}) {
+  for (let i = 1; i < trilha.length; i++) {
+    const k = trilha[i];
+    const d = k.transicao ?? padrao;
+    // corte logo antes do começo ou no meio da transição -> a transição começa depois do corte
+    for (const c of cortes) if (c > k.t - antes && c < k.t + d) k.t = c + antes;
+  }
+  trilha.sort((a, b) => a.t - b.t);
+  // duas mudanças empurradas para o mesmo instante: fica só a mais nova
+  return trilha.filter((k, i) => !(trilha[i + 1] && trilha[i + 1].t - k.t < 0.05));
+}
