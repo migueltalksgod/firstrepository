@@ -29,6 +29,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Estilo: voxel 3D "massinha", como as imagens aprovadas (`entregas/imagens-aprovacao/` se existir; ou gere com `node tools/imagens.mjs`).
 - **Miguel**: moletom amarelo, calça azul-escura, tênis brancos, **cabelo castanho cacheado volumoso** (o cacheado original — o usuário testou um corte curto e REJEITOU), rosto quase quadrado, olhos pretos chapados com brilho branco, sobrancelhas em bloco.
 - **Sentado com as pernas ESTICADAS para frente** (sola do tênis virada para a câmera) — nunca joelhos dobrados (`PERNA_ESTICADA` em `characters/miguel.js`).
+- **Braços RETOS** (cotovelo esticado) em todos os gestos da conversa, sem exceção (nem "queixo"/"peito"). Os gestos só mudam o ângulo do ombro (`GESTOS` em `engine/lib/acting.js`). Cenas de ação (bicicleta, lâmpada, quarto) têm pose própria.
 - **A boca NÃO mexe com a fala** (sem lipsync). Ela só muda com as expressões (`lipsync: false`).
 - **Deus é SÓ VOZ**: não aparece, sem luz vindo do céu, sem raios, sem luz no rosto do Miguel. Quando Deus fala, a câmera fica no Miguel ouvindo/reagindo, e a fala aparece na legenda.
 - Cenário da ilha: **sem gramas altas** (só relevos rentes), árvore com lanterna, laguinho com vitórias-régias, arco de pedra com trepadeiras e lanterna, livros, baú, estrela dourada, cogumelos, luzinhas, céu com via-láctea, planetas e ilhas voxel ao fundo.

@@ -58,17 +58,19 @@ export function expressao(nome) {
 
 // Gestos: ângulos dos braços (ombro x/z, cotovelo) e do tronco.
 // L = braço esquerdo do personagem.
-const G0 = { lx: 0, lz: 0.08, le: 0.15, rx: 0, rz: -0.08, re: 0.15, lean: 0, shrug: 0 };
+// Braços RETOS (pedido do usuário): cotovelo esticado (le/re = 0) em TODOS os gestos, sem exceção.
+const G0 = { lx: 0, lz: 0.08, le: 0, rx: 0, rz: -0.08, re: 0, lean: 0, shrug: 0 };
+const RETO = { lx: -0.15, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0 };
 export const GESTOS = {
-  repouso: { lx: -0.35, lz: 0.12, le: 0.5, rx: -0.35, rz: -0.12, re: 0.5 },
-  queixo: { lx: -0.35, lz: 0.12, le: 0.5, rx: -1.25, rz: 0.35, re: 1.9, lean: 0.06 },
-  surpresa: { lx: -0.7, lz: 0.4, le: 0.9, rx: -0.7, rz: -0.4, re: 0.9, lean: -0.06, shrug: 0.04 },
-  esperto: { lx: -0.35, lz: 0.12, le: 0.5, rx: -1.0, rz: -0.25, re: 1.0, lean: 0.04 },
-  explicar: { lx: -0.35, lz: 0.12, le: 0.5, rx: -0.9, rz: -0.3, re: 0.8 },
-  rir: { lx: -0.6, lz: 0.15, le: 1.2, rx: -0.6, rz: -0.15, re: 1.2, lean: 0.08 },
-  encolher: { lx: -0.45, lz: 0.3, le: 0.9, rx: -0.45, rz: -0.3, re: 0.9, shrug: 0.07 },
-  peito: { lx: -0.35, lz: 0.12, le: 0.5, rx: -0.85, rz: 0.5, re: 1.7 },
-  medo: { lx: -0.9, lz: 0.2, le: 1.6, rx: -0.9, rz: -0.2, re: 1.6, lean: -0.08, shrug: 0.06 },
+  repouso: { ...RETO },
+  queixo: { ...RETO, lean: 0.06 },
+  surpresa: { lx: -0.35, lz: 0.4, le: 0, rx: -0.35, rz: -0.4, re: 0, lean: -0.06, shrug: 0.04 },
+  esperto: { ...RETO, rx: -0.75, rz: -0.2, lean: 0.04 },
+  explicar: { ...RETO, rx: -0.65, rz: -0.3 },
+  rir: { lx: -0.3, lz: 0.18, le: 0, rx: -0.3, rz: -0.18, re: 0, lean: 0.08 },
+  encolher: { lx: -0.2, lz: 0.3, le: 0, rx: -0.2, rz: -0.3, re: 0, shrug: 0.07 },
+  peito: { ...RETO, lean: 0.03 },
+  medo: { lx: -0.5, lz: 0.22, le: 0, rx: -0.5, rz: -0.22, re: 0, lean: -0.08, shrug: 0.06 },
 };
 // expressão -> gesto padrão (o roteiro pode sobrescrever)
 export const GESTO_DA_EXPRESSAO = {
