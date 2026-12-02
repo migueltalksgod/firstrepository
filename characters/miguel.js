@@ -296,12 +296,12 @@ export function construir(THREE, kit) {
     // braços (cada lado com fase diferente — nunca em uníssono)
     // vergonha: mão direita perto da boca (pedido do usuário; único gesto da conversa com o cotovelo dobrado)
     const mao = olhar.mao || 0;
-    if (mao > 0) g = { ...g, rx: g.rx + (MAO_BOCA.rx - g.rx) * mao, rz: g.rz + (MAO_BOCA.rz - g.rz) * mao, re: g.re + (MAO_BOCA.re - g.re) * mao, ry: MAO_BOCA.ry * mao };
+    if (mao > 0) g = { ...g, rx: g.rx + (MAO_BOCA.rx - g.rx) * mao, rz: g.rz + (MAO_BOCA.rz - g.rz) * mao, re: g.re + (MAO_BOCA.re - g.re) * mao, ry: (g.ry || 0) * (1 - mao) + MAO_BOCA.ry * mao };
     for (const b of bracos) {
       const L = b.lado === 1;
       const fase = L ? 0 : 1.7;
       const idle = Math.sin(t * 1.1 + fase) * 0.025 * (L ? 1 : 1 - mao * 0.7);
-      b.ombro.rotation.set((L ? g.lx : g.rx) + idle + rindo * 0.05, L ? 0 : g.ry || 0, L ? g.lz : g.rz);
+      b.ombro.rotation.set((L ? g.lx : g.rx) + idle + rindo * 0.05, (L ? g.ly : g.ry) || 0, L ? g.lz : g.rz);
       b.cotovelo.rotation.set(-(L ? g.le : g.re) - idle * 0.5, 0, 0);
     }
     pernas.forEach((p, i) => {
@@ -311,8 +311,9 @@ export function construir(THREE, kit) {
     });
 
     // olhos
-    const abre = Math.max(0.05, e.eye * (1 - piscada)) * (1 + e.wide * 0.25);
+    const abre0 = Math.max(0.05, e.eye * (1 - piscada)) * (1 + e.wide * 0.25);
     for (const o of olhos) {
+      const abre = abre0 * ((o.lado === 1 ? e.eyeL : e.eyeR) ?? 1);
       const feliz = e.happy;
       o.g.position.set(0.2 * o.lado + (olhar.ex || 0), olhar.ey || 0, 0); // os olhos acompanham o olhar
       o.olho.scale.set(0.17 * (1 + e.wide * 0.15), 0.22 * abre * (1 - feliz) + 0.0001, 0.03);
@@ -341,6 +342,7 @@ export function construir(THREE, kit) {
     // boca: largura, sorriso em W e abertura pela fala
     const abertura = Math.min(1, e.open + (perfil.lipsync ? fala * 0.85 : 0));
     const w = 0.1 * e.mouthW;
+    boca.position.x = e.mx || 0; // boca de lado (sorriso de canto / dúvida)
     bocaMeio.scale.set(w, 0.035 + abertura * 0.09, 0.03);
     bocaMeio.position.y = -abertura * 0.04 - Math.max(0, e.smile) * 0.012 + Math.max(0, -e.smile) * 0.012;
     bocaDentro.scale.set(w * 0.75, 0.0001 + abertura * 0.07, 0.031);

@@ -20,7 +20,7 @@ Miguel (preocupacao): Yes, but… Why do good people leave so soon, while the ba
 
 God: Do you think that’s unfair? {Miguel: bravo}
 
-Miguel (bravo): Yes, Father, it’s unfair!
+Miguel (indignado): Yes, Father, it’s unfair!
 
 # Lembrança: Vitor dividindo o lanche com o Miguel no recreio
 [cena: escola-vitor]
@@ -31,9 +31,9 @@ Miguel (tristeza): Vitor was a good kid… he’d share his snack with me, he ne
 Miguel (bravo): Meanwhile, John, who pushes and insults everyone at school, is still there, strong and laughing every day.
 
 [cena: ilha-flutuante]
-God: Can I tell you something that’s hard to hear? {Miguel: bravo}
+God: Can I tell you something that’s hard to hear? {Miguel: desconfiado}
 
-Miguel (bravo): Sure… But I’m mad.
+Miguel (emburrado): Sure… But I’m mad.
 
 God: I don’t measure a person’s time on earth by how good or bad they were. {Miguel: pensativo}
 
@@ -75,7 +75,7 @@ God: That’s what I want for you, for Lily, and for John, too.
 [cena: ilha-flutuante]
 Miguel (surpresa): Even John?
 
-God: Yes, especially John. {Miguel: surpresa}
+God: Yes, especially John. {Miguel: admirado}
 
 God: To me, all of you are my creatures, equal, with no difference whatsoever. {Miguel: pensativo}
 

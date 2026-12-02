@@ -13,6 +13,7 @@ const BASE = {
   smile: 0, open: 0, mouthW: 1,
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
+  eyeL: 1, eyeR: 1, mx: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -39,6 +40,15 @@ export const EXPRESSOES = {
   comovido: { bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, smile: 0.55, shine: 1, wide: 0.25 },
   brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
   bravo: { bLr: -0.35, bRr: -0.35, bLy: -0.03, bRy: -0.03, smile: -0.45, mouthW: 0.85, eye: 0.9 },
+  // ---- novas (pedido do usuário: mais gestos de rosto) ----
+  desconfiado: { bLy: 0.06, bRy: -0.03, bLr: 0.05, bRr: -0.25, eye: 0.62, eyeR: 0.8, mx: 0.03, smile: -0.12, mouthW: 0.7 },
+  ironico: { bLy: 0.09, bRy: -0.01, bRr: -0.12, smile: 0.5, mx: -0.035, eye: 0.78, mouthW: 0.85, tilt: 0.05 },
+  emburrado: { bLr: -0.32, bRr: -0.32, bLy: -0.03, bRy: -0.03, smile: -0.55, mouthW: 0.55, eye: 0.88, blush: 0.25, nod: 0.03 },
+  duvida: { bLy: 0.12, bRy: -0.02, bRr: -0.1, mx: 0.035, mouthW: 0.6, smile: -0.15, eyeL: 1.08, eyeR: 0.85, tilt: -0.06 },
+  admirado: { bLy: 0.1, bRy: 0.1, wide: 0.6, open: 0.45, mouthW: 0.5, shine: 0.55, smile: 0.2, nod: -0.05 },
+  aliviado: { happy: 0.85, smile: 0.55, bLr: 0.18, bRr: 0.18, bLy: 0.02, bRy: 0.02, nod: 0.05 },
+  timido: { smile: 0.5, blush: 0.75, eye: 0.82, bLr: 0.15, bRr: 0.15, mx: -0.015, nod: 0.05 },
+  indignado: { bLr: -0.3, bRr: -0.3, bLy: 0.03, bRy: 0.03, wide: 0.35, open: 0.28, mouthW: 0.8, smile: -0.45 },
   assustado: { bLr: 0.35, bRr: 0.35, bLy: 0.1, bRy: 0.1, wide: 1, open: 0.3, smile: -0.4, mouthW: 0.75, nod: -0.04 },
 };
 // sinônimos aceitos no roteiro
@@ -48,6 +58,7 @@ const ALIAS = {
   "confusão": "confuso", "determinação": "determinacao", "determinado": "determinacao", espantado: "espanto",
   surpreso: "surpresa", medroso: "medo", lembrar: "lembrando", "lembrança": "lembrando",
   sapeca: "esperto", chorando: "choro", "emoção": "comovido", emocionado: "comovido", malandro: "esperto", envergonhado: "vergonha", calmo: "paz", neutralidade: "neutro",
+  "irônico": "ironico", sarcastico: "ironico", "sarcástico": "ironico", "dúvida": "duvida", bicudo: "emburrado", "tímido": "timido", desconfianca: "desconfiado",
 };
 export function nomeExpressao(n) {
   if (!n) return null;
@@ -63,7 +74,8 @@ export function expressao(nome) {
 // Gestos: ângulos dos braços (ombro x/z, cotovelo) e do tronco.
 // L = braço esquerdo do personagem.
 // Braços RETOS (pedido do usuário): cotovelo esticado (le/re = 0) em TODOS os gestos, sem exceção.
-const G0 = { lx: 0, lz: 0.08, le: 0, rx: 0, rz: -0.08, re: 0, lean: 0, shrug: 0 };
+// ly/ry: giro do ombro (aponta para onde o cotovelo dobra; usado nos braços cruzados).
+const G0 = { lx: 0, lz: 0.08, le: 0, ly: 0, rx: 0, rz: -0.08, re: 0, ry: 0, lean: 0, shrug: 0 };
 const RETO = { lx: -0.15, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0 };
 export const GESTOS = {
   repouso: { ...RETO },
@@ -75,12 +87,21 @@ export const GESTOS = {
   encolher: { lx: -0.2, lz: 0.3, le: 0, rx: -0.2, rz: -0.3, re: 0, shrug: 0.07 },
   peito: { ...RETO, lean: 0.03 },
   medo: { lx: -0.5, lz: 0.22, le: 0, rx: -0.5, rz: -0.22, re: 0, lean: -0.08, shrug: 0.06 },
+  // ---- novos gestos (pedido do usuário). Exceções à regra dos braços retos, pedidas por ele:
+  // braços cruzados (pergunta mais ácida para Deus) e coçar a cabeça.
+  cruzados: { lx: -0.62, lz: -0.04, le: 1.6, ly: -1.45, rx: -0.92, rz: 0.04, re: 1.55, ry: 1.45, lean: -0.05, shrug: 0.03 },
+  cocar: { ...RETO, rx: -2.55, rz: -0.3, re: 1.75, lean: 0.03 },
+  // braços retos:
+  abrir: { lx: -0.45, lz: 0.8, le: 0, rx: -0.45, rz: -0.8, re: 0, lean: -0.03, shrug: 0.04 },
+  apontar: { ...RETO, rx: -3.0, rz: -0.18 },
+  protesto: { lx: -0.95, lz: 0.08, le: 0, rx: -0.95, rz: -0.08, re: 0, lean: 0.06 },
 };
 // expressão -> gesto padrão (o roteiro pode sobrescrever)
 export const GESTO_DA_EXPRESSAO = {
   curioso: "explicar", surpresa: "surpresa", espanto: "surpresa", esperto: "esperto",
   pensativo: "queixo", lembrando: "queixo", risada: "rir", medo: "medo", assustado: "medo",
   confuso: "encolher", vergonha: "peito",
+  emburrado: "cruzados", desconfiado: "cruzados", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
 export function gesto(nome) {
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };
@@ -173,11 +194,12 @@ export function trilhaOlhar(falas, id) {
       const e = nomeExpressao(f.emocao) || "neutro";
       const pergunta = /\?\s*$/.test(f.texto);
       if (e === "vergonha") seq(ini, f.fim, [["vergonha", 0]]);
-      else if (["surpresa", "espanto", "comovido", "brilho", "alegria"].includes(e)) seq(ini, f.fim, [["deus", 0]]);
+      else if (["surpresa", "espanto", "comovido", "brilho", "alegria", "admirado"].includes(e)) seq(ini, f.fim, [["deus", 0]]);
       else if (e === "pensativo" || e === "lembrando") seq(ini, f.fim, dur > 2.5 ? [["pensando", 0], ["deus", 0.62]] : [["pensando", 0]]);
       else if (e === "tristeza") seq(ini, f.fim, pergunta || dur > 3 ? [["baixo", 0], ["deus", 0.5]] : [["baixo", 0]]);
-      else if (e === "bravo" || e === "determinacao") seq(ini, f.fim, dur > 2.2 ? [["lado", 0], ["deus", 0.55]] : [[alterna++ % 2 ? "deus" : "lado", 0]]);
-      else if (e === "esperto") seq(ini, f.fim, dur > 2 ? [["frente", 0], ["deus", 0.55]] : [["frente", 0]]);
+      else if (e === "emburrado") seq(ini, f.fim, dur > 2 ? [["lado", 0], ["deus", 0.6]] : [["lado", 0]]);
+      else if (e === "bravo" || e === "determinacao" || e === "indignado") seq(ini, f.fim, dur > 2.2 ? [["lado", 0], ["deus", 0.55]] : [[alterna++ % 2 ? "deus" : "lado", 0]]);
+      else if (["esperto", "ironico", "desconfiado", "duvida"].includes(e)) seq(ini, f.fim, dur > 2 ? [["frente", 0], ["deus", 0.55]] : [["frente", 0]]);
       else if (pergunta) seq(ini, f.fim, dur > 3.2 ? [[frente(), 0], ["deus", 0.45]] : [["deus", 0]]);
       else seq(ini, f.fim, dur > 3 ? [[frente(), 0], ["deus", 0.6]] : [[frente(), 0]]);
     } else {
@@ -187,7 +209,7 @@ export function trilhaOlhar(falas, id) {
       tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 });
       if (r === "vergonha") tr.push({ t: tr0 + 0.3, v: olharModo("vergonha"), transicao: 0.6 });
       else if (r === "tristeza") tr.push({ t: Math.max(tr0, f.inicio + dur * 0.35), v: olharModo("baixo"), transicao: 0.7 });
-      else if (r === "bravo") tr.push({ t: Math.max(tr0, f.inicio + dur * 0.4), v: olharModo("lado"), transicao: 0.6 });
+      else if (r === "bravo" || r === "emburrado") tr.push({ t: Math.max(tr0, f.inicio + dur * 0.4), v: olharModo("lado"), transicao: 0.6 });
       else if (r === "pensativo" && dur > 3) {
         tr.push({ t: f.inicio + dur * 0.42, v: olharModo(alterna++ % 2 ? "pensando" : "frente2"), transicao: 0.7 });
         if (dur > 5.5) tr.push({ t: f.inicio + dur * 0.8, v: olharModo("deus"), transicao: 0.7 });

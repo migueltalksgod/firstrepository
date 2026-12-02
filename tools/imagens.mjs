@@ -119,6 +119,16 @@ EXPR.forEach((e, i) => {
     olhar(V(0.25, 2.15, 2.9), V(0, 1.75, -0.42), 40, 600, 600); compor(estudio, 600, 600, 1.0).render();
   };
 });
+// novas expressões e gestos (rosto + braços)
+const NOVOS = [["desconfiado"], ["ironico", "cruzados"], ["emburrado", "cruzados"], ["duvida", "cocar"], ["admirado"], ["aliviado"], ["timido"], ["indignado", "protesto"],
+  ["alegria", "abrir"], ["curioso", "apontar"], ["esperto", "cruzados"], ["vergonha", "maoboca"]];
+NOVOS.forEach(([e, g], i) => {
+  window.TOMADAS["novo-" + String(i).padStart(2, "0") + "-" + e] = () => {
+    const mao = g === "maoboca";
+    mE.atualizar(1, { e: expressao(e), g: gesto(mao ? "repouso" : g || GESTO_DA_EXPRESSAO[e] || "repouso"), olhar: mao ? { yaw: -0.2, pitch: 0.24, mao: 1 } : { yaw: -0.15, pitch: -0.05 } });
+    olhar(V(-1.3, 2.05, 3.7), V(0, 1.45, -0.42), 40, 600, 750); compor(estudio, 600, 750, 1.0).render();
+  };
+});
 // rua do flashback
 const rua = mundo(Rua);
 window.TOMADAS["05-flashback-rua"] = () => {
@@ -169,5 +179,9 @@ const ex = lista("expr-");
 execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...ex.flatMap((f) => ["-i", f]), "-filter_complex",
   `${ex.map((_, i) => `[${i}]`).join("")}xstack=inputs=${ex.length}:layout=${ex.map((_, i) => `${(i % 4) * 600}_${Math.floor(i / 4) * 600}`).join("|")}`,
   path.join(IMGS, "07-miguel-expressoes.png")]);
-for (const f of [...giro, ...ex]) fs.unlinkSync(f);
+const nv = lista("novo-");
+execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...nv.flatMap((f) => ["-i", f]), "-filter_complex",
+  `${nv.map((_, i) => `[${i}]`).join("")}xstack=inputs=${nv.length}:layout=${nv.map((_, i) => `${(i % 4) * 600}_${Math.floor(i / 4) * 750}`).join("|")}`,
+  path.join(IMGS, "08-miguel-novos.png")]);
+for (const f of [...giro, ...ex, ...nv]) fs.unlinkSync(f);
 console.log("Imagens em", IMGS);

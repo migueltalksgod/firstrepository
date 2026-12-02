@@ -13,7 +13,8 @@ God: If it comes from the heart, it’ll count. {Miguel: surpresa}
 
 Miguel (surpresa): Really?
 
-Miguel (esperto): Then I’ll live my life my way, and I’ll ask for forgiveness right before I die.
+[gesto: cruzados]
+Miguel (ironico): Then I’ll live my life my way, and I’ll ask for forgiveness right before I die.
 
 God: (laughs) You’re pretty smart, aren’t you? But let me ask you a question. {Miguel: vergonha}
 
@@ -31,14 +32,17 @@ Miguel (assustado): That car coming up behind me passed so close.
 God: That’s right, Miguel. What if that had been your last second?
 
 [cena: ilha-flutuante]
+[gesto: encolher]
 Miguel (preocupacao): Okay, Dad, I get it. But…
 
 God: Answer me one thing. Do you want heaven, or do you want me? {Miguel: confuso}
 
+[gesto: abrir]
 Miguel (determinacao): Oh, heaven, of course. I don’t want to go to hell.
 
 God: And if hell didn’t exist, would you still talk to me? {Miguel: pensativo}
 
+[gesto: cocar]
 Miguel (pensativo): I think so… to ask for things.
 
 [cena: lampada-magica]
@@ -51,7 +55,8 @@ God: You still don’t know my heart, Miguel. {Miguel: tristeza}
 God: And you still don’t know the answer to why you cry every night.
 
 [cena: ilha-flutuante]
-Miguel (preocupacao): But the thing is, if I get close to You, I’ll have to give up everything good in this life!
+[gesto: cruzados]
+Miguel (indignado): But the thing is, if I get close to You, I’ll have to give up everything good in this life!
 
 God: And what good thing did Jesus tell you to give up? {Miguel: pensativo}
 
@@ -61,7 +66,8 @@ God: And is that a good thing? {Miguel: vergonha}
 
 God: What Jesus teaches doesn’t take the good things out of your life, my son; it takes away what was stealing it. {Miguel: pensativo}
 
-Miguel (curioso): But I’ve already accepted Jesus. That’s enough, isn’t it?
+[gesto: explicar]
+Miguel (duvida): But I’ve already accepted Jesus. That’s enough, isn’t it?
 
 God: To accept Him is to let Him save you… it’s saying yes. To follow what He taught is to stay close to Me. {Miguel: atento}
 
