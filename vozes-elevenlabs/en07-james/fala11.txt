@@ -1,0 +1,1 @@
+{"texto":"[mischievously] I know that story, but it’s different… he must have been a “good” thief, and that’s why Jesus forgave him.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

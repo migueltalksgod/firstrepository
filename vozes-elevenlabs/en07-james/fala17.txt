@@ -1,0 +1,1 @@
+{"texto":"[warmly] On that day, when that thief looked at Jesus with repentance and asked to be saved… Jesus heard him! [short pause] And from that moment on, Jesus took on every debt that man owed Me… and paid it off completely.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

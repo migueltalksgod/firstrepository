@@ -101,6 +101,11 @@ export const FIGURINOS = {
   // filho pródigo (ep8): jovem; roupa rica ao sair, depois suja/rasgada
   filho: { adulto: true, pele: "media", semente: 29, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, roupa: { tunica: true, tronco: 0x2a6ab8, faixa: 0xe8b84a, cinto: 0x6b3e1e, sandalia: 0x7a4a26 } },
   filhoSujo: { adulto: true, pele: "media", semente: 29, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tunica: true, tronco: 0x8a7a5a, colete: 0x5a4a32, cinto: 0x3e2a18, sandalia: 0x4a3020 } },
+  // soldado romano (ep7): túnica vermelha, "capacete" cinza (boné), cinto escuro
+  soldado: { adulto: true, pele: "media", semente: 33, cabelo: { estilo: "curto", cor: [0x2a1d16] }, bone: { cor: 0x9aa0a8, virado: false }, roupa: { tunica: true, tronco: 0xa82a2a, colete: 0x8a8a90, cinto: 0x3a2a1a, sandalia: 0x5a3a20 } },
+  // mercador rico e senhora pobre (ep7)
+  mercador: { adulto: true, pele: "clara", semente: 34, cabelo: { estilo: "veu" }, veu: 0x2a5aa8, barba: [0x5a3a22], roupa: { tunica: true, tronco: 0x2a8a7a, faixa: 0xe8b84a, cinto: 0xe8b84a, sandalia: 0x7a4a26 } },
+  velha: { adulto: true, pele: "media", semente: 35, cabelo: { estilo: "veu" }, veu: 0x8a8070, sobrancelha: 0xc8c8c8, roupa: { tunica: true, tronco: 0x8a7a6a, cinto: 0x5a3a20, sandalia: 0x5a3a20 } },
   // o pai (ep8): mais velho, barba grisalha, manto vinho
   paiVelho: { adulto: true, pele: "media", semente: 30, cabelo: { estilo: "volumoso", cor: [0xcfcfcf, 0xbdbdbd, 0xe0e0e0] }, barba: [0xdcdcdc, 0xc4c4c4], sobrancelha: 0xb8b8b8, roupa: { tunica: true, tronco: 0xe8dcc4, colete: 0x8a2a3a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
   // figurantes da escola (imagem de referência)

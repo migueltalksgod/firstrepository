@@ -1,0 +1,1 @@
+{"texto":"[calmly] In fact, throughout his entire life… that man had stolen from both the haves and the have-nots. [short pause] And it’s the same with every human being.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[calmly] He was crucified alongside two other men. [short pause] One of them was also a thief like him… and the other was Jesus.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

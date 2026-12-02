@@ -1,0 +1,73 @@
+titulo: Do You even love bad people?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Does God love *bad people*?
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, do You even love bad people?
+
+God: Bad people… or James from your school? {Miguel: vergonha}
+
+# James provoca o Miguel no pátio
+[cena: escola-james]
+Miguel (tristeza): It’s just that he teases me every day.
+
+[cena: ilha-flutuante]
+God: When I love someone, it doesn’t mean I approve of the wrong actions of those I love. {Miguel: pensativo}
+
+# James sozinho no quarto à noite; Deus toca o coração dele
+[cena: james-quarto]
+God: I touch James’s heart every day so that he’ll repent. I’m waiting for him.
+
+[cena: ilha-flutuante]
+God: And when that happens, I want you to forgive him just as I do. {Miguel: bravo}
+
+Miguel (indignado): But I don’t think he deserves my forgiveness!
+
+God: If forgiveness were based on merit, no one would be forgiven, Miguel. {Miguel: pensativo}
+
+# o ladrão é preso
+[cena: ladrao-preso]
+God: Once, a thief was arrested and sentenced to die on a cross.
+
+[cena: cruz]
+God: He was crucified alongside two other men. One of them was also a thief like him, and the other was Jesus.
+
+[cena: ilha-flutuante]
+Miguel (esperto): I know that story, but it’s different… he must have been a “good” thief, and that’s why Jesus forgave him.
+
+God: (light laughter) A “good” thief? {Miguel: vergonha}
+
+# o ladrão roubando do rico e do pobre
+[cena: ladrao-rouba]
+God: In fact, throughout his entire life, that man had stolen from both the haves and the have-nots. And it’s the same with every human being.
+
+[cena: ilha-flutuante]
+Miguel (confuso): Father, but I’ve never stolen from anyone.
+
+# a dívida que todo ser humano carrega
+[cena: divida]
+God: Sin is the debt every human being owes Me. When people decided to turn away from Me, sin entered them, and ever since then, every person in the world has carried a debt to Me… one they cannot pay and can do nothing about.
+
+[cena: ilha-flutuante]
+Miguel (curioso): But if no one can pay the debt, how was the thief saved?
+
+[cena: cruz]
+God: On that day, when that thief looked at Jesus with repentance and asked to be saved, Jesus heard him! And from that moment on, Jesus took on every debt that man owed Me and paid it off completely.
+
+[cena: ilha-flutuante]
+God: And that’s exactly what Jesus did for you, Miguel… and for James, too. {Miguel: comovido}
+
+Miguel (curioso): I understand, Father! But will James ever repent?
+
+# Miguel com a luz de Deus senta ao lado do James, que está sozinho
+[cena: escola-james-2]
+God: He’s already repenting, because he sees My light in you…
+
+[cena: ilha-flutuante]
+God: and as soon as he comes to Me, the same light I’ve placed in you will also be in him. {Miguel: comovido}

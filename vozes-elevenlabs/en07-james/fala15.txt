@@ -1,0 +1,1 @@
+{"texto":"[gently] [slowly] Sin is the debt every human being owes Me. When people decided to turn away from Me, sin entered them… and ever since then, every person in the world has carried a debt to Me… one they cannot pay, and can do nothing about.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
