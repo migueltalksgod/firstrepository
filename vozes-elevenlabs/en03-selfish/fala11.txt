@@ -1,1 +1,1 @@
-{"texto":"[confidently] No, of course not. [short pause] He saved her life.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[gently] [slowly] I don’t need it… it comes from those who were saved.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

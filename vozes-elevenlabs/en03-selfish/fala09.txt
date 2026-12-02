@@ -1,1 +1,1 @@
-{"texto":"[excited] I do! There were lots of people clapping and crying when she got better!","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[confidently] No, of course not. [short pause] He saved her life.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

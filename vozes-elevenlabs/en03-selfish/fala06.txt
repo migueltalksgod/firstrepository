@@ -1,1 +1,1 @@
-{"texto":"[mischievously] It’s just like my friend who won’t share his snack with anyone.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[warmly] [slowly] Remember that video… of the doctor who treated the girl with cancer?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

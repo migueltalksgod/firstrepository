@@ -1,1 +1,1 @@
-{"texto":"[tenderly] [slowly] Jesus, on that cross… allowed the murderer to strike him in your place… so that today, you no longer have to die.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
+{"texto":"[tenderly] [slowly] And my healing is not temporary. [pause] Whoever comes to me… is healed forever.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

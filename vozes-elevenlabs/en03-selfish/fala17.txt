@@ -1,1 +1,1 @@
-{"texto":"[warmly] Yes! [short pause] To you and to the world… I am that doctor.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
+{"texto":"[curious] But if the world belongs to You… why did You allow an impostor to appear?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

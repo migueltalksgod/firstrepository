@@ -1,1 +1,1 @@
-{"texto":"[curious] But if the world belongs to You… why did You allow an impostor to appear?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[calmly] [slowly] When you decided to live far from Me… the murderer simply accepted your invitation to be the new doctor… even though his intention isn’t to heal you.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,1 +1,1 @@
-{"texto":"[confidently] Yes! You want everyone clapping and singing… just for you.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[chuckles softly] [warmly] Fair enough!","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
