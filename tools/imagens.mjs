@@ -297,6 +297,19 @@ cosmos.add(mC.root);
     };
   });
 }
+// thumb do vídeo 2: Miguel triste/chorando olhando para Deus (fato triste: lágrima permitida)
+{
+  const W2 = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const fill2 = new THREE.PointLight(0xdfe6ff, 3.0, 6, 1.5); fill2.position.set(-1.3, 2.9, 1.6); W2.scene.add(fill2);
+  [["14-thumb-ep2-choro", "choro", { yaw: -0.45, pitch: 0.22, ex: -0.04, ey: 0.04 }], ["14-thumb-ep2-triste", "tristeza", { yaw: -0.3, pitch: -0.12, ex: -0.03, ey: -0.03 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      W2.cena.atualizar(2, {}); W2.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-1.45, 1.85, 3.7), V(-0.4, 2.55, -0.2), 46, 1080, 1920);
+      compor(W2.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 // thumb do vídeo 5 (v2): Jesus descendo do céu, de branco com a faixa vermelha, o rosto tampado por luz branca
 {
   const W5 = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
