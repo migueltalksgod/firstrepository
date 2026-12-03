@@ -1,0 +1,1 @@
+{"texto":"[worried] But I make so many mistakes… [short pause] Sometimes I promise to change… and end up doing it all over again. How can I like myself like this?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

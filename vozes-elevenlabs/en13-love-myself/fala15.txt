@@ -1,0 +1,1 @@
+{"texto":"[gently] No, My son. [short pause] Acknowledging your mistakes and trying to change is important… but living in self-condemnation doesn’t erase the past. [short pause] The sacrifice Jesus made for you… has already covered it all.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

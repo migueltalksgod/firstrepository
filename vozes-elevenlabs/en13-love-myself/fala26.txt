@@ -1,0 +1,1 @@
+{"texto":"[tenderly] Then don’t forget anymore, My son. [short pause] You don’t need to become someone else… to be worthy of love.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

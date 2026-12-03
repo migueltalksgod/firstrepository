@@ -108,6 +108,17 @@ export const FIGURINOS = {
   velha: { adulto: true, pele: "media", semente: 35, cabelo: { estilo: "veu" }, veu: 0x8a8070, sobrancelha: 0xc8c8c8, roupa: { tunica: true, tronco: 0x8a7a6a, cinto: 0x5a3a20, sandalia: 0x5a3a20 } },
   // o pai (ep8): mais velho, barba grisalha, manto vinho
   paiVelho: { adulto: true, pele: "media", semente: 30, cabelo: { estilo: "volumoso", cor: [0xcfcfcf, 0xbdbdbd, 0xe0e0e0] }, barba: [0xdcdcdc, 0xc4c4c4], sobrancelha: 0xb8b8b8, roupa: { tunica: true, tronco: 0xe8dcc4, colete: 0x8a2a3a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
+  // ---- ep13 ----
+  // Davi: menino pastor, cabelo ruivo-acobreado cacheado, túnica bege curta, faixa de couro
+  davi: { pele: "clara", semente: 41, cabelo: { estilo: "cacheado", cor: [0xb5561e, 0xc4632a, 0xa44a18] }, roupa: { tunica: true, tronco: 0xe6d6b0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.6 } },
+  // irmãos de Davi (Eliabe alto e forte, com escala maior), túnicas coloridas
+  eliabe: { adulto: true, escala: 1.18, pele: "media", semente: 42, cabelo: { estilo: "curto", cor: CAST_ESCURO }, barba: [0x3e2311, 0x4a2a16], roupa: { tunica: true, tronco: 0x9a2a2a, faixa: 0xe8b84a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  irmao2: { adulto: true, escala: 1.08, pele: "media", semente: 43, cabelo: { estilo: "cacheado", cor: PRETO }, barba: [0x241a14], roupa: { tunica: true, tronco: 0x3a6aa8, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  irmao3: { adulto: true, escala: 1.04, pele: "media", semente: 44, cabelo: { estilo: "curto", cor: CAST }, roupa: { tunica: true, tronco: 0x4a8a5a, colete: 0x2a5a3a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  // Pedro: barba cheia grisalha-castanha, túnica azul-acinzentada e manto marrom
+  pedro: { adulto: true, pele: "media", semente: 45, cabelo: { estilo: "curto", cor: [0x6a5040, 0x7a5e4a, 0x5a4434] }, barba: [0x6a5040, 0x7a5e4a, 0x8a8078], roupa: { tunica: true, tronco: 0x7a8aa0, colete: 0x6a4a2e, cinto: 0x3e2a18, sandalia: 0x6b4022 } },
+  // a serva que reconhece Pedro no pátio
+  serva: { adulto: true, pele: "media", semente: 46, cabelo: { estilo: "veu" }, veu: 0xb89a6a, roupa: { tunica: true, tronco: 0xd8c4a0, colete: 0x8a6a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   // figurantes da escola (imagem de referência)
   aluno1: { pele: "clara", semente: 31, oculos: 0x222222, cabelo: { estilo: "cacheado", cor: [0xb5561e, 0xc4632a, 0xa44a18] }, roupa: { tronco: 0xe9dcc6, capuz: true, calca: 0x8a5a34, sapato: 0xd8d0c8 }, mochila: 0x2e2e33 },
   aluno2: { pele: "clara", semente: 32, cabelo: { estilo: "rabo", cor: CAST_ESCURO }, roupa: { tronco: 0xb89ae0, capuz: true, calca: 0x7b97c4, sapato: 0xb89ae0 }, mochila: 0x2e2e33 },

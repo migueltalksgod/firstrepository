@@ -1,0 +1,1 @@
+{"texto":"[warmly] Remember… that you were created in a special and admirable way. [short pause] You don’t need to compare yourself to anyone else… to recognize your worth.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

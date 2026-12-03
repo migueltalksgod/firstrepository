@@ -1,0 +1,1 @@
+{"texto":"[calmly] Once, one of My servants needed to choose one of a man’s sons to be king. [short pause] When he looked at them, he wanted to choose the strongest one… the one who looked most like a king… because people see the outside…","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

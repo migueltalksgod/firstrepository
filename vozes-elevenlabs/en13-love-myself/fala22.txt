@@ -1,0 +1,1 @@
+{"texto":"[warmly] Start by changing the way you treat yourself. [short pause] When you make a mistake, learn from it… instead of beating yourself up. [short pause] Respect your limits… and be patient with your growth.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

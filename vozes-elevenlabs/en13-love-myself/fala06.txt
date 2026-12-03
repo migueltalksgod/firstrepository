@@ -1,0 +1,1 @@
+{"texto":"[sad] Sometimes I look at other people… and wish I were like them. [short pause] It seems like everyone has something… that I’m missing.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

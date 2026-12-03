@@ -1,0 +1,1 @@
+{"texto":"[calmly] Do you remember Peter? [short pause] He promised he would never abandon Me… but out of fear, he denied knowing Jesus… three times.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

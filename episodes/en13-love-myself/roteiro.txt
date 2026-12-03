@@ -1,0 +1,99 @@
+titulo: Why is it so hard to love myself?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why is it so hard to *love myself*?
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: tristeza
+expressao_final: comovido
+cauda: 5
+
+Miguel (tristeza): God, why is it so hard for me to love myself?
+
+God: It’s not hard at all for me. {Miguel: surpresa}
+
+Miguel (preocupacao): It’s just that no matter how hard I try, I always find something about myself that I don’t like.
+
+# o Miguel diante do espelho do quarto, olhando cada "defeito"
+[cena: espelho]
+God: And what do you see when you look at yourself, Miguel?
+
+Miguel (tristeza): My flaws, my appearance, my mannerisms…
+
+# no pátio: o Miguel olha os colegas (o atleta, o que ganhou medalha, o popular) e suspira
+[cena: comparar]
+Miguel (tristeza): Sometimes I look at other people and wish I were like them. It seems like everyone has something that I’m missing.
+
+# Samuel diante dos filhos de Jessé (1 Sm 16): olha o mais alto e forte
+[cena: samuel-irmaos]
+God: Once, one of my servants needed to choose one of a man’s sons to be king. When he looked at them, he wanted to choose the strongest one who looked most like a king, because people see the outside…
+
+# Davi no campo com as ovelhas; o coração dele brilha
+[cena: davi-pastor]
+God: but I… I see the heart, and that’s why I chose David.
+
+[cena: ilha-flutuante]
+Miguel (admirado): So David wasn’t the strongest?
+
+# chamam Davi do campo; Samuel o unge com óleo
+[cena: davi-chamado]
+God: He hadn’t even been called yet, because people saw only a weak boy who tended sheep, but I knew him and knew who he was.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): But I make so many mistakes… Sometimes I promise to change and end up doing it all over again. How can I like myself like this?
+
+# Pedro junto à fogueira nega conhecer Jesus; o galo canta
+[cena: pedro-nega]
+God: Do you remember Peter? He promised he would never abandon me, but out of fear, he denied knowing Jesus three times.
+
+# na praia ao amanhecer: Jesus recebe Pedro de novo
+[cena: pedro-praia]
+God: And yet, his story didn’t end with that mistake. Jesus gave him a new chance.
+
+[cena: ilha-flutuante]
+Miguel (duvida): So if I make a mistake, I don’t have to spend my life blaming myself for what I did?
+
+# a cruz vazia ao amanhecer entra em "sacrifice"
+[cena: cruz-miguel @sacrifice]
+God: No, my son. Acknowledging your mistakes and trying to change is important, but living in self-condemnation doesn’t erase the past… the sacrifice Jesus made for you has already covered it all. {Miguel: atento}
+
+[cena: ilha-flutuante]
+Miguel (comovido): So I don’t have to be perfect to deserve love?
+
+# a prova com nota baixa; a luz de Deus vem e envolve o Miguel
+[cena: amor-premio]
+God: You never had to. My love isn’t a reward you receive when you get everything right.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): But what if other people don’t like me either?
+
+# o Miguel tenta imitar a turma (boné igual) e ninguém nota
+[cena: aprovacao]
+God: You can’t spend your life trying to be what others approve of.
+
+# no céu estrelado, a luz desenha um coração dourado sobre o Miguel
+[cena: criado]
+God: Remember that you were created in a special and admirable way. You don’t need to compare yourself to anyone else to recognize your worth.
+
+[cena: ilha-flutuante]
+Miguel (curioso): But how do I start loving myself?
+
+# na escrivaninha: erra, respira, apaga, tenta de novo; a plantinha cresce
+[cena: tratar-bem]
+God: Start by changing the way you treat yourself. When you make a mistake, learn from it instead of beating yourself up. Respect your limits and be patient with your growth.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): So loving myself doesn’t mean thinking I’m perfect?
+
+God: No, Miguel. It means understanding that you have value even as you’re learning to improve. {Miguel: brilho}
+
+Miguel (pensativo): I think I spent so much time wanting to be someone else that I forgot to take care of who I am.
+
+God: Then don’t forget anymore, my son. You don’t need to become someone else to be worthy of love. {Miguel: comovido}
+
+# a luz de Deus entra no coração do Miguel
+[cena: miguel-coracao]
+God: I love you, and I hope you, too, learn to look at yourself with that same tenderness.
+
+[cena: ilha-flutuante]
