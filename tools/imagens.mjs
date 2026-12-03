@@ -273,6 +273,29 @@ cosmos.add(mC.root);
     window.__amp.visible = false;
   };
 });
+// thumb do vídeo 5: Miguel (sem livros) olhando o céu, procurando Deus; um "?" de estrelas no céu
+{
+  const ilhaSL = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const Q = [".###.", "#...#", "....#", "...#.", "..#..", ".....", "..#.."];
+  const est = new kit.Batch({ radius: 0.05, emissive: 0xffd36a, emissiveIntensity: 1.6 });
+  Q.forEach((l, y) => [...l].forEach((c, x) => { if (c === "#") est.cube((x - 2) * 0.62, (6 - y) * 0.62, 0, 0.42, 0xffe69a); }));
+  const q = new THREE.Group(); q.add(est.build());
+  const brilhoQ = new THREE.PointLight(0xffd070, 6, 14, 1.2); brilhoQ.position.set(0, 2, 1.5); q.add(brilhoQ);
+  q.visible = false; ilhaSL.scene.add(q);
+  const fillQ = new THREE.PointLight(0xffe2c0, 3.5, 6, 1.5); fillQ.position.set(-1.3, 2.9, 1.6); ilhaSL.scene.add(fillQ);
+  [["12-thumb-ep5-a", "curioso", { yaw: -0.5, pitch: 0.42, ex: -0.04, ey: 0.04 }], ["12-thumb-ep5-b", "admirado", { yaw: -0.5, pitch: 0.42, ex: -0.04, ey: 0.04 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      q.visible = false; // o "?" já está no título
+      ilhaSL.cena.atualizar(2, {}); ilhaSL.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-2.0, 1.75, 5.1), V(-0.5, 3.35, -0.2), 50, 1080, 1920);
+      cam.updateMatrixWorld();
+      const d = new THREE.Vector3(-0.5, 0.1, 0.5).unproject(cam).sub(cam.position).normalize();
+      q.position.copy(cam.position).addScaledVector(d, 22); q.lookAt(cam.position); q.scale.setScalar(0.62);
+      compor(ilhaSL.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 // novas expressões e gestos (rosto + braços)
 const NOVOS = [["desconfiado"], ["ironico", "cruzados"], ["emburrado", "cruzados"], ["duvida", "cocar"], ["admirado"], ["aliviado"], ["timido"], ["indignado", "protesto"],
   ["alegria", "abrir"], ["curioso", "apontar"], ["esperto", "cruzados"], ["vergonha", "maoboca"]];
@@ -314,7 +337,7 @@ const page = await browser.newPage({ viewport: { width: 1920, height: 1920 } });
 page.on("pageerror", (e) => console.error("ERRO na página:", e.message));
 await page.goto(`http://localhost:${porta}/index.html`);
 await page.waitForFunction(() => window.PRONTO === true, null, { timeout: 120000 });
-const nomes = await page.evaluate(() => Object.keys(window.TOMADAS));
+const nomes = (await page.evaluate(() => Object.keys(window.TOMADAS))).filter((n) => !process.env.SO || n.startsWith(process.env.SO));
 for (const n of nomes) {
   await page.evaluate((n) => window.TOMADAS[n](), n);
   const { w, h } = await page.evaluate(() => ({ w: document.getElementById("c").width, h: document.getElementById("c").height }));
