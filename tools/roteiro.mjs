@@ -67,6 +67,7 @@ export function lerRoteiro(texto, personagensConhecidos) {
         reacaoPalavra: Object.keys(reacaoPalavra).length ? reacaoPalavra : null,
         camera: pendente.camera || null,
         cena: pendente.cena || null, // troca de cenário a partir desta fala
+        cena2: pendente.cena2 || null, // [cena2: x @Palavra] -> 2ª troca no meio da mesma fala
         marco: pendente.acao || pendente.marco || null, // momento da coreografia da cena de ação
         gesto: pendente.gesto || null,
         // [olhar: frente>deus] -> para onde o Miguel olha nesta fala (sequência dividida no tempo)

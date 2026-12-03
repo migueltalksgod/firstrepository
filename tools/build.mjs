@@ -160,16 +160,19 @@ const cenas = [{ id: cenario, inicio: 0 }];
 const marcos = {};
 falas.forEach((f) => {
   // [cena: x @Palavra] -> a cena entra no meio da fala, na sílaba inicial dessa palavra (pedido do usuário, ep2 "Vitor")
-  let idCena = f.cena, tCena = f.inicio - 0.3;
-  if (f.cena && f.cena.includes("@")) {
-    const [id, pal] = f.cena.split("@").map((x) => x.trim());
-    idCena = id;
-    const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-    const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(pal));
-    if (w) tCena = f.inicio + w.inicio - f.corte - 0.04;
-    else log(`⚠ palavra "${pal}" não encontrada na ${f.id}; a cena entra no começo da fala`);
+  // [cena2: y @Palavra] -> uma 2ª troca dentro da mesma fala (ep13: culpa -> cruz em "sacrifice")
+  for (const cenaTx of [f.cena, f.cena2]) {
+    let idCena = cenaTx, tCena = f.inicio - 0.3;
+    if (cenaTx && cenaTx.includes("@")) {
+      const [id, pal] = cenaTx.split("@").map((x) => x.trim());
+      idCena = id;
+      const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(pal));
+      if (w) tCena = f.inicio + w.inicio - f.corte - 0.04;
+      else log(`⚠ palavra "${pal}" não encontrada na ${f.id}; a cena entra no começo da fala`);
+    }
+    if (idCena && idCena !== cenas[cenas.length - 1].id) cenas.push({ id: idCena, inicio: +Math.max(0, tCena).toFixed(3) });
   }
-  if (idCena && idCena !== cenas[cenas.length - 1].id) cenas.push({ id: idCena, inicio: +Math.max(0, tCena).toFixed(3) });
   if (f.marco) marcos[f.marco] = f.inicio;
 });
 if (meta.cena_final) cenas.push({ id: meta.cena_final, inicio: +(falas[falas.length - 1].fim + 0.45).toFixed(3) });

@@ -54,8 +54,9 @@ God: And yet, his story didn’t end with that mistake. Jesus gave him a new cha
 [cena: ilha-flutuante]
 Miguel (duvida): So if I make a mistake, I don’t have to spend my life blaming myself for what I did?
 
-# a cruz vazia ao amanhecer entra em "sacrifice"
-[cena: cruz-miguel @sacrifice]
+# o Miguel no quarto com uma pedra pesada no colo (a culpa); a cruz vazia entra em "sacrifice"
+[cena: culpa]
+[cena2: cruz-miguel @sacrifice]
 God: No, my son. Acknowledging your mistakes and trying to change is important, but living in self-condemnation doesn’t erase the past… the sacrifice Jesus made for you has already covered it all. {Miguel: atento}
 
 [cena: ilha-flutuante]
@@ -86,11 +87,17 @@ God: Start by changing the way you treat yourself. When you make a mistake, lear
 [cena: ilha-flutuante]
 Miguel (pensativo): So loving myself doesn’t mean thinking I’m perfect?
 
-God: No, Miguel. It means understanding that you have value even as you’re learning to improve. {Miguel: brilho}
+# a plantinha do Miguel cresce e floresce aos poucos
+[cena: planta-cresce]
+God: No, Miguel. It means understanding that you have value even as you’re learning to improve.
+
+[cena: ilha-flutuante]
 
 Miguel (pensativo): I think I spent so much time wanting to be someone else that I forgot to take care of who I am.
 
-God: Then don’t forget anymore, my son. You don’t need to become someone else to be worthy of love. {Miguel: comovido}
+# de volta ao espelho: agora o Miguel sorri para o próprio reflexo
+[cena: espelho-sorriso]
+God: Then don’t forget anymore, my son. You don’t need to become someone else to be worthy of love.
 
 # a luz de Deus entra no coração do Miguel
 [cena: miguel-coracao]
