@@ -49,6 +49,10 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   a câmera não fica parada onde o zoom terminou (`dirigir()` em `cameras/cameras.js`).
 - 🆕 **Cena no meio da fala**: `[cena: x @Palavra]` faz a cena entrar na sílaba inicial dessa palavra
   (ex.: ep2, o Vitor aparece no "Vi" de "Vitor"; `[cena: ilha-flutuante]` antes da fala seguinte volta para a conversa).
+- 🆕 **Duas cenas na mesma fala**: `[cena: x]` + `[cena2: y @Palavra]` (ep13: culpa → cruz em "sacrifice").
+- 🆕 **Escala**: o Miguel sentado tem ~2,5 de altura (rosto a ~2 m). Interiores pequenos usam `scenes/_quarto.js`
+  (quarto escalado por E=1,7, pufe de 0,62 para ele sentar). No vertical 9:16 a largura visível é ~0,56× a altura:
+  câmeras a 5–6 m com fov 44–50 para enquadrar rosto + cenário. Em `kit.box` a escala da malha É o tamanho (não use setScalar).
 - Quando alguém descreve algo (lembrança, exemplo), **mostrar a cena encenada** e depois **voltar para a conversa**.
 - 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo. *(PENDENTE de implementar — ver §9)*
 
