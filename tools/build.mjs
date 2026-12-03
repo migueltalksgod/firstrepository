@@ -237,11 +237,12 @@ falas.forEach((f) => {
       if (grupo.length) legendas.push({ personagem: f.personagem, fala: f.id, palavras: grupo });
       grupo = [];
     };
-    ws.forEach((w, k) => {
+    // pedido do usuário: legenda em UMA linha só, de largura fixa; quando enche, some e começa a próxima
+    const MAX_CHARS = 18;
+    ws.forEach((w) => {
+      const comEla = [...grupo, w].map((g) => g.texto).join(" ").length;
+      if (grupo.length && comEla > MAX_CHARS) fechar();
       grupo.push(w);
-      const chars = grupo.map((g) => g.texto).join(" ").length;
-      const restante = ws.length - 1 - k;
-      if ((grupo.length >= 6 || chars >= 24) && restante !== 1) fechar();
     });
     fechar();
   });
@@ -394,11 +395,11 @@ const html = `<!doctype html>
     html, body { margin: 0; background: #0b0820; }
     #root { position: relative; width: ${W}px; height: ${H}px; overflow: hidden; background: #0b0820; font-family: "Roboto", sans-serif; }
     #palco { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; display: block; }
-    .legenda { position: absolute; left: 0; top: 1040px; width: ${W}px; padding: 0 70px; box-sizing: border-box; text-align: center; z-index: 5; }
+    .legenda { position: absolute; left: 0; top: 1300px; width: ${W}px; padding: 0 70px; box-sizing: border-box; text-align: center; z-index: 5; }
     .legenda .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; }
     .legenda .quem { display: inline-block; font-weight: 700; font-size: 30px; letter-spacing: 0.12em;
       color: #1a1405; background: #f2c230; padding: 6px 16px 5px; border-radius: 5px; }
-    .legenda .t { display: block; font-weight: 900; font-size: 74px; line-height: 1.14; color: #fff;
+    .legenda .t { display: block; white-space: nowrap; font-weight: 900; font-size: 74px; line-height: 1.14; color: #fff;
       -webkit-text-stroke: 9px #0d0a14; paint-order: stroke fill;
       text-shadow: 0 5px 0 rgba(0,0,0,0.55), 0 8px 26px rgba(0,0,0,0.6); }
     .legenda .w { display: inline-block; }
