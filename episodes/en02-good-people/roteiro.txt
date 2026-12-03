@@ -16,7 +16,7 @@ Miguel (tristeza): Father, if You are good, why do good people suffer and die?
 God: You’re asking this because of Vitor, aren’t you? {Miguel: tristeza}
 
 [cena: ilha-flutuante]
-[pausa: 1.2]
+[pausa: 0.15]
 Miguel (tristeza): Yes… it’s because of him.
 
 God: I didn’t create death or pain as a punishment, Miguel… Death came into the world when the world turned away from Me. {Miguel: pensativo}
