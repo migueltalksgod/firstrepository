@@ -247,23 +247,25 @@ falas.forEach((f) => {
     fechar();
   });
 });
-// pedido do usuário: acompanha a pronúncia, mas nenhuma legenda some rápido demais —
-// a última palavra fica pelo menos 0,6 s na tela e cada bloco fica pelo menos 1 s.
-// Se a fala é rápida, o bloco seguinte espera um pouquinho (no máximo o necessário).
-// 1ª passada: horário natural + tempo mínimo de leitura desejado
+// pedido do usuário (v2): legenda BEM sincronizada com a voz.
+// - cada palavra acende no instante em que é dita (tempos do Scribe; o início das palavras bate com o áudio ±0,05 s);
+// - o bloco aparece junto com a 1ª palavra (nunca espera o anterior) e o anterior sai na hora;
+// - o fim da palavra é limitado ao fim real do áudio da fala (o Scribe costuma esticar ~0,25 s);
+// - depois da última palavra o bloco fica só ~0,4 s (tempo de leitura sem "sobrar" na tela).
+const fimDaFala = Object.fromEntries(falas.map((f) => [f.id, f.fim]));
 legendas.forEach((g) => {
-  g.inicio = Math.max(0.15, g.palavras[0].inicio - 0.08);
+  const fimAudio = fimDaFala[g.fala] ?? Infinity;
+  g.palavras.forEach((w, k) => {
+    const prox = g.palavras[k + 1];
+    w.fim = +Math.min(w.fim, fimAudio, prox ? Math.max(prox.inicio, w.inicio + 0.05) : Infinity).toFixed(3);
+  });
+  g.inicio = Math.max(0.1, g.palavras[0].inicio - 0.05);
   const ultima = g.palavras[g.palavras.length - 1];
-  g.fim = Math.max(ultima.fim + 0.7, g.inicio + 1.0, ultima.inicio + 0.6);
+  g.fim = Math.max(ultima.fim + 0.4, g.inicio + 0.8);
 });
-// 2ª passada: um bloco nunca cobre o próximo; o próximo pode esperar no máximo 0,35 s
-// (para não descolar da voz), e o anterior encurta só o que faltar.
 legendas.forEach((g, i) => {
   const ant = legendas[i - 1];
-  if (ant) {
-    g.inicio = Math.min(Math.max(g.inicio, ant.fim + 0.03), g.palavras[0].inicio - 0.08 + 0.35);
-    ant.fim = +Math.min(ant.fim, g.inicio - 0.03).toFixed(3);
-  }
+  if (ant) ant.fim = +Math.min(ant.fim, g.inicio - 0.02).toFixed(3);
   g.inicio = +g.inicio.toFixed(3);
 });
 
@@ -379,10 +381,10 @@ const finalHtml = finalTxt
 
 const tweens = [];
 legendas.forEach((g, i) => {
-  tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:14},{opacity:1,y:0,duration:0.16,ease:"power2.out"},${g.inicio.toFixed(3)});`);
+  tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:10},{opacity:1,y:0,duration:0.1,ease:"power2.out"},${g.inicio.toFixed(3)});`);
   // pedido do usuário: a palavra só APARECE quando é falada (antes fica invisível), com um pequeno "pulo"
-  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.12,ease:"back.out(2.5)"},${Math.max(w.inicio, g.inicio + 0.02).toFixed(3)});`));
-  tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.12,ease:"power2.in"},${(g.fim - 0.13).toFixed(3)});`);
+  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.85},{opacity:1,scale:1,duration:0.07,ease:"power2.out"},${Math.max(w.inicio - 0.03, g.inicio).toFixed(3)});`));
+  tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.08,ease:"power2.in"},${(g.fim - 0.09).toFixed(3)});`);
 });
 if (gancho) {
   tweens.push(`tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`);

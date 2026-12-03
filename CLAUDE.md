@@ -62,8 +62,9 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
 - **Etiquetas de nome com cores diferentes**: **DEUS = fundo amarelo (`#F2C230`) + texto preto**; **MIGUEL = fundo azul (`#2F7BEB`) + texto branco**. Cores em `perfil.etiqueta` de cada personagem (`characters/*.js`), aplicadas em `tools/build.mjs`. Personagem novo: definir `etiqueta: { fundo, texto }`.
-- 🆕 **Tempo de leitura (todos os vídeos)**: a legenda acompanha a pronúncia, mas nenhuma some rápido demais:
-  a última palavra de cada fala fica ~0,7 s+ na tela; um bloco seguinte pode esperar no máx. 0,35 s (`tools/build.mjs`).
+- 🆕 **Legenda bem sincronizada (pedido do usuário, v2 — todos os vídeos)**: o bloco aparece junto com a 1ª palavra
+  (nunca espera o anterior), cada palavra acende no instante em que é dita, o fim da palavra é limitado ao fim real
+  do áudio e o bloco fica só ~0,4 s depois da última palavra (`tools/build.mjs`, seção 5). Não voltar ao "0,7 s+".
 - Tamanho da etiqueta: nome em **30px** (o usuário pediu maior que os 24px originais), `.legenda .quem` em `tools/build.mjs`.
 
 ### Vozes (ElevenLabs)
