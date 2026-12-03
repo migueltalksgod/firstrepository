@@ -26,8 +26,8 @@ export function montarVaso(THREE, kit, root, pos) {
   const caule = box(0.045, 1, 0.045, 0x4a9a3c); g.add(caule);
   const folhas = [-1, 1].map((s) => { const f = box(0.16, 0.03, 0.09, 0x5fbe48, { radius: 0.02 }); g.add(f); return { f, s }; });
   const botao = box(0.11, 0.11, 0.11, 0x5fbe48, { radius: 0.03 }); g.add(botao);
-  const petalas = [0, 1, 2, 3, 4].map((i) => { const p = box(0.12, 0.03, 0.08, 0xf06a9a, { radius: 0.02 }); g.add(p); return { p, a: (i / 5) * Math.PI * 2 }; });
-  const miolo = box(0.08, 0.05, 0.08, 0xf2c230, { radius: 0.02 }); g.add(miolo);
+  const petalas = [0, 1, 2, 3, 4].map((i) => { const p = box(0.11, 0.11, 0.04, 0xf06a9a, { radius: 0.03 }); g.add(p); return { p, a: (i / 5) * Math.PI * 2 }; });
+  const miolo = box(0.09, 0.09, 0.05, 0xf2c230, { radius: 0.02 }); g.add(miolo);
   // box(): a escala da malha É o tamanho do bloco -> multiplicar pela escala original
   const esc = (m, k) => { m.userData.s0 ??= m.scale.clone(); m.scale.copy(m.userData.s0).multiplyScalar(Math.max(0.001, k)); };
   // cresce: 0..1 (broto -> caule -> folhas); flor: 0..1 (botão abre em pétalas)
@@ -42,10 +42,10 @@ export function montarVaso(THREE, kit, root, pos) {
     const topo = 0.32 + h;
     botao.position.y = topo + 0.04; esc(botao, Math.min(1, cresce * 1.5 - 0.3) * (1 - flor));
     petalas.forEach(({ p, a }) => {
-      p.position.set(Math.cos(a) * 0.08 * flor, topo + 0.04, Math.sin(a) * 0.08 * flor); p.rotation.y = -a;
+      p.position.set(Math.cos(a) * 0.1 * flor, topo + 0.08 + Math.sin(a) * 0.1 * flor, 0); p.rotation.z = a;
       esc(p, flor);
     });
-    miolo.position.y = topo + 0.06; esc(miolo, flor);
+    miolo.position.set(0, topo + 0.08, 0.03); esc(miolo, flor);
   };
 }
 export function construir(THREE, kit) {

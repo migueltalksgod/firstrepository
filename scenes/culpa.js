@@ -46,14 +46,14 @@ export function construir(THREE, kit) {
         pos: v3(0, 0.62, 0), rot: [0, 0, 0],
         // braços retos para frente, apoiados na pedra; ombros caídos
         pose: { bracos: { lx: -0.75, lz: 0.32, le: 0, rx: -0.75, rz: -0.32, re: 0 }, lean: 0.12 + 0.03 * u },
-        olhar: { yaw: 0.05, pitch: 0.34 },
+        olhar: { yaw: 0.05, pitch: 0.24 },
       },
     };
   }
   function planos(marcos, fim, inicio) {
     C = { inicio, fim };
     return planosProporcionais([
-      { de: 0, fn: plano(THREE, [-2.6, 3.0, 6.0], [-2.1, 2.8, 5.0], [0, 2.0, 0.3], [0, 1.9, 0.3], 46) },
+      { de: 0, fn: plano(THREE, [-2.4, 2.3, 6.2], [-2.0, 2.2, 5.4], [0, 1.9, 0.3], [0, 1.9, 0.3], 46) },
       { de: 0.5, fn: plano(THREE, [-1.2, 1.8, 5.4], [-1.0, 1.85, 4.8], [0, 1.85, 0.3], [0, 1.95, 0.3], 46) },
     ], inicio, fim);
   }

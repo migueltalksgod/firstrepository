@@ -1,46 +1,67 @@
-// Ep8: "Um filho pediu ao pai a parte da herança e saiu de casa."
-// Na porta da casa, o pai (barba grisalha) entrega um saco de moedas ao filho, que sorri,
-// vira as costas e vai embora pela estrada. O pai fica olhando, triste, com a mão estendida.
-import { montarFazenda, criar, plano } from "./_fazenda.js";
+// Ep13: "Às vezes eu olho para outras pessoas e queria ser como elas. Parece que todo mundo tem algo que me falta."
+// Pátio da escola: o Miguel sozinho no banco olha os colegas — o atleta quicando a bola, o que ganhou
+// uma medalha (os outros aplaudem), o popular rindo com os amigos. Ele olha um por um e suspira.
+import { montarPatio, criar, planosProporcionais, plano } from "./_escola.js";
 
-export const perfil = { id: "comparar", nome: "O filho sai de casa", tipo: "acao" };
+export const perfil = { id: "comparar", nome: "Miguel se compara aos colegas", tipo: "acao" };
 export function sons() { return []; }
-export function expressoes() { return [{ t: 0, expr: "neutro" }]; }
+export function expressoes(m, c) {
+  const D = c.fim - c.inicio;
+  return [{ t: c.inicio, expr: "curioso" }, { t: c.inicio + D * 0.35, expr: "preocupacao", transicao: 0.5 }, { t: c.inicio + D * 0.7, expr: "tristeza", transicao: 0.6 }];
+}
 export function construir(THREE, kit) {
-  const { smooth, clamp01, box, ease } = kit;
-  const F = montarFazenda(THREE, kit);
-  const root = F.root;
+  const { smooth, clamp01, box } = kit;
+  const P = montarPatio(THREE, kit, { tarde: false });
+  const root = P.root;
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  const pai = criar(THREE, kit, "paiVelho"), filho = criar(THREE, kit, "filho");
-  root.add(pai.root, filho.root);
-  const saco = box(0.5, 0.55, 0.4, 0xc8a050, { radius: 0.12 });
-  const moeda = box(0.2, 0.06, 0.2, 0xf2c94a, { radius: 0.03, emissive: 0x6a4a00 });
-  saco.add(moeda); moeda.position.y = 0.32;
-  root.add(saco);
+  const atleta = criar(THREE, kit, "aluno5");
+  const campeao = criar(THREE, kit, "aluno3");
+  const fas = ["aluno2", "aluno6"].map((n) => criar(THREE, kit, n));
+  const popular = criar(THREE, kit, "aluno4");
+  const amigos = ["aluno7", "aluno1"].map((n) => criar(THREE, kit, n));
+  [atleta, campeao, popular, ...fas, ...amigos].forEach((b) => root.add(b.root));
+  const bola = box(0.5, 0.5, 0.5, 0xe0662a, { radius: 0.18 }); root.add(bola);
+  const medalha = box(0.3, 0.3, 0.08, 0xf2c230, { radius: 0.06, emissive: 0x6a4a00 }); root.add(medalha);
   let C = { inicio: 0, fim: 5 };
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
-    const da = smooth(0.1, 0.3, u);
-    const vai = ease.inOut(smooth(0.4, 1, u));
-    pai.root.position.set(F.casa.x, 0, F.casa.z + 0.4);
-    pai.root.rotation.y = -0.5;
-    pai.pose(t, { bracos: { lx: -0.15 - 0.9 * smooth(0.7, 0.85, u), lz: 0.1, le: 0, rx: -0.2 - 1.0 * da * (1 - smooth(0.35, 0.45, u)), rz: -0.1, re: 0 }, cabeca: { pitch: 0.1 }, expr: { smile: 0.4 * (1 - u), triste: smooth(0.4, 0.7, u) } });
-    const fx = F.casa.x - 1.6 - vai * 4, fz = F.casa.z + 1.3 + vai * 9;
-    filho.root.position.set(fx, 0, fz);
-    filho.root.rotation.y = vai > 0.02 ? Math.PI * 0.12 + 0.3 : 1.2;
-    filho.pose(t, { andar: vai > 0.02 && vai < 0.98 ? 1 : 0, fase: t * 1.2, bracos: { lx: -0.2, lz: 0.1, le: 0, rx: -0.2 - 0.9 * da * (1 - vai), rz: -0.1, re: 0 }, expr: { smile: 0.9 } });
-    const mPai = v3(F.casa.x - 0.6, 1.9, F.casa.z + 1.0), mFilho = filho.root.position.clone().add(v3(0.4, 1.6, 0.3));
-    saco.position.copy(u < 0.3 ? mPai.lerp(mFilho, da) : mFilho);
-    return { miguel: { visivel: false } };
+    P.atualizarExtras(t);
+    // atleta: quica a bola e pula
+    atleta.root.position.set(-4.2, 0, 3.4); atleta.root.rotation.y = 0.5;
+    const q = Math.abs(Math.sin(t * 4));
+    atleta.pose(t, { bracos: { lx: -0.2, lz: 0.1, le: 0, rx: -0.9 + 0.3 * q, rz: -0.15, re: 0 }, expr: { smile: 0.9 }, pulo: 0.1 * Math.max(0, Math.sin(t * 2)) });
+    bola.position.set(-4.2 + 0.55, 0.3 + 1.0 * q, 3.4 + 0.55);
+    // campeão com medalha; os outros batem palmas
+    campeao.root.position.set(1.4, 0, 4.6); campeao.root.rotation.y = -0.2;
+    campeao.pose(t, { bracos: { lx: -2.6, lz: 0.3, le: 0, rx: -0.2, rz: -0.1, re: 0 }, expr: { smile: 1, aberta: 0.3 } });
+    medalha.position.copy(campeao.ancoras.peito()).add(v3(-0.05, -0.1, 0.33));
+    fas.forEach((b, i) => {
+      b.root.position.set(0.0 + i * 3.0, 0, 5.8 + i * 0.3); b.root.rotation.y = i ? -2.2 : 2.4;
+      const palma = Math.sin(t * 12 + i) * 0.18;
+      b.pose(t, { bracos: { lx: -1.2, lz: -0.35 + palma, le: 0, rx: -1.2, rz: 0.35 - palma, re: 0 }, expr: { smile: 0.9, aberta: 0.25 } });
+    });
+    // popular rindo com os amigos
+    popular.root.position.set(4.6, 0, 2.2); popular.root.rotation.y = -0.4;
+    popular.pose(t, { bracos: { lx: -0.3, lz: 0.6, le: 0, rx: -0.3, rz: -0.6, re: 0 }, expr: { smile: 1, aberta: 0.4 + 0.2 * Math.sin(t * 9) }, cabeca: { pitch: -0.1 } });
+    amigos.forEach((b, i) => {
+      b.root.position.set(5.6 + i * 0.4, 0, 3.4 - i * 2.1); b.root.rotation.y = i ? -0.2 : -2.2;
+      b.pose(t, { bracos: { lx: -0.2, lz: 0.1, le: 0, rx: -0.2, rz: -0.1, re: 0 }, expr: { smile: 1, aberta: 0.3 * Math.max(0, Math.sin(t * 8 + i)) } });
+    });
+    // o Miguel olha um por um (esquerda -> centro -> direita) e depois abaixa a cabeça
+    const k = smooth(0, 0.6, u);
+    const yaw = k < 0.33 ? -0.55 : k < 0.66 ? 0.0 : 0.5;
+    const baixa = smooth(0.68, 0.85, u);
+    return { miguel: { pos: v3(0, 0.62, -1.15), rot: [0, 0, 0], pose: { bracos: { lx: -0.1, lz: 0.14, le: 0, rx: -0.1, rz: -0.14, re: 0 }, lean: 0.03 + 0.06 * baixa }, olhar: { yaw: yaw * (1 - baixa), pitch: -0.02 + 0.3 * baixa } } };
   }
   function planos(marcos, fim, inicio) {
     C = { inicio, fim };
-    const D = fim - inicio;
-    return [
-      { inicio, fim: inicio + D * 0.4, fn: plano(THREE, [-3.5, 3.8, 13.5], [-2.8, 3.6, 12.5], [3.6, 2.5, 1.5], [3.6, 2.6, 1.5], 42) },
-      { inicio: inicio + D * 0.4, fim, fn: plano(THREE, [-6.5, 4.5, -2.5], [-6.5, 4.8, -3.0], [-1, 1.8, 6], [-1.5, 1.8, 10], 44) },
-    ];
+    return planosProporcionais([
+      // por trás do Miguel: ele no banco, os colegas brilhando à frente
+      { de: 0, fn: plano(THREE, [3.6, 4.6, -6.0], [3.2, 4.4, -5.4], [-0.6, 1.3, 4], [0.2, 1.3, 4], 50) },
+      // o rosto dele, triste, com os colegas desfocados ao fundo
+      { de: 0.6, fn: plano(THREE, [-3.6, 2.4, 3.6], [-3.2, 2.35, 3.1], [0, 1.95, -1.1], [0, 2.0, -1.1], 42) },
+    ], inicio, fim);
   }
-  return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };
+  return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, 0.62, -1.15], rotY: 0 } }, exposicao: 1.0 };
 }

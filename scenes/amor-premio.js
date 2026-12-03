@@ -70,7 +70,7 @@ export function construir(THREE, kit) {
     C = { inicio, fim };
     return planosProporcionais([
       // a prova na mesa e o Miguel triste (de cima, pela frente)
-      { de: 0, fn: plano(THREE, [-2.2, 3.0, 5.2], [-1.9, 2.9, 4.6], [0, 1.55, 0.6], [0, 1.6, 0.5], 46) },
+      { de: 0, fn: plano(THREE, [-2.2, 2.3, 5.4], [-1.9, 2.25, 4.8], [0, 1.6, 0.6], [0, 1.65, 0.5], 46) },
       // a luz chega; o rosto dele se ilumina
       { de: 0.32, fn: plano(THREE, [-2.6, 2.5, 5.4], [-2.2, 2.45, 4.7], [0, 2.1, 0.5], [0, 2.1, 0.5], 46) },
     ], inicio, fim);
