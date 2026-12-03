@@ -17,7 +17,8 @@ God: Bad people… or James from your school? {Miguel: vergonha}
 [cena: escola-james]
 Miguel (tristeza): It’s just that he teases me every day.
 
-[cena: ilha-flutuante]
+# o pai não aprova o rabisco na parede, mas abraça o filho
+[cena: amor-nao-aprova]
 God: When I love someone, it doesn’t mean I approve of the wrong actions of those I love. {Miguel: pensativo}
 
 # James sozinho no quarto à noite; Deus toca o coração dele
@@ -60,14 +61,19 @@ Miguel (curioso): But if no one can pay the debt, how was the thief saved?
 [cena: cruz]
 God: On that day, when that thief looked at Jesus with repentance and asked to be saved, Jesus heard him! And from that moment on, Jesus took on every debt that man owed Me and paid it off completely.
 
-[cena: ilha-flutuante]
+# a cruz vazia ao amanhecer; Miguel e James sentados olhando para ela
+[cena: cruz-luz]
 God: And that’s exactly what Jesus did for you, Miguel… and for James, too. {Miguel: comovido}
 
+[cena: ilha-flutuante]
 Miguel (curioso): I understand, Father! But will James ever repent?
 
 # Miguel com a luz de Deus senta ao lado do James, que está sozinho
 [cena: escola-james-2]
 God: He’s already repenting, because he sees My light in you…
 
+# a mesma luz do Miguel passa para o James
+[cena: escola-james-3]
+God: and as soon as he comes to Me, the same light I’ve placed in you will also be in him.
+
 [cena: ilha-flutuante]
-God: and as soon as he comes to Me, the same light I’ve placed in you will also be in him. {Miguel: comovido}
