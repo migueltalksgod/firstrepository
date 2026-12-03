@@ -34,6 +34,7 @@ import { expressao, gesto, GESTO_DA_EXPRESSAO } from "./assets/engine/lib/acting
 import * as Ilha from "./assets/scenes/ilha-flutuante.js";
 import * as Rua from "./assets/scenes/rua-bicicleta.js";
 import * as Miguel from "./assets/characters/miguel.js";
+import { criar } from "./assets/engine/lib/elenco.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -293,6 +294,45 @@ cosmos.add(mC.root);
       const d = new THREE.Vector3(-0.5, 0.1, 0.5).unproject(cam).sub(cam.position).normalize();
       q.position.copy(cam.position).addScaledVector(d, 22); q.lookAt(cam.position); q.scale.setScalar(0.62);
       compor(ilhaSL.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb do vídeo 5 (v2): Jesus descendo do céu, de branco com a faixa vermelha, o rosto tampado por luz branca
+{
+  const W5 = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const J = criar(THREE, kit, "jesus");
+  const grupo = new THREE.Group(); grupo.add(J.root); W5.scene.add(grupo);
+  // nuvens voxel sob os pés
+  const nuv = new kit.Batch({ radius: 0.15, emissive: 0xffffff, emissiveIntensity: 0.25 });
+  for (let i = 0; i < 16; i++) { const a = i * 2.39, r = 0.4 + (i % 5) * 0.28; nuv.add(Math.cos(a) * r * 1.3, -0.2 + (i % 3) * 0.14, Math.sin(a) * r * 0.5, 0.6, 0.42, 0.55, 0xffffff); }
+  grupo.add(nuv.build());
+  const cv = document.createElement("canvas"); cv.width = cv.height = 256;
+  const g2 = cv.getContext("2d"); const gr = g2.createRadialGradient(128, 128, 0, 128, 128, 128);
+  gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.42, "rgba(255,255,255,1)"); gr.addColorStop(0.62, "rgba(255,250,235,0.75)"); gr.addColorStop(1, "rgba(255,240,210,0)");
+  g2.fillStyle = gr; g2.fillRect(0, 0, 256, 256);
+  const luzRosto = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthTest: false, depthWrite: false, toneMapped: false }));
+  luzRosto.renderOrder = 999; W5.scene.add(luzRosto);
+  const aura = new THREE.Sprite(new THREE.SpriteMaterial({ map: luzRosto.material.map, transparent: true, opacity: 0.35, depthWrite: false, toneMapped: false }));
+  W5.scene.add(aura);
+  const luzJ = new THREE.PointLight(0xfff4e0, 8, 10, 1.3); grupo.add(luzJ); luzJ.position.set(0, 2, 1.5);
+  W5.scene.add(window.__X = new THREE.Group());
+  [["13-thumb-ep5-jesus", false], ["13-thumb-ep5-jesus-x", true]].forEach(([n, comX]) => {
+    window.TOMADAS[n] = () => {
+      W5.cena.atualizar(2, {}); W5.m.atualizar(2, { e: expressao("admirado"), g: gesto("repouso"), olhar: { yaw: -0.5, pitch: 0.42, ex: -0.04, ey: 0.04 }, piscada: 0 });
+      olhar(V(-2.3, 1.6, 6.2), V(-0.7, 3.9, -0.2), 54, 1080, 1920);
+      cam.updateMatrixWorld();
+      const d = new THREE.Vector3(-0.1, -0.05, 0.5).unproject(cam).sub(cam.position).normalize();
+      grupo.position.copy(cam.position).addScaledVector(d, 13);
+      grupo.lookAt(cam.position.x, grupo.position.y, cam.position.z);
+      grupo.scale.setScalar(0.9);
+      J.pose(1, { bracos: { lx: -0.3, lz: 0.9, le: 0, rx: -0.3, rz: -0.9, re: 0 }, cabeca: { pitch: 0.15 }, expr: { smile: 0.5 } });
+      grupo.updateMatrixWorld(true);
+      const hp = new THREE.Vector3(); J.cabeca.getWorldPosition(hp);
+      const paraCam = cam.position.clone().sub(hp).normalize();
+      luzRosto.position.copy(hp).add(new THREE.Vector3(0, 0.55, 0)).addScaledVector(paraCam, 0.9); luzRosto.scale.setScalar(2.7);
+      aura.position.copy(grupo.position).add(new THREE.Vector3(0, 2.0, 0)).addScaledVector(paraCam, -1.5); aura.scale.setScalar(9);
+      compor(W5.scene, 1080, 1920, 1.0).render();
     };
   });
 }
