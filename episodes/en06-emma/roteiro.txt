@@ -28,13 +28,18 @@ God: Answer Me this: When you met Emma at school, did you already know she didn�
 [cena: escola-emma-2]
 Miguel (alegria): I did! But I like her… she’s so nice.
 
-[cena: ilha-flutuante]
+# Emma bebê no berço; uma bola de luz (Deus) gira em volta dela
+[cena: emma-berco]
 God: Then you’ve arrived at the answer. I created Emma because I love her, even though I knew she wouldn’t love Me back. {Miguel: comovido}
 
+[cena: ilha-flutuante]
 Miguel (preocupacao): Father, is she going to burn in hell?
 
+# a bola de luz entra no coração do Miguel e o coração fica brilhando
+[cena: miguel-coracao]
 God: That is not My will, Miguel. And that tightness you’re feeling… I’m the one who put it there. It’s the same feeling I have for Emma. And her story isn’t over yet. {Miguel: comovido}
 
+[cena: ilha-flutuante]
 Miguel (curioso): Will she ever miss You?
 
 # o coração com um espaço do tamanho de Deus: nada mais encaixa
@@ -57,10 +62,19 @@ God: So Jesus asked him to give up everything he had and follow only Jesus. The 
 [cena: ilha-flutuante]
 Miguel (indignado): But couldn’t Jesus have forced him to say yes?
 
+# Jesus bate à porta fechada, espera, deixa uma luzinha e recua — sem forçar
+[cena: porta-jesus]
 God: I could have! But I let him go. If I were to force everyone into heaven, I would break the hearts of those who never wanted Me. {Miguel: pensativo}
 
+# quem confia em Deus: vovó lendo a Bíblia, família orando; a luz visita todos
+[cena: amor-todo-dia]
 God: My desire is for them to know Me… and to know that I care for and love those who trust in Me, every day and for all eternity. {Miguel: atento}
 
+[cena: ilha-flutuante]
 Miguel (preocupacao): But Emma won’t change without knowing You… she’s never seen You.
 
-God: Then let her see Me… and get to know Me through you. {Miguel: comovido}
+# Miguel com o coração brilhando; a luz passa dele para a Emma
+[cena: escola-emma-3]
+God: Then let her see Me… and get to know Me through you.
+
+[cena: ilha-flutuante]
