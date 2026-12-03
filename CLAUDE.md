@@ -43,7 +43,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
 
 ### Câmera / edição
-- **Abertura**: começa LONGE (ilha inteira) e faz um **zoom lento** até bem perto do Miguel, com o título-gancho no topo.
+- **Abertura** (versão atual, pedida pelo usuário): começa mais longe (Miguel de corpo inteiro + parte da ilha — não a ilha inteira) e faz um **zoom RÁPIDO** (~3 s) até bem perto do Miguel, com o título-gancho no topo (`gancho` em `cameras/cameras.js`). Vale para todos os vídeos, salvo pedido contrário.
 - Final: a câmera se afasta devagar até mostrar a ilha inteira.
 - Quando alguém descreve algo (lembrança, exemplo), **mostrar a cena encenada** e depois **voltar para a conversa**.
 - 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo. *(PENDENTE de implementar — ver §9)*
