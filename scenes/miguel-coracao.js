@@ -52,7 +52,22 @@ export function construir(THREE, kit) {
     brilhoC.scale.setScalar(0.55 * acende * pulso); brilhoC.material.opacity = 0.8 * acende;
     luzC.intensity = 1.0 * acende;
     const op = orbe.root.position;
-    const olharOrbe = { yaw: Math.atan2(op.x, op.z + 0.42) * 0.7, pitch: Math.max(-0.5, Math.min(0.5, (op.y - 2.4) * 0.25)) };
+    // pedido do usuário: ele NÃO acompanha a luz por trás da cabeça (nada de giro 360°).
+    // Enquanto a luz está no campo de visão, olha para ela; quando ela passa por trás, ele segura o olhar
+    // do lado em que ela sumiu e só vira (pela frente) para o outro lado pouco antes de ela reaparecer.
+    const LIM = 1.25;
+    const angEm = (tt) => { const p = caminho(tt); return Math.atan2(p.x, p.z + 0.42); };
+    const ang = Math.atan2(op.x, op.z + 0.42);
+    let yawOrbe;
+    if (Math.abs(ang) <= LIM) yawOrbe = ang * 0.7;
+    else {
+      let tb = t, tf = t, yb = Math.sign(ang) * LIM * 0.7, yf = 0, achouF = false;
+      for (let k = 1; k <= 300; k++) { const a = angEm(t - k * 0.04); if (Math.abs(a) <= LIM) { tb = t - k * 0.04; yb = a * 0.7; break; } }
+      for (let k = 1; k <= 300; k++) { const a = angEm(t + k * 0.04); if (Math.abs(a) <= LIM) { tf = t + k * 0.04; yf = a * 0.7; achouF = true; break; } }
+      const fr2 = achouF ? (t - tb) / Math.max(0.01, tf - tb) : 0;
+      yawOrbe = yb + (yf - yb) * ease.inOut(smooth(0.45, 1.0, fr2));
+    }
+    const olharOrbe = { yaw: yawOrbe, pitch: Math.max(-0.5, Math.min(0.5, (op.y - 2.4) * 0.25)) };
     const olhar = dentro > 0.5 ? (u < ENTRA + 0.2 ? { yaw: 0, pitch: -0.45 } : { yaw: -0.35, pitch: 0.4 }) : olharOrbe;
     return { miguel: { pos: v3(0, 0.62, -0.42), rot: [0, 0, 0], olhar } };
   }

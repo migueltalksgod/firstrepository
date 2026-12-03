@@ -288,7 +288,8 @@ export function construir(THREE, kit) {
     const falaBob = fala * 0.035 * Math.sin(t * 8.3);
     cabeca.rotation.set(
       e.nod + olhar.pitch + falaBob + rindo * 0.04,
-      e.turn + olhar.yaw + Math.sin(t * 0.7) * 0.02,
+      // pedido do usuário: o pescoço NUNCA gira 360° (trava em ±65°)
+      Math.max(-1.13, Math.min(1.13, e.turn + olhar.yaw)) + Math.sin(t * 0.7) * 0.02,
       // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
       e.tilt * 0.3 + Math.sin(t * 0.53 + 1) * 0.005
     );

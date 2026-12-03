@@ -406,7 +406,7 @@ export function boneco(THREE, kit, cfg = {}) {
       br.cotovelo.rotation.set(-(L ? b.le : b.re), 0, 0);
     }
     const c = o.cabeca || {};
-    cabeca.rotation.set((c.pitch ?? 0) + Math.sin(t * 0.8 + 2) * 0.015, (c.yaw ?? 0) + Math.sin(t * 0.6) * 0.02, 0);
+    cabeca.rotation.set((c.pitch ?? 0) + Math.sin(t * 0.8 + 2) * 0.015, Math.max(-1.13, Math.min(1.13, c.yaw ?? 0)) + Math.sin(t * 0.6) * 0.02, 0); // pescoço nunca gira 360°
     // rosto
     const e = { smile: 0.3, fechados: 0, triste: 0, bravo: 0, aberta: 0, lagrima: 0, susto: 0, ...(o.expr || cfg.expr || {}) };
     const piscar = ((t + (cfg.semente ?? 0) * 0.37) % 3.7) < 0.12 ? 1 : 0;
