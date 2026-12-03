@@ -163,7 +163,7 @@ export const OLHARES = {
   lado: { ...O0, yaw: 0.42, pitch: 0.02, ex: 0.028, ey: 0, vai: 0.7 },
   pensando: { ...O0, yaw: 0.36, pitch: -0.2, ex: 0.028, ey: 0.028, vai: 0.5 },
   baixo: { ...O0, yaw: 0.18, pitch: 0.3, ex: 0.012, ey: -0.03, vai: 0.6 },
-  vergonha: { ...O0, yaw: -0.2, pitch: 0.24, ex: -0.015, ey: -0.03, mao: 1, vai: 0.4 },
+  vergonha: { ...O0, yaw: -0.2, pitch: 0.24, ex: -0.015, ey: -0.03, mao: 0, vai: 0.4 }, // sem a mão no rosto (pedido do usuário)
 };
 const ALIAS_OLHAR = { god: "deus", ceu: "deus", cima: "deus", ahead: "frente", forward: "frente", down: "baixo", shy: "vergonha", thinking: "pensando" };
 export function olharModo(n) {

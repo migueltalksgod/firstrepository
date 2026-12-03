@@ -1,1 +1,1 @@
-{"texto":"[warmly] Is that your question… or João’s?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
+{"texto":"[warmly] Is that your question… or John’s?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -2,7 +2,7 @@
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers].",
   "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
   "fala01": "[curious] Dad… why don’t You show Yourself… so people can believe in You more easily?",
-  "fala02": "[warmly] Is that your question… or João’s?",
+  "fala02": "[warmly] Is that your question… or John’s?",
   "fala03": "[sheepishly] It’s his. [short pause] He said You don’t exist… because no one has ever seen You.",
   "fala04": "[gently] And what did you want to say to him?",
   "fala05": "[worried] I wanted to say that You do exist… but then he said, “So why doesn’t He show Himself? If He showed Himself, no one would have any doubts!” [pause] And I froze.",

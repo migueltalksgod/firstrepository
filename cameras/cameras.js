@@ -12,13 +12,15 @@ export const PLANOS = {
   // Abertura: começa LONGE (a ilha inteira no espaço) e vem num zoom lento
   // até ficar bem pertinho do rosto do Miguel.
   gancho: (THREE, a, u) => {
-    const k = u * u * (3 - 2 * u);
-    const de = v(THREE, -3.4, 3.4, 16.5), ate = v(THREE, -0.75, 0.15, 4.3);
-    const alvoDe = v(THREE, 0.6, -1.5, -0.3), alvoAte = v(THREE, 0, -0.5, 0);
+    // pedido do usuário: começa já PERTO do Miguel (meio corpo) e faz um zoom curto e mais rápido até o rosto
+    const u2 = Math.min(1, u * 1.6);
+    const k = u2 * u2 * (3 - 2 * u2);
+    const de = v(THREE, -1.5, 0.5, 7.4), ate = v(THREE, -0.75, 0.15, 4.3);
+    const alvoDe = v(THREE, 0.15, -0.3, 0), alvoAte = v(THREE, 0, -0.5, 0);
     return {
       pos: a.rosto.clone().add(de.lerp(ate, k)),
       alvo: a.rosto.clone().add(alvoDe.lerp(alvoAte, k)),
-      fov: 44 - k * 6,
+      fov: 42 - k * 4,
     };
   },
   // Plano médio 3/4 (corpo inteiro sentado + parte da ilha)

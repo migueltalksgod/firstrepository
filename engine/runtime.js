@@ -70,6 +70,12 @@ export async function iniciar(ep, canvas, base) {
       }
     });
     te.sort((a, b) => a.t - b.t);
+    // pedido do usuário: a emoção de olhos brilhando (comovido/brilho) não dura muito — volta ao sorriso
+    for (let i = te.length - 1; i >= 0; i--) {
+      if ((te[i].v.shine ?? 0) < 0.5) continue;
+      const fimEmo = te[i].t + 2.6;
+      if (!te[i + 1] || te[i + 1].t > fimEmo) te.splice(i + 1, 0, { t: fimEmo, v: expressao("sorriso"), transicao: 0.8 });
+    }
     tg.sort((a, b) => a.t - b.t);
     trilhasDialogo[id] = { te, tg, risos, to: trilhaOlhar(falas, id) };
   }
