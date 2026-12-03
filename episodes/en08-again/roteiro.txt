@@ -5,15 +5,15 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: I said I wouldn't… and I *did it again*
 marca: MIGUEL & GOD
 sem_livros: sim
-expressao_inicial: vergonha
+expressao_inicial: tristeza
 expressao_final: comovido
 cauda: 5
 
-Miguel (vergonha): Dad, I said I wouldn’t do it, and I did it again…
+Miguel (tristeza): Dad, I said I wouldn’t do it, and I did it again…
 
-God: Did what? {Miguel: vergonha}
+God: Did what? {Miguel: tristeza}
 
-Miguel (timido): I think You already know.
+Miguel (tristeza): I think You already know.
 
 God: I do. Do you want Me to describe it? {Miguel: espanto}
 
