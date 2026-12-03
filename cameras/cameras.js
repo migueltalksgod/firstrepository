@@ -144,11 +144,9 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     const cortes = cortesDaFala(f, f.inicio, f.fim);
 
     if (f.camera) { add(f.camera, ini); return; }
-    // abertura: o zoom lento cobre a 1ª fala (e a resposta curta de Deus logo depois)
-    if (abertura && (i === 0 || (i === 1 && f.presenca && out.length === 1 && out[0].tipo === "gancho" && f.fim - f.inicio <= FALA_LONGA))) {
-      if (i === 0) add("gancho", ini);
-      return;
-    }
+    // abertura: o zoom cobre só a 1ª fala. Pedido do usuário (todos os vídeos): quando Deus dá a
+    // 1ª resposta a câmera SEMPRE troca de ângulo (não fica parada onde o zoom terminou).
+    if (abertura && i === 0) { add("gancho", ini); return; }
     if (ultima) {
       // última fala: troca de ângulo nos primeiros trechos e termina na aproximação lenta
       if (cortes.length) {
