@@ -61,7 +61,7 @@ export function construir(THREE, kit) {
     const neg = [[0.22, 0.36], [0.42, 0.55], [0.6, 0.72]].reduce((a, [i, f]) => Math.max(a, smooth(i, i + 0.03, u) * (1 - smooth(f - 0.03, f, u))), 0);
     const galoCanta = smooth(0.78, 0.82, u) * (1 - smooth(0.9, 0.95, u));
     const chora = smooth(0.84, 0.92, u);
-    pedro.root.position.set(-1.3, 0, 0.5); pedro.root.rotation.y = 1.2 - 0.7 * smooth(0.8, 0.86, u);
+    pedro.root.position.set(-1.3, 0, 0.5); pedro.root.rotation.y = 1.0;
     pedro.pose(t, {
       bracos: chora > 0.1
         ? { lx: -2.2, lz: -0.3, le: 1.6, rx: -2.2, rz: 0.3, re: 1.6 }
@@ -84,7 +84,7 @@ export function construir(THREE, kit) {
       // Pedro de frente, à luz da fogueira, negando
       { de: 0.4, fn: plano(THREE, [1.6, 2.6, 5.4], [1.4, 2.6, 4.8], [-1.3, 2.6, 0.5], [-1.3, 2.7, 0.5], 42) },
       // o galo canta; Pedro cobre o rosto
-      { de: 0.76, fn: plano(THREE, [1.4, 2.8, 6.2], [1.1, 2.9, 5.7], [-2.3, 2.5, -0.4], [-2.2, 2.6, -0.2], 46) },
+      { de: 0.76, fn: plano(THREE, [2.4, 2.7, 4.4], [2.1, 2.75, 4.0], [-2.3, 2.6, -0.5], [-2.2, 2.65, -0.4], 48) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.35 };

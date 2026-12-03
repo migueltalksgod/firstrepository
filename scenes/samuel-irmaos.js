@@ -35,7 +35,7 @@ export function construir(THREE, kit) {
     const anda = ease.inOut(smooth(0.05, 0.42, u));
     const sx = 5.3 - anda * 7.1, sz = Z + 1.9 - anda * 1.4;
     samuel.root.position.set(sx, 0, sz);
-    samuel.root.rotation.y = anda < 0.98 && anda > 0.02 ? -Math.PI / 2 - 0.4 : Math.PI / 2;
+    samuel.root.rotation.y = anda < 0.98 && anda > 0.02 ? -Math.PI / 2 - 0.4 : 1.0;
     const ergue = smooth(0.5, 0.62, u) * (1 - smooth(0.8, 0.9, u));
     const nao = smooth(0.82, 0.88, u);
     samuel.pose(t, {

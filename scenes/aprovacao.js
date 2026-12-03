@@ -29,7 +29,7 @@ export function construir(THREE, kit) {
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     P.atualizarExtras(t);
     // a roda de colegas (de costas para o Miguel), rindo entre si
-    const roda = [[2.6, 2.2, 1.57], [3.8, 1.4, -0.46], [3.9, 2.9, -2.52]];
+    const roda = [[3.4, 0.9, 1.57], [4.6, 0.1, -0.46], [4.7, 1.6, -2.52]];
     turma.forEach((b, i) => {
       b.root.position.set(roda[i][0], 0, roda[i][1]); b.root.rotation.y = roda[i][2];
       b.pose(t, { bracos: { lx: -0.3, lz: 0.3, le: 0, rx: -0.3, rz: -0.3, re: 0 }, expr: { smile: 1, aberta: 0.3 * Math.max(0, Math.sin(t * 8 + i * 2)) }, cabeca: { pitch: -0.08 } });
@@ -48,7 +48,7 @@ export function construir(THREE, kit) {
   }
   function planos(marcos, fim, inicio) {
     C = { inicio, fim };
-    return planosProporcionais([{ de: 0, fn: plano(THREE, [-2.6, 3.3, 10.0], [-2.2, 3.1, 9.0], [1.9, 1.9, 0.8], [1.7, 1.9, 0.6], 50) }], inicio, fim);
+    return planosProporcionais([{ de: 0, fn: plano(THREE, [-2.6, 3.3, 10.0], [-2.2, 3.1, 9.0], [2.2, 1.9, 0.0], [2.0, 1.9, -0.2], 50) }], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, 0.62, MZ], rotY: 0 } }, exposicao: 1.0 };
 }
