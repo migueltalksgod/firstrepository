@@ -25,19 +25,19 @@ export const PLANOS = {
   },
   // Plano médio 3/4 (corpo inteiro sentado + parte da ilha)
   medio: (THREE, a, u) => ({
-    pos: a.corpo.clone().add(v(THREE, -2.6 + u * 0.4, 1.0, 7.6 - u * 0.5)),
+    pos: a.corpo.clone().add(v(THREE, -2.7 + u * 0.5, 1.1 - u * 0.1, 8.6 - u * 1.4)),
     alvo: a.corpo.clone().add(v(THREE, 0, 0.75, 0)),
     fov: 42,
   }),
   // Close no rosto, do lado para onde ele olha (lado direito do rosto dele)
   close: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.5 + u * 0.15, 0.2, 4.7 - u * 0.35)),
+    pos: a.rosto.clone().add(v(THREE, -1.6 + u * 0.25, 0.25 - u * 0.05, 5.5 - u * 1.0)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
   // Close quase de frente (para variar entre falas seguidas)
   close2: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.55 + u * 0.1, 0.35, 4.6 - u * 0.35)),
+    pos: a.rosto.clone().add(v(THREE, -0.65 + u * 0.2, 0.4 - u * 0.05, 5.4 - u * 1.0)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
@@ -48,19 +48,19 @@ export const PLANOS = {
   },
   // Contra-plongée frontal: Miguel olhando para cima, céu atrás
   contraplongee: (THREE, a, u) => ({
-    pos: a.cabeca.clone().add(v(THREE, -1.8 + u * 0.3, -1.2, 5.0 - u * 0.3)),
+    pos: a.cabeca.clone().add(v(THREE, -1.9 + u * 0.4, -1.2, 5.8 - u * 0.9)),
     alvo: a.cabeca.clone().add(v(THREE, 0, -0.75, 0)), // rosto no terço de cima (longe da legenda)
     fov: 44,
   }),
   // Perfil 3/4 mais baixo, do lado para onde ele olha (para variar nas respostas de Deus)
   perfil: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -3.5 + u * 0.25, 0.0, 4.6 - u * 0.25)),
+    pos: a.rosto.clone().add(v(THREE, -3.8 + u * 0.5, 0.0, 5.2 - u * 0.8)),
     alvo: a.rosto.clone().add(v(THREE, -0.55, -0.55, 0.3)),
     fov: 38,
   }),
   // Plongée suave: câmera um pouco acima, Miguel ouvindo
   alto: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.8 + u * 0.25, 2.0 - u * 0.15, 5.2 - u * 0.3)),
+    pos: a.rosto.clone().add(v(THREE, -1.9 + u * 0.35, 2.1 - u * 0.25, 6.0 - u * 1.0)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)), // rosto no terço de cima (longe da legenda)
     fov: 40,
   }),

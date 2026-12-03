@@ -190,6 +190,8 @@ export function trilhaOlhar(falas, id) {
       return;
     }
     if (ultima) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
+    // pedido do usuário: na primeira pergunta o Miguel olha só para Deus
+    if (i === 0 && f.personagem === id) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
     if (f.personagem === id) {
       const e = nomeExpressao(f.emocao) || "neutro";
       const pergunta = /\?\s*$/.test(f.texto);

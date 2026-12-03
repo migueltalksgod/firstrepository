@@ -247,12 +247,24 @@ falas.forEach((f) => {
     fechar();
   });
 });
-legendas.forEach((g, i) => {
+// pedido do usuário: acompanha a pronúncia, mas nenhuma legenda some rápido demais —
+// a última palavra fica pelo menos 0,6 s na tela e cada bloco fica pelo menos 1 s.
+// Se a fala é rápida, o bloco seguinte espera um pouquinho (no máximo o necessário).
+// 1ª passada: horário natural + tempo mínimo de leitura desejado
+legendas.forEach((g) => {
   g.inicio = Math.max(0.15, g.palavras[0].inicio - 0.08);
-  const prox = legendas[i + 1];
-  const fimNatural = g.palavras[g.palavras.length - 1].fim + 0.45;
-  g.fim = +(prox ? Math.min(fimNatural, prox.palavras[0].inicio - 0.1) : fimNatural).toFixed(3);
-  g.fim = Math.max(g.fim, g.inicio + 0.4);
+  const ultima = g.palavras[g.palavras.length - 1];
+  g.fim = Math.max(ultima.fim + 0.7, g.inicio + 1.0, ultima.inicio + 0.6);
+});
+// 2ª passada: um bloco nunca cobre o próximo; o próximo pode esperar no máximo 0,35 s
+// (para não descolar da voz), e o anterior encurta só o que faltar.
+legendas.forEach((g, i) => {
+  const ant = legendas[i - 1];
+  if (ant) {
+    g.inicio = Math.min(Math.max(g.inicio, ant.fim + 0.03), g.palavras[0].inicio - 0.08 + 0.35);
+    ant.fim = +Math.min(ant.fim, g.inicio - 0.03).toFixed(3);
+  }
+  g.inicio = +g.inicio.toFixed(3);
 });
 
 // ---------- 6. música com ducking ----------
@@ -369,7 +381,7 @@ const tweens = [];
 legendas.forEach((g, i) => {
   tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:14},{opacity:1,y:0,duration:0.16,ease:"power2.out"},${g.inicio.toFixed(3)});`);
   // pedido do usuário: a palavra só APARECE quando é falada (antes fica invisível), com um pequeno "pulo"
-  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.12,ease:"back.out(2.5)"},${w.inicio.toFixed(3)});`));
+  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.12,ease:"back.out(2.5)"},${Math.max(w.inicio, g.inicio + 0.02).toFixed(3)});`));
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.12,ease:"power2.in"},${(g.fim - 0.13).toFixed(3)});`);
 });
 if (gancho) {
