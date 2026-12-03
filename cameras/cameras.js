@@ -13,9 +13,10 @@ export const PLANOS = {
   // até ficar bem pertinho do rosto do Miguel.
   gancho: (THREE, a, u) => {
     // pedido do usuário: começa já PERTO do Miguel (meio corpo) e faz um zoom curto e mais rápido até o rosto
-    const u2 = Math.min(1, u * 1.6);
-    const k = u2 * u2 * (3 - 2 * u2);
-    const de = v(THREE, -1.5, 0.5, 7.4), ate = v(THREE, -0.75, 0.15, 4.3);
+    // pedido do usuário (2ª versão): começa mais longe (não tanto) e vem num zoom rápido até o Miguel
+    const u2 = Math.min(1, u * 2.4);
+    const k = 1 - Math.pow(1 - u2, 3);
+    const de = v(THREE, -2.8, 1.5, 13.0), ate = v(THREE, -0.75, 0.15, 4.3);
     const alvoDe = v(THREE, 0.15, -0.3, 0), alvoAte = v(THREE, 0, -0.5, 0);
     return {
       pos: a.rosto.clone().add(de.lerp(ate, k)),
