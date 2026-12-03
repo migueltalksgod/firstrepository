@@ -35,6 +35,7 @@ import * as Ilha from "./assets/scenes/ilha-flutuante.js";
 import * as Rua from "./assets/scenes/rua-bicicleta.js";
 import * as Miguel from "./assets/characters/miguel.js";
 import { criar } from "./assets/engine/lib/elenco.js";
+import * as Cen from "./assets/engine/lib/cenario.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -307,6 +308,59 @@ cosmos.add(mC.root);
       W2.cena.atualizar(2, {}); W2.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
       olhar(V(-1.45, 1.85, 3.7), V(-0.4, 2.55, -0.2), 46, 1080, 1920);
       compor(W2.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb do vídeo 2 (v2): cenário ligado ao título — cemitério ao entardecer, Miguel sentado ao lado do túmulo do Vitor
+{
+  const scene = new THREE.Scene();
+  const root = new THREE.Group(); scene.add(root);
+  const { Batch, rng, jitter } = kit;
+  const r = rng(77);
+  root.add(Cen.ceu(THREE, { topo: 0x4c5a8a, horizonte: 0xf4b48a }));
+  scene.fog = new THREE.Fog(0xc9a3a0, 13, 40);
+  Cen.luzes(THREE, root, { ceuCor: 0xd8d6f0, chaoCor: 0x5a6a48, hemi: 1.1, solCor: 0xffd2a8, sol: 2.4, pos: [-7, 6, 9], area: 9 });
+  root.add(Cen.chao(kit, { de: -14, ate: 14, deZ: -16, ateZ: 8, cor: 0x6f9a4e, semente: 21 }));
+  // túmulo do Vitor: lápide com cruz + montinho de terra + flores
+  const lap = new Batch({ radius: 0.05 });
+  const pedra = 0x9a9aa6;
+  for (let x = -3; x <= 3; x++) for (let y = 0; y <= 7; y++) {
+    if (y >= 6 && Math.abs(x) === 3) continue; if (y === 7 && Math.abs(x) === 2) continue;
+    lap.add(x * 0.16, y * 0.16 + 0.08, 0, 0.16, 0.16, 0.22, jitter(pedra, r, 0.05));
+  }
+  [[0, 2], [0, 3], [0, 4], [0, 5], [-1, 4], [1, 4]].forEach(([x, y]) => lap.add(x * 0.16, y * 0.16 + 0.08, 0.1, 0.12, 0.12, 0.04, 0xe8e2d0));
+  for (let z = 1; z <= 7; z++) for (let x = -2; x <= 2; x++) lap.add(x * 0.18, 0.06, z * 0.18, 0.18, 0.12 + (2 - Math.abs(x)) * 0.03, 0.18, jitter(0x6a4a32, r, 0.08));
+  const tumulo = new THREE.Group(); tumulo.add(lap.build());
+  tumulo.add(Cen.flores(kit, 18, { x0: -0.5, x1: 0.5, z0: 0.15, z1: 0.5, cores: [0xffffff, 0xfff2a0, 0xf6a6c0], semente: 5 }));
+  tumulo.position.set(-1.35, 0, -0.55); tumulo.rotation.y = 0.35; root.add(tumulo);
+  // outras lápides ao fundo
+  const fundo = new Batch({ radius: 0.05 });
+  for (let i = 0; i < 16; i++) {
+    const x = -9 + (i % 8) * 2.4 + r() * 0.6, z = -4 - Math.floor(i / 8) * 3 - r() * 0.8;
+    if (Math.abs(x + 1.3) < 1.2 && z > -4.5) continue;
+    const h = 0.7 + r() * 0.5, c = jitter(0x8e8e9c, r, 0.08);
+    if (i % 3 === 0) { fundo.add(x, 0.6, z, 0.18, 1.2, 0.18, c); fundo.add(x, 0.85, z, 0.6, 0.16, 0.16, c); }
+    else fundo.add(x, h / 2, z, 0.7, h, 0.2, c);
+  }
+  root.add(fundo.build());
+  root.add(Cen.arvore(kit, 4.5, -6, { esc: 1.4, folhas: [0x6f8a4a, 0x7a9450, 0x5f7a40], semente: 9 }));
+  root.add(Cen.arvore(kit, -8, -9, { esc: 1.6, folhas: [0x6f8a4a, 0x7a9450, 0x5f7a40], semente: 4 }));
+  // cerquinha ao fundo
+  const cerca = new Batch({ radius: 0.02 });
+  for (let x = -12; x <= 12; x += 0.6) cerca.add(x, 0.55, -11, 0.08, 1.1, 0.08, 0x3a3440);
+  cerca.add(0, 0.95, -11, 24, 0.08, 0.08, 0x3a3440); cerca.add(0, 0.35, -11, 24, 0.08, 0.08, 0x3a3440);
+  root.add(cerca.build());
+  // raio de luz suave vindo do céu (esperança) atrás do túmulo
+  const raio = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 1.3, 14, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff0d0, transparent: true, opacity: 0.07, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
+  raio.position.set(-1.6, 7, -1.5); raio.rotation.z = -0.25; root.add(raio);
+  const fill = new THREE.PointLight(0xffe2c8, 3.5, 6, 1.5); fill.position.set(-1.6, 2.4, 2.2); root.add(fill);
+  const m = Miguel.construir(THREE, kit, { ancoras: {}, lugares: {} });
+  m.root.position.set(0, 0.05, 0); m.root.rotation.y = -0.25; root.add(m.root);
+  [["15-thumb-ep2-cemiterio", "choro", { yaw: -0.55, pitch: -0.05, ex: -0.04, ey: -0.02 }], ["15-thumb-ep2-cemiterio-triste", "tristeza", { yaw: -0.55, pitch: -0.12, ex: -0.04, ey: -0.03 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-2.3, 2.0, 5.4), V(-0.5, 1.55, -0.4), 50, 1080, 1920);
+      compor(scene, 1080, 1920, 1.0).render();
     };
   });
 }
