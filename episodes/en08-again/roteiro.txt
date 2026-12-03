@@ -49,7 +49,11 @@ God: Yes. And he was so hungry that he started eating the food meant for the pig
 [cena: ilha-flutuante]
 Miguel (confuso): Yuck!
 
-God: That’s right. What seemed so good at first didn’t make him happy. And that’s how sin works: it promises a lot, but it doesn’t deliver what you really need. {Miguel: pensativo}
+# a isca brilhante: promete muito, mas era um anzol
+[cena: isca]
+God: That’s right. What seemed so good at first didn’t make him happy. And that’s how sin works: it promises a lot, but it doesn’t deliver what you really need.
+
+[cena: ilha-flutuante]
 
 Miguel (preocupacao): Sometimes the urge to do that wrong thing is so strong.
 
@@ -74,6 +78,8 @@ God: Seek My Word and talk to Me every day. Call on Me the very moment that wron
 [cena: ilha-flutuante]
 Miguel (pensativo): I see… I can’t wait until later to repent and only then try to change.
 
+# a escuridão cerca o Miguel; ele chama Deus, a luz desce e a escuridão recua
+[cena: chamar-deus]
 God: Yes, My son. Sin drives you away from Me, but the more you call on Me, the less it drives you away from Me. {Miguel: atento}
 
 # a volta do filho: o pai corre para abraçá-lo
@@ -89,5 +95,8 @@ God: (light laughter) Even though he was all dirty and smelled like a pig! {Migu
 [acao: abraco]
 God: The father never stopped loving him. He was just waiting for his son to return so he could run and embrace him.
 
+# a luz de Deus entra no coração do Miguel
+[cena: miguel-coracao]
+God: And just as that father is toward his son… so am I toward you.
+
 [cena: ilha-flutuante]
-God: And just as that father is toward his son… so am I toward you. {Miguel: comovido}

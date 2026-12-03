@@ -51,6 +51,13 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - 🆕 **Vale para TODOS os vídeos (6, 7, 8, 2, 3 e os futuros)**: na 1ª pergunta do Miguel ele olha SÓ para Deus;
   a cada corte a câmera começa um pouco mais para trás e vai fazendo zoom/deslizando suavemente no Miguel (PLANOS em `cameras/cameras.js`).
 
+- 🆕 **Mais cenas, menos Miguel (pedido do usuário, vale para todos os vídeos novos)**: toda fala de Deus que descreve
+  algo (exemplo, lembrança, metáfora) ganha uma cena encenada; não deixar longos trechos só com ângulos do Miguel.
+  Mas cada cena nova precisa ficar na tela tempo suficiente para ser bem vista (fala inteira, ~4 s ou mais) — não picotar.
+- 🆕 **Bola de luz = Deus nas cenas encenadas** (exceção pedida pelo usuário no ep6): `scenes/_luz.js` (`criarOrbe`).
+  Ex.: rodeando a Emma bebê (`emma-berco`), entrando no coração do Miguel e deixando-o brilhando (`miguel-coracao`).
+  Na conversa da ilha Deus continua sendo só voz.
+
 ### Legenda / texto na tela (estilo do vídeo de referência)
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
