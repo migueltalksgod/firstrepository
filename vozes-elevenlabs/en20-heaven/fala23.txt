@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [warmly] Boring? [short pause] Not for a single day. [short pause] [playfully] And no harp lessons… unless you ask for them.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[happy] So I won't just sit on a cloud.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

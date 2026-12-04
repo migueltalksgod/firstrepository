@@ -1,0 +1,89 @@
+titulo: Will heaven be boring?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Will heaven be *boring*?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: cidade-ouro 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): God, will I have to play a harp for 1,000 years in heaven?
+
+God: (chuckles) A harp? Who told you that? {Miguel: surpresa}
+
+# o céu "de desenho": nuvens, gente de túnica branca tocando harpa; o Miguel numa nuvem, bocejando
+[cena: ceu-nuvens]
+Miguel (duvida): Nobody. But in the pictures, heaven is just clouds and people in white robes playing harps. Forever. And I don't even know how to play the harp.
+
+# o céu cheio de estrelas sobre o oceano; peixes e uma baleia saltando
+[cena: criacao-ceu]
+God: You think I'd build your forever home out of clouds and harp lessons, after I made a sky with billions of stars and an ocean full of fish you've never even seen?
+
+[cena: ilha-flutuante]
+Miguel (pensativo): I don't know, Father. What's it like, then?
+
+God: Do you remember the best day of your life? {Miguel: alegria}
+
+# o lago: o Miguel e o avô pescando no píer; o avô ri tanto que cai na água
+[cena: lago-avo]
+Miguel (alegria): The day at the lake with Grandpa. We caught 7 fish, and he laughed so hard he fell in the water.
+
+[cena: ilha-flutuante]
+God: Why? {Miguel: pensativo}
+
+# fim de tarde no píer: os dois sentados olhando o lago, sem pressa
+[cena: lago-sol]
+Miguel (comovido): Because he was there. Nobody was in a hurry. And I didn't want it to end.
+
+[cena: ilha-flutuante]
+God: Heaven's a day like that, Miguel. One that never ends. {Miguel: brilho}
+
+# a cidade: portões de pérola e a rua de ouro transparente
+[cena: cidade-ouro]
+[versiculo: Revelation 21:21 | And the twelve gates were twelve pearls... and the street of the city was pure gold, as it were transparent glass.]
+God: John saw it, a city with 12 gates of pearl and a street of pure gold so clear that it looked like glass.
+
+[cena: ilha-flutuante]
+Miguel (espanto): I'd walk on gold?
+
+# o rio da água da vida, claro como cristal, com árvores frutíferas dos dois lados
+[cena: rio-vida]
+[versiculo: Revelation 22:1 | And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God.]
+[versiculo2: Revelation 22:2 | ...the tree of life, which bare twelve manner of fruits, and yielded her fruit every month. @trees]
+God: And a river of the water of life, clear as crystal, flowing from My throne, with trees on both sides that give 12 kinds of fruit, a new one every month.
+
+[cena: ilha-flutuante]
+Miguel (alegria): So I won't just sit on a cloud.
+
+# a nova terra: famílias se abraçando, crianças brincando, a luz no meio de todos
+[cena: nova-terra]
+[versiculo: Revelation 21:4 | And God shall wipe away all tears from their eyes; and there shall be no more death.]
+God: It's a new earth. No death. No pain. And I'll wipe away every tear from your eyes Myself.
+
+[cena: ilha-flutuante]
+Miguel (curioso): But what'll I do there all day?
+
+[cena: nova-terra]
+[versiculo: 1 Corinthians 2:9 | Eye hath not seen, nor ear heard... the things which God hath prepared for them that love him.]
+God: It is written, "Eye hath not seen, nor ear heard" what I've prepared for those who love Me. Whatever you can imagine, I've made something better.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): Better than my day at the lake with Grandpa?
+
+[cena: lago-sol]
+God: The lake was the trailer, Miguel. Heaven is the whole movie.
+
+[cena: ilha-flutuante]
+Miguel (curioso): And what's the best part?
+
+# o Miguel sentado na grama à beira do rio de cristal; a luz desce e fica ao lado dele
+[cena: face-a-face]
+God: I'll be there. With you. Face to face. And never in a hurry.
+
+[cena: ilha-flutuante]
+Miguel (comovido): Then I don't think it can be boring.
+
+God: (chuckles) Boring? Not for a single day. And no harp lessons, unless you ask for them.

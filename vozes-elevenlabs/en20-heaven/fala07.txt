@@ -1,0 +1,1 @@
+{"texto":"[happy] The day at the lake with Grandpa! [short pause] We caught seven fish… [laughs] and he laughed so hard he fell in the water.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

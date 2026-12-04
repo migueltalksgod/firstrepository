@@ -1,0 +1,1 @@
+{"texto":"[hesitant] Nobody. [short pause] But in the pictures, heaven is just clouds… and people in white robes playing harps. [short pause] Forever. [short pause] [sheepishly] And I don't even know how to play the harp.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

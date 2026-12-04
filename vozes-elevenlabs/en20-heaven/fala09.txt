@@ -1,0 +1,1 @@
+{"texto":"[moved] [slowly] Because he was there. [short pause] Nobody was in a hurry. [short pause] And I didn't want it to end.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

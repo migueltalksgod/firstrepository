@@ -1,0 +1,1 @@
+{"texto":"[warmly] It is written: “Eye hath not seen, nor ear heard”… what I've prepared for those who love Me. [short pause] Whatever you can imagine… I've made something better.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

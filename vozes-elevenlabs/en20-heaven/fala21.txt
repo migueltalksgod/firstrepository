@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] I'll be there. [short pause] With you. [short pause] Face to face. [short pause] And never in a hurry.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -122,6 +122,10 @@ export const FIGURINOS = {
   irmao4: { adulto: true, escala: 1.06, pele: "media", semente: 153, cabelo: { estilo: "curto", cor: PRETO }, barba: [0x241a14], roupa: { tunica: true, tronco: 0x8a6a3a, colete: 0x5a3a20, cinto: 0x3e2a18, sandalia: 0x7a4a26 } },
   irmao5: { adulto: true, escala: 1.1, pele: "media", semente: 154, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tunica: true, tronco: 0x6a7a8a, cinto: 0x3e2a18, sandalia: 0x7a4a26 } },
   lucas: { pele: "clara", semente: 155, cabelo: { estilo: "curto", cor: [0xd9a45a, 0xc8934a, 0xe4b46a] }, roupa: { tronco: 0xd8302a, mangaCurta: true, estampa: { cor: 0xffffff, w: 0.3, h: 0.3 }, calca: 0x2a2a33, shorts: true, meia: 0xffffff, sapato: 0xffffff } },
+  // ep20: o avô do Miguel (pescaria) e figurantes do céu
+  avo: { adulto: true, pele: "clara", semente: 201, cabelo: { estilo: "curto", cor: [0xd8d8d8, 0xc8c8c8, 0xe8e8e8] }, barba: [0xd8d8d8, 0xe8e8e8], bone: { cor: 0x3a6a3a, virado: false }, roupa: { tronco: 0x8a5a3a, calca: 0x4a5a6a, sapato: 0x5a3a22 } },
+  ceuBranco1: { adulto: true, pele: "media", semente: 202, cabelo: { estilo: "curto", cor: [0x3e2311] }, roupa: { tunica: true, tronco: 0xf6f4ee, cinto: 0xe8c860, sandalia: 0xd8c8a0 } },
+  ceuBranco2: { adulto: true, pele: "clara", semente: 203, cabelo: { estilo: "longo", cor: [0xd9a45a, 0xc8934a] }, roupa: { tunica: true, tronco: 0xf6f4ee, cinto: 0xe8c860, sandalia: 0xd8c8a0 } },
   // ep19: Tomé (discípulo) e Ben (colega da escola)
   tome: { adulto: true, pele: "media", semente: 191, cabelo: { estilo: "curto", cor: [0x2a1d16, 0x3a2a1e] }, barba: [0x2a1d16, 0x3a2a1e], roupa: { tunica: true, tronco: 0x8a9a6a, colete: 0x5a4a3a, cinto: 0x3e2a18, sandalia: 0x6b4022 } },
   ben: { pele: "clara", semente: 192, cabelo: { estilo: "curto", cor: [0xc8603a, 0xb8502a] }, roupa: { tronco: 0x4a6ad8, mangaCurta: true, calca: 0x3a3a48, sapato: 0xffffff } },
