@@ -147,8 +147,8 @@ export async function iniciar(ep, canvas, base) {
     const mundo = mundos[c.id];
     let planos;
     if (mundo.tipo === "acao") {
-      // teaser curto (1 s): a cena anda no ritmo de 2 s e só mostramos o começo (câmera não atravessa ninguém)
-      const fimRitmo = ep.teaser && i === 0 ? c.inicio + Math.max(c.fim - c.inicio, 2) : c.fim;
+      // teaser curto (1 s): a cena anda no ritmo de 3,2 s e só mostramos o começo (câmera não atravessa ninguém)
+      const fimRitmo = ep.teaser && i === 0 ? c.inicio + Math.max(c.fim - c.inicio, 3.2) : c.fim;
       planos = mundo.cena.planos(marcos, fimRitmo, c.inicio).map((p) => ({ ...p, inicio: Math.max(p.inicio, c.inicio) }));
     } else {
       const falasTrecho = falas.filter((f) => f.inicio >= c.inicio - 0.3 && f.inicio < c.fim);
