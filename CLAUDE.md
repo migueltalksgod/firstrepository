@@ -118,6 +118,8 @@ Expressões disponíveis: neutro, atento, sorriso, alegria, risada, surpresa, es
 preocupacao, medo, curioso, pensativo, esperto, confuso, determinacao, paz, vergonha, lembrando,
 assustado, choro (com lágrimas), comovido (sorriso com **olhos brilhando**), brilho (olhos brilhando).
 
+**Bochechas coradas (vergonha/timido) quase nunca (pedido do usuário, ep15):** só em raríssimas ocasiões. A 1ª expressão do vídeo é a do vídeo 5 (`curioso`, rosto sério/atento); decepção/frustração com `tristeza`/`preocupacao`, não com `vergonha`/`timido`.
+
 **Regra de emoção (pedido do usuário):** em revelações BOAS de Deus, o Miguel fica com os **olhos brilhando**
 (`comovido` ou `brilho`, parâmetro `shine`) — **não chora**. Lágrimas (`choro`, parâmetro `tear`) **só** em
 fatos/revelações realmente tristes.

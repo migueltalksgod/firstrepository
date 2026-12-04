@@ -6,7 +6,7 @@ export const perfil = { id: "good-game", nome: "Good game: toca-aqui com o Lucas
 export function sons(m, c) { return [{ som: "brilho", t: c.inicio + (c.fim - c.inicio) * 0.62, vol: 0.25 }]; }
 export function expressoes(m, c) {
   const D = c.fim - c.inicio;
-  return [{ t: c.inicio, expr: "timido" }, { t: c.inicio + D * 0.45, expr: "sorriso", transicao: 0.4 }, { t: c.inicio + D * 0.65, expr: "alegria", transicao: 0.4 }];
+  return [{ t: c.inicio, expr: "curioso" }, { t: c.inicio + D * 0.45, expr: "sorriso", transicao: 0.4 }, { t: c.inicio + D * 0.65, expr: "alegria", transicao: 0.4 }];
 }
 export function construir(THREE, kit) {
   const { smooth, clamp01 } = kit;

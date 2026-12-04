@@ -7,7 +7,7 @@ export const perfil = { id: "escola-capitao", nome: "Lucas vira capitão; depois
 export function sons() { return []; }
 export function expressoes(m, c) {
   const D = c.fim - c.inicio;
-  return [{ t: c.inicio, expr: "tristeza" }, { t: c.inicio + D * 0.55, expr: "ironico", transicao: 0.4 }, { t: c.inicio + D * 0.8, expr: "vergonha", transicao: 0.4 }];
+  return [{ t: c.inicio, expr: "tristeza" }, { t: c.inicio + D * 0.55, expr: "ironico", transicao: 0.4 }, { t: c.inicio + D * 0.8, expr: "tristeza", transicao: 0.4 }];
 }
 export function construir(THREE, kit) {
   const { smooth, clamp01, box } = kit;

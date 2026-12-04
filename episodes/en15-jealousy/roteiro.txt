@@ -6,19 +6,19 @@ gancho: Is it wrong to be happy when *someone loses*?
 marca: MIGUEL & GOD
 sem_livros: sim
 teaser: jose-poco 2
-expressao_inicial: vergonha
+expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5
 
-Miguel (vergonha): Dad, is it wrong to be happy when someone else loses?
+Miguel (curioso): Dad, is it wrong to be happy when someone else loses?
 
-God: Someone? Or Lucas? {Miguel: timido}
+God: Someone? Or Lucas? {Miguel: surpresa}
 
-Miguel (timido): Okay. It's Lucas.
+Miguel (tristeza): Okay. It's Lucas.
 
 # o técnico põe a braçadeira no Lucas; depois o time dele perde e o Miguel dá um sorrisinho de canto
 [cena: escola-capitao]
-Miguel (vergonha): The coach picked him as captain instead of me, and today his team lost, and I was happy.
+Miguel (tristeza): The coach picked him as captain instead of me, and today his team lost, and I was happy.
 
 [cena: ilha-flutuante]
 God: And how did you feel afterward? {Miguel: pensativo}
@@ -49,7 +49,7 @@ Miguel (espanto): Their own brother? Over a coat?
 
 God: Over a feeling they'd fed every single day, until it was bigger than their love for him. {Miguel: tristeza}
 
-Miguel (vergonha): So I'm like his brothers?
+Miguel (tristeza): So I'm like his brothers?
 
 # a erva daninha crescendo no meio do canteiro em forma de coração
 [cena: erva-daninha]
@@ -70,7 +70,7 @@ God: Do you know how the boy's story ends? {Miguel: curioso}
 God: About 20 years later he ruled over all of Egypt, and the same brothers who'd sold him came to him hungry, begging for food. He could've punished them.
 
 [cena: ilha-flutuante]
-Miguel (timido): I think I would've.
+Miguel (pensativo): I think I would've.
 
 # José chora e abraça os irmãos; as famílias recebem pão
 [cena: jose-abraco]
