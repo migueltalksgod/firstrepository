@@ -384,7 +384,7 @@ const ganchoHtml = gancho
 const marca = meta.marca || (IDIOMA === "pt" ? "MIGUEL & DEUS" : "MIGUEL & GOD");
 const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
 
-// versículos (KJV) abaixo da marca: entram na fala marcada e saem quando a cena muda (ou no próximo versículo)
+// versículos (KJV) abaixo da marca, SÓ a citação (ex.: "Genesis 37:3 (KJV)", pedido do usuário): entram na fala marcada e saem quando a cena muda (ou no próximo versículo)
 const versos = [];
 const nzV = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 falas.forEach((f) => {
@@ -404,7 +404,7 @@ falas.forEach((f) => {
   }
 });
 const versosHtml = versos.map((v, i) =>
-  `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vt">\u201c${esc(v.texto)}\u201d</span><span class="vr">${esc(v.ref)} (KJV)</span></div></div>`
+  `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vr">${esc(v.ref)} (KJV)</span></div></div>`
 ).join("\n    ");
 
 // clarão rápido nas trocas de cena (entrada/saída do flashback)
@@ -468,7 +468,8 @@ const html = `<!doctype html>
       background: rgba(12,9,24,0.55); opacity: 0; }
     .verso .vt { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 39px; line-height: 1.26; color: #fff6e2;
       text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
-    .verso .vr { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 25px; letter-spacing: 0.14em; color: #e9c77a; }
+    .verso .vr { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 38px; letter-spacing: 0.06em; color: #ffffff;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.7); }
     #gancho { position: absolute; left: 0; top: 250px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 6; }
     #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.08; color: #fff; text-transform: uppercase;
       text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }

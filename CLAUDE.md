@@ -74,6 +74,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   Na conversa da ilha Deus continua sendo só voz.
 
 ### Legenda / texto na tela (estilo do vídeo de referência)
+- 🆕 **Versículos = SÓ a citação (pedido do usuário, ep15 em diante)**: ex. "Genesis 37:3 (KJV)", logo abaixo de "MIGUEL & GOD", visível (38px, branco, caixa escura), entra na fala marcada e some quando a cena muda. NÃO escrever o texto do versículo (`[versiculo: Ref | texto @Palavra]` continua igual no roteiro; o texto é ignorado na tela).
 - 🆕 **Título-gancho menor (a partir do vídeo 15)**: 62px (era 84px), mais alto (top 250px), para não tampar o rosto do Miguel durante o zoom de abertura (`#gancho` em `tools/build.mjs`).
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.

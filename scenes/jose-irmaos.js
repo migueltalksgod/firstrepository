@@ -42,8 +42,8 @@ export function construir(THREE, kit) {
     C = { inicio, fim };
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [-0.6, 3.8, 12.6], [-0.4, 3.6, 11.4], [-0.2, 2.2, 1.0], [-0.2, 2.3, 0.8], 46) },
-      // as marcas na pedra (o placar), de perto
-      { de: 0.6, fn: plano(THREE, [0.6, 2.2, 5.4], [0.4, 2.0, 4.8], [-1.2, 1.2, 1.3], [-1.2, 1.1, 1.3], 40) },
+      // os rostos dos irmãos de lado (o close nas marcas da pedra ficava atrás de um irmão)
+      { de: 0.6, fn: plano(THREE, [2.2, 3.5, 10.4], [1.6, 3.4, 9.2], [-0.3, 2.8, 2.6], [-0.5, 2.8, 2.6], 44) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };
