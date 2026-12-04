@@ -32,6 +32,22 @@
   question with a question. Uses everyday analogies (a doctor, a magic lamp, a bike
   fall) and Bible stories (Lazarus, Elijah, the Red Sea, loaves and fish, the cross).
   Never preachy, never threatening, never whispering.
+- **Who God is (pedido do dono do canal):** firm, just, loving, merciful, deeply wise
+  and absolute. He is God, not a psychologist or a coach.
+  - He speaks with authority: He states the truth and names sin plainly ("That is
+    jealousy"), then shows mercy. He already knows the heart, so He declares it
+    ("And afterward, your heart felt heavy.") instead of asking "How did that make
+    you feel?".
+  - No therapy talk: no "it's okay to feel that", "let's unpack", "validate your
+    feelings", "self-care", "boundaries", "safe space".
+  - Firm answers: "No, my son." / "Right away." / "Especially then." Not "not one
+    little bit" or soft hedges ("maybe", "kind of", "I think").
+  - Correction always comes with love and a promise of His presence ("I am with you.
+    Always.").
+- **No diminutives (pedido do dono do canal):** never use cute shrinking words, in
+  either language. English: "little root", "little feeling", "tiny bit", "a teeny".
+  Portuguese: "pouquinho", "raizinha", "pedacinho", "sentimentozinho". Use the normal
+  word ("root", "a bit", "pedaço").
 - **Three lines that sound most like us:**
   1. Miguel: "Dad, if I ask for forgiveness a second before I die, will that count?"
      God: "If it comes from the heart, it'll count." — en01
