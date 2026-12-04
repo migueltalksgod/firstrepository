@@ -14,13 +14,14 @@ export function construir(THREE, kit) {
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const orbe = criarOrbe(THREE, kit, { tamanho: 1.0, luz: 4, alcance: 6 }); root.add(orbe.root, orbe.trilha);
   let C = { inicio: 0, fim: 8 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho (teaser + história)
   const caminho = (t) => {
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const k = ease.inOut(Math.min(1, u / 0.45));
     return v3(-6 + 4.4 * k, 2.9 + Math.sin(t * 2) * 0.12, 3.2 - 1.4 * k);
   };
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     orbe.mover(caminho, t, { visivel: smooth(0, 0.06, u) });
     const sai = smooth(0.45, 0.65, u);
@@ -29,7 +30,7 @@ export function construir(THREE, kit) {
       olhar: { yaw: 0, pitch: 0.05 + 0.3 * smooth(0.25, 0.5, u) } } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [3.6, 2.6, 5.6], [3.2, 2.5, 5.0], [-0.2, 1.7, -0.6], [-0.3, 1.7, -0.6], 46) },
       { de: 0.5, fn: plano(THREE, [-1.6, 2.9, 7.0], [-1.4, 2.8, 6.3], [-0.3, 1.7, -0.1], [-0.4, 1.8, -0.1], 44) },

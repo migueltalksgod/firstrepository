@@ -1,0 +1,1 @@
+{"texto":"[sad] [slowly] Noah prayed before he ate… and Lucas laughed at him. [short pause] Then Lucas turned to me. [short pause] “You don't believe that stuff… right?”","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

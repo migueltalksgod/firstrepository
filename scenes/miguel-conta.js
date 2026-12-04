@@ -15,8 +15,9 @@ export function construir(THREE, kit) {
   const mae = criar(THREE, kit, "mae2"); root.add(mae.root);
   const G = gato(THREE, kit); root.add(G.g);
   let C = { inicio: 0, fim: 6 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho (teaser + história)
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     G.mexer(t);
     const abraca = smooth(0.3, 0.45, u), pula = smooth(0.6, 0.72, u);
@@ -30,7 +31,7 @@ export function construir(THREE, kit) {
       olhar: { yaw: u < 0.55 ? -0.7 : -0.1, pitch: u < 0.55 ? 0.05 : 0.35 } } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [0.6, 2.9, 3.4], [0.4, 2.8, 2.8], [-1.5, 1.9, -3.9], [-1.4, 1.9, -3.9], 44) },
       { de: 0.55, fn: plano(THREE, [-3.6, 2.8, 2.6], [-3.2, 2.7, 2.2], [-0.8, 1.7, -3.8], [-0.7, 1.6, -3.8], 42) },

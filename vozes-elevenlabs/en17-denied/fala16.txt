@@ -1,0 +1,1 @@
+{"texto":"[warmly] After He rose… Jesus went back to that same lake. And while Peter was out in the boat… He lit a fire on the beach, cooked fish for breakfast… and called him to come and eat.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

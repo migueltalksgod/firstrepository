@@ -22,8 +22,9 @@ export function construir(THREE, kit) {
   const mae = criar(THREE, kit, "mae2"); root.add(mae.root);
   const VASO = v3(4.3, 1.56, -4.5);
   let C = { inicio: 0, fim: 8 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho (teaser + história)
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     G.mexer(t);
     // bola: sobe e desce nas mãos até 0.33; depois voa até o vaso (0.33–0.4) e cai no chão
@@ -50,7 +51,7 @@ export function construir(THREE, kit) {
       olhar: { yaw: brinca > 0.5 ? 0 : 0.9 - 1.8 * aponta, pitch: brinca > 0.5 ? 0.5 : u < 0.62 ? 0.1 : 0.3 } } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [-1.6, 3.4, 8.4], [-1.2, 3.2, 7.6], [1.8, 1.9, -1.6], [2.0, 1.8, -1.8], 46) },
       { de: 0.5, fn: plano(THREE, [-0.6, 4.0, 8.4], [-0.4, 3.8, 7.8], [1.6, 1.8, -1.8], [1.2, 1.8, -1.6], 52) },

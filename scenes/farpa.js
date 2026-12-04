@@ -33,8 +33,9 @@ export function construir(THREE, kit) {
   const pinca = new THREE.Group(); root.add(pinca);
   for (const s of [-1, 1]) { const h = box(0.06, 0.06, 1.3, 0xc8ccd4, { radius: 0.02 }); h.position.set(s * 0.06, 0, -0.6); h.rotation.y = -s * 0.05; pinca.add(h); }
   let C = { inicio: 0, fim: 8 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho (teaser + história)
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const piora = smooth(0.12, 0.75, u), sai = smooth(0.84, 0.94, u), cura = smooth(0.94, 1, u);
     const s = 0.4 + 0.6 * piora;
@@ -48,7 +49,7 @@ export function construir(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [0.6, 4.8, 4.8], [0.5, 4.5, 4.4], [0.05, 1.75, 1.3], [0.05, 1.75, 1.35], 36) },
     ], inicio, fim);

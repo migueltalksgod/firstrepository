@@ -1,0 +1,1 @@
+{"texto":"[slowly] Peter. The night they arrested Jesus… Peter sat by a fire in the courtyard, warming his hands… and a servant girl pointed at him and said, “You were with Him.” [short pause] Three times he answered… “I know Him not.”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

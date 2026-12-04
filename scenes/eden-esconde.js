@@ -15,13 +15,14 @@ export function construir(THREE, kit) {
   const adao = criar(THREE, kit, "adao"); root.add(adao.root);
   const orbe = criarOrbe(THREE, kit, { tamanho: 1.0, luz: 4, alcance: 6 }); root.add(orbe.root, orbe.trilha);
   let C = { inicio: 0, fim: 8 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho (teaser + história)
   const caminho = (t) => {
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const k = ease.inOut(Math.min(1, u / 0.85));
     return v3(-9 + 8.2 * k, 2.2 + Math.sin(t * 2) * 0.15, 4 - 1.5 * k);
   };
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     orbe.mover(caminho, t, { visivel: smooth(0, 0.08, u) });
     // agachado (sentado no chão, encolhido) atrás do tronco, espiando pela direita
@@ -31,7 +32,7 @@ export function construir(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       // por trás/lado da árvore: o Adão escondido em primeiro plano, a luz chegando ao fundo
       { de: 0, fn: plano(THREE, [6.4, 2.4, -1.4], [5.6, 2.3, -1.8], [0.6, 1.5, -3.0], [0.8, 1.5, -3.2], 46) },

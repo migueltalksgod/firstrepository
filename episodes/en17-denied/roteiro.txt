@@ -1,0 +1,99 @@
+titulo: Can You still love me after I denied You?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Can God still love me after *I denied Him*?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: pedro-chora 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, can You still love me after I denied You at lunch?
+
+God: What happened at lunch, my son? {Miguel: tristeza}
+
+# o almoço: o Noah ora, o Lucas ri e pergunta; o Miguel ri junto e depois abaixa a cabeça
+[cena: escola-almoco]
+Miguel (tristeza): Noah prayed before he ate, and Lucas laughed at him. Then Lucas turned to me. "You don't believe that stuff, right?"
+
+God: And you said no.
+
+Miguel (tristeza): I said no. And I laughed with them. Noah looked at me, and I looked down at my tray.
+
+[cena: ilha-flutuante]
+God: And all afternoon, your heart felt heavy. {Miguel: tristeza}
+
+Miguel (tristeza): Yes, Father.
+
+God: Know who else did that? 3 times in one night. {Miguel: pensativo}
+
+Miguel (curioso): Peter?
+
+# Pedro junto à fogueira nega conhecer Jesus três vezes
+[cena: pedro-nega]
+[versiculo: Luke 22:57 | And he denied him, saying, Woman, I know him not.]
+God: Peter. The night they arrested Jesus, Peter sat by a fire in the courtyard, warming his hands, and a servant girl pointed at him and said, "You were with Him." 3 times he answered, "I know Him not."
+
+[cena: ilha-flutuante]
+Miguel (tristeza): And then the rooster crowed.
+
+# o galo canta; Jesus vira e olha; Pedro senta encostado no muro e chora
+[cena: pedro-chora]
+[versiculo: Luke 22:62 | And Peter went out, and wept bitterly.]
+God: And Jesus turned and looked at him. Peter went out and wept bitterly.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): I think I'd want to disappear.
+
+# Pedro sozinho no barco, à noite, jogando a rede vazia
+[cena: pedro-barco]
+God: So did he. He went back to his boat and his nets, as if none of it had happened.
+
+[cena: ilha-flutuante]
+Miguel (duvida): Wasn't Jesus angry with him?
+
+# amanhecer: Jesus na praia ao lado da fogueira acena para Pedro no barco
+[cena: pedro-chamado]
+[versiculo: John 21:9 | As soon then as they were come to land, they saw a fire of coals there, and fish laid thereon, and bread.]
+God: After He rose, Jesus went back to that same lake, and while Peter was out in the boat, He lit a fire on the beach, cooked fish for breakfast, and called him to come and eat.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): Another fire?
+
+# Jesus põe a mão no ombro de Pedro na praia; Pedro levanta o rosto e sorri
+[cena: pedro-praia]
+God: (chuckles) Another fire. The first one's where Peter fell. The second one's where I picked him up.
+
+[cena: ilha-flutuante]
+Miguel (curioso): What'd Jesus say to him?
+
+# os dois sentados junto ao fogo; Pedro responde três vezes com a mão no peito
+[cena: pedro-ama]
+[versiculo: John 21:17 | He saith unto him the third time, Simon, son of Jonas, lovest thou me?]
+God: He asked him 3 times, "Peter, do you love Me?"
+
+[cena: ilha-flutuante]
+Miguel (pensativo): 3 times. One for every no.
+
+# Jesus entrega o cajado de pastor a Pedro; as ovelhas chegam
+[cena: pedro-ovelhas]
+[versiculo: John 21:17 | Jesus saith unto him, Feed my sheep.]
+God: One for every no. And then He said, "Feed my sheep." He didn't fire him. He gave Peter his job back.
+
+[cena: ilha-flutuante]
+Miguel (espanto): After all that?
+
+God: After all that. So now I'm asking you, Miguel. Do you love Me? {Miguel: comovido}
+
+Miguel (comovido): Yes, Father. I really do.
+
+# no dia seguinte o Miguel senta ao lado do Noah; os dois oram e sorriem
+[cena: escola-noah]
+God: Then tomorrow, you'll sit next to Noah at lunch.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Even if they're laughing at me?
+
+God: Especially then. And Miguel, I've never stopped loving you. Not for 1 second of that lunch.
