@@ -48,6 +48,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
 
 ### Câmera / edição
+- 🆕 **Abertura v3 (a partir do vídeo 15)**: a câmera começa BEM mais longe e o zoom dura a 1ª fala inteira do Miguel — chega nele quando ele está terminando a pergunta; na resposta de Deus troca o ângulo (`gancho` em `cameras/cameras.js`).
 - **Abertura** (versão atual, pedida pelo usuário): começa mais longe (Miguel de corpo inteiro + parte da ilha — não a ilha inteira) e faz um **zoom RÁPIDO** (~3 s) até bem perto do Miguel, com o título-gancho no topo (`gancho` em `cameras/cameras.js`). Vale para todos os vídeos, salvo pedido contrário.
 - Final: a câmera se afasta devagar até mostrar a ilha inteira.
 - 🆕 **1ª resposta de Deus SEMPRE troca de ângulo** (todos os vídeos): o zoom de abertura cobre só a 1ª fala do Miguel;
