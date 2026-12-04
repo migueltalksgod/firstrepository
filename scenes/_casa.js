@@ -3,7 +3,7 @@
 import { criar, planosProporcionais, plano } from "../engine/lib/cenario.js";
 export { criar, planosProporcionais, plano };
 
-export function montarSala(THREE, kit, { noite = false } = {}) {
+export function montarSala(THREE, kit, { noite = false, parede: corParede = null, sofa: corSofa = null } = {}) {
   const { Batch, box, rng, jitter } = kit;
   const root = new THREE.Group();
   const r = rng(1616);
@@ -13,7 +13,7 @@ export function montarSala(THREE, kit, { noite = false } = {}) {
   // tapete
   for (let x = -3; x <= 3; x += 0.5) for (let z = -2; z <= 2.5; z += 0.5) c.add(x, 0.01, z, 0.5, 0.03, 0.5, (Math.round(x * 2 + z * 2) % 4 === 0) ? 0xe8c060 : 0x5a7ab8);
   // paredes: fundo (z=-6), esquerda (x=-8), direita (x=8)
-  const parede = noite ? 0x6a7aa0 : 0xe8d8b8, rodape = 0xf4f0e8;
+  const parede = corParede ?? (noite ? 0x6a7aa0 : 0xe8d8b8), rodape = 0xf4f0e8;
   for (let x = -8; x <= 8; x += 1) for (let y = 0; y < 8; y++) {
     const jan = x >= -5 && x <= -2 && y >= 3 && y <= 5;
     if (!jan) c.add(x, y + 0.5, -6, 1, 1, 0.3, y === 0 ? rodape : jitter(parede, r, 0.02));
@@ -30,7 +30,8 @@ export function montarSala(THREE, kit, { noite = false } = {}) {
   // quadro na parede
   c.add(2.5, 4.6, -5.8, 2.2, 1.6, 0.15, 0x7a4a2a); c.add(2.5, 4.6, -5.7, 1.9, 1.3, 0.1, 0x8ac06a); c.cube(2.2, 4.8, -5.62, 0.5, 0xf2c94a);
   // sofá (fundo, centro-esquerda): assento a 0,62
-  c.add(-1.5, 0.31, -4.0, 5.2, 0.62, 1.8, 0xb8503a); c.add(-1.5, 1.2, -4.85, 5.2, 1.4, 0.5, 0xa8452f);
+  const sf = corSofa ?? 0xb8503a;
+  c.add(-1.5, 0.31, -4.0, 5.2, 0.62, 1.8, sf); c.add(-1.5, 1.2, -4.85, 5.2, 1.4, 0.5, 0xa8452f);
   c.add(-4.35, 0.75, -4.0, 0.5, 1.5, 1.8, 0xa8452f); c.add(1.35, 0.75, -4.0, 0.5, 1.5, 1.8, 0xa8452f);
   c.add(-2.8, 0.7, -4.0, 2.4, 0.18, 1.6, 0xc8604a); c.add(-0.2, 0.7, -4.0, 2.4, 0.18, 1.6, 0xc8604a);
   // almofadas

@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] His name was Ishmael. One morning, his mother Hagar had to take him and go… so they walked into the desert of Beersheba… with some bread… and one bottle of water.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[gently] [firmly] I won't promise you that, Miguel. That's their choice. [pause] But I'll promise you this… [short pause] you'll never lose a Father.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

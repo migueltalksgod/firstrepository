@@ -1,0 +1,1 @@
+{"texto":"[sad] [slowly] Now Dad lives across town… and at home, everything got so quiet… that I can hear the kitchen clock at night.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

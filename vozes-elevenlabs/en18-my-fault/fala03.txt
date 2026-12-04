@@ -1,0 +1,1 @@
+{"texto":"[sad] [slowly] No. [short pause] The real question is… was it my fault?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,94 @@
+titulo: Was it my fault my parents split up?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Was it *my fault* my parents split up?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: agar-arbusto 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): God, why do I only see my dad 2 weekends a month?
+
+God: Is that the real question, Miguel? {Miguel: tristeza}
+
+Miguel (tristeza): No. The real question is: was it my fault?
+
+God: No, my son. Never. {Miguel: surpresa}
+
+# os pais discutindo na cozinha; o Miguel sentado no degrau da escada com o boletim
+[cena: casa-briga]
+Miguel (tristeza): But they always fought after I got a bad grade. Or when my room was a mess. If I'd been better, maybe they'd still be together.
+
+# a rachadura cresce na parede, mas o quadro da família continua inteiro
+[cena: parede-rachada]
+God: Listen to Me. You're not the reason. A crack in a wall doesn't come from the picture hanging on it.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Then why does it feel like it's mine?
+
+God: Because you love them both. And love always wants to fix what's broken. {Miguel: comovido}
+
+# à noite, a casa quieta: o Miguel sozinho no sofá, o relógio da cozinha
+[cena: casa-quieta]
+Miguel (tristeza): Now Dad lives across town, and at home everything got so quiet that I can hear the kitchen clock at night.
+
+[cena: ilha-flutuante]
+God: Can I tell you about a boy who had to leave his father's house? {Miguel: curioso}
+
+Miguel (curioso): Who?
+
+# Agar e o menino Ismael saem pelo deserto com pão e um odre de água
+[cena: agar-deserto]
+[versiculo: Genesis 21:14 | And Abraham rose up early in the morning, and took bread, and a bottle of water, and gave it unto Hagar... and the child, and sent her away.]
+God: His name was Ishmael. One morning his mother Hagar had to take him and go, so they walked into the desert of Beersheba with some bread and 1 bottle of water.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): Just 1 bottle?
+
+# o odre vazio; o menino deitado à sombra de um arbusto; Agar senta longe e chora
+[cena: agar-arbusto]
+[versiculo: Genesis 21:16 | And she went, and sat her down over against him a good way off... and lift up her voice, and wept.]
+God: And it ran out. Hagar laid the boy under a bush, sat down far away, and cried, because she couldn't bear to watch.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Did he die?
+
+# a luz (Deus) desce até o menino debaixo do arbusto
+[cena: agar-ouvi]
+[versiculo: Genesis 21:17 | And God heard the voice of the lad.]
+God: No. Because I heard him. It is written, "God heard the voice of the lad." Not the mother. The boy.
+
+[cena: ilha-flutuante]
+Miguel (comovido): You heard the kid.
+
+# o poço aparece; Agar corre, enche o odre e dá água ao menino
+[cena: agar-poco]
+[versiculo: Genesis 21:19 | And God opened her eyes, and she saw a well of water.]
+God: I heard the kid. Then I opened her eyes, and there was a well of water, right there.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): So You were there the whole time.
+
+# Ismael cresce e vira um arqueiro no deserto
+[cena: ismael-arqueiro]
+[versiculo: Genesis 21:20 | And God was with the lad; and he grew, and dwelt in the wilderness, and became an archer.]
+God: The whole time. And I took care of that boy every single day after that, until he grew up and became a man with a family of his own.
+
+[cena: ilha-flutuante]
+Miguel (duvida): Will my parents get back together?
+
+God: I won't promise you that, Miguel. That's their choice. But I'll promise you this: you'll never lose a Father. {Miguel: comovido}
+
+Miguel (curioso): Even on the weekends at Dad's?
+
+# o Miguel na casa do pai, jogando com ele no sofá; a luz por perto
+[cena: duas-casas]
+God: Every weekend. In both houses. I hear you there too.
+
+[cena: ilha-flutuante]
+Miguel (comovido): Then I'll stop blaming myself.
+
+God: Good. It was never your fault, Miguel. And you're never alone.

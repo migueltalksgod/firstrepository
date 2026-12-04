@@ -1,0 +1,1 @@
+{"texto":"[sad] But they always fought after I got a bad grade. [short pause] Or when my room was a mess. [short pause] If I'd been better… maybe they'd still be together.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[seriously] [slowly] And it ran out. [short pause] Hagar laid the boy under a bush… sat down far away… and cried… because she couldn't bear to watch.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

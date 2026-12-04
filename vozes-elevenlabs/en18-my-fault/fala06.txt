@@ -1,0 +1,1 @@
+{"texto":"[firmly] [warmly] Listen to Me. You're not the reason. [short pause] A crack in a wall… doesn't come from the picture hanging on it.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
