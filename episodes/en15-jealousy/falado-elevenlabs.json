@@ -1,31 +1,41 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers]. Miguel: respectful, humble; frustration only light ([a little frustrated]), never shouting.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85
+    }
+  },
   "fala01": "[hesitant] [respectfully] Dad… is it wrong to be happy when someone else loses?",
-  "fala02": "[knowingly] [warmly] Someone… or Lucas?",
-  "fala03": "[embarrassed] …Okay. Lucas.",
+  "fala02": "[knowingly] [warmly] Someone? [short pause] Or Lucas?",
+  "fala03": "[embarrassed] Okay. [short pause] It's Lucas.",
   "fala04": "[sheepishly] The coach picked him as captain instead of me… and today his team lost… and I was happy.",
   "fala05": "[calmly] And how did you feel afterward?",
-  "fala06": "[thoughtful] Kind of weird. [short pause] [a little frustrated] But it's unfair, Father… I practice a lot more than him.",
-  "fala07": "[calmly] Once, a boy got a beautiful coat from his father… because his father loved him. [short pause] But his older brothers looked at it and thought… “Dad loves him more.”",
+  "fala06": "[thoughtful] Kind of weird. [short pause] [a little frustrated] But it's unfair, Father… I practice a lot more than he does.",
+  "fala07": "[calmly] Once, a boy got a beautiful coat from his father… because his father loved him. [short pause] But his ten older brothers looked at it and thought… “Dad loves him more.”",
   "fala08": "[curious] Did he?",
-  "fala09": "[firmly] [warmly] He loved every one of them the same… but jealousy never listens to what a father says. [short pause] It just keeps score.",
-  "fala10": "[seriously] [slowly] First they stopped talking to him. Then they mocked him. [short pause] And one day, they threw him into a pit… and sold him for twenty pieces of silver.",
+  "fala09": "[firmly] [warmly] He loved every one of them the same… but jealousy doesn't listen to what a father says, and it never will. [short pause] It just keeps score.",
+  "fala10": "[seriously] [slowly] First they stopped talking to him… then they mocked him day after day… and one day they threw him into a pit… and sold him for twenty pieces of silver.",
   "fala11": "[surprised] Their own brother? Over a coat?",
-  "fala12": "[firmly] Over a feeling they fed every single day… until it was bigger than their love for him.",
-  "fala13": "[ashamed] [slowly] …So I'm like his brothers?",
-  "fala14": "[gently] [firmly] You're a boy with a weed in his heart, Miguel. [short pause] What do you do with a weed while it's small?",
-  "fala15": "[thoughtful] Pull it out?",
+  "fala12": "[firmly] Over a feeling they'd fed every single day… until it was bigger than their love for him.",
+  "fala13": "[ashamed] [slowly] So I'm like his brothers?",
+  "fala14": "[gently] [firmly] You're a boy with a weed in your heart, Miguel. [short pause] What do you do with a weed while it's small?",
+  "fala15": "[thoughtful] I pull it out?",
   "fala16": "[firmly] Right away. [short pause] Before the roots go deep.",
   "fala17": "[curious] [respectfully] But how do I pull out a feeling?",
   "fala18": "[warmly] Do you know how the boy's story ends?",
-  "fala19": "[calmly] Years later, he ruled over Egypt. [short pause] His brothers came to him hungry… begging for food. [short pause] He could have punished them.",
-  "fala20": "[sheepishly] I think I would have…",
-  "fala21": "[chuckles softly] [warmly] I know. [short pause] But he cried, embraced them, and took care of their families. He understood that I had a plan for each one of them. [short pause] No one had to lose for another to be loved.",
-  "fala22": "[moved] [slowly] So Lucas being captain… doesn't mean You love me less?",
+  "fala19": "[calmly] About twenty years later he ruled over all of Egypt… and the same brothers who'd sold him came to him hungry, begging for food. [short pause] He could've punished them.",
+  "fala20": "[sheepishly] I think I would've.",
+  "fala21": "[chuckles softly] [warmly] I know you would. [short pause] But he cried. He embraced them and took care of their families for years… because he'd understood that I had a plan for each one of them. [short pause] No one had to lose for another to be loved.",
+  "fala22": "[moved] [slowly] So Lucas being captain doesn't mean You love me less?",
   "fala23": "[tenderly] [firmly] No, my son. [short pause] I didn't make you to be Lucas. I made you to be you.",
   "fala24": "[respectfully] And what do I do now?",
   "fala25": "[warmly] [firmly] Tomorrow, go to Lucas and tell him… “good game.” [short pause] And mean it.",
   "fala26": "[hesitant] Even if I don't feel like it?",
-  "fala27": "[warmly] Especially then. [short pause] Every time you celebrate another, you tear out a root. [short pause] And I am with you, Miguel. Always."
+  "fala27": "[warmly] Especially then. [short pause] Every time you celebrate someone else, even when it costs you, you tear out a root that jealousy tried to plant in your heart. [short pause] And I'm with you, Miguel. Always."
 }

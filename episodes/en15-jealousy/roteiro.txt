@@ -10,11 +10,11 @@ expressao_inicial: vergonha
 expressao_final: comovido
 cauda: 5
 
-Miguel (vergonha): Dad… is it wrong to be happy when someone else loses?
+Miguel (vergonha): Dad, is it wrong to be happy when someone else loses?
 
-God: Someone… or Lucas? {Miguel: timido}
+God: Someone? Or Lucas? {Miguel: timido}
 
-Miguel (timido): …Okay. Lucas.
+Miguel (timido): Okay. It's Lucas.
 
 # o técnico escolhe o Lucas como capitão; depois o time do Lucas perde; o Miguel sorri de canto e fica sem graça
 [cena: escola-capitao]
@@ -23,35 +23,35 @@ Miguel (vergonha): The coach picked him as captain instead of me, and today his 
 [cena: ilha-flutuante]
 God: And how did you feel afterward? {Miguel: pensativo}
 
-Miguel (preocupacao): Kind of weird. But it's unfair, Father… I practice a lot more than him.
+Miguel (preocupacao): Kind of weird. But it's unfair, Father. I practice a lot more than he does.
 
 # Jacó dá a túnica colorida ao filho; os irmãos olham de longe, de braços cruzados
 [cena: jose-tunica]
-God: Once, a boy got a beautiful coat from his father, because his father loved him. But his older brothers looked at it and thought, "Dad loves him more."
+God: Once, a boy got a beautiful coat from his father, because his father loved him. But his 10 older brothers looked at it and thought, "Dad loves him more."
 
 [cena: ilha-flutuante]
 Miguel (curioso): Did he?
 
 [cena: jose-tunica]
-God: He loved every one of them the same, but jealousy never listens to what a father says. It just keeps score.
+God: He loved every one of them the same, but jealousy doesn't listen to what a father says, and it never will. It just keeps score.
 
 # os irmãos jogam o menino no poço; o mercador paga as vinte moedas de prata
 [cena: jose-vendido]
-God: First they stopped talking to him. Then they mocked him. And one day, they threw him into a pit… and sold him for twenty pieces of silver.
+God: First they stopped talking to him, then they mocked him day after day, and one day they threw him into a pit and sold him for 20 pieces of silver.
 
 [cena: ilha-flutuante]
 Miguel (espanto): Their own brother? Over a coat?
 
-God: Over a feeling they fed every single day until it was bigger than their love for him. {Miguel: tristeza}
+God: Over a feeling they'd fed every single day, until it was bigger than their love for him. {Miguel: tristeza}
 
-Miguel (vergonha): …So I'm like his brothers?
+Miguel (vergonha): So I'm like his brothers?
 
 # uma erva daninha no meio de um canteiro de flores; a mão a arranca pela raiz enquanto é pequena
 [cena: erva-daninha]
-God: You're a boy with a weed in his heart, Miguel. What do you do with a weed while it's small?
+God: You're a boy with a weed in your heart, Miguel. What do you do with a weed while it's small?
 
 [cena: ilha-flutuante]
-Miguel (pensativo): Pull it out?
+Miguel (pensativo): I pull it out?
 
 God: Right away. Before the roots go deep.
 
@@ -61,16 +61,16 @@ God: Do you know how the boy's story ends? {Miguel: curioso}
 
 # o menino, agora governador do Egito; os irmãos ajoelhados pedindo comida
 [cena: jose-egito]
-God: Years later, he ruled over Egypt. His brothers came to him hungry, begging for food. He could have punished them.
+God: About 20 years later he ruled over all of Egypt, and the same brothers who'd sold him came to him hungry, begging for food. He could've punished them.
 
 [cena: ilha-flutuante]
-Miguel (timido): I think I would have…
+Miguel (timido): I think I would've.
 
 [cena: jose-egito]
-God: (chuckles) I know. But he cried, embraced them, and took care of their families. He understood that I had a plan for each one of them. No one had to lose for another to be loved.
+God: (chuckles) I know you would. But he cried. He embraced them and took care of their families for years, because he'd understood that I had a plan for each one of them. No one had to lose for another to be loved.
 
 [cena: ilha-flutuante]
-Miguel (comovido): So Lucas being captain… doesn't mean You love me less?
+Miguel (comovido): So Lucas being captain doesn't mean You love me less?
 
 God: No, my son. I didn't make you to be Lucas. I made you to be you. {Miguel: brilho}
 
@@ -83,4 +83,4 @@ God: Tomorrow, go to Lucas and tell him "good game." And mean it.
 [cena: ilha-flutuante]
 Miguel (preocupacao): Even if I don't feel like it?
 
-God: Especially then. Every time you celebrate another, you tear out a root. And I am with you, Miguel. Always.
+God: Especially then. Every time you celebrate someone else, even when it costs you, you tear out a root that jealousy tried to plant in your heart. And I'm with you, Miguel. Always.
