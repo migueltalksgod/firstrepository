@@ -30,6 +30,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - **Miguel**: moletom amarelo, calça azul-escura, tênis brancos, **cabelo castanho cacheado volumoso** (o cacheado original — o usuário testou um corte curto e REJEITOU), rosto quase quadrado, olhos pretos chapados com brilho branco, sobrancelhas em bloco.
 - **Sentado com as pernas ESTICADAS para frente** (sola do tênis virada para a câmera) — nunca joelhos dobrados (`PERNA_ESTICADA` em `characters/miguel.js`).
 - **Braços RETOS** (cotovelo esticado) em todos os gestos da conversa, sem exceção (nem "queixo"/"peito"). Os gestos só mudam o ângulo do ombro (`GESTOS` em `engine/lib/acting.js`). Cenas de ação (bicicleta, lâmpada, quarto) têm pose própria.
+- 🆕 **1ª fala do Miguel é SEMPRE uma dúvida/pergunta** (pedido do usuário, todos os vídeos novos), como nos vídeos 5 e 13 — nunca uma afirmação ou confissão. O detalhe pessoal vem na 2ª fala dele, depois da resposta curta de Deus.
 - 🆕 **Miguel humilde e respeitoso (pedido do usuário, todos os vídeos novos)**: ele é um menino cristão que respeita Deus.
   Pode mostrar frustração/tristeza com MODERAÇÃO; nada de explosão. Na voz: nada de `[angry]`, `[shouting]`, `[annoyed]`,
   `[shocked]` fortes — use `[a little frustrated]`, `[hesitant]`, `[respectfully]`, `[sheepishly]`. Na animação: evite `indignado`,
