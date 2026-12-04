@@ -36,6 +36,7 @@ import * as Rua from "./assets/scenes/rua-bicicleta.js";
 import * as Miguel from "./assets/characters/miguel.js";
 import { criar } from "./assets/engine/lib/elenco.js";
 import * as Cen from "./assets/engine/lib/cenario.js";
+import { montarChiqueiro } from "./assets/scenes/porcos.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -434,6 +435,36 @@ window.TOMADAS["05-flashback-rua"] = () => {
       W8.cena.atualizar(2, {}); W8.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
       olhar(V(-1.7, 3.0, 4.6), V(-0.35, 2.75, -0.2), 50, 1080, 1920);
       compor(W8.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb do vídeo 8 (v2): o Miguel sentado num balde virado no meio do chiqueiro do filho pródigo, roupa com lama,
+// porcos em volta (um cheirando o tênis dele), envergonhado — "caí de novo no mesmo lugar"
+{
+  const CQ = montarChiqueiro(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(CQ.root);
+  const m = Miguel.construir(THREE, kit); m.root.position.set(0.6, 0.62, 2.2); m.root.rotation.y = -0.15; sc.add(m.root);
+  const balde = kit.box(0.9, 0.62, 0.8, 0x6a6a72, { radius: 0.1 }); balde.position.set(0.6, 0.31, 2.1); sc.add(balde);
+  const lama = new kit.Batch({ radius: 0.04 });
+  [[0.28, 0.9, 0.5], [-0.3, 1.2, 0.48], [0.32, 1.35, 0.5], [-0.15, 0.72, 0.5]].forEach(([x, y, z]) => lama.add(x, y, z, 0.26, 0.2, 0.06, 0x5a4026));
+  const lm = lama.build(); lm.position.copy(m.root.position).add(new THREE.Vector3(0, -0.62, 0)); lm.rotation.y = m.root.rotation.y; sc.add(lm);
+  // porquinhos extras perto dele
+  const porco = (x, z, ry, s = 1) => { const g = new THREE.Group();
+    const c = kit.box(1.3 * s, 0.8 * s, 0.85 * s, 0xf0a0a8, { radius: 0.2 }); c.position.y = 0.6 * s; g.add(c);
+    const h = kit.box(0.6 * s, 0.55 * s, 0.6 * s, 0xf0a0a8, { radius: 0.15 }); h.position.set(0.85 * s, 0.7 * s, 0); g.add(h);
+    const f = kit.box(0.15 * s, 0.25 * s, 0.32 * s, 0xe07a8a, { radius: 0.05 }); f.position.set(1.18 * s, 0.62 * s, 0); g.add(f);
+    for (const k of [-1, 1]) { const o = kit.box(0.12 * s, 0.18 * s, 0.15 * s, 0xe07a8a, { radius: 0.03 }); o.position.set(0.8 * s, 1.05 * s, k * 0.22 * s); g.add(o);
+      const olho = kit.box(0.08 * s, 0.1 * s, 0.04 * s, 0x1a1414); olho.position.set(1.13 * s, 0.85 * s, k * 0.16 * s); g.add(olho); }
+    for (const [px, pz] of [[0.4, 0.3], [0.4, -0.3], [-0.4, 0.3], [-0.4, -0.3]]) { const p = kit.box(0.18 * s, 0.35 * s, 0.18 * s, 0xe08a94, { radius: 0.04 }); p.position.set(px * s, 0.17 * s, pz * s); g.add(p); }
+    g.position.set(x, 0, z); g.rotation.y = ry; sc.add(g); return g; };
+  porco(3.0, 3.3, Math.PI * 0.9, 0.85);   // cheirando o tênis
+  porco(-1.4, 2.0, -0.4, 0.95);
+  const fill = new THREE.PointLight(0xffe6c8, 3.5, 7, 1.4); fill.position.set(-0.6, 3.2, 4.6); sc.add(fill);
+  [["17-thumb-ep8-chiqueiro-vergonha", "vergonha", { yaw: -0.2, pitch: 0.12, ex: -0.03, ey: -0.02 }], ["17-thumb-ep8-chiqueiro-triste", "tristeza", { yaw: -0.25, pitch: 0.05, ex: -0.03, ey: -0.01 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      CQ.atualizar(1.3); m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-1.0, 3.3, 8.4), V(0.5, 2.75, 2.0), 52, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
     };
   });
 }
