@@ -424,6 +424,19 @@ window.TOMADAS["05-flashback-rua"] = () => {
   const x = pz.pos.x;
   olhar(V(x + 4.6, 2.2, -2.1), V(x + 0.3, 1.5, 1.6), 46, 1080, 1920); compor(rua.scene, 1080, 1920, 1.0).render();
 };
+// thumb do vídeo 8 ("I did it again"): Miguel envergonhado, cabisbaixo, na ilha à noite; espaço no topo para o título
+{
+  const W8 = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const fill8 = new THREE.PointLight(0xffe2c0, 3.2, 6, 1.5); fill8.position.set(-1.3, 2.9, 1.8); W8.scene.add(fill8);
+  [["16-thumb-ep8-vergonha", "vergonha", { yaw: -0.25, pitch: 0.3, ex: -0.03, ey: -0.04 }], ["16-thumb-ep8-triste", "tristeza", { yaw: -0.3, pitch: 0.22, ex: -0.03, ey: -0.04 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      W8.cena.atualizar(2, {}); W8.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-1.7, 3.0, 4.6), V(-0.35, 2.75, -0.2), 50, 1080, 1920);
+      compor(W8.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
