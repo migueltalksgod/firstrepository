@@ -5,7 +5,7 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: Was it *my fault* my parents split up?
 marca: MIGUEL & GOD
 sem_livros: sim
-teaser: agar-arbusto 2
+teaser: agar-arbusto 1
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5

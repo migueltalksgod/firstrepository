@@ -5,7 +5,7 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: Will heaven be *boring*?
 marca: MIGUEL & GOD
 sem_livros: sim
-teaser: cidade-ouro 2
+teaser: cidade-ouro 1
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5
