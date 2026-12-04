@@ -14,12 +14,13 @@ export const PLANOS = {
   gancho: (THREE, a, u) => {
     // pedido do usuário: começa já PERTO do Miguel (meio corpo) e faz um zoom curto e mais rápido até o rosto
     // pedido do usuário (2ª versão): começa mais longe (não tanto) e vem num zoom rápido até o Miguel
-    // pedido do usuário (3ª versão, a partir do vídeo 15): começa BEM mais longe e o zoom dura a 1ª fala inteira —
-    // a câmera chega no Miguel quando ele está terminando a pergunta; aí corta para outro ângulo na resposta de Deus.
+    // pedido do usuário (versão final, a partir do vídeo 15): começa na MESMA distância do vídeo 5 (Miguel de corpo
+    // inteiro, já perto) e faz um zoom LENTO e progressivo que dura a 1ª fala inteira — chega perto do Miguel quando
+    // ele termina a frase; na resposta de Deus troca o ângulo.
     const u2 = Math.min(1, u * 1.08);
-    const k = u2 * u2 * (3 - 2 * u2) * 0.35 + (1 - Math.pow(1 - u2, 2)) * 0.65;
-    const de = v(THREE, -4.6, 3.0, 22.0), ate = v(THREE, -0.75, 0.15, 4.3);
-    const alvoDe = v(THREE, 0.15, -0.3, 0), alvoAte = v(THREE, 0, -0.5, 0);
+    const k = u2 * (0.6 + 0.4 * u2 * (3 - 2 * u2)) ;
+    const de = v(THREE, -1.5, 0.5, 7.4), ate = v(THREE, -0.75, 0.15, 4.3);
+    const alvoDe = v(THREE, 0.15, 0.05, 0), alvoAte = v(THREE, 0, -0.5, 0);
     return {
       pos: a.rosto.clone().add(de.lerp(ate, k)),
       alvo: a.rosto.clone().add(alvoDe.lerp(alvoAte, k)),
