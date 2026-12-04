@@ -1,0 +1,81 @@
+titulo: Why do I suffer before it happens?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why do I suffer *before it happens*?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: barco-tempestade 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, why do I suffer for something that's still 3 days away?
+
+God: Is this about Monday? {Miguel: surpresa}
+
+# o Miguel imagina a escola nova: todos em grupos, ninguém fala com ele, ele perdido no pátio
+[cena: escola-nova]
+Miguel (tristeza): Yes. I already lived it forty times in my head. All forty went wrong. I walk into the new school, nobody talks to me, I sit alone, I get lost looking for my class.
+
+[cena: ilha-flutuante]
+God: Forty Mondays. And the real one hasn't even started. {Miguel: preocupacao}
+
+Miguel (preocupacao): I know. But I can't stop. Can't You just skip it?
+
+# o barco no meio da tempestade, ondas entrando, os discípulos apavorados
+[cena: barco-tempestade]
+[versiculo: Mark 4:37 | And there arose a great storm of wind, and the waves beat into the ship, so that it was now full.]
+God: Do you remember the night My disciples were in a boat and a storm hit the lake?
+
+[cena: ilha-flutuante]
+Miguel (curioso): The one where Jesus was sleeping?
+
+# os discípulos acordam Jesus, que dormia na popa
+[cena: barco-acorda]
+[versiculo: Mark 4:38 | And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?]
+God: Yes. The waves were crashing into the boat. They woke Him up shouting, "Teacher, don't You care that we're going to drown?"
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): I'd shout too.
+
+God: (chuckles) I know you would. They were sure they'd die. In their heads, the boat had already sunk.
+
+# Jesus se levanta, ergue os braços: o vento para, o mar fica liso, o céu abre
+[cena: barco-calma]
+[versiculo: Mark 4:39 | And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.]
+God: Then Jesus stood up and said, "Peace, be still." And the wind stopped. Completely.
+
+[cena: ilha-flutuante]
+Miguel (admirado): So the thing they were scared of never happened.
+
+God: Never. They suffered a shipwreck that ended in calm water. {Miguel: pensativo}
+
+Miguel (preocupacao): But what if Monday really goes wrong?
+
+# mochilas empilhadas nas costas do Miguel (a de amanhã em cima da de hoje); depois só fica uma
+[cena: mochilas]
+God: Then you'll face one Monday. Not forty. Carrying tomorrow today is like strapping tomorrow's backpack on top of today's. Your back was made for one day at a time.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): That's why I'm so tired.
+
+God: That's why. I give you strength for today. Tomorrow's strength comes with tomorrow. {Miguel: atento}
+
+Miguel (curioso): So what do I do tonight?
+
+# no quarto à noite, o Miguel ora; as quarenta "segundas-feiras" (folhas de calendário) sobem e saem pela janela; ele boceja e sorri
+[cena: entrega-noite]
+God: Tonight you give Me Monday. All forty of them. And you sleep.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): And when I walk into that school?
+
+# a porta da escola nova; a luz de Deus já está lá, esperando
+[cena: escola-porta]
+God: You won't walk in alone. I'll be there before you open the door.
+
+[cena: ilha-flutuante]
+Miguel (sorriso): Okay. Just one Monday, then.
+
+God: Just one. And I'm already in it.
