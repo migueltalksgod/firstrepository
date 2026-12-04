@@ -16,7 +16,7 @@ God: Someone? Or Lucas? {Miguel: timido}
 
 Miguel (timido): Okay. It's Lucas.
 
-# o técnico escolhe o Lucas como capitão; depois o time do Lucas perde; o Miguel sorri de canto e fica sem graça
+# o técnico põe a braçadeira no Lucas; depois o time dele perde e o Miguel dá um sorrisinho de canto
 [cena: escola-capitao]
 Miguel (vergonha): The coach picked him as captain instead of me, and today his team lost, and I was happy.
 
@@ -25,18 +25,23 @@ God: And how did you feel afterward? {Miguel: pensativo}
 
 Miguel (preocupacao): Kind of weird. But it's unfair, Father. I practice a lot more than he does.
 
-# Jacó dá a túnica colorida ao filho; os irmãos olham de longe, de braços cruzados
+# Jacó dá a túnica de muitas cores ao filho; os irmãos olham de braços cruzados
 [cena: jose-tunica]
+[versiculo: Genesis 37:3 | Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours.]
 God: Once, a boy got a beautiful coat from his father, because his father loved him. But his 10 older brothers looked at it and thought, "Dad loves him more."
 
 [cena: ilha-flutuante]
 Miguel (curioso): Did he?
 
-[cena: jose-tunica]
+# os irmãos de cara fechada; um risca marcas numa pedra (o placar)
+[cena: jose-irmaos]
+[versiculo: Genesis 37:4 | And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him.]
 God: He loved every one of them the same, but jealousy doesn't listen to what a father says, and it never will. It just keeps score.
 
-# os irmãos jogam o menino no poço; o mercador paga as vinte moedas de prata
+# zombaria, o poço seco, as vinte moedas de prata
 [cena: jose-vendido]
+[versiculo: Genesis 37:24 | And they took him, and cast him into a pit: and the pit was empty, there was no water in it.]
+[versiculo2: Genesis 37:28 | ...and sold Joseph to the Ishmeelites for twenty pieces of silver: and they brought Joseph into Egypt. @sold]
 God: First they stopped talking to him, then they mocked him day after day, and one day they threw him into a pit and sold him for 20 pieces of silver.
 
 [cena: ilha-flutuante]
@@ -46,7 +51,7 @@ God: Over a feeling they'd fed every single day, until it was bigger than their 
 
 Miguel (vergonha): So I'm like his brothers?
 
-# uma erva daninha no meio de um canteiro de flores; a mão a arranca pela raiz enquanto é pequena
+# a erva daninha crescendo no meio do canteiro em forma de coração
 [cena: erva-daninha]
 God: You're a boy with a weed in your heart, Miguel. What do you do with a weed while it's small?
 
@@ -59,14 +64,18 @@ Miguel (duvida): But how do I pull out a feeling?
 
 God: Do you know how the boy's story ends? {Miguel: curioso}
 
-# o menino, agora governador do Egito; os irmãos ajoelhados pedindo comida
+# José governador do Egito; os irmãos se curvam com o rosto em terra
 [cena: jose-egito]
+[versiculo: Genesis 42:6 | And Joseph was the governor over the land... and Joseph's brethren came, and bowed down themselves before him with their faces to the earth.]
 God: About 20 years later he ruled over all of Egypt, and the same brothers who'd sold him came to him hungry, begging for food. He could've punished them.
 
 [cena: ilha-flutuante]
 Miguel (timido): I think I would've.
 
-[cena: jose-egito]
+# José chora e abraça os irmãos; as famílias recebem pão
+[cena: jose-abraco]
+[versiculo: Genesis 45:15 | Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him.]
+[versiculo2: Genesis 50:20 | But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is at this day, to save much people alive. @plan]
 God: (chuckles) I know you would. But he cried. He embraced them and took care of their families for years, because he'd understood that I had a plan for each one of them. No one had to lose for another to be loved.
 
 [cena: ilha-flutuante]
@@ -76,7 +85,7 @@ God: No, my son. I didn't make you to be Lucas. I made you to be you. {Miguel: b
 
 Miguel (atento): And what do I do now?
 
-# no pátio, o Miguel vai até o Lucas e diz "good game"; toca-aqui
+# no pátio, o Miguel e o Lucas: toca-aqui
 [cena: good-game]
 God: Tomorrow, go to Lucas and tell him "good game." And mean it.
 

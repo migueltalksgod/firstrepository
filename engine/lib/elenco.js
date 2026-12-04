@@ -116,6 +116,15 @@ export const FIGURINOS = {
   irmao2: { adulto: true, escala: 1.08, pele: "media", semente: 43, cabelo: { estilo: "cacheado", cor: PRETO }, barba: [0x241a14], roupa: { tunica: true, tronco: 0x3a6aa8, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   irmao3: { adulto: true, escala: 1.04, pele: "media", semente: 44, cabelo: { estilo: "curto", cor: CAST }, roupa: { tunica: true, tronco: 0x4a8a5a, colete: 0x2a5a3a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   // Pedro: barba cheia grisalha-castanha, túnica azul-acinzentada e manto marrom
+  // Ep15 (José do Egito): José jovem com a túnica colorida (listras adicionadas na cena), José governador, Lucas e o técnico
+  jose: { adulto: true, escala: 0.92, pele: "media", semente: 151, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, roupa: { tunica: true, tronco: 0xe8b830, manga: 0x2a6ab8, cinto: 0xc8302a, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
+  joseEgito: { adulto: true, pele: "media", semente: 152, cabelo: { estilo: "curto", cor: PRETO }, roupa: { tunica: true, tronco: 0xf6f2e6, faixa: 0xe8b84a, cinto: 0xe8b84a, sandalia: 0xc89a3a } },
+  irmao4: { adulto: true, escala: 1.06, pele: "media", semente: 153, cabelo: { estilo: "curto", cor: PRETO }, barba: [0x241a14], roupa: { tunica: true, tronco: 0x8a6a3a, colete: 0x5a3a20, cinto: 0x3e2a18, sandalia: 0x7a4a26 } },
+  irmao5: { adulto: true, escala: 1.1, pele: "media", semente: 154, cabelo: { estilo: "cacheado", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tunica: true, tronco: 0x6a7a8a, cinto: 0x3e2a18, sandalia: 0x7a4a26 } },
+  lucas: { pele: "clara", semente: 155, cabelo: { estilo: "curto", cor: [0xd9a45a, 0xc8934a, 0xe4b46a] }, roupa: { tronco: 0xd8302a, mangaCurta: true, estampa: { cor: 0xffffff, w: 0.3, h: 0.3 }, calca: 0x2a2a33, shorts: true, meia: 0xffffff, sapato: 0xffffff } },
+  colega1: { pele: "morena", semente: 156, cabelo: { estilo: "cacheado", cor: PRETO }, roupa: { tronco: 0xd8302a, mangaCurta: true, calca: 0x2a2a33, shorts: true, meia: 0xffffff, sapato: 0x222222 } },
+  colega2: { pele: "clara", semente: 157, cabelo: { estilo: "curto", cor: CAST }, roupa: { tronco: 0xd8302a, mangaCurta: true, calca: 0x2a2a33, shorts: true, meia: 0xffffff, sapato: 0xffffff } },
+  tecnico: { adulto: true, pele: "clara", semente: 158, bone: { cor: 0x2a3a6a, virado: false }, cabelo: { estilo: "curto", cor: CAST_ESCURO }, roupa: { tronco: 0x2a3a6a, calca: 0x3a3a48, sapato: 0xffffff } },
   pedro: { adulto: true, pele: "media", semente: 45, cabelo: { estilo: "curto", cor: [0x6a5040, 0x7a5e4a, 0x5a4434] }, barba: [0x6a5040, 0x7a5e4a, 0x8a8078], roupa: { tunica: true, tronco: 0x7a8aa0, colete: 0x6a4a2e, cinto: 0x3e2a18, sandalia: 0x6b4022 } },
   // a serva que reconhece Pedro no pátio
   serva: { adulto: true, pele: "media", semente: 46, cabelo: { estilo: "veu" }, veu: 0xb89a6a, roupa: { tunica: true, tronco: 0xd8c4a0, colete: 0x8a6a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },

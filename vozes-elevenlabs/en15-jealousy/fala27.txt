@@ -1,0 +1,1 @@
+{"texto":"[warmly] Especially then. [short pause] Every time you celebrate someone else, even when it costs you, you tear out a root that jealousy tried to plant in your heart. [short pause] And I'm with you, Miguel. Always.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

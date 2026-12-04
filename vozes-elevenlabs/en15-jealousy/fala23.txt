@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [firmly] No, my son. [short pause] I didn't make you to be Lucas. I made you to be you.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

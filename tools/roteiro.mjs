@@ -77,6 +77,9 @@ export function lerRoteiro(texto, personagensConhecidos) {
           ? Object.fromEntries(pendente.voz.split(",").map((kv) => kv.split("=").map((x) => x.trim())).map(([k, v]) => [k, isNaN(+v) ? v : +v]))
           : null,
         pausa: pendente.pausa ? parseFloat(pendente.pausa) : 0,
+        // [versiculo: Genesis 37:3 | texto] -> versículo na tela, abaixo da marca, até o fim da cena (pedido do usuário, ep15)
+        versiculo: pendente.versiculo || null,
+        versiculo2: pendente.versiculo2 || null, // 2º versículo na mesma fala: [versiculo2: Ref | texto @Palavra]
       });
       pendente = {};
       continue;

@@ -1,0 +1,1 @@
+{"texto":"[sheepishly] The coach picked him as captain instead of me… and today his team lost… and I was happy.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

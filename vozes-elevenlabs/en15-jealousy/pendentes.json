@@ -2,361 +2,325 @@
   {
     "id": "fala01",
     "personagem": "miguel",
-    "texto": "[sheepishly] God… can I tell You a secret?",
+    "texto": "[hesitant] [respectfully] Dad… is it wrong to be happy when someone else loses?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala01.mp3",
-    "assinatura": "{\"texto\":\"[sheepishly] God… can I tell You a secret?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[hesitant] [respectfully] Dad… is it wrong to be happy when someone else loses?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala02",
     "personagem": "deus",
-    "texto": "[knowingly] [warmly] You were happy when Lucas’s team lost.",
+    "texto": "[knowingly] [warmly] Someone? [short pause] Or Lucas?",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala02.mp3",
-    "assinatura": "{\"texto\":\"[knowingly] [warmly] You were happy when Lucas’s team lost.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[knowingly] [warmly] Someone? [short pause] Or Lucas?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala03",
     "personagem": "miguel",
-    "texto": "[surprised] How did You… [embarrassed] Okay. Only a little happy.",
+    "texto": "[embarrassed] Okay. [short pause] It's Lucas.",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala03.mp3",
-    "assinatura": "{\"texto\":\"[surprised] How did You… [embarrassed] Okay. Only a little happy.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[embarrassed] Okay. [short pause] It's Lucas.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala04",
-    "personagem": "deus",
-    "texto": "[playfully] How little?",
-    "voice_id": "CstacWqMhJQlnfLPxRG4",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.6,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala04.mp3",
-    "assinatura": "{\"texto\":\"[playfully] How little?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala05",
     "personagem": "miguel",
-    "texto": "[embarrassed] …Like, a lot.",
+    "texto": "[sheepishly] The coach picked him as captain instead of me… and today his team lost… and I was happy.",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala04.mp3",
+    "assinatura": "{\"texto\":\"[sheepishly] The coach picked him as captain instead of me… and today his team lost… and I was happy.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala05",
+    "personagem": "deus",
+    "texto": "[calmly] And how did you feel afterward?",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.6,
+    "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala05.mp3",
-    "assinatura": "{\"texto\":\"[embarrassed] …Like, a lot.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[calmly] And how did you feel afterward?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala06",
     "personagem": "miguel",
-    "texto": "[annoyed] The coach picked him as captain instead of me… and now everybody at school keeps saying how good he is… like I’m not even there.",
+    "texto": "[thoughtful] Kind of weird. [short pause] [a little frustrated] But it's unfair, Father… I practice a lot more than he does.",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala06.mp3",
-    "assinatura": "{\"texto\":\"[annoyed] The coach picked him as captain instead of me… and now everybody at school keeps saying how good he is… like I’m not even there.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[thoughtful] Kind of weird. [short pause] [a little frustrated] But it's unfair, Father… I practice a lot more than he does.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala07",
     "personagem": "deus",
-    "texto": "[gently] So when he lost… it felt like you won something.",
+    "texto": "[calmly] Once, a boy got a beautiful coat from his father… because his father loved him. [short pause] But his ten older brothers looked at it and thought… “Dad loves him more.”",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala07.mp3",
-    "assinatura": "{\"texto\":\"[gently] So when he lost… it felt like you won something.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[calmly] Once, a boy got a beautiful coat from his father… because his father loved him. [short pause] But his ten older brothers looked at it and thought… “Dad loves him more.”\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala08",
     "personagem": "miguel",
-    "texto": "[ashamed] Kind of. [short pause] But then I felt gross inside.",
+    "texto": "[curious] Did he?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala08.mp3",
-    "assinatura": "{\"texto\":\"[ashamed] Kind of. [short pause] But then I felt gross inside.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[curious] Did he?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala09",
     "personagem": "deus",
-    "texto": "[warmly] Do you remember Joseph? [short pause] The one with the colorful coat.",
+    "texto": "[firmly] [warmly] He loved every one of them the same… but jealousy doesn't listen to what a father says, and it never will. [short pause] It just keeps score.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala09.mp3",
-    "assinatura": "{\"texto\":\"[warmly] Do you remember Joseph? [short pause] The one with the colorful coat.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[firmly] [warmly] He loved every one of them the same… but jealousy doesn't listen to what a father says, and it never will. [short pause] It just keeps score.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala10",
     "personagem": "deus",
-    "texto": "[calmly] That coat was a gift from his father. [short pause] His ten older brothers couldn’t stand it.",
+    "texto": "[seriously] [slowly] First they stopped talking to him… then they mocked him day after day… and one day they threw him into a pit… and sold him for twenty pieces of silver.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala10.mp3",
-    "assinatura": "{\"texto\":\"[calmly] That coat was a gift from his father. [short pause] His ten older brothers couldn’t stand it.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[seriously] [slowly] First they stopped talking to him… then they mocked him day after day… and one day they threw him into a pit… and sold him for twenty pieces of silver.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala11",
-    "personagem": "deus",
-    "texto": "[calmly] Every time they saw that coat on him… they felt like their dad loved them a little less… even though he didn’t.",
-    "voice_id": "CstacWqMhJQlnfLPxRG4",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.6,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala11.mp3",
-    "assinatura": "{\"texto\":\"[calmly] Every time they saw that coat on him… they felt like their dad loved them a little less… even though he didn’t.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala12",
     "personagem": "miguel",
-    "texto": "[confused] But a coat doesn’t take love away from anybody.",
+    "texto": "[surprised] Their own brother? Over a coat?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala12.mp3",
-    "assinatura": "{\"texto\":\"[confused] But a coat doesn’t take love away from anybody.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala11.mp3",
+    "assinatura": "{\"texto\":\"[surprised] Their own brother? Over a coat?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
-    "id": "fala13",
+    "id": "fala12",
     "personagem": "deus",
-    "texto": "[gently] You’re right. [short pause] But jealousy doesn’t think. It only counts.",
+    "texto": "[firmly] Over a feeling they'd fed every single day… until it was bigger than their love for him.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala12.mp3",
+    "assinatura": "{\"texto\":\"[firmly] Over a feeling they'd fed every single day… until it was bigger than their love for him.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala13",
+    "personagem": "miguel",
+    "texto": "[ashamed] [slowly] So I'm like his brothers?",
+    "voice_id": "VCgLBmBjldJmfphyB8sZ",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala13.mp3",
-    "assinatura": "{\"texto\":\"[gently] You’re right. [short pause] But jealousy doesn’t think. It only counts.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[ashamed] [slowly] So I'm like his brothers?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala14",
     "personagem": "deus",
-    "texto": "[seriously] [slowly] It grew until one day they threw Joseph into a pit… and sold him for twenty pieces of silver.",
+    "texto": "[gently] [firmly] You're a boy with a weed in your heart, Miguel. [short pause] What do you do with a weed while it's small?",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala14.mp3",
-    "assinatura": "{\"texto\":\"[seriously] [slowly] It grew until one day they threw Joseph into a pit… and sold him for twenty pieces of silver.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[gently] [firmly] You're a boy with a weed in your heart, Miguel. [short pause] What do you do with a weed while it's small?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala15",
     "personagem": "miguel",
-    "texto": "[shocked] Their own brother? Over a coat?",
+    "texto": "[thoughtful] I pull it out?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala15.mp3",
-    "assinatura": "{\"texto\":\"[shocked] Their own brother? Over a coat?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[thoughtful] I pull it out?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala16",
     "personagem": "deus",
-    "texto": "[calmly] [slowly] It didn’t start with the pit. [short pause] It started with a look. [short pause] Then a word. [short pause] Then a plan.",
+    "texto": "[firmly] Right away. [short pause] Before the roots go deep.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala16.mp3",
-    "assinatura": "{\"texto\":\"[calmly] [slowly] It didn’t start with the pit. [short pause] It started with a look. [short pause] Then a word. [short pause] Then a plan.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[firmly] Right away. [short pause] Before the roots go deep.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala17",
     "personagem": "miguel",
-    "texto": "[ashamed] [slowly] …It started with me being happy.",
+    "texto": "[curious] [respectfully] But how do I pull out a feeling?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala17.mp3",
-    "assinatura": "{\"texto\":\"[ashamed] [slowly] …It started with me being happy.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[curious] [respectfully] But how do I pull out a feeling?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala18",
     "personagem": "deus",
-    "texto": "[tenderly] That’s why I’m telling you now… while it’s still small.",
+    "texto": "[warmly] Do you know how the boy's story ends?",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala18.mp3",
-    "assinatura": "{\"texto\":\"[tenderly] That’s why I’m telling you now… while it’s still small.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[warmly] Do you know how the boy's story ends?\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala19",
-    "personagem": "miguel",
-    "texto": "[worried] But what do I do? I can’t just turn it off.",
-    "voice_id": "VCgLBmBjldJmfphyB8sZ",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.45,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala19.mp3",
-    "assinatura": "{\"texto\":\"[worried] But what do I do? I can’t just turn it off.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala20",
     "personagem": "deus",
-    "texto": "[warmly] Twenty years later, Joseph ruled over Egypt. [short pause] His brothers came to him hungry… begging for food.",
+    "texto": "[calmly] About twenty years later he ruled over all of Egypt… and the same brothers who'd sold him came to him hungry, begging for food. [short pause] He could've punished them.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala19.mp3",
+    "assinatura": "{\"texto\":\"[calmly] About twenty years later he ruled over all of Egypt… and the same brothers who'd sold him came to him hungry, begging for food. [short pause] He could've punished them.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala20",
+    "personagem": "miguel",
+    "texto": "[sheepishly] I think I would've.",
+    "voice_id": "VCgLBmBjldJmfphyB8sZ",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala20.mp3",
-    "assinatura": "{\"texto\":\"[warmly] Twenty years later, Joseph ruled over Egypt. [short pause] His brothers came to him hungry… begging for food.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[sheepishly] I think I would've.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala21",
     "personagem": "deus",
-    "texto": "[moved] He could’ve gotten even. [short pause] He cried instead. Then he hugged every one of them… and fed their families for years.",
+    "texto": "[chuckles softly] [warmly] I know you would. [short pause] But he cried. He embraced them and took care of their families for years… because he'd understood that I had a plan for each one of them. [short pause] No one had to lose for another to be loved.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala21.mp3",
-    "assinatura": "{\"texto\":\"[moved] He could’ve gotten even. [short pause] He cried instead. Then he hugged every one of them… and fed their families for years.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[chuckles softly] [warmly] I know you would. [short pause] But he cried. He embraced them and took care of their families for years… because he'd understood that I had a plan for each one of them. [short pause] No one had to lose for another to be loved.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala22",
     "personagem": "miguel",
-    "texto": "[amazed] He forgave them? After all that?",
+    "texto": "[moved] [slowly] So Lucas being captain doesn't mean You love me less?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala22.mp3",
-    "assinatura": "{\"texto\":\"[amazed] He forgave them? After all that?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[moved] [slowly] So Lucas being captain doesn't mean You love me less?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala23",
     "personagem": "deus",
-    "texto": "[tenderly] He understood what they never did… nobody had to lose for someone else to be loved.",
+    "texto": "[tenderly] [firmly] No, my son. [short pause] I didn't make you to be Lucas. I made you to be you.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala23.mp3",
-    "assinatura": "{\"texto\":\"[tenderly] He understood what they never did… nobody had to lose for someone else to be loved.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[tenderly] [firmly] No, my son. [short pause] I didn't make you to be Lucas. I made you to be you.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala24",
     "personagem": "miguel",
-    "texto": "[moved] [slowly] So Lucas being captain… doesn’t mean You love me less.",
+    "texto": "[respectfully] And what do I do now?",
     "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala24.mp3",
-    "assinatura": "{\"texto\":\"[moved] [slowly] So Lucas being captain… doesn’t mean You love me less.\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[respectfully] And what do I do now?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala25",
     "personagem": "deus",
-    "texto": "[warmly] Not one bit. [short pause] I didn’t make you to be Lucas. I made you to be you.",
+    "texto": "[warmly] [firmly] Tomorrow, go to Lucas and tell him… “good game.” [short pause] And mean it.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala25.mp3",
-    "assinatura": "{\"texto\":\"[warmly] Not one bit. [short pause] I didn’t make you to be Lucas. I made you to be you.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[warmly] [firmly] Tomorrow, go to Lucas and tell him… “good game.” [short pause] And mean it.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   },
   {
     "id": "fala26",
-    "personagem": "deus",
-    "texto": "[warmly] Don’t feed the jealousy. Feed the friendship. [short pause] Tomorrow, tell him… “good game.”",
-    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "personagem": "miguel",
+    "texto": "[hesitant] Even if I don't feel like it?",
+    "voice_id": "VCgLBmBjldJmfphyB8sZ",
     "modelo": "eleven_v4",
     "idioma": "en",
-    "estabilidade": 0.6,
+    "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala26.mp3",
-    "assinatura": "{\"texto\":\"[warmly] Don’t feed the jealousy. Feed the friendship. [short pause] Tomorrow, tell him… “good game.”\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[hesitant] Even if I don't feel like it?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   },
   {
     "id": "fala27",
-    "personagem": "miguel",
-    "texto": "[hesitant] Even if it’s really hard?",
-    "voice_id": "VCgLBmBjldJmfphyB8sZ",
+    "personagem": "deus",
+    "texto": "[warmly] Especially then. [short pause] Every time you celebrate someone else, even when it costs you, you tear out a root that jealousy tried to plant in your heart. [short pause] And I'm with you, Miguel. Always.",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
-    "estabilidade": 0.45,
+    "estabilidade": 0.6,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala27.mp3",
-    "assinatura": "{\"texto\":\"[hesitant] Even if it’s really hard?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala28",
-    "personagem": "deus",
-    "texto": "[chuckles softly] [warmly] Especially then. That’s how you know you’re winning.",
-    "voice_id": "CstacWqMhJQlnfLPxRG4",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.6,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala28.mp3",
-    "assinatura": "{\"texto\":\"[chuckles softly] [warmly] Especially then. That’s how you know you’re winning.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala29",
-    "personagem": "miguel",
-    "texto": "[shyly] [hopeful] Can I tell You one more secret?",
-    "voice_id": "VCgLBmBjldJmfphyB8sZ",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.45,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala29.mp3",
-    "assinatura": "{\"texto\":\"[shyly] [hopeful] Can I tell You one more secret?\",\"voice_id\":\"VCgLBmBjldJmfphyB8sZ\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala30",
-    "personagem": "deus",
-    "texto": "[chuckles softly] [tenderly] I already know it. [short pause] Tell Me the secret anyway.",
-    "voice_id": "CstacWqMhJQlnfLPxRG4",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.6,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en15-jealousy/fala30.mp3",
-    "assinatura": "{\"texto\":\"[chuckles softly] [tenderly] I already know it. [short pause] Tell Me the secret anyway.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[warmly] Especially then. [short pause] Every time you celebrate someone else, even when it costs you, you tear out a root that jealousy tried to plant in your heart. [short pause] And I'm with you, Miguel. Always.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.6,\"similaridade\":0.85}"
   }
 ]

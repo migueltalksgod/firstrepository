@@ -1,0 +1,1 @@
+{"texto":"[hesitant] [respectfully] Dad… is it wrong to be happy when someone else loses?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

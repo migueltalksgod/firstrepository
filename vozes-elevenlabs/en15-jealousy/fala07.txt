@@ -1,0 +1,1 @@
+{"texto":"[calmly] Once, a boy got a beautiful coat from his father… because his father loved him. [short pause] But his ten older brothers looked at it and thought… “Dad loves him more.”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

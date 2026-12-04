@@ -1,0 +1,1 @@
+{"texto":"[firmly] [warmly] He loved every one of them the same… but jealousy doesn't listen to what a father says, and it never will. [short pause] It just keeps score.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

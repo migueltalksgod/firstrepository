@@ -1,0 +1,1 @@
+{"texto":"[calmly] About twenty years later he ruled over all of Egypt… and the same brothers who'd sold him came to him hungry, begging for food. [short pause] He could've punished them.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

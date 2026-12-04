@@ -384,6 +384,29 @@ const ganchoHtml = gancho
 const marca = meta.marca || (IDIOMA === "pt" ? "MIGUEL & DEUS" : "MIGUEL & GOD");
 const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
 
+// versículos (KJV) abaixo da marca: entram na fala marcada e saem quando a cena muda (ou no próximo versículo)
+const versos = [];
+const nzV = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+falas.forEach((f) => {
+  for (const vx of [f.versiculo, f.versiculo2]) {
+    if (!vx) continue;
+    let [ref, ...resto] = vx.split("|");
+    let texto = resto.join("|").trim(), ini = Math.max(0, f.inicio - 0.15);
+    const m = texto.match(/\s@(\S+)$/);
+    if (m) {
+      texto = texto.slice(0, m.index).trim();
+      const w = (f.palavrasTx || []).find((x) => nzV(x.texto) === nzV(m[1]));
+      if (w) ini = f.inicio + w.inicio - f.corte - 0.1; else log(`⚠ versículo: palavra "${m[1]}" não encontrada na ${f.id}`);
+    }
+    const cenaAtual = cenas.filter((c) => c.inicio <= ini + 0.2).pop();
+    if (versos.length && versos[versos.length - 1].fim > ini) versos[versos.length - 1].fim = ini;
+    versos.push({ ref: ref.trim(), texto, inicio: ini, fim: cenaAtual ? cenaAtual.fim : f.fim + 1 });
+  }
+});
+const versosHtml = versos.map((v, i) =>
+  `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vt">\u201c${esc(v.texto)}\u201d</span><span class="vr">${esc(v.ref)} (KJV)</span></div></div>`
+).join("\n    ");
+
 // clarão rápido nas trocas de cena (entrada/saída do flashback)
 const flashes = cenas.slice(1).map((c, i) =>
   `<div id="flash${i}" class="clip flash" data-start="${Math.max(0, c.inicio - 0.06).toFixed(2)}" data-duration="0.4" data-track-index="6"><div class="luz"></div></div>`
@@ -408,6 +431,10 @@ if (gancho) {
 }
 cenas.slice(1).forEach((c, i) => {
   tweens.push(`tl.fromTo("#flash${i} .luz",{opacity:0.85},{opacity:0,duration:0.36,ease:"power2.out"},${Math.max(0, c.inicio - 0.06).toFixed(3)});`);
+});
+versos.forEach((v, i) => {
+  tweens.push(`tl.fromTo("#verso${i} .caixa",{opacity:0,y:-8},{opacity:1,y:0,duration:0.35,ease:"power2.out"},${v.inicio.toFixed(3)});`);
+  tweens.push(`tl.to("#verso${i} .caixa",{opacity:0,duration:0.2,ease:"power2.in"},${Math.max(v.inicio + 0.4, v.fim - 0.22).toFixed(3)});`);
 });
 if (finalTxt) tweens.push(`tl.fromTo("#fim .t",{opacity:0,y:16},{opacity:1,y:0,duration:0.9,ease:"power3.out"},${fimIni});`);
 
@@ -436,6 +463,12 @@ const html = `<!doctype html>
     #marca { position: absolute; left: 0; top: 165px; width: ${W}px; text-align: center; z-index: 6; }
     #marca span { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.42em; color: #e9c77a;
       text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+    .verso { position: absolute; left: 0; top: 215px; width: ${W}px; padding: 0 80px; box-sizing: border-box; text-align: center; z-index: 6; }
+    .verso .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 22px 12px; border-radius: 14px;
+      background: rgba(12,9,24,0.55); opacity: 0; }
+    .verso .vt { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 39px; line-height: 1.26; color: #fff6e2;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
+    .verso .vr { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 25px; letter-spacing: 0.14em; color: #e9c77a; }
     #gancho { position: absolute; left: 0; top: 300px; width: ${W}px; padding: 0 90px; box-sizing: border-box; text-align: center; z-index: 6; }
     #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.08; color: #fff; text-transform: uppercase;
       text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }
@@ -453,6 +486,7 @@ const html = `<!doctype html>
     ${audios}
     ${marcaHtml}
     ${ganchoHtml}
+    ${versosHtml}
     ${grupos}
     ${flashes}
     ${finalHtml}
