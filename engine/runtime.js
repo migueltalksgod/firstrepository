@@ -153,7 +153,7 @@ export async function iniciar(ep, canvas, base) {
       planos = dirigir(
         falasTrecho.map((f) => ({ ...f, presenca: semCorpo.includes(f.personagem) })),
         c.fim,
-        { inicio: c.inicio, abertura: i === 0, ultimaGeral: falas[falas.length - 1].id }
+        { inicio: c.inicio, abertura: i === (ep.teaser ? 1 : 0), ultimaGeral: falas[falas.length - 1].id }
       );
     }
     return { ...c, mundo, planos };

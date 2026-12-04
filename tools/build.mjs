@@ -135,7 +135,9 @@ if (jobs.length) {
 }
 
 // ---------- 4. linha do tempo ----------
-const INICIO = 0.35, GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
+// teaser: <cena> <segundos> -> abre com uma cena rápida da história antes da conversa (formato dos reels que mais passaram da média)
+const TEASER = meta.teaser ? { id: meta.teaser.split(/\s+/)[0], dur: parseFloat(meta.teaser.split(/\s+/)[1] || "2") } : null;
+const INICIO = 0.35 + (TEASER ? TEASER.dur : 0), GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
 let t = INICIO;
 falas.forEach((f, i) => {
   const v = cache[f.id];
@@ -156,7 +158,7 @@ const duracao = +(falas[falas.length - 1].fim + CAUDA + (meta.cena_final ? 0.6 :
 log(`Duração: ${duracao}s`);
 
 // ---------- 4b. cenas (trocas de cenário) e marcos das cenas de ação ----------
-const cenas = [{ id: cenario, inicio: 0 }];
+const cenas = TEASER ? [{ id: TEASER.id, inicio: 0 }, { id: cenario, inicio: TEASER.dur }] : [{ id: cenario, inicio: 0 }];
 const marcos = {};
 falas.forEach((f) => {
   // [cena: x @Palavra] -> a cena entra no meio da fala, na sílaba inicial dessa palavra (pedido do usuário, ep2 "Vitor")
@@ -333,6 +335,7 @@ const episodio = {
   largura: W, altura: H, fps: FPS, duracao,
   cenario, cenas, marcos,
   expressaoInicial: meta.expressao_inicial || "curioso",
+  teaser: !!TEASER,
   expressaoFinal: meta.expressao_final || "pensativo",
   // "sem_livros: sim" no roteiro tira a pilha de livros ao lado do Miguel (ilha)
   semLivros: /^(sim|yes|true|1)$/i.test(meta.sem_livros || ""),
@@ -374,7 +377,7 @@ const grupos = legendas.map((g, i) => {
 
 // Título-gancho do começo: *palavra* = destaque vermelho
 const gancho = meta.gancho || "";
-const ganchoFim = Math.min(3.2, (falas[1]?.inicio ?? 3.2) - 0.3);
+const ganchoFim = Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";

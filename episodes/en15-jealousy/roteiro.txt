@@ -1,0 +1,89 @@
+titulo: Why am I happy when they lose?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why am I happy when *they lose*?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: jose-poco 2
+expressao_inicial: vergonha
+expressao_final: comovido
+cauda: 5
+
+Miguel (vergonha): God… can I tell You a secret?
+
+God: You were happy when Lucas’s team lost. {Miguel: espanto}
+
+Miguel (espanto): How did You… Okay. Only a little happy.
+
+God: How little? {Miguel: timido}
+
+Miguel (timido): …Like, a lot.
+
+# o técnico escolhe o Lucas como capitão; a turma comemora; o Miguel no banco, emburrado
+[cena: escola-capitao]
+Miguel (emburrado): The coach picked him as captain instead of me, and now everybody at school keeps saying how good he is, like I’m not even there.
+
+[cena: ilha-flutuante]
+God: So when he lost, it felt like you won something.
+
+Miguel (vergonha): Kind of. But then I felt gross inside.
+
+# Jacó dá a túnica colorida a José; os irmãos olham de braços cruzados
+[cena: jose-tunica]
+God: Do you remember Joseph? The one with the colorful coat.
+
+God: That coat was a gift from his father. His ten older brothers couldn’t stand it.
+
+God: Every time they saw that coat on him, they felt like their dad loved them a little less, even though he didn’t.
+
+[cena: ilha-flutuante]
+Miguel (duvida): But a coat doesn’t take love away from anybody.
+
+God: You’re right. But jealousy doesn’t think. It only counts.
+
+# o poço; o mercador paga as moedas de prata e leva José
+[cena: jose-vendido]
+God: It grew until one day they threw Joseph into a pit… and sold him for twenty pieces of silver.
+
+[cena: ilha-flutuante]
+Miguel (indignado): Their own brother? Over a coat?
+
+# o olhar, a palavra, o plano: os irmãos cochichando em volta da fogueira
+[cena: irmaos-plano]
+God: It didn’t start with the pit. It started with a look. Then a word. Then a plan.
+
+[cena: ilha-flutuante]
+Miguel (vergonha): …It started with me being happy.
+
+God: That’s why I’m telling you now, while it’s still small.
+
+Miguel (preocupacao): But what do I do? I can’t just turn it off.
+
+# José governador do Egito; os irmãos ajoelhados pedindo comida; ele chora e os abraça
+[cena: jose-egito]
+God: Twenty years later, Joseph ruled over Egypt. His brothers came to him hungry, begging for food.
+
+God: He could’ve gotten even. He cried instead. Then he hugged every one of them and fed their families for years.
+
+[cena: ilha-flutuante]
+Miguel (admirado): He forgave them? After all that?
+
+God: He understood what they never did: nobody had to lose for someone else to be loved. {Miguel: brilho}
+
+Miguel (comovido): So Lucas being captain… doesn’t mean You love me less.
+
+God: Not one bit. I didn’t make you to be Lucas. I made you to be you.
+
+# no pátio: o Miguel vai até o Lucas e diz "good game" com um toca-aqui
+[cena: good-game]
+God: Don’t feed the jealousy. Feed the friendship. Tomorrow, tell him “good game.”
+
+[cena: ilha-flutuante]
+Miguel (duvida): Even if it’s really hard?
+
+God: (chuckles) Especially then. That’s how you know you’re winning.
+
+Miguel (sorriso): Can I tell You one more secret?
+
+God: I already know it. Tell Me the secret anyway.
