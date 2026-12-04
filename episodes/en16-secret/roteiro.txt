@@ -1,0 +1,84 @@
+titulo: If Mom never finds out, is it still a sin?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: If nobody finds out, *is it still a sin*?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: eden-esconde 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Dad, if Mom never finds out I lied, is it still a sin?
+
+God: Is this about the blue vase? {Miguel: surpresa}
+
+# a bola bate no vaso azul, ele cai e quebra; a mãe chega e aponta para o gato
+[cena: casa-vaso]
+Miguel (tristeza): Yes, Father. 2 weeks ago I broke it playing ball in the living room. When Mom asked, I said it was the cat.
+
+# a mãe no sofá fazendo carinho no gato; o Miguel ao lado, com a mão na barriga
+[cena: casa-gato]
+God: And the cat got the blame. And ever since, every time she pets him, your stomach hurts.
+
+[cena: ilha-flutuante]
+Miguel (espanto): How do You know that?
+
+God: (chuckles) I'm God, Miguel. Can I tell you who was the first person to hide from Me? {Miguel: curioso}
+
+Miguel (curioso): Who?
+
+# Adão escondido atrás das árvores do jardim; a luz (Deus) andando no jardim
+[cena: eden-esconde]
+[versiculo: Genesis 3:8 | And they heard the voice of the LORD God walking in the garden in the cool of the day: and Adam and his wife hid themselves.]
+God: Adam. He ate the one fruit I told him not to touch, and when he heard Me walking in the garden in the cool of the day, he ran and hid behind the trees.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): From You? I don't think that works.
+
+[cena: eden-esconde]
+[versiculo: Genesis 3:9 | And the LORD God called unto Adam, and said unto him, Where art thou?]
+God: It doesn't. And I didn't come shouting. I called him. "Where art thou?"
+
+[cena: ilha-flutuante]
+Miguel (duvida): But You already knew where he was.
+
+God: I did. That question wasn't for Me, my son. It was for him. I wanted him to come out on his own. {Miguel: pensativo}
+
+Miguel (curioso): And did he?
+
+# Adão sai de trás da árvore, coberto de folhas, de cabeça baixa
+[cena: adao-sai]
+[versiculo: Genesis 3:10 | I heard thy voice in the garden, and I was afraid... and I hid myself.]
+God: He came out scared, covered in leaves, blaming Eve. But he came out.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): So a secret still counts. Even if nobody knows.
+
+# o Miguel olha a farpa na palma da mão; a pele fica vermelha
+[cena: farpa]
+God: A secret is like a splinter, Miguel. Hide it under the skin and it doesn't go away. It gets red, it's sore, and it hurts a bit more every day until somebody pulls it out.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Pulling it out hurts too.
+
+God: For 1 second. Then it starts to heal. A lie keeps you hiding for years.
+
+Miguel (tristeza): And You? Are You upset with me?
+
+# o Miguel sentado atrás da árvore do jardim; a luz chega e ele se inclina para fora
+[cena: miguel-arvore]
+God: I'm calling you, the same way I called Adam. Where are you, Miguel?
+
+Miguel (determinacao): Here, Father. Behind the tree. Tonight I'll tell Mom. And I'll say sorry to the cat.
+
+# à noite, o Miguel conta para a mãe; ela o abraça; o gato sobe no colo dele
+[cena: miguel-conta]
+[versiculo: Proverbs 28:13 | He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.]
+God: (chuckles) He'll forgive you before you finish the sentence. So will I.
+
+[cena: ilha-flutuante]
+Miguel (comovido): Even before I tell her?
+
+God: The moment you stepped out from behind the tree. Secrets count, Miguel. And so does every time you come out.

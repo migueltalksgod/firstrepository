@@ -1,0 +1,1 @@
+{"texto":"[calmly] A secret is like a splinter, Miguel. [short pause] Hide it under the skin, and it doesn't go away. It gets red… it's sore… and it hurts a bit more every day… until somebody pulls it out.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[gently] It doesn't. [short pause] And I didn't come shouting. I called him. [pause] [tenderly] “Where art thou?”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

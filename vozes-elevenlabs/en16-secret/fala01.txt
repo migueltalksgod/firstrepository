@@ -1,0 +1,1 @@
+{"texto":"[hesitant] [respectfully] Dad… if Mom never finds out I lied… is it still a sin?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

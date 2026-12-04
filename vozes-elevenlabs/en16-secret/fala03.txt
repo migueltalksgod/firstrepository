@@ -1,0 +1,1 @@
+{"texto":"[sheepishly] Yes, Father. [short pause] Two weeks ago I broke it… playing ball in the living room. [short pause] When Mom asked… I said it was the cat.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

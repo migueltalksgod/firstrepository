@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] So a secret still counts. [short pause] Even if nobody knows.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[firmly] [warmly] For one second. [short pause] Then it starts to heal. [short pause] A lie keeps you hiding for years.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

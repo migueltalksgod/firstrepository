@@ -1,0 +1,1 @@
+{"texto":"[determined] [respectfully] Here, Father. Behind the tree. [short pause] Tonight I'll tell Mom. [short pause] [lightly] And I'll say sorry to the cat.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
