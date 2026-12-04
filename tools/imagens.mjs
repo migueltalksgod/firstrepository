@@ -17,7 +17,7 @@ fs.mkdirSync(IMGS, { recursive: true });
 const copiar = (de, para) => fs.cpSync(path.join(RAIZ, de), path.join(OUT, para), { recursive: true });
 for (const d of ["engine", "characters", "scenes", "cameras", "props"]) copiar(d, `assets/${d}`);
 copiar("node_modules/three/build/three.module.js", "assets/lib/three/three.module.js");
-for (const d of ["postprocessing", "shaders", "geometries"]) copiar(`node_modules/three/examples/jsm/${d}`, `assets/lib/three/addons/${d}`);
+for (const d of ["postprocessing", "shaders", "geometries", "objects"]) copiar(`node_modules/three/examples/jsm/${d}`, `assets/lib/three/addons/${d}`);
 
 fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html><html><head><meta charset="utf-8">
 <script type="importmap">{ "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }</script>
@@ -37,6 +37,7 @@ import * as Miguel from "./assets/characters/miguel.js";
 import { criar } from "./assets/engine/lib/elenco.js";
 import * as Cen from "./assets/engine/lib/cenario.js";
 import { montarChiqueiro } from "./assets/scenes/porcos.js";
+import { construir as construirEspelho } from "./assets/scenes/espelho.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -465,6 +466,26 @@ window.TOMADAS["05-flashback-rua"] = () => {
       CQ.atualizar(1.3); m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
       olhar(V(-1.0, 3.3, 8.4), V(0.5, 2.75, 2.0), 52, 1080, 1920);
       compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb do vídeo 13 ("Why is it so hard to love myself?"): o Miguel no quarto, sentado diante do espelho,
+// triste olhando o próprio reflexo. Tomada A: por cima do ombro (o rosto no espelho); B: de lado (rosto de verdade + reflexo)
+{
+  const E13 = construirEspelho(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(E13.root);
+  const m = Miguel.construir(THREE, kit); m.root.position.set(0, 0.62, -1.8); m.root.rotation.y = Math.PI; sc.add(m.root);
+  const fill = new THREE.PointLight(0xffe2c0, 2.6, 6, 1.5); fill.position.set(0.2, 2.6, -3.3); sc.add(fill);
+  const tomadas = [
+    ["18-thumb-ep13-reflexo", "tristeza", { yaw: 0.05, pitch: 0.06, ex: 0, ey: -0.02 }, [2.2, 2.35, 0.6], [0.05, 1.75, -6.12], 40],
+    ["18-thumb-ep13-reflexo2", "tristeza", { yaw: 0.05, pitch: 0.06, ex: 0, ey: -0.02 }, [2.9, 2.5, 1.6], [-0.1, 2.25, -6.12], 46],
+    ["18-thumb-ep13-reflexo3", "preocupacao", { yaw: 0.05, pitch: 0.06, ex: 0, ey: -0.02 }, [2.2, 2.35, 0.6], [0.05, 2.35, -6.12], 44],
+  ];
+  tomadas.forEach(([n, e, o, cam, alvo, fov]) => {
+    window.TOMADAS[n] = () => {
+      E13.atualizar(1, {}); m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.05).render();
     };
   });
 }
