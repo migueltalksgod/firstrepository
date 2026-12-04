@@ -73,6 +73,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   Na conversa da ilha Deus continua sendo só voz.
 
 ### Legenda / texto na tela (estilo do vídeo de referência)
+- 🆕 **Título-gancho menor (a partir do vídeo 15)**: 62px (era 84px), mais alto (top 250px), para não tampar o rosto do Miguel durante o zoom de abertura (`#gancho` em `tools/build.mjs`).
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
 - **Etiquetas de nome com cores diferentes**: **DEUS = fundo amarelo (`#F2C230`) + texto preto**; **MIGUEL = fundo azul (`#2F7BEB`) + texto branco**. Cores em `perfil.etiqueta` de cada personagem (`characters/*.js`), aplicadas em `tools/build.mjs`. Personagem novo: definir `etiqueta: { fundo, texto }`.

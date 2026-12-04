@@ -469,8 +469,8 @@ const html = `<!doctype html>
     .verso .vt { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 39px; line-height: 1.26; color: #fff6e2;
       text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
     .verso .vr { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 25px; letter-spacing: 0.14em; color: #e9c77a; }
-    #gancho { position: absolute; left: 0; top: 300px; width: ${W}px; padding: 0 90px; box-sizing: border-box; text-align: center; z-index: 6; }
-    #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 84px; line-height: 1.08; color: #fff; text-transform: uppercase;
+    #gancho { position: absolute; left: 0; top: 250px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 6; }
+    #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.08; color: #fff; text-transform: uppercase;
       text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }
     #gancho em { font-style: normal; color: #ff3b30; }
     .flash { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; z-index: 8; pointer-events: none; }
