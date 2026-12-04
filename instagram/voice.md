@@ -26,8 +26,12 @@
 - **Format:** faceless animation. Two voices in dialogue, no narrator, no one talking
   to camera. Subtitles in karaoke style with name tags (MIGUEL blue, GOD yellow).
   A big hook title on screen in the first seconds.
-- **Miguel:** a kid. Curious, cheeky, sometimes sarcastic or annoyed, always honest.
-  Asks the "forbidden" question directly. Short lines. Calls God "Dad" / "Father" / "God".
+- **Miguel:** a Christian kid who respects God. Curious and always honest; asks the
+  "forbidden" question directly, but always speaks to God respectfully (pedido do dono
+  do canal: menos explosivo). He can show frustration or sadness when a line calls for
+  it, with moderation: a sigh, "But it's unfair, Father…", never shouting, never rude,
+  never sarcastic toward God. Prefers humble phrasing ("I think I would have…") over
+  outbursts ("I would have!"). Short lines. Calls God "Dad" / "Father" / "God".
 - **God:** calm, warm, a little playful (a soft chuckle, never mocking). Answers a
   question with a question. Uses everyday analogies (a doctor, a magic lamp, a bike
   fall) and Bible stories (Lazarus, Elijah, the Red Sea, loaves and fish, the cross).

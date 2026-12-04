@@ -1,8 +1,8 @@
-titulo: Why am I happy when they lose?
+titulo: Is it wrong to be happy when someone loses?
 idioma: en
 cenario: ilha-flutuante
 musica: assets/musica/musica-tema-suave.mp3
-gancho: Why am I happy when *they lose*?
+gancho: Is it wrong to be happy when *someone loses*?
 marca: MIGUEL & GOD
 sem_livros: sim
 teaser: jose-poco 2
@@ -10,80 +10,77 @@ expressao_inicial: vergonha
 expressao_final: comovido
 cauda: 5
 
-Miguel (vergonha): God… can I tell You a secret?
+Miguel (vergonha): Dad… is it wrong to be happy when someone else loses?
 
-God: You were happy when Lucas’s team lost. {Miguel: espanto}
+God: Someone… or Lucas? {Miguel: timido}
 
-Miguel (espanto): How did You… Okay. Only a little happy.
+Miguel (timido): …Okay. Lucas.
 
-God: How little? {Miguel: timido}
-
-Miguel (timido): …Like, a lot.
-
-# o técnico escolhe o Lucas como capitão; a turma comemora; o Miguel no banco, emburrado
+# o técnico escolhe o Lucas como capitão; depois o time do Lucas perde; o Miguel sorri de canto e fica sem graça
 [cena: escola-capitao]
-Miguel (emburrado): The coach picked him as captain instead of me, and now everybody at school keeps saying how good he is, like I’m not even there.
+Miguel (vergonha): The coach picked him as captain instead of me, and today his team lost, and I was happy.
 
 [cena: ilha-flutuante]
-God: So when he lost, it felt like you won something.
+God: And how did you feel afterward? {Miguel: pensativo}
 
-Miguel (vergonha): Kind of. But then I felt gross inside.
+Miguel (preocupacao): Kind of weird. But it's unfair, Father… I practice a lot more than him.
 
-# Jacó dá a túnica colorida a José; os irmãos olham de braços cruzados
+# Jacó dá a túnica colorida ao filho; os irmãos olham de longe, de braços cruzados
 [cena: jose-tunica]
-God: Do you remember Joseph? The one with the colorful coat.
-
-God: That coat was a gift from his father. His ten older brothers couldn’t stand it.
-
-God: Every time they saw that coat on him, they felt like their dad loved them a little less, even though he didn’t.
+God: Once, a boy got a beautiful coat from his father, because his father loved him. But his older brothers looked at it and thought, "Dad loves him more."
 
 [cena: ilha-flutuante]
-Miguel (duvida): But a coat doesn’t take love away from anybody.
+Miguel (curioso): Did he?
 
-God: You’re right. But jealousy doesn’t think. It only counts.
+[cena: jose-tunica]
+God: He loved every one of them the same, but jealousy never listens to what a father says. It just keeps score.
 
-# o poço; o mercador paga as moedas de prata e leva José
+# os irmãos jogam o menino no poço; o mercador paga as vinte moedas de prata
 [cena: jose-vendido]
-God: It grew until one day they threw Joseph into a pit… and sold him for twenty pieces of silver.
+God: First they stopped talking to him. Then they mocked him. And one day, they threw him into a pit… and sold him for twenty pieces of silver.
 
 [cena: ilha-flutuante]
-Miguel (indignado): Their own brother? Over a coat?
+Miguel (espanto): Their own brother? Over a coat?
 
-# o olhar, a palavra, o plano: os irmãos cochichando em volta da fogueira
-[cena: irmaos-plano]
-God: It didn’t start with the pit. It started with a look. Then a word. Then a plan.
+God: Over a feeling they fed every single day until it was bigger than their love for him. {Miguel: tristeza}
+
+Miguel (vergonha): …So I'm like his brothers?
+
+# uma erva daninha no meio de um canteiro de flores; a mão a arranca pela raiz enquanto é pequena
+[cena: erva-daninha]
+God: You're a boy with a weed in his heart, Miguel. What do you do with a weed while it's small?
 
 [cena: ilha-flutuante]
-Miguel (vergonha): …It started with me being happy.
+Miguel (pensativo): Pull it out?
 
-God: That’s why I’m telling you now, while it’s still small.
+God: Right away. Before the roots go deep.
 
-Miguel (preocupacao): But what do I do? I can’t just turn it off.
+Miguel (duvida): But how do I pull out a feeling?
 
-# José governador do Egito; os irmãos ajoelhados pedindo comida; ele chora e os abraça
+God: Do you know how the boy's story ends? {Miguel: curioso}
+
+# o menino, agora governador do Egito; os irmãos ajoelhados pedindo comida
 [cena: jose-egito]
-God: Twenty years later, Joseph ruled over Egypt. His brothers came to him hungry, begging for food.
-
-God: He could’ve gotten even. He cried instead. Then he hugged every one of them and fed their families for years.
+God: Years later, he ruled over Egypt. His brothers came to him hungry, begging for food. He could have punished them.
 
 [cena: ilha-flutuante]
-Miguel (admirado): He forgave them? After all that?
+Miguel (timido): I think I would have…
 
-God: He understood what they never did: nobody had to lose for someone else to be loved. {Miguel: brilho}
+[cena: jose-egito]
+God: (chuckles) I know. But he cried, embraced them, and took care of their families. He understood that I had a plan for each one of them. No one had to lose for another to be loved.
 
-Miguel (comovido): So Lucas being captain… doesn’t mean You love me less.
+[cena: ilha-flutuante]
+Miguel (comovido): So Lucas being captain… doesn't mean You love me less?
 
-God: Not one bit. I didn’t make you to be Lucas. I made you to be you.
+God: No, my son. I didn't make you to be Lucas. I made you to be you. {Miguel: brilho}
 
-# no pátio: o Miguel vai até o Lucas e diz "good game" com um toca-aqui
+Miguel (atento): And what do I do now?
+
+# no pátio, o Miguel vai até o Lucas e diz "good game"; toca-aqui
 [cena: good-game]
-God: Don’t feed the jealousy. Feed the friendship. Tomorrow, tell him “good game.”
+God: Tomorrow, go to Lucas and tell him "good game." And mean it.
 
 [cena: ilha-flutuante]
-Miguel (duvida): Even if it’s really hard?
+Miguel (preocupacao): Even if I don't feel like it?
 
-God: (chuckles) Especially then. That’s how you know you’re winning.
-
-Miguel (sorriso): Can I tell You one more secret?
-
-God: I already know it. Tell Me the secret anyway.
+God: Especially then. Every time you celebrate another, you tear out a root. And I am with you, Miguel. Always.

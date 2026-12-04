@@ -30,6 +30,11 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - **Miguel**: moletom amarelo, calça azul-escura, tênis brancos, **cabelo castanho cacheado volumoso** (o cacheado original — o usuário testou um corte curto e REJEITOU), rosto quase quadrado, olhos pretos chapados com brilho branco, sobrancelhas em bloco.
 - **Sentado com as pernas ESTICADAS para frente** (sola do tênis virada para a câmera) — nunca joelhos dobrados (`PERNA_ESTICADA` em `characters/miguel.js`).
 - **Braços RETOS** (cotovelo esticado) em todos os gestos da conversa, sem exceção (nem "queixo"/"peito"). Os gestos só mudam o ângulo do ombro (`GESTOS` em `engine/lib/acting.js`). Cenas de ação (bicicleta, lâmpada, quarto) têm pose própria.
+- 🆕 **Miguel humilde e respeitoso (pedido do usuário, todos os vídeos novos)**: ele é um menino cristão que respeita Deus.
+  Pode mostrar frustração/tristeza com MODERAÇÃO; nada de explosão. Na voz: nada de `[angry]`, `[shouting]`, `[annoyed]`,
+  `[shocked]` fortes — use `[a little frustrated]`, `[hesitant]`, `[respectfully]`, `[sheepishly]`. Na animação: evite `indignado`,
+  `emburrado` e `[gesto: protesto]`/`cruzados` contra Deus; prefira `preocupacao`, `duvida`, `timido`, `vergonha`, `pensativo`.
+- 🆕 **Deus firme, justo, amoroso, misericordioso, sábio e absoluto** (não é psicólogo). Sem diminutivos ("little root", "pouquinho").
 - 🆕 **Olhar variado** (`trilhaOlhar` em `engine/lib/acting.js`): o Miguel NÃO fica o tempo todo olhando para cima. Alterna entre
   Deus (cima), frente/lado (nunca direto na câmera), baixo, pensando e vergonha (cora + mão perto da boca). Sempre termina olhando para Deus.
   Forçar por fala: `[olhar: frente>deus]` (modos: deus, frente, frente2, lado, pensando, baixo, vergonha).
