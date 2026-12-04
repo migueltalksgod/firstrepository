@@ -1,0 +1,1 @@
+{"texto":"[warmly] I heard it. [pause] Every time you bring Me a doubt, Miguel… I come closer. [short pause] Just like I did with Thomas.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

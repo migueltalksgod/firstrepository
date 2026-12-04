@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] Let Me tell you about Thomas. After I rose from the dead… I walked into the room where My disciples were hiding behind locked doors… but Thomas wasn't there that night.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

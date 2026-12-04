@@ -1,0 +1,1 @@
+{"texto":"[warmly] Just for him. [short pause] I didn't push him away for doubting… and I didn't make him earn it. [short pause] I just came close enough… for him to touch the nail marks with his own finger.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

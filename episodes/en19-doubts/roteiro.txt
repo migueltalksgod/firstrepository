@@ -1,0 +1,95 @@
+titulo: Is it wrong that I still have doubts about God?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Is it wrong to *have doubts* about God?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: tome-maos 2
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): God, is it wrong that I still have doubts about You?
+
+God: Thomas asked Me the same thing. {Miguel: surpresa}
+
+Miguel (surpresa): Thomas? From the Bible?
+
+God: The same one. Who planted this doubt, Miguel? {Miguel: pensativo}
+
+# no pátio, o Ben ri e fala; o Miguel fica pensativo
+[cena: escola-ben]
+Miguel (preocupacao): Ben. He said God's just a story grown-ups tell kids so they won't be scared of the dark. And now, sometimes when I pray, I wonder if anyone's really listening.
+
+[cena: ilha-flutuante]
+God: I'm listening. Right now. {Miguel: comovido}
+
+Miguel (duvida): Then why do I still doubt?
+
+# a sala de portas trancadas: Jesus aparece no meio dos discípulos; o lugar de Tomé está vazio
+[cena: tome-sala]
+[versiculo: John 20:24 | But Thomas, one of the twelve, called Didymus, was not with them when Jesus came.]
+God: Let Me tell you about Thomas. After I rose from the dead, I walked into the room where My disciples were hiding behind locked doors, but Thomas wasn't there that night.
+
+[cena: ilha-flutuante]
+Miguel (surpresa): He missed it?
+
+# os discípulos contam, animados; Tomé cruza os braços e balança a cabeça
+[cena: tome-duvida]
+[versiculo: John 20:25 | Except I shall see in his hands the print of the nails... I will not believe.]
+God: Missed it. And when they told him, he said, "Except I shall see in his hands the print of the nails, I will not believe."
+
+[cena: ilha-flutuante]
+Miguel (pensativo): I think I would've said the same.
+
+# oito dias depois: Jesus estende as mãos com as marcas; Tomé se aproxima
+[cena: tome-maos]
+[versiculo: John 20:27 | Then saith he to Thomas, Reach hither thy finger, and behold my hands.]
+God: 8 days later, I came back. For him. I said, "Reach hither thy finger, and behold my hands."
+
+[cena: ilha-flutuante]
+Miguel (espanto): You came back just for him?
+
+# de perto: o dedo de Tomé quase tocando a mão de Jesus
+[cena: tome-maos]
+God: Just for him. I didn't push him away for doubting and I didn't make him earn it, I just came close enough for him to touch the nail marks with his own finger.
+
+[cena: ilha-flutuante]
+Miguel (curioso): And?
+
+# Tomé cai de joelhos diante de Jesus
+[cena: tome-joelhos]
+[versiculo: John 20:28 | And Thomas answered and said unto him, My Lord and my God.]
+God: He fell to his knees and said, "My Lord and my God."
+
+[cena: ilha-flutuante]
+Miguel (duvida): So doubting isn't a sin?
+
+# Tomé bate numa porta de madeira; a porta se abre com luz e Jesus o recebe
+[cena: tome-porta]
+God: A doubt is a knock on My door, Miguel. Knocking isn't a sin. The danger is standing outside for years and never knocking at all. Thomas knocked, and I opened.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): But You won't show me Your hands.
+
+# o Miguel no quarto, à noite, com a Bíblia aberta, orando
+[cena: quarto-ora]
+[versiculo: John 20:29 | Blessed are they that have not seen, and yet have believed.]
+God: No. But that day I said something about you. "Blessed are they that have not seen, and yet have believed."
+
+[cena: ilha-flutuante]
+
+Miguel (comovido): That's about me?
+
+# o pai ajoelhado diante de Jesus, segurando o filho, chorando
+[cena: pai-cre]
+[versiculo: Mark 9:24 | Lord, I believe; help thou mine unbelief.]
+God: About you. And on the days you doubt, there's a prayer you can pray. A father once said it to Jesus. "Lord, I believe; help thou mine unbelief."
+
+# o Miguel ora no quarto
+[cena: quarto-ora]
+Miguel (comovido): Lord, I believe. Help my unbelief.
+
+[cena: ilha-flutuante]
+God: I heard it. Every time you bring Me a doubt, Miguel, I come closer. Just like I did with Thomas.

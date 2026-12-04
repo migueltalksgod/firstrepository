@@ -1,0 +1,1 @@
+{"texto":"[firmly] [warmly] A doubt is a knock on My door, Miguel. [short pause] Knocking isn't a sin. [short pause] The danger is standing outside for years… and never knocking at all. [short pause] Thomas knocked… and I opened.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

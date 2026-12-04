@@ -1,0 +1,1 @@
+{"texto":"[tenderly] About you. [short pause] And on the days you doubt… there's a prayer you can pray. A father once said it to Jesus. [short pause] “Lord, I believe… help thou mine unbelief.”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

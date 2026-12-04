@@ -97,8 +97,9 @@ export function construir(THREE, kit) {
   root.add(sol, sol.target);
   let M = { alivio: null, forca: null };
   let C = { inicio: 0, fim: 4 };
+  const SEGS = []; // a mesma cena pode aparecer em mais de um trecho
   function atualizar(t, { marcos, inicio }) {
-    if (inicio !== undefined) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((g) => Math.abs(g.inicio - inicio) < 0.01) || { ...C, inicio };
     const ta = C.inicio + (C.fim - C.inicio) * 0.5;
     const tf = C.fim + 99; // sem amanhecer: oração à noite
     const lendo = 1 - kit.smooth(ta - 0.3, ta + 0.3, t);
@@ -131,18 +132,14 @@ export function construir(THREE, kit) {
     };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     M = { alivio: marcos?.alivio ?? null, forca: marcos?.forca ?? null };
     const ta = inicio + (fim - inicio) * 0.5, tf = fim;
+    // (ep19) planos mais abertos: o Miguel inteiro orando com a Bíblia, depois o rosto de lado
+    const meio = inicio + (fim - inicio) * 0.5;
     return [
-      // a Bíblia brilhando nas mãos (de cima, por trás do ombro)
-      { inicio, fim: inicio + (ta - inicio) * 0.5, fn: (t, u) => ({ pos: v3(1.3, 2.25 - u * 0.05, 1.3 - u * 0.15), alvo: v3(-0.05, 1.5, -0.6), fov: 40 }) },
-      // o rosto do Miguel lendo
-      { inicio: inicio + (ta - inicio) * 0.5, fim: ta, fn: (t, u) => ({ pos: v3(-0.9 + u * 0.2, 1.9, 1.8 - u * 0.3), alvo: v3(0, 1.7, -0.9), fov: 38 }) },
-      // o choro que vira alívio
-      { inicio: ta, fim: tf, fn: (t, u) => ({ pos: v3(2.4 - u * 0.5, 2.6 - u * 0.15, 3.6 - u * 0.7), alvo: v3(0, 1.45, -0.9), fov: 42 - u * 3 }) },
-      // amanhece: força
-      { inicio: tf, fim, fn: (t, u) => ({ pos: v3(-1.6 + u * 0.3, 1.6, 2.6 - u * 0.3), alvo: v3(0, 1.8, -1.0), fov: 40 }) },
+      { inicio, fim: meio, fn: (t, u) => ({ pos: v3(1.9 - u * 0.3, 2.7 - u * 0.15, 4.0 - u * 0.5), alvo: v3(0, 1.55, -0.9), fov: 44 }) },
+      { inicio: meio, fim, fn: (t, u) => ({ pos: v3(-1.8 + u * 0.3, 2.2, 3.4 - u * 0.4), alvo: v3(0, 1.75, -1.0), fov: 42 }) },
     ];
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 0.8, -0.8) }, lugares: { principal: { pos: [0, 0.69, -1.04], rotY: 0 } }, nevoa: { cor: 0x0c1022, densidade: 0.02 }, exposicao: 1.2 };

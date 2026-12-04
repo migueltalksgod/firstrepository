@@ -1,0 +1,1 @@
+{"texto":"[hesitant] Ben. [short pause] He said God's just a story grown-ups tell kids… so they won't be scared of the dark. [short pause] And now, sometimes when I pray… I wonder if anyone's really listening.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
