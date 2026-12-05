@@ -489,6 +489,19 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb do vídeo 3 ("Is God a little selfish?"): Miguel na ilha à noite, desconfiado, olhando para cima (para Deus)
+{
+  const W3 = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const fill3 = new THREE.PointLight(0xffe2c0, 3.2, 6, 1.5); fill3.position.set(-1.3, 2.9, 1.8); W3.scene.add(fill3);
+  [["19-thumb-ep3-desconfiado", "desconfiado", { yaw: -0.5, pitch: 0.38, ex: -0.04, ey: 0.04 }], ["19-thumb-ep3-ironico", "ironico", { yaw: -0.5, pitch: 0.38, ex: -0.04, ey: 0.04 }], ["19-thumb-ep3-duvida", "duvida", { yaw: -0.5, pitch: 0.38, ex: -0.04, ey: 0.04 }]].forEach(([n, e, o]) => {
+    window.TOMADAS[n] = () => {
+      W3.cena.atualizar(2, {}); W3.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
+      olhar(V(-1.8, 2.0, 3.9), V(-0.3, 2.35, -0.2), 46, 1080, 1920);
+      compor(W3.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
