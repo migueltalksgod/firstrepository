@@ -43,6 +43,8 @@ export const FIGURINOS = {
   maria: { adulto: true, pele: "media", semente: 17, cabelo: { estilo: "veu" }, veu: 0xc87a6a, roupa: { tunica: true, tronco: 0xeadcc0, colete: 0xa85a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   mae: { adulto: true, pele: "media", semente: 18, cabelo: { estilo: "veu" }, veu: 0x8a6aa8, roupa: { tunica: true, tronco: 0xe0d0b0, colete: 0x6a5a8a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   // médico (jaleco branco, estetoscópio), enfermeira, menina paciente (gorrinho), pais
+  // Jesus de médico (thumb do vídeo "selfish": o Médico que cura)
+  jesusMedico: { adulto: true, pele: "media", semente: 11, cabelo: { estilo: "volumoso", cor: [0x5a3018, 0x6b3a1e, 0x4a2612, 0x63361b] }, barba: [0x4a2612, 0x5a3018, 0x3e200f], roupa: { tronco: 0x8ac8d8, calca: 0x3a5a8a, sapato: 0xffffff, jaleco: 0xf6f6f6 }, expr: { smile: 0.5 } },
   medico: { adulto: true, pele: "clara", semente: 51, cabelo: { estilo: "curto", cor: [0x5a3a22, 0x4a2c17] }, roupa: { tronco: 0x8ac8d8, calca: 0x3a5a8a, sapato: 0xffffff, jaleco: 0xf6f6f6 }, expr: { smile: 0.5 } },
   enfermeira: { adulto: true, pele: "morena", semente: 52, cabelo: { estilo: "rabo", cor: PRETO }, roupa: { tronco: 0x6ac0b0, calca: 0x6ac0b0, sapato: 0xffffff } },
   paciente: { pele: "clara", semente: 53, gorro: 0xf08ab8, cabelo: { estilo: "careca" }, roupa: { tronco: 0xbfe0f0, calca: 0xbfe0f0, sapato: 0xffffff } },

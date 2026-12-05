@@ -528,6 +528,23 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb "A selfish God?": Miguel de braços cruzados na ilha e Jesus ao lado dele, de médico (jaleco), sorrindo
+{
+  const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+  const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); scene.add(m.root);
+  const jm = criar(THREE, kit, "jesusMedico"); scene.add(jm.root);
+  const fillJ = new THREE.PointLight(0xffe2c0, 3.0, 7, 1.5); fillJ.position.set(-0.6, 3.2, 2.6); scene.add(fillJ);
+  [["21-thumb-selfish-a", "desconfiado", [-0.6, 2.6, 7.8], [0.6, 3.35, -0.2], 50], ["21-thumb-selfish-b", "duvida", [-0.6, 2.6, 7.8], [0.6, 3.35, -0.2], 50]].forEach(([n, e, cam, alvo, fov]) => {
+    window.TOMADAS[n] = () => {
+      cena.atualizar(2, {});
+      m.atualizar(2, { e: expressao(e), g: gesto("cruzados"), olhar: { yaw: -0.35, pitch: 0.05, ex: -0.03, ey: 0 }, piscada: 0 });
+      jm.root.position.set(1.2, 0, -0.15); jm.root.rotation.y = -0.45;
+      jm.pose(2, { bracos: { lx: -0.15, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0 }, cabeca: { yaw: -0.25, pitch: -0.15 }, expr: { smile: 0.7 } });
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
