@@ -1,0 +1,1 @@
+{"texto":"[gently] No, Miguel. [short pause] It means understanding that you have value… even as you’re learning to improve.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

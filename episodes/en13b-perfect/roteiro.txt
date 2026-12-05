@@ -1,0 +1,67 @@
+titulo: Do I have to be perfect to be loved?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-2.mp3
+gancho: Do I have to be *perfect* to be loved?
+marca: MIGUEL & GOD
+sem_livros: sim
+teaser: criado 1.7
+expressao_inicial: tristeza
+expressao_final: comovido
+cauda: 5
+
+Miguel (tristeza): God, why is it so hard for me to love myself?
+
+God: It’s not hard at all for me. {Miguel: surpresa}
+
+Miguel (preocupacao): It’s just that no matter how hard I try, I always find something about myself that I don’t like.
+
+[cena: espelho]
+God: And what do you see when you look at yourself, Miguel?
+
+Miguel (tristeza): My flaws, my appearance, my mannerisms…
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): But I make so many mistakes… Sometimes I promise to change and end up doing it all over again. How can I like myself like this?
+
+[cena: pedro-nega]
+God: Do you remember Peter? He promised he would never abandon me, but out of fear, he denied knowing Jesus three times.
+
+[cena: pedro-praia]
+God: And yet, his story didn’t end with that mistake. Jesus gave him a new chance.
+
+[cena: ilha-flutuante]
+Miguel (duvida): So if I make a mistake, I don’t have to spend my life blaming myself for what I did?
+
+[cena: culpa]
+[cena2: cruz-miguel @sacrifice]
+God: No, my son. Acknowledging your mistakes and trying to change is important, but living in self-condemnation doesn’t erase the past… the sacrifice Jesus made for you has already covered it all. {Miguel: atento}
+
+[cena: ilha-flutuante]
+Miguel (comovido): So I don’t have to be perfect to deserve love?
+
+[cena: amor-premio]
+God: You never had to. My love isn’t a reward you receive when you get everything right.
+
+[cena: ilha-flutuante]
+Miguel (curioso): But how do I start loving myself?
+
+[cena: tratar-bem]
+God: Start by changing the way you treat yourself. When you make a mistake, learn from it instead of beating yourself up. Respect your limits and be patient with your growth.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): So loving myself doesn’t mean thinking I’m perfect?
+
+[cena: planta-cresce]
+God: No, Miguel. It means understanding that you have value even as you’re learning to improve.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): I think I spent so much time wanting to be someone else that I forgot to take care of who I am.
+
+[cena: espelho-sorriso]
+God: Then don’t forget anymore, my son. You don’t need to become someone else to be worthy of love.
+
+[cena: miguel-coracao]
+God: I love you, and I hope you, too, learn to look at yourself with that same tenderness.
+
+[cena: ilha-flutuante]

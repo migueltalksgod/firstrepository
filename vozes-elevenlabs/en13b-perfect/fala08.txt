@@ -1,0 +1,1 @@
+{"texto":"[warmly] And yet… his story didn’t end with that mistake. [short pause] Jesus gave him a new chance.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

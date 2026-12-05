@@ -1,0 +1,1 @@
+{"texto":"[gently] And what do you see… when you look at yourself, Miguel?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

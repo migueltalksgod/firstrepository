@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] [slowly] I think I spent so much time wanting to be someone else… that I forgot to take care of who I am.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

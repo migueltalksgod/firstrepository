@@ -1,0 +1,1 @@
+{"texto":"[hopeful] So if I make a mistake… I don’t have to spend my life blaming myself for what I did?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
