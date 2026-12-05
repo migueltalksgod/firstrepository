@@ -611,6 +611,34 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb "A selfish God?" (v4): plano fechado, luz quente de cinema + recorte, sem a menina e sem céu
+{
+  const H = construirHospital(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(H.root);
+  const m = Miguel.construir(THREE, kit); sc.add(m.root);
+  const jm = criar(THREE, kit, "jesusMedico"); sc.add(jm.root);
+  const key = new THREE.SpotLight(0xffc98a, 7, 16, 0.7, 0.7, 1.2); key.position.set(-2.6, 4.2, 4.2); key.target.position.set(0.5, 2.6, 0.9); sc.add(key, key.target);
+  const rim = new THREE.PointLight(0x9fd0ff, 3.5, 6, 1.2); rim.position.set(1.6, 4.4, -1.2); sc.add(rim);
+  const fillW = new THREE.PointLight(0xffe0c0, 2.0, 8, 1.4); fillW.position.set(1.8, 2.6, 4.0); sc.add(fillW);
+  const T4 = [
+    ["24-thumb-selfish-v4-a", [0.35, 2.8, 8.6], [0.4, 2.85, 0.9], 39, "desconfiado"],
+    ["24-thumb-selfish-v4-b", [-0.4, 2.85, 8.2], [0.55, 2.95, 0.9], 37, "desconfiado"],
+    ["24-thumb-selfish-v4-c", [0.35, 2.8, 8.6], [0.4, 2.85, 0.9], 39, "duvida"],
+  ];
+  T4.forEach(([n, cam, alvo, fov, e]) => {
+    window.TOMADAS[n] = () => {
+      H.atualizar(1, { inicio: 0 });
+      H.root.children.forEach((o) => { const p = o.position; if (o.type === "Group" && ((Math.abs(p.x - 0.9) < 0.05 && Math.abs(p.z + 0.9) < 0.05) || Math.abs(p.x - 2.4) < 0.05 || Math.abs(p.x + 3.4) < 0.05 || Math.abs(p.x + 4.3) < 0.05 || (Math.abs(p.x + 1.4) < 0.05 && Math.abs(p.z + 2.2) < 0.05))) o.visible = false; });
+      H.root.children.forEach((o) => { if (o.geometry && o.geometry.parameters && Math.abs((o.geometry.parameters.height || 0) - 0.55) < 0.01) o.visible = false; });
+      m.root.position.set(-0.2, 0.62 - 0.25, 1.4); m.root.rotation.y = 0.05;
+      m.atualizar(2, { e: expressao(e), g: gesto("cruzados"), olhar: { yaw: 0.34, pitch: 0.12, ex: 0.1, ey: 0.03 }, piscada: 0 });
+      jm.root.position.set(1.25, 0, 0.7); jm.root.rotation.y = -0.3;
+      jm.pose(2, { bracos: { rx: -0.6, rz: -0.75, re: 0.5, lx: -1.25, lz: 0.5, le: 0.35 }, cabeca: { yaw: -0.32, pitch: -0.2 }, expr: { smile: 1, aberta: 0.35 } });
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
