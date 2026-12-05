@@ -38,6 +38,7 @@ import { criar } from "./assets/engine/lib/elenco.js";
 import * as Cen from "./assets/engine/lib/cenario.js";
 import { montarChiqueiro } from "./assets/scenes/porcos.js";
 import { construir as construirEspelho } from "./assets/scenes/espelho.js";
+import { construir as construirEscolaJames } from "./assets/scenes/escola-james.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -499,6 +500,31 @@ window.TOMADAS["05-flashback-rua"] = () => {
       W3.cena.atualizar(2, {}); W3.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: o, piscada: 0 });
       olhar(V(-1.8, 2.0, 3.9), V(-0.3, 2.35, -0.2), 46, 1080, 1920);
       compor(W3.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb do vídeo 7 ("Does God love bad people?"): no pátio da escola, o James (boné vermelho) rindo e apontando,
+// o Miguel triste no banco com o lanche derrubado no chão
+{
+  const EJ = construirEscolaJames(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(EJ.root);
+  const m = Miguel.construir(THREE, kit); sc.add(m.root);
+  const fill = new THREE.PointLight(0xffe6c8, 2.2, 7, 1.4); fill.position.set(0.2, 3.0, 2.6); sc.add(fill);
+  const tomadas = [
+    ["20-thumb-ep7-a", "tristeza", [0.9, 2.1, 6.4], [0.25, 2.55, -0.6], 44],
+    ["20-thumb-ep7-b", "tristeza", [-1.6, 2.1, 6.0], [0.35, 2.5, -0.6], 44],
+  ];
+  tomadas.forEach(([n, e, cam, alvo, fov]) => {
+    window.TOMADAS[n] = () => {
+      EJ.planos({}, 4, 0);
+      const r = EJ.atualizar(0.47 * 4, { inicio: 0 }).miguel;
+      m.root.position.copy(r.pos); m.root.rotation.set(0, 0.35, 0);
+      m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { yaw: 0.25, pitch: -0.12, ex: 0.02, ey: -0.03 }, piscada: 0 });
+      // James virado 3/4 para a câmera, ainda rindo e apontando
+      const J = EJ.root.children.find((o) => o.position.x > 0.8 && o.position.x < 1.2 && Math.abs(o.position.z - 0.2) < 0.1);
+      if (J) J.rotation.y = -0.75;
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
     };
   });
 }
