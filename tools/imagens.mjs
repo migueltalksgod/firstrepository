@@ -639,6 +639,50 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb "A selfish God?" (v5): Jesus sentado ao lado do Miguel, sorrindo para ele, com a mão no ombro dele.
+// O braço direito de Jesus é montado à parte (manga do jaleco do ombro dele até a mão no ombro do Miguel).
+{
+  const H = construirHospital(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(H.root);
+  const m = Miguel.construir(THREE, kit); sc.add(m.root);
+  const jm = criar(THREE, kit, "jesusMedico"); sc.add(jm.root);
+  const banco = kit.box(0.9, 0.55, 0.8, 0x6a7a8a, { radius: 0.08 }); sc.add(banco);
+  const manga = kit.box(0.3, 1, 0.32, 0xf6f6f6, { radius: 0.07 }); sc.add(manga);
+  const mao = kit.box(0.3, 0.22, 0.34, 0xd9a273, { radius: 0.07 }); sc.add(mao);
+  const key = new THREE.SpotLight(0xffc98a, 7, 16, 0.7, 0.7, 1.2); key.position.set(-2.6, 4.2, 4.2); key.target.position.set(0.5, 2.6, 0.9); sc.add(key, key.target);
+  const rim = new THREE.PointLight(0x9fd0ff, 3.5, 6, 1.2); rim.position.set(1.6, 4.4, -1.2); sc.add(rim);
+  const fillW = new THREE.PointLight(0xffe0c0, 2.0, 8, 1.4); fillW.position.set(1.8, 2.6, 4.0); sc.add(fillW);
+  const W = new THREE.Vector3(), A = new THREE.Vector3();
+  const T5 = [
+    ["25-thumb-selfish-v5-a", "desconfiado", -0.3],
+    ["25-thumb-selfish-v5-b", "desconfiado", -0.45],
+    ["25-thumb-selfish-v5-c", "duvida", -0.3],
+  ];
+  T5.forEach(([n, e, yawJ]) => {
+    window.TOMADAS[n] = () => {
+      H.atualizar(1, { inicio: 0 });
+      H.root.children.forEach((o) => { const p = o.position; if (o.type === "Group" && ((Math.abs(p.x - 0.9) < 0.05 && Math.abs(p.z + 0.9) < 0.05) || Math.abs(p.x - 2.4) < 0.05 || Math.abs(p.x + 3.4) < 0.05 || Math.abs(p.x + 4.3) < 0.05 || (Math.abs(p.x + 1.4) < 0.05 && Math.abs(p.z + 2.2) < 0.05))) o.visible = false; });
+      H.root.children.forEach((o) => { if (o.geometry && o.geometry.parameters && Math.abs((o.geometry.parameters.height || 0) - 0.55) < 0.01 && o !== banco) o.visible = false; });
+      m.root.position.set(-0.35, 0.62 - 0.25, 1.4); m.root.rotation.y = 0.05;
+      m.atualizar(2, { e: expressao(e), g: gesto("cruzados"), olhar: { yaw: 0.34, pitch: 0.12, ex: 0.1, ey: 0.03 }, piscada: 0 });
+      jm.root.position.set(1.15, 0.55, 1.45); jm.root.rotation.y = -0.35; banco.position.set(1.15, 0.27, 1.35);
+      jm.pose(2, { sentado: true, bracos: { lx: -1.15, lz: 0.45, le: 0.4, rx: 0, rz: 0, re: 0 }, cabeca: { yaw: yawJ, pitch: -0.22 }, expr: { smile: 1, aberta: 0.3 } });
+      sc.updateMatrixWorld(true);
+      const dir = jm.bracos.find((b) => b.lado === -1) || jm.bracos[1];
+      dir.ombro.visible = false;
+      dir.ombro.getWorldPosition(A);
+      m.cabeca.getWorldPosition(W);
+      const B = new THREE.Vector3(W.x + 0.4, W.y - 0.68, W.z + 0.22);
+      const d = B.clone().sub(A); const len = d.length();
+      manga.scale.set(0.3, len - 0.12, 0.32); manga.position.copy(A).addScaledVector(d, 0.45);
+      manga.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+      mao.position.copy(B).add(new THREE.Vector3(0, 0.08, 0)); mao.quaternion.copy(manga.quaternion);
+      console.log(n, "distância do ombro de Jesus ao do Miguel:", len.toFixed(2));
+      olhar(V(0.4, 2.7, 8.8), V(0.4, 2.7, 0.9), 39, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
@@ -657,6 +701,7 @@ const { chromium } = require("playwright");
 const browser = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 const page = await browser.newPage({ viewport: { width: 1920, height: 1920 } });
 page.on("pageerror", (e) => console.error("ERRO na página:", e.message));
+page.on("console", (msg) => { if (msg.text().includes("distância")) console.log(msg.text()); });
 await page.goto(`http://localhost:${porta}/index.html`);
 await page.waitForFunction(() => window.PRONTO === true, null, { timeout: 120000 });
 const nomes = (await page.evaluate(() => Object.keys(window.TOMADAS))).filter((n) => !process.env.SO || n.startsWith(process.env.SO));
