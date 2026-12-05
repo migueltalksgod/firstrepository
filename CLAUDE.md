@@ -36,6 +36,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   `[shocked]` fortes — use `[a little frustrated]`, `[hesitant]`, `[respectfully]`, `[sheepishly]`. Na animação: evite `indignado`,
   `emburrado` e `[gesto: protesto]`/`cruzados` contra Deus; prefira `preocupacao`, `duvida`, `timido`, `vergonha`, `pensativo`.
 - 🆕 **Deus firme, justo, amoroso, misericordioso, sábio e absoluto** (não é psicólogo). Sem diminutivos ("little root", "pouquinho").
+  🆕 **v3**: Deus fala curto (vereditos de 1–5 palavras, máx. ~20 palavras por fala), já sabe tudo e não pergunta/narra sentimentos, expõe o motivo com 1 pergunta afiada, corrige com humor, dá uma ordem concreta. Lista de frases proibidas de "psicólogo" em `instagram/voice.md`.
 - 🆕 **Olhar variado** (`trilhaOlhar` em `engine/lib/acting.js`): o Miguel NÃO fica o tempo todo olhando para cima. Alterna entre
   Deus (cima), frente/lado (nunca direto na câmera), baixo, pensando e vergonha (cora + mão perto da boca). Sempre termina olhando para Deus.
   Forçar por fala: `[olhar: frente>deus]` (modos: deus, frente, frente2, lado, pensando, baixo, vergonha).
@@ -88,7 +89,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will").
 - Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
 - Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
-- Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.
+- 🆕 **Ritmo dos virais (pedido do usuário, 5/dez/2026, vídeos novos)**: falas curtas em ping-pong, SEM `[slowly]`, no máximo 2 `[short pause]` por vídeo, alvo ~1min15–1min40. Use `[curious]`, `[playful]`, `[warmly]`, `[firmly]`, `[chuckles softly]`. Detalhes em `instagram/voice.md` (v3). *(Antes era "lento, com `[slowly]` e pausas" — vale só para os vídeos já gravados.)*
 - **Risada de Deus = risinho leve**: `[chuckles softly]`.
 - 🆕 **NUNCA deixar a voz virar sussurro.** Não use `[whispers]` nem `[softly]` (o `[softly] [slowly]` deixou Deus sussurrando em "Você se lembra daquele dia…"). Para calma, use `[warmly]`, `[gently]`, `[calmly]`, `[tenderly]` — e confira.
 - **Cortar respirações** (feito automaticamente em `tools/voz.py`, função `sem_respiracao`).
