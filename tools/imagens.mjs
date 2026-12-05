@@ -574,6 +574,43 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb "A selfish God?" (v3, composição da imagem aprovada): plano próximo no hospital; Miguel na frente
+// de braços cruzados olhando de lado, desconfiado; Jesus de médico logo atrás, mão no ombro dele e a outra aberta
+{
+  const H = construirHospital(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(H.root);
+  const m = Miguel.construir(THREE, kit); sc.add(m.root);
+  const jm = criar(THREE, kit, "jesusMedico"); sc.add(jm.root);
+  // estetoscópio (tubo escuro em volta do pescoço + campânula prateada)
+  const est = new THREE.Group();
+  const tubo = kit.box(0.08, 0.9, 0.08, 0x2a2a30, { radius: 0.03 });
+  const tubo2 = tubo.clone();
+  tubo.position.set(-0.28, -0.35, 0.18); tubo2.position.set(0.28, -0.35, 0.18);
+  const camp = kit.box(0.22, 0.22, 0.08, 0xc8ccd4, { radius: 0.06 }); camp.position.set(0.28, -0.85, 0.22);
+  est.add(tubo, tubo2, camp); sc.add(est);
+  const fill = new THREE.PointLight(0xffe8d0, 2.4, 8, 1.4); fill.position.set(0.4, 3.4, 3.6); sc.add(fill);
+  const T3 = [
+    ["23-thumb-selfish-close-a", [0.7, 2.75, 8.6], [0.5, 3.05, 0.5], 42],
+    ["23-thumb-selfish-close-b", [-0.6, 2.75, 8.4], [0.55, 3.05, 0.5], 42],
+  ];
+  T3.forEach(([n, cam, alvo, fov]) => {
+    window.TOMADAS[n] = () => {
+      H.atualizar(1, { inicio: 0 });
+      H.root.children.forEach((o) => { const p = o.position; if (o.type === "Group" && ((Math.abs(p.x - 0.9) < 0.05 && Math.abs(p.z + 0.9) < 0.05) || Math.abs(p.x - 2.4) < 0.05 || Math.abs(p.x + 3.4) < 0.05 || Math.abs(p.x + 4.3) < 0.05)) o.visible = false; });
+      H.root.children.forEach((o) => { if (o.geometry && o.geometry.parameters && Math.abs((o.geometry.parameters.height || 0) - 0.55) < 0.01) o.visible = false; });
+      m.root.position.set(0.0, 0.62 - 0.25, 1.3); m.root.rotation.y = 0.0;
+      m.atualizar(2, { e: expressao("desconfiado"), g: gesto("cruzados"), olhar: { yaw: 0.32, pitch: 0.08, ex: 0.1, ey: 0.02 }, piscada: 0 });
+      jm.root.position.set(1.0, 0, 0.6); jm.root.rotation.y = -0.35;
+      // braço direito dele (lado do Miguel) no ombro do Miguel; o esquerdo aberto, palma para cima
+      jm.pose(2, { bracos: { rx: -0.75, rz: -0.55, re: 0.35, lx: -1.15, lz: 0.45, le: 0.4 }, cabeca: { yaw: -0.3, pitch: -0.18 }, expr: { smile: 0.8 } });
+      jm.root.updateMatrixWorld(true);
+      // estetoscópio acompanha o peito de Jesus
+      est.position.set(jm.root.position.x, 3.05, jm.root.position.z); est.rotation.y = jm.root.rotation.y;
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
