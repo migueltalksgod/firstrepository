@@ -1,0 +1,28 @@
+# 10 temas no padrão dos virais (v2, 5/dez/2026)
+
+Base: análise de 7 reels de @niloeoinfinito (3,6x a 14,5x a média da conta). Ver `instagram/swipe.md`
+e a seção "Writing style v2" em `instagram/voice.md`. Formato copiado, conteúdo nosso: metáforas, histórias e frases são novas.
+
+Nota do hookscore só como referência: ele mede ganchos de marketing em inglês. Os ganchos de 2,9 mi do Nilo tiraram 18–34.
+
+| # | Gancho (1ª fala do Miguel) | 1ª resposta de Deus (≤5 palavras) | História bíblica (em linguagem de hoje) | Metáfora central (nossa) | Frase "printável" | Final (eco do gancho) | Por que comentam / compartilham | Pergunta da cartela final |
+|---|---|---|---|---|---|---|---|---|
+| 1 | God, if You already know everything, why do I have to pray? (81) | "So we can talk." | Bartimeu, o cego: Jesus pergunta "What wilt thou that I should do unto thee?" mesmo sabendo | Mamãe sabe que você está com fome, mas fica feliz quando você vem até a cozinha | "I don't need your prayer to know. I want it to be with you." | "...that's why. Not to inform Me. To find Me." | Todo cristão já teve essa dúvida; debate sobre oração | When do you talk to God the most? |
+| 2 | God, do You have a favorite kid? (47) | "Yes. All of them." | João se chamava de "o discípulo que Jesus amava" — ele mesmo se deu esse título | Vovó que faz cada neto achar que é o preferido | "My favorite isn't the best kid. It's the one who knows he's loved." | "So am I Your favorite?" / "Ask John what he'd say." | Humor + debate de irmãos; pais mandam para os filhos | Who's the "favorite" in your family? Be honest. |
+| 3 | Father, are You disappointed in me? (47) | "No. Never surprised either." | Jesus avisou Pedro que ele ia negar — e já tinha escolhido Pedro mesmo assim | Professor que já viu a prova antes de você entregar | "To be disappointed I'd have to be surprised. I knew you and chose you anyway." | "Disappointed? I was the one who chose you." | Dor universal; quem cresceu com pai exigente compartilha | Who made you feel like a disappointment? (ou: What would you tell your younger self?) |
+| 4 | God, do I have to forgive someone who never said sorry? (41) | "Did they say sorry to Me?" | Na cruz: "Father, forgive them" — ninguém tinha pedido perdão | Segurar uma pedra quente esperando o outro pedir desculpa: quem queima é você | "Forgiving isn't saying it didn't hurt. It's letting go of the rock." | "...and you don't need their sorry to be free." | Todo mundo tem alguém; comentários enormes | Is there someone you're still trying to forgive? |
+| 5 | God, will my dog be in heaven? (34) | "What's his name?" | Rm 8:21 (a criação libertada) + a arca: Deus mandou salvar os animais | — (cena do cachorro Max correndo) | "Nothing I made and you loved is wasted in My hands." | "...Max? I named every star. I remember his name too." | Maior debate do nicho; todo dono de pet envia. Cuidado: não prometer doutrina, só o caráter de Deus | What was your pet's name? |
+| 6 | God, why don't You ever answer me out loud? (81) | "I do. Constantly." | Samuel menino ouvindo de noite e achando que era Eli | Celular no silencioso com 47 chamadas perdidas | "I'm not quiet. Your life is loud." | "Out loud? Turn the noise down. I'm already talking." | Todo mundo já sentiu silêncio de Deus | How has God spoken to you? |
+| 7 | God, am I allowed to tell You I'm upset with You? (47) | "You just did." (risinho) | Salmos: Davi reclamando ("How long wilt thou forget me?") — e Deus colocou no livro dele | Filho que bate a porta do quarto, mas não sai de casa | "Complaining to Me is still praying. Walking away isn't." | "Upset? Then stay and tell Me. I'm not leaving." | Tema "proibido"; debate de respeito; Miguel continua respeitoso | Have you ever been honest with God about being hurt? |
+| 8 | Father, why did I feel so close to You at camp and so far at home? (39) | "Who moved?" | Pedro no monte da transfiguração querendo montar barracas e ficar lá | Lanterna no acampamento × luz do quarto: a luz é a mesma, o que mudou foi a escuridão em volta | "I'm not a mountain feeling. I'm a Monday God." | "So I didn't move? ...No. Neither did I." | Jovens de igreja; líderes mandam para o grupo | Where do you feel closest to God? |
+| 9 | God, aren't You tired of me asking for the same thing 100 times? (48) | "Number 101, please." | A viúva insistente e o juiz (Lc 18) | Criança batendo na porta do pai às 2h da manhã — o pai abre | "I don't count your prayers. I keep them." | "...keep asking. I'm still listening." | Quem espera resposta há anos; comentários com pedidos de oração | What do you keep asking God for? |
+| 10 | Father, is it a silly question if I ask what You see when You look at me? (39) | "Not silly. Brave." | Gideão escondido no lagar e o anjo: "Thou mighty man of valour" | Escultor olhando um bloco e vendo a estátua pronta | "I call you by who you're becoming, not by who you were yesterday." | "...that's what I see. Not silly at all." | Identidade; mães enviam para filhos; muito compartilhável | What do you think God sees when He looks at you? |
+
+## Ordem sugerida (força para compartilhar + comentar)
+1. **#4 Perdoar quem não pediu desculpa** — destinatário óbvio e comentário pessoal.
+2. **#3 Decepcionado comigo?** — dor universal, frase muito "printável".
+3. **#5 Meu cachorro vai pro céu?** — maior debate do nicho.
+4. **#1 Por que orar se o Senhor já sabe?** — dúvida de todo cristão.
+5. **#2 Deus tem filho favorito?** — o "leve e engraçado" (equivalente ao "Deus tem humor?" de 5,5x).
+
+Os temas 17–20 do Google Docs (esconder, ansiedade, medo, Deus ri) podem ser reescritos no estilo v2 também.

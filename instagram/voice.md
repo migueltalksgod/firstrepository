@@ -74,6 +74,37 @@
 - **Pace:** ~160 words per minute (medido nos 3 vídeos: 166, 157, 158). Slow and
   natural, with pauses. Videos run about 2 to 2.5 minutes. Use `beats.py --wpm 160`.
 
+## Writing style v2 (pedido do dono do canal, 5/dez/2026: escrever no padrão dos reels virais do nicho, sem copiar)
+
+Fonte: transcrições de 5 reels de @niloeoinfinito (731 mil a 2,9 mi views, 3,6x a 14,5x a média da conta). Ver `swipe.md`.
+Use o FORMATO, nunca as frases, temas-exatos, metáforas ou piadas deles (bombeiro, porco, pato, fila/mesa, saída de emergência são deles).
+
+1. **Theme = Miguel's relationship with God**, an inner struggle every viewer has felt (shame, relapse, doubt,
+   "is God really like this?"). A concrete event (the vase, the lunch) can be the detail in his 2nd line, never the theme.
+2. **Hook:** 6–15 words, a question a kid would be embarrassed or scared to ask out loud. Playful-bold is allowed
+   ("Is it a silly question if…", "aren't You a bit…?"), always respectful, never sarcastic.
+   Confession-shaped questions are fine ("Father, I said I'd stop… why did I do it again?"): it still ends in a question.
+3. **God's first answer: 1–5 words, with a twist or a smile** ("I made you." / "Did what?" / "Start with hello.").
+   The first 10 seconds are ping-pong: 4–6 lines.
+4. **Short lines.** Target 35–45 turns per video, 6–12 words per line. God never says more than 2 sentences in a row
+   (a Bible story may take 3–5 short God lines interrupted by Miguel's reactions).
+5. **Miguel objects 3–4 times**, voicing what the audience is thinking ("So I can do whatever I want and come back later?").
+   Each objection is a comment starter. God answers each one in 1–2 lines.
+6. **Bible story retold in today's words**, 4–6 lines, with Miguel reacting (surprise, "gross!", a laugh).
+   KJV quote only for the one line that matters; the reference goes on screen.
+7. **One central everyday metaphor**, concrete and easy to draw as a scene, coming back 2–3 times.
+   Must be ours (from a kid's life in the US: school bus, lost dog, phone on silent, a lifeguard, a cast on a broken arm…).
+8. **2–4 quotable lines** per script: short antithesis, "Not X. Y." ("You don't have a chance. You have a place." is THEIRS;
+   write our own). These are what people screenshot and send.
+9. **God speaks to the viewer through Miguel** at least once ("I was there every night you couldn't sleep.").
+10. **Humor even in heavy themes** (one light moment, God chuckles, Miguel says something only a kid would say).
+11. **Ending = twist that brings back the hook's key word**, emotional, short. No "comment below" in the dialogue;
+    the comment question goes on the end card and in the caption.
+12. **Society/church culture** can appear (what "people post", what someone said at church) to create debate,
+    never naming real people or politicians.
+13. Keep everything above in "What I sound like" (Miguel humble, God firm and loving, no diminutives, no whisper).
+    Length: ~250–320 words. With shorter lines and fewer `[pause]`, the video lands at ~1:30–1:50.
+
 ## Structure of every episode
 
 1. Hook: **Miguel's first line is always a doubt, a real question** (pedido do dono do canal), never a
