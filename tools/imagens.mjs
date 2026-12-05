@@ -39,6 +39,7 @@ import * as Cen from "./assets/engine/lib/cenario.js";
 import { montarChiqueiro } from "./assets/scenes/porcos.js";
 import { construir as construirEspelho } from "./assets/scenes/espelho.js";
 import { construir as construirEscolaJames } from "./assets/scenes/escola-james.js";
+import { construir as construirHospital } from "./assets/scenes/hospital.js";
 
 const canvas = document.getElementById("c");
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -542,6 +543,34 @@ window.TOMADAS["05-flashback-rua"] = () => {
       jm.pose(2, { bracos: { lx: -0.15, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0 }, cabeca: { yaw: -0.25, pitch: -0.15 }, expr: { smile: 0.7 } });
       olhar(V(...cam), V(...alvo), fov, 1080, 1920);
       compor(scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
+// thumb "A selfish God?" (v2, no hospital): Miguel sentado de braços cruzados numa cadeira, Jesus de médico
+// em pé ao lado dele; ao fundo a menina doente na cama (o Médico que cura)
+{
+  const H = construirHospital(THREE, kit);
+  const sc = new THREE.Scene(); sc.add(H.root);
+  const m = Miguel.construir(THREE, kit); sc.add(m.root);
+  const jm = criar(THREE, kit, "jesusMedico"); sc.add(jm.root);
+  const cad = new kit.Batch({ radius: 0.05 });
+  cad.add(0, 0.31, 0, 1.0, 0.12, 0.9, 0x4a7ab8); cad.add(0, 0.9, -0.42, 1.0, 1.2, 0.12, 0x4a7ab8);
+  for (const [x, z] of [[-0.42, -0.38], [0.42, -0.38], [-0.42, 0.38], [0.42, 0.38]]) cad.add(x, 0.13, z, 0.1, 0.26, 0.1, 0x6a6a72);
+  const cadeira = cad.build(); sc.add(cadeira);
+  const fill = new THREE.PointLight(0xffe8d0, 2.0, 8, 1.4); fill.position.set(0.8, 3.2, 3.4); sc.add(fill);
+  [["22-thumb-selfish-hosp-a", "desconfiado", [0.2, 3.6, 9.8], [0.1, 2.7, -0.8], 52], ["22-thumb-selfish-hosp-b", "desconfiado", [2.8, 3.6, 9.4], [0.1, 2.7, -0.8], 52]].forEach(([n, e, cam, alvo, fov]) => {
+    window.TOMADAS[n] = () => {
+      H.atualizar(1, { inicio: 0 });
+      // só a menina fica (na cama); os outros personagens da cena saem
+      H.root.children.forEach((o) => { const p = o.position; if (o.type === "Group" && ((Math.abs(p.x - 0.9) < 0.05 && Math.abs(p.z + 0.9) < 0.05) || Math.abs(p.x - 2.4) < 0.05 || Math.abs(p.x + 3.4) < 0.05 || Math.abs(p.x + 4.3) < 0.05)) o.visible = false; });
+      H.root.children.forEach((o) => { if (o.geometry && o.geometry.parameters && Math.abs((o.geometry.parameters.height || 0) - 0.55) < 0.01) o.visible = false; });
+      cadeira.position.set(0.05, 0, 1.0); cadeira.rotation.y = 0.2;
+      m.root.position.set(0.05, 0.62 - 0.25, 1.0); m.root.rotation.y = 0.2;
+      m.atualizar(2, { e: expressao(e), g: gesto("cruzados"), olhar: { yaw: 0.45, pitch: 0.2, ex: 0.04, ey: 0.02 }, piscada: 0 });
+      jm.root.position.set(1.55, 0, 0.65); jm.root.rotation.y = -0.55;
+      jm.pose(2, { bracos: { lx: -0.15, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0 }, cabeca: { yaw: -0.2, pitch: -0.2 }, expr: { smile: 0.75 } });
+      olhar(V(...cam), V(...alvo), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
     };
   });
 }
