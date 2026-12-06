@@ -724,6 +724,74 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb simbólica do vídeo 13 (v2): museu de arte; o desenho torto de giz de cera do Miguel exposto como
+// obra-prima (moldura dourada, holofote, cordão de veludo, placa "MASTERPIECE"); Miguel no banco, admirado
+{
+  const sc = new THREE.Scene(); sc.background = new THREE.Color(0x1b1420);
+  const tex = (w, h, fn) => { const c = document.createElement("canvas"); c.width = w; c.height = h; fn(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const tremido = (g, pts, cor, lw) => { g.strokeStyle = cor; g.lineWidth = lw; g.lineCap = "round"; g.lineJoin = "round"; g.beginPath(); pts.forEach(([x, y], i) => { const jx = x + (Math.sin(i * 7.3) * 4), jy = y + (Math.cos(i * 5.1) * 4); i ? g.lineTo(jx, jy) : g.moveTo(jx, jy); }); g.stroke(); };
+  const circ = (cx, cy, r, n = 28) => Array.from({ length: n + 1 }, (_, i) => [cx + Math.cos(i / n * 6.283) * r * (1 + 0.06 * Math.sin(i * 3)), cy + Math.sin(i / n * 6.283) * r]);
+  const desenho = tex(600, 760, (g, w, h) => {
+    g.fillStyle = "#fbf6e8"; g.fillRect(0, 0, w, h);
+    g.fillStyle = "rgba(120,170,255,.25)"; g.fillRect(0, 0, w, 260);
+    g.fillStyle = "#7cc35a"; g.beginPath(); g.moveTo(0, 600); g.quadraticCurveTo(300, 560, 600, 610); g.lineTo(600, 760); g.lineTo(0, 760); g.fill();
+    g.fillStyle = "#ffd23a"; g.beginPath(); circ(470, 120, 62).forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.fill();
+    for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283; tremido(g, [[470 + Math.cos(a) * 80, 120 + Math.sin(a) * 80], [470 + Math.cos(a) * 118, 120 + Math.sin(a) * 118]], "#f2a51a", 10); }
+    // Miguel de palitinho: cabelo cacheado, moletom amarelo
+    g.fillStyle = "#6b3a1c"; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(225 + Math.cos(i * 0.8) * 52, 270 + Math.sin(i * 0.8) * 30 - 20, 26, 0, 6.283); g.fill(); }
+    g.fillStyle = "#f1c69a"; g.beginPath(); circ(230, 300, 58).forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.fill();
+    g.fillStyle = "#222"; g.beginPath(); g.arc(210, 292, 8, 0, 6.283); g.arc(252, 290, 8, 0, 6.283); g.fill();
+    tremido(g, [[205, 322], [228, 336], [256, 320]], "#c0392b", 7);
+    g.fillStyle = "#ffcf2e"; g.beginPath(); g.moveTo(170, 365); g.lineTo(292, 362); g.lineTo(300, 500); g.lineTo(162, 505); g.fill();
+    tremido(g, [[170, 380], [105, 300]], "#ffcf2e", 22); tremido(g, [[292, 378], [355, 430]], "#ffcf2e", 22);
+    tremido(g, [[195, 505], [185, 600]], "#24346e", 26); tremido(g, [[268, 505], [282, 600]], "#24346e", 26);
+    // coração grande e torto na mão
+    g.fillStyle = "#e3263b"; g.beginPath(); g.moveTo(395, 470); g.bezierCurveTo(330, 420, 340, 360, 395, 385); g.bezierCurveTo(445, 350, 470, 420, 395, 470); g.fill();
+    g.fillStyle = "#2b2b2b"; g.font = "bold 54px 'Comic Sans MS', cursive"; g.fillText("ME", 60, 690); g.fillText("+ GOD", 330, 700);
+    tremido(g, [[30, 30], [570, 34]], "rgba(0,0,0,.06)", 3);
+  });
+  const placa = tex(512, 160, (g, w, h) => { g.fillStyle = "#c9a24a"; g.fillRect(0, 0, w, h); g.strokeStyle = "#7a5a1a"; g.lineWidth = 10; g.strokeRect(6, 6, w - 12, h - 12);
+    g.fillStyle = "#2a1c06"; g.textAlign = "center"; g.font = "bold 58px Georgia, serif"; g.fillText("MASTERPIECE", w / 2, 78); g.font = "italic 34px Georgia, serif"; g.fillText("Miguel, age 9 · Priceless", w / 2, 126); });
+  const quadroGen = (cores) => tex(300, 380, (g, w, h) => { cores.forEach((c, i) => { g.fillStyle = c; g.fillRect((i % 2) * w / 2, Math.floor(i / 2) * h / 3, w / 2, h / 3); }); });
+  // sala
+  const piso = new kit.Batch({ radius: 0.01, roughness: 0.55 });
+  for (let x = -6; x <= 6; x += 0.6) for (let z = -5; z <= 8; z += 1.2) piso.add(x, -0.05, z + (Math.round(x / 0.6) % 2 ? 0.6 : 0), 0.58, 0.1, 1.18, kit.jitter(0x7a4a2a, kit.rng(Math.round(x * 10 + z * 3) + 99), 0.08));
+  sc.add(piso.build());
+  const parede = (x, y, z, sx, sy, sz, cor) => { const b = kit.box(sx, sy, sz, cor, { radius: 0.02 }); b.position.set(x, y, z); sc.add(b); return b; };
+  parede(-3.4, 3, 1, 0.2, 6, 14, 0x5a2232); parede(0, 3, -3.6, 14, 6, 0.2, 0x4a1c2a);
+  parede(-3.3, 0.25, 1, 0.12, 0.5, 14, 0x2c0f17);
+  const quadro = (x, y, z, ry, w, h, map, moldura = 0xd4a640, emis = 0.0) => {
+    const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = ry; sc.add(g);
+    const f = 0.16; [[0, h / 2 + f / 2, w + 2 * f, f], [0, -h / 2 - f / 2, w + 2 * f, f]].forEach(([px, py, sw, sh]) => { const b = kit.box(sw, sh, 0.14, moldura, { radius: 0.03, roughness: 0.3, emissive: 0x3a2400, emissiveIntensity: 0.4 }); b.position.set(px, py, 0); g.add(b); });
+    [[-w / 2 - f / 2], [w / 2 + f / 2]].forEach(([px]) => { const b = kit.box(f, h, 0.14, moldura, { radius: 0.03, roughness: 0.3, emissive: 0x3a2400, emissiveIntensity: 0.4 }); b.position.set(px, 0, 0); g.add(b); });
+    const tela = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map, roughness: 0.9, emissive: 0xffffff, emissiveMap: map, emissiveIntensity: emis }));
+    tela.position.z = 0.02; g.add(tela); return g;
+  };
+  const obra = quadro(-3.25, 2.95, 0.4, Math.PI / 2, 2.3, 2.9, desenho, 0xe0b24a, 0.04);
+  const pl = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 0.53), new THREE.MeshStandardMaterial({ map: placa, roughness: 0.35, metalness: 0.3 }));
+  pl.position.set(-3.27, 1.05, 0.4); pl.rotation.y = Math.PI / 2; sc.add(pl);
+  quadro(-3.25, 2.6, 4.4, Math.PI / 2, 1.2, 1.5, quadroGen(["#2c4a7a", "#c94f2b", "#e8c25a", "#2f6b4f", "#1d1d2b", "#a8352e"]), 0xb08a3a);
+  quadro(-1.4, 2.7, -3.48, 0, 1.3, 1.6, quadroGen(["#3b2f63", "#d98c3a", "#7c2a3a", "#e6d9b5", "#244a63", "#c2a24a"]), 0xb08a3a);
+  // cordão de veludo
+  [[-2.4, -0.7], [-2.4, 0.6], [-2.4, 1.9]].forEach(([x, z]) => { const p = kit.box(0.09, 1.0, 0.09, 0xd4a640, { radius: 0.03, roughness: 0.3 }); p.position.set(x, 0.5, z); sc.add(p); const t = kit.box(0.16, 0.08, 0.16, 0xd4a640, { radius: 0.03 }); t.position.set(x, 1.02, z); sc.add(t); });
+  [[-0.7, 0.6], [0.6, 1.9]].forEach(([z0, z1]) => { for (let k = 0; k <= 10; k++) { const u = k / 10, z = z0 + (z1 - z0) * u, y = 0.95 - Math.sin(u * Math.PI) * 0.22; const b = kit.box(0.08, 0.08, 0.15, 0xa3122a, { radius: 0.03 }); b.position.set(-2.4, y, z); sc.add(b); } });
+  // banco e Miguel
+  const banco = kit.box(1.5, 0.5, 0.75, 0x3a2a24, { radius: 0.05 }); banco.position.set(0.55, 0.25, 2.2); sc.add(banco);
+  const almof = kit.box(1.45, 0.12, 0.7, 0x8a1d2e, { radius: 0.05 }); almof.position.set(0.55, 0.56, 2.2); sc.add(almof);
+  const m = Miguel.construir(THREE, kit, { ancoras: {} }); m.root.position.set(0.45, 0.62, 2.2); m.root.rotation.y = 0.15; sc.add(m.root);
+  // luz de museu
+  sc.add(new THREE.HemisphereLight(0xc0b0d8, 0x4a3020, 1.7)); { const teto = new THREE.PointLight(0xffe6c8, 6, 12, 1.2); teto.position.set(-0.5, 5.4, 2.5); sc.add(teto); }
+  const spot = new THREE.SpotLight(0xfff0d0, 22, 9, 0.42, 0.45, 1.2); spot.position.set(-1.2, 5.6, 0.6); spot.target.position.set(-3.25, 2.6, 0.6); spot.castShadow = true; sc.add(spot, spot.target);
+  const spot2 = new THREE.SpotLight(0xffe2b8, 18, 9, 0.5, 0.6, 1.4); spot2.position.set(1.8, 5.2, 3.4); spot2.target.position.set(0.5, 1.9, 2.2); spot2.castShadow = true; sc.add(spot2, spot2.target);
+  const fillM = new THREE.PointLight(0xffd9b0, 4, 5, 1.4); fillM.position.set(-0.1, 2.8, 4.3); sc.add(fillM);
+  [["27-thumb-ep13-museu-a", "admirado", [2.6, 2.4, 9.8], [-1.25, 2.75, 0.4], 46], ["27-thumb-ep13-museu-b", "comovido", [2.6, 2.4, 9.8], [-1.25, 2.75, 0.4], 46], ["27-thumb-ep13-museu-c", "admirado", [3.4, 2.0, 8.4], [-1.7, 2.7, 0.3], 50]].forEach(([n, e, c, a, fov]) => {
+    window.TOMADAS[n] = () => {
+      m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { yaw: -0.5, pitch: 0.16, ex: -0.08, ey: 0.03 }, piscada: 0 });
+      olhar(V(...c), V(...a), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
