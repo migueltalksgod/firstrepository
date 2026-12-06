@@ -111,6 +111,15 @@ never says that literally: He shows it through the examples.
     pulls back to the whole floating island.
 14. **Length:** about 2 minutes on average.
 
+**Rules added by the channel owner (6/dez/2026, to reach people outside the Christian bubble):**
+- **Never "Remember King X?" / "Do you remember Peter?" for Bible characters.** Tell it as a story with
+  characteristics, without the name: "Once there was a king who…", "Once a young man whose own brothers…".
+  Christians recognize it; everyone else can follow it. **Exception: Jesus is ALWAYS named.**
+- **God's first answer is always a short, creative QUESTION** (few words) that shows He knows what happened
+  ("Is this about the push, or the laughing?"). Not a statement, not a long line.
+- **Examples must be easy for anyone to understand.** No details the viewer can't picture without context
+  (e.g. "the long way around Jake's locker" made people ask "what locker?"). Say plainly what happened.
+
 ## My positions
 
 Things we believe that part of the audience does not (where the best episodes come from):
