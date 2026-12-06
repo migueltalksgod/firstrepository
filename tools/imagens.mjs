@@ -683,6 +683,47 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb simbólica do vídeo 13 ("Do I have to be perfect to be loved?"): coração de voxel rachado e
+// consertado com ouro (kintsugi) flutuando na frente do Miguel, na ilha à noite
+{
+  const K = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const s = 0.08;
+  const verm = new kit.Batch({ radius: 0.02, roughness: 0.6 });
+  const ouro = new kit.Batch({ radius: 0.02, roughness: 0.35, emissive: 0xffb020, emissiveIntensity: 1.15 });
+  const PIX = ["..XXX...XXX..", ".XXXXX.XXXXX.", "XXXXXXXXXXXXX", "XXXXXXXXXXXXX", "XXXXXXXXXXXXX", ".XXXXXXXXXXX.",
+    "..XXXXXXXXX..", "...XXXXXXX...", "....XXXXX....", ".....XXX.....", "......X......"];
+  // rachadura em zigue-zague do "v" de cima até a ponta, com dois galhos
+  const rach = new Set(["6,1", "6,2", "7,3", "7,4", "6,5", "5,6", "6,7", "7,8", "6,9", "6,10", "8,4", "9,4", "10,3", "4,6", "3,5"]);
+  PIX.forEach((linha, r) => [...linha].forEach((ch, c) => {
+    if (ch !== "X") return;
+    const x = (c - 6) * s, y = (5 - r) * s;
+    for (let z = -1; z <= 1; z++) {
+      if (rach.has(c + "," + r)) ouro.cube(x, y, z * s * 1.02, s * 1.04, 0xffd257);
+      else verm.cube(x, y, z * s, s * 0.98, kit.jitter(0xd8283a, kit.rng(c * 31 + r * 7 + z + 50), 0.06));
+    }
+  }));
+  const coracao = new THREE.Group(); coracao.add(verm.build(), ouro.build());
+  K.scene.add(coracao);
+  const brilho = new THREE.PointLight(0xffc860, 1.6, 2.6, 1.8); K.scene.add(brilho);
+  const fill = new THREE.PointLight(0xffe2c0, 2.4, 6, 1.5); fill.position.set(-1.3, 2.9, 1.8); K.scene.add(fill);
+  const W = new THREE.Vector3();
+  [["26-thumb-ep13-kintsugi-a", "comovido", -0.42], ["26-thumb-ep13-kintsugi-b", "admirado", -0.42], ["26-thumb-ep13-kintsugi-c", "tristeza", -0.5]].forEach(([n, e, pitch]) => {
+    window.TOMADAS[n] = () => {
+      K.cena.atualizar(2, {});
+      K.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { yaw: -0.15, pitch, ex: 0, ey: -0.05 }, piscada: 0 });
+      K.scene.updateMatrixWorld(true);
+      K.m.cabeca.getWorldPosition(W);
+      const ry = K.m.root.rotation.y, fx = Math.sin(ry), fz = Math.cos(ry);
+      coracao.position.set(W.x + fx * 1.25 - 0.12, W.y - 0.4, W.z + fz * 1.25);
+      coracao.rotation.set(0.05, ry - 0.2, -0.08);
+      brilho.position.copy(coracao.position).add(new THREE.Vector3(-fx * 0.45, 0.35, -fz * 0.45));
+      const alvo = V(W.x + fx * 0.4 - 0.1, W.y + 0.45, W.z + fz * 0.4);
+      olhar(V(W.x + fx * 6.2 - 1.7, W.y + 0.15, W.z + fz * 6.2), alvo, 42, 1080, 1920);
+      compor(K.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
