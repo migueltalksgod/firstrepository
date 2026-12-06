@@ -36,6 +36,12 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   `[shocked]` fortes — use `[a little frustrated]`, `[hesitant]`, `[respectfully]`, `[sheepishly]`. Na animação: evite `indignado`,
   `emburrado` e `[gesto: protesto]`/`cruzados` contra Deus; prefira `preocupacao`, `duvida`, `timido`, `vergonha`, `pensativo`.
 - 🆕 **Deus firme, justo, amoroso, misericordioso, sábio e absoluto** (não é psicólogo). Sem diminutivos ("little root", "pouquinho").
+- 🆕 **Estrutura de todo roteiro novo (pedido do usuário, 6/dez/2026)**: em `instagram/voice.md`, seção "Structure of every episode".
+  Resumo: dor humana real → algo aconteceu com o Miguel nos bastidores (só revelado depois) → Miguel pergunta, chamando
+  Deus de "Father" → Deus responde de forma criativa mostrando que já sabia, citando o contexto → Miguel confirma rápido →
+  2 a 3 exemplos (Bíblia e fora dela; Jesus na maioria dos vídeos) → depois de cada exemplo Deus diz o que o coração dEle quer
+  (melhor que o humano) → perguntas de continuação que "fervem" no público → Deus ri suavemente nos momentos certos →
+  informação nova o tempo todo → frase final que arrepia → amor de Deus totalmente entendido. Duração média: 2 min.
 - 🆕 **Olhar variado** (`trilhaOlhar` em `engine/lib/acting.js`): o Miguel NÃO fica o tempo todo olhando para cima. Alterna entre
   Deus (cima), frente/lado (nunca direto na câmera), baixo, pensando e vergonha (cora + mão perto da boca). Sempre termina olhando para Deus.
   Forçar por fala: `[olhar: frente>deus]` (modos: deus, frente, frente2, lado, pensando, baixo, vergonha).

@@ -74,18 +74,42 @@
 - **Pace:** ~160 words per minute (medido nos 3 vídeos: 166, 157, 158). Slow and
   natural, with pauses. Videos run about 2 to 2.5 minutes. Use `beats.py --wpm 160`.
 
-## Structure of every episode
+## Structure of every episode (estrutura definida pelo dono do canal, 6/dez/2026 — seguir em TODO roteiro novo)
 
-1. Hook: **Miguel's first line is always a doubt, a real question** (pedido do dono do canal), never a
-   statement or a confession. Like en05 ("Dad, why don't You show Yourself…?") and en13 ("God, why is it
-   so hard for me to love myself?"). It is also the on-screen title. The personal detail (a classmate,
-   Monday, Grandpa) comes in his 2nd line, after God's short reply.
-2. God answers briefly and turns it back with a question that uncovers the real reason
-   ("Is that your question or John's?" en05) or with a surprising short truth ("It's not hard at all for me." en13).
-3. An acted-out scene (memory, example or Bible story) shows the point.
-4. Back to the conversation; Miguel pushes back once more.
-5. Revelation: God's love; Miguel's eyes shine (never tears for good news).
-6. Ends on God's promise, camera pulls back to the whole floating island.
+**God in this structure:** wise, and He loves Miguel. Never a psychologist. He *shows* that His way of seeing
+is the best of all, far beyond any human way of thinking, because He knows what is best for everyone, but He
+never says that literally: He shows it through the examples.
+
+1. **The theme is a human pain people want an explanation for** (grief, failure, unanswered prayer,
+   forgiveness, fear, loneliness…).
+2. **Backstage (not shown at the start):** before the video begins, something happened to Miguel that made
+   him doubt. The audience only learns what it was later, through God or through Miguel's quick confirmation.
+3. **Miguel asks the question.** It is always a question, always respectful, and he calls God **"Father"**
+   in the first line ("Father, …?"). It is also the on-screen title.
+4. **God's first answer is creative and shows He already knew** what Miguel was going to ask before he got
+   there, mentioning something from the backstage context (e.g. "Is this about the blue vase?" / "Jake, from
+   math class?" / "You've been holding that test in your backpack all day."). Not a long speech.
+5. **Miguel confirms fast** or explains the doubt in one quick line ("Yes, Father." / "You already know." /
+   "That's it." / "Yeah… that.").
+6. **God tells an example of something that happened** (Bible story or real life), already connected to the
+   lesson. The way He tells it makes the audience understand part of the message before He explains it.
+7. **2 to 3 examples per video**, from the Bible AND from outside it (everyday life, nature, history).
+   **Jesus appears in most videos, inside the examples.**
+8. **After each example, God tells Miguel directly what His heart wants**, and how far that is from what the
+   human heart wants, because His heart produces a better will and a better ending.
+9. **Follow-up questions:** Miguel asks the questions that "burn" in the viewer, the ones people always wanted
+   to ask; each one is born from the previous answer (the doubt that comes from the first doubt being answered).
+   Always respectful.
+10. **God plays with Miguel:** He laughs softly (`[chuckles softly]`) at the right moments, at Miguel's most
+    provocative questions or funny lines. Never mocking.
+11. **New information all the time:** the viewer never goes long without hearing something new (a detail of
+    the story, a fact, a surprising angle).
+12. **The chill line:** every video carries a final piece of information that gives Christians goosebumps,
+    something that touches them deeply.
+13. **The ending:** by the end, the understanding of God's love and God's heart is complete; the lesson is
+    fully absorbed by Miguel and by the audience. Miguel's eyes shine (never tears for good news); the camera
+    pulls back to the whole floating island.
+14. **Length:** about 2 minutes on average.
 
 ## My positions
 
