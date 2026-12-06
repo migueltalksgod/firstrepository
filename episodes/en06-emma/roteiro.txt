@@ -2,7 +2,7 @@ titulo: Why did You create people who won't believe?
 idioma: en
 cenario: ilha-flutuante
 musica: assets/musica/musica-tema-suave.mp3
-gancho: Why create people who will *never believe*?
+gancho: If God is love, why does *hell exist*?
 marca: MIGUEL & GOD
 sem_livros: sim
 expressao_inicial: curioso
