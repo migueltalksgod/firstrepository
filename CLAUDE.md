@@ -4,7 +4,7 @@
 > decidido e aprovado pelo usuário na produção do episódio 001. Siga as regras
 > como estão; só mude algo se o usuário pedir.
 
-Fale com o usuário em **português do Brasil**. Ele é o criador do canal
+Fale com o usuário em **português do Brasil**. 🆕 **Horários sempre no horário de Brasília** (UTC−3), nunca em UTC. Ele é o criador do canal
 (Miguel's Library / @migueltalksgod): vídeos curtos verticais em que o menino
 **Miguel** conversa com **Deus**.
 
