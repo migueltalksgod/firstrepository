@@ -792,6 +792,60 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb do vídeo 6 ("Did God create hell?"): no vazio estrelado, um pedaço de ilha; atrás do Miguel, a porta
+// de casa (de Deus) aberta derramando luz dourada; do outro lado o chão rachado cai num abismo de brilho vermelho.
+// A porta está aberta: quem fica de fora é que se afasta.
+{
+  const sc = new THREE.Scene(); sc.background = new THREE.Color(0x0a0718);
+  const rr = (k) => kit.rng(k)();
+  const add = (x, y, z, sx, sy, sz, cor, o = {}) => { const b = kit.box(sx, sy, sz, cor, { radius: 0.02, ...o }); b.position.set(x, y, z); sc.add(b); return b; };
+  // estrelas
+  for (let i = 0; i < 260; i++) { const r = rr(i + 700), r2 = rr(i + 1700), r3 = rr(i + 2700);
+    const s = 0.035 + r3 * 0.06; { const st = new THREE.Mesh(new THREE.BoxGeometry(s, s, s), new THREE.MeshBasicMaterial({ color: 0xffffff })); st.position.set(-12 + r * 24, -2 + r2 * 16, -8 - r3 * 3); sc.add(st); } }
+  // ilha: lado esquerdo inteiro (grama), lado direito quebrado
+  const ch = new kit.Batch({ radius: 0.02, roughness: 0.8 });
+  for (let x = -4; x <= 4; x += 0.5) for (let z = -3; z <= 3.5; z += 0.5) {
+    const borda = 1.4 + Math.sin(z * 1.7) * 0.35;
+    if (x > borda) continue;
+    const r = rr(Math.round(x * 13 + z * 7) + 400);
+    ch.add(x, -0.25, z, 0.49, 0.5, 0.49, kit.jitter(0x4f9a3a, kit.rng(Math.round(r*1e4)), 0.1));
+    ch.add(x, -0.75, z, 0.49, 0.5, 0.49, kit.jitter(0x7a5432, kit.rng(Math.round(r*1e4)+1), 0.1));
+    if (x > borda - 1.3 || r > 0.6) ch.add(x, -1.25 - r * 0.6, z, 0.49, 0.5 + r * 0.6, 0.49, kit.jitter(0x5e3f26, kit.rng(Math.round(r*1e4)+2), 0.1));
+  }
+  // pedaços caindo no abismo
+  for (let i = 0; i < 18; i++) { const r = rr(i + 90), r2 = rr(i + 190), s = 0.25 + r2 * 0.3;
+    const b = add(1.9 + r * 2, -0.9 - r2 * 3, -0.5 + rr(i + 290) * 4, s, s, s, i % 3 ? 0x5e3f26 : 0x4f9a3a); b.rotation.set(r * 2, r2 * 2, r); }
+  sc.add(ch.build());
+  // brilho vermelho do abismo
+  const fogo = new THREE.PointLight(0xff3a12, 60, 10, 1.2); fogo.position.set(2.2, -2.6, 2.4); sc.add(fogo);
+  for (let i = 0; i < 60; i++) { const r = rr(i + 5000), r2 = rr(i + 6000), s = 0.4 + r2 * 0.5;
+    add(-2 + r * 7, -4.2 - r2 * 1.2, -1 + rr(i + 7000) * 6, s, s * 0.6, s, i % 2 ? 0xff4a14 : 0xb3200c, { emissive: i % 2 ? 0xff4a14 : 0xb3200c, emissiveIntensity: 1.6 }); }
+  // porta (à esquerda, atrás do Miguel), aberta para dentro, com luz dourada
+  const px = -3.0, pz = -1.8;
+  add(px - 0.95, 1.6, pz, 0.3, 3.4, 0.4, 0xa58a68); add(px + 0.95, 1.6, pz, 0.3, 3.4, 0.4, 0xa58a68); add(px, 3.4, pz, 2.2, 0.3, 0.4, 0xa58a68);
+  add(px, 1.5, pz - 0.02, 1.6, 3.0, 0.06, 0xffe6a0, { emissive: 0xffd36b, emissiveIntensity: 2.4 });
+  const folha = new THREE.Group(); folha.position.set(px - 0.8, 0, pz - 0.05); folha.rotation.y = 1.15; sc.add(folha);
+  { const b = kit.box(1.6, 3.0, 0.12, 0x7a4a26, { radius: 0.02 }); b.position.set(0.8, 1.5, 0); folha.add(b);
+    const m2 = kit.box(0.12, 0.12, 0.12, 0xd9b04a, { radius: 0.02 }); m2.position.set(1.4, 1.5, -0.1); folha.add(m2); }
+  const ouro = new THREE.PointLight(0xffc860, 26, 9, 1.3); ouro.position.set(px, 1.8, pz + 0.9); sc.add(ouro);
+  // feixe de luz no chão saindo da porta
+  for (let k = 0; k < 6; k++) add(px + 0.15 * k, 0.005, pz + 0.6 + k * 0.5, 1.5 + k * 0.3, 0.01, 0.48, 0xffe39a, { emissive: 0xffd36b, emissiveIntensity: 0.9 - k * 0.12 });
+  // pedra e Miguel
+  add(0.5, 0.25, 1.1, 1.0, 0.5, 0.7, 0x8a8494);
+  const m = Miguel.construir(THREE, kit, { ancoras: {} }); m.root.position.set(0.4, 0.52, 1.1); m.root.rotation.y = 0.2; sc.add(m.root);
+  sc.add(new THREE.HemisphereLight(0x8a7ac8, 0x2a1010, 1.1));
+  const fillM = new THREE.PointLight(0xffe0c0, 7, 6, 1.4); fillM.position.set(0.6, 2.8, 4.0); sc.add(fillM);
+  [["28-thumb-ep06-inferno-a", "preocupacao", 0.55, -0.1, [1.6, 2.3, 9.4], [-0.7, 1.0, 0], 56],
+   ["28-thumb-ep06-inferno-b", "curioso", 0.0, 0.05, [1.6, 2.3, 9.4], [-0.7, 1.0, 0], 56],
+   ["28-thumb-ep06-inferno-c", "preocupacao", 0.6, -0.2, [0.6, 3.2, 10.5], [-0.4, 0.4, 0], 60],
+   ["28-thumb-ep06-inferno-d", "preocupacao", 0.6, -0.25, [1.0, 2.6, 8.6], [-0.5, 0.2, 0], 58]].forEach(([n, e, yaw, pitch, c, a, fov]) => {
+    window.TOMADAS[n] = () => {
+      m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { yaw, pitch, ex: yaw * 0.15, ey: pitch * 0.2 }, piscada: 0 });
+      olhar(V(...c), V(...a), fov, 1080, 1920);
+      compor(sc, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
