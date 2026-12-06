@@ -5,7 +5,6 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: Is it wrong to *have doubts* about God?
 marca: MIGUEL & GOD
 sem_livros: sim
-teaser: tome-maos 1.7
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5

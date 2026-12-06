@@ -11,7 +11,7 @@ cauda: 5
 
 Miguel (curioso): Dad, do You even love bad people?
 
-God: Bad people… or James from your school? {Miguel: vergonha}
+God: Bad people… or James from your school? {Miguel: surpresa}
 
 # James provoca o Miguel no pátio
 [cena: escola-james]
@@ -28,7 +28,7 @@ God: I touch James’s heart every day so that he’ll repent. I’m waiting for
 [cena: ilha-flutuante]
 God: And when that happens, I want you to forgive him just as I do. {Miguel: bravo}
 
-Miguel (indignado): But I don’t think he deserves my forgiveness!
+Miguel (preocupacao): But I don’t think he deserves my forgiveness!
 
 God: If forgiveness were based on merit, no one would be forgiven, Miguel. {Miguel: pensativo}
 
@@ -42,7 +42,7 @@ God: He was crucified alongside two other men. One of them was also a thief like
 [cena: ilha-flutuante]
 Miguel (esperto): I know that story, but it’s different… he must have been a “good” thief, and that’s why Jesus forgave him.
 
-God: (light laughter) A “good” thief? {Miguel: vergonha}
+God: (light laughter) A “good” thief? {Miguel: duvida}
 
 # o ladrão roubando do rico e do pobre
 [cena: ladrao-rouba]

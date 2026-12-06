@@ -77,7 +77,7 @@ export function construir(THREE, kit) {
       cabeca: { yaw: Math.sin(t * 9) * 0.3 * nega, pitch: -0.25 * ajoelha + 0.35 * vai },
       expr: { smile: 0.6 * (1 - q), triste: smooth(0.3, 0.45, q), bravo: 0 },
     });
-    camelo.position.set(1.8 + vai * 1.5, 0, z0 + 1.0 + vai * 9);
+    camelo.position.set(1.2 + vai * 1.5, 0, z0 + 2.6 + vai * 9);
     camelo.rotation.y = vai > 0.02 ? -Math.PI / 2 + 0.15 : Math.PI / 2;
     // pobres sentados à beira da estrada
     pobres.forEach((b, i) => {
@@ -96,7 +96,7 @@ export function construir(THREE, kit) {
       // aberto: a estrada, o jovem com o camelo chegando até Jesus
       { inicio, fim: inicio + (tr - inicio) * 0.5, fn: plano(THREE, [-6.5, 4.2, 10], [-5.6, 3.8, 9], [0.5, 1.8, 2], [0.5, 1.9, 1.2], 44) },
       // ajoelhado diante de Jesus
-      { inicio: inicio + (tr - inicio) * 0.5, fim: tr, fn: plano(THREE, [3.6, 2.4, 3.6], [3.2, 2.4, 3.2], [0, 2.2, 0.2], [0, 2.3, 0.2], 40) },
+      { inicio: inicio + (tr - inicio) * 0.5, fim: tr, fn: plano(THREE, [5.6, 5.2, 8.2], [5.1, 5.0, 7.6], [-0.1, 2.2, 0.2], [-0.1, 2.3, 0.2], 40) },
       // Jesus aponta para os pobres; o jovem balança a cabeça
       { inicio: tr, fim: tr + D2 * 0.5, fn: plano(THREE, [-5.0, 3.2, 6.0], [-4.5, 3.1, 5.4], [-0.8, 1.8, 0.8], [-0.8, 1.9, 0.8], 44) },
       // ele vai embora; Jesus olha

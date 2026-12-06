@@ -11,7 +11,7 @@ cauda: 5
 
 Miguel (curioso): Dad, if You already know everything, why did You create people who will never believe in You?
 
-God: Are you asking this because of Emma? {Miguel: vergonha}
+God: Are you asking this because of Emma? {Miguel: surpresa}
 
 # Miguel tenta falar de Deus para a Emma; ela sorri, mas balança a cabeça
 [cena: escola-emma]
@@ -60,7 +60,7 @@ God: Once, a rich young man came to Jesus saying, “I want eternal life.”
 God: So Jesus asked him to give up everything he had and follow only Jesus. The young man refused… and walked away.
 
 [cena: ilha-flutuante]
-Miguel (indignado): But couldn’t Jesus have forced him to say yes?
+Miguel (preocupacao): But couldn’t Jesus have forced him to say yes?
 
 # Jesus bate à porta fechada, espera, deixa uma luzinha e recua — sem forçar
 [cena: porta-jesus]

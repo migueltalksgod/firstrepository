@@ -57,6 +57,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
 
 ### Câmera / edição
+- 🆕 **SEM teaser bíblico (pedido do usuário, 6/dez/2026)**: os vídeos começam direto na 1ª pergunta do Miguel. Não usar `teaser:` no roteiro (o suporte continua em `tools/build.mjs`, mas desligado).
 - 🆕 **Abertura (versão final, a partir do vídeo 15)**: a câmera começa na distância do vídeo 5 (Miguel de corpo inteiro, já perto) e faz um zoom LENTO e progressivo durante a 1ª fala inteira — chega perto do Miguel quando ele termina a frase; na resposta de Deus troca o ângulo (`gancho` em `cameras/cameras.js`). O usuário testou começar bem longe e preferiu esta.
 - **Abertura** (versão atual, pedida pelo usuário): começa mais longe (Miguel de corpo inteiro + parte da ilha — não a ilha inteira) e faz um **zoom RÁPIDO** (~3 s) até bem perto do Miguel, com o título-gancho no topo (`gancho` em `cameras/cameras.js`). Vale para todos os vídeos, salvo pedido contrário.
 - Final: a câmera se afasta devagar até mostrar a ilha inteira.
@@ -69,7 +70,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   (quarto escalado por E=1,7, pufe de 0,62 para ele sentar). No vertical 9:16 a largura visível é ~0,56× a altura:
   câmeras a 5–6 m com fov 44–50 para enquadrar rosto + cenário. Em `kit.box` a escala da malha É o tamanho (não use setScalar).
 - Quando alguém descreve algo (lembrança, exemplo), **mostrar a cena encenada** e depois **voltar para a conversa**.
-- 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo. *(PENDENTE de implementar — ver §9)*
+- 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo (já implementado em `dirigir()`).
 
 - 🆕 **Vale para TODOS os vídeos (6, 7, 8, 2, 3 e os futuros)**: na 1ª pergunta do Miguel ele olha SÓ para Deus;
   a cada corte a câmera começa um pouco mais para trás e vai fazendo zoom/deslizando suavemente no Miguel (PLANOS em `cameras/cameras.js`).

@@ -5,7 +5,6 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: Why do I suffer *before it happens*?
 marca: MIGUEL & GOD
 sem_livros: sim
-teaser: barco-tempestade 2
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5
