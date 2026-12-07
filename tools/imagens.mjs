@@ -846,6 +846,57 @@ window.TOMADAS["05-flashback-rua"] = () => {
     };
   });
 }
+// thumb do vídeo 15 ("Is it wrong to be happy when someone loses?"): coração de voxel na frente do Miguel, com
+// uma erva daninha escura e espinhosa nascendo de uma rachadura (a inveja que cresce se não for arrancada cedo)
+{
+  const K = (() => { const scene = new THREE.Scene(); const cena = Ilha.construir(THREE, kit, { semLivros: true }); scene.add(cena.root);
+    const m = Miguel.construir(THREE, kit, cena); m.root.position.fromArray(cena.lugares.principal.pos); m.root.rotation.y = cena.lugares.principal.rotY || 0; scene.add(m.root); return { scene, cena, m }; })();
+  const s = 0.08;
+  const verm = new kit.Batch({ radius: 0.02, roughness: 0.6 });
+  const escuro = new kit.Batch({ radius: 0.02, roughness: 0.9 });
+  const erva = new kit.Batch({ radius: 0.015, roughness: 0.7 });
+  const PIX = ["..XXX...XXX..", ".XXXXX.XXXXX.", "XXXXXXXXXXXXX", "XXXXXXXXXXXXX", "XXXXXXXXXXXXX", ".XXXXXXXXXXX.",
+    "..XXXXXXXXX..", "...XXXXXXX...", "....XXXXX....", ".....XXX.....", "......X......"];
+  const rach = new Set(["7,1", "7,2", "6,2", "6,3", "7,3", "7,4", "6,5", "6,6", "8,3", "9,4"]);
+  PIX.forEach((linha, r) => [...linha].forEach((ch, c) => {
+    if (ch !== "X") return;
+    const x = (c - 6) * s, y = (5 - r) * s;
+    for (let z = -1; z <= 1; z++) {
+      if (rach.has(c + "," + r)) escuro.cube(x, y, z * s, s * 0.98, 0x1a0d12);
+      else verm.cube(x, y, z * s, s * 0.98, kit.jitter(0xd8283a, kit.rng(c * 31 + r * 7 + z + 50), 0.06));
+    }
+  }));
+  // a erva daninha sai da rachadura (topo do coração) e sobe torta para a direita, grossa, com folhas e espinhos
+  const caule = [[0.7, 4.0], [0.9, 4.9], [1.3, 5.8], [1.4, 6.8], [1.2, 7.8], [1.5, 8.8], [2.1, 9.6], [2.6, 10.5], [2.7, 11.5]];
+  caule.forEach(([cx, cy], i) => { const x = cx * s, y = cy * s;
+    erva.cube(x, y, s * 0.3, s * 1.1, kit.jitter(0x2c4a17, kit.rng(i + 900), 0.08));
+    if (i % 2 === 1) { erva.cube(x - s * 0.75, y + s * 0.3, s * 0.3, s * 0.38, 0x140a0a); erva.cube(x + s * 0.75, y - s * 0.2, s * 0.3, s * 0.38, 0x140a0a); }
+  });
+  [[2, -1], [3, 1], [5, -1], [6, 1], [8, -1], [8, 1]].forEach(([i, lado]) => { const [cx, cy] = caule[i];
+    for (let k = 1; k <= 4; k++) for (let d = 0; d < 2; d++) erva.cube((cx + lado * k * 0.95) * s, (cy + k * 0.5 + d * 0.9 - (k > 2 ? 0 : 0.45)) * s, s * 0.35, s * (d && k > 3 ? 0 : 1.0), kit.jitter(0x6a3a8f, kit.rng(i * 7 + k + d * 50 + 990 + lado), 0.12)); });
+  const coracao = new THREE.Group(); coracao.add(verm.build(), escuro.build(), erva.build());
+  K.scene.add(coracao);
+  const fill = new THREE.PointLight(0xffe2c0, 2.4, 6, 1.5); fill.position.set(-1.3, 2.9, 1.8); K.scene.add(fill);
+  const roxo = new THREE.PointLight(0xb07cff, 2.4, 2.6, 1.6); K.scene.add(roxo);
+  const W = new THREE.Vector3();
+  [["29-thumb-ep15-erva-a", "preocupacao", -0.42], ["29-thumb-ep15-erva-b", "pensativo", -0.42], ["29-thumb-ep15-erva-c", "tristeza", -0.5]].forEach(([n, e, pitch]) => {
+    window.TOMADAS[n] = () => {
+      K.cena.atualizar(2, {});
+      K.m.atualizar(2, { e: expressao(e), g: gesto("repouso"), olhar: { yaw: -0.15, pitch, ex: 0, ey: -0.05 }, piscada: 0 });
+      K.scene.updateMatrixWorld(true);
+      K.m.cabeca.getWorldPosition(W);
+      const ry = K.m.root.rotation.y, fx = Math.sin(ry), fz = Math.cos(ry);
+      const alvo = V(W.x + fx * 0.4 - 0.1, W.y + 0.2, W.z + fz * 0.4);
+      const C = V(W.x + fx * 6.2 - 1.7, W.y + 0.05, W.z + fz * 6.2);
+      olhar(C, alvo, 44, 1080, 1920); cam.updateMatrixWorld();
+      const dir = C.clone().sub(W).normalize(), dir_r = V(1, 0, 0).applyQuaternion(cam.quaternion), dir_u = V(0, 1, 0).applyQuaternion(cam.quaternion);
+      coracao.position.copy(W).addScaledVector(dir, 1.6).addScaledVector(dir_r, 0.42).addScaledVector(dir_u, -0.95);
+      coracao.scale.setScalar(1.25); coracao.lookAt(C); coracao.rotateZ(-0.06);
+      roxo.position.copy(coracao.position).addScaledVector(dir, 0.6).addScaledVector(dir_u, 0.6);
+      compor(K.scene, 1080, 1920, 1.0).render();
+    };
+  });
+}
 window.PRONTO = true;
 </script></body></html>`);
 
