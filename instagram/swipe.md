@@ -68,3 +68,14 @@ Amostra pequena (1 conta, 7 reels): é indício forte de formato, não prova.
 11. **Final = virada que retoma a palavra do gancho** (metido → "te amo mesmo assim"; porco → "nunca fiz porco com a minha imagem"). Sem pedido explícito de comentário: a emoção faz o envio.
 12. **Terceiros e redes sociais** aparecem (Mira, Léo, Rafa, "o que o pessoal posta"): critica a fé "de ouvir falar", o que gera debate.
 13. **Ritmo rápido:** 200–330 palavras em ~60–100 s. O canal usa ~300 palavras também, mas com `[slowly]` e pausas chega a 2–2,5 min. A diferença é o ritmo e o tamanho das falas, não a quantidade de texto.
+
+## Vencedor próprio: vídeo 6 (8/dez/2026) — 30 mil views no perfil @migueltalksgod
+Múltiplo ainda desconhecido (falta a mediana dos últimos reels da conta).
+- Título/thumb: "If God is love, why does hell exist?" / "Did God create hell?" — a objeção nº 1 contra o cristianismo,
+  numa pergunta de 5 a 8 palavras com uma palavra quente (hell).
+- 1ª fala: pergunta difícil + 1ª resposta de Deus nomeando a pessoa ("Are you asking this because of Emma?").
+- Coração do vídeo: uma pessoa real e amada que não crê (todo mundo tem uma "Emma"); Deus responde com pergunta e o
+  Miguel chega sozinho à resposta ("I like her" → "I created her because I love her").
+- A palavra "hell" só aparece na fala aos ~30 s: a promessa do título segura a retenção.
+- Exemplo: Jesus e o jovem rico (livre-arbítrio). Final prático: "let her see Me through you".
+- Fórmula para repetir: grande objeção a Deus no título + uma pessoa concreta da vida do Miguel + resposta socrática + final prático.
