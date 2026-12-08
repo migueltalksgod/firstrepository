@@ -16,23 +16,24 @@ Headline: **Deus ama até o meu inimigo?**
 --- continuação ---
 
 **Deus:** E se o João descobrir amanhã… o que você quer que ele faça?
-**Miguel:** *(baixinho, olhando para baixo)* Que ele me perdoe.
+**Miguel:** *(olhando para baixo)* Que ele me perdoe.
 **Deus:** Mesmo sem você merecer?
 **Miguel:** *(pensativo)* …Mesmo sem eu merecer.
-**Deus:** Agora você entendeu o que é perdão.
-**Miguel:** *(dúvida)* Mas, Pai… se eu perdoar, o James vai continuar pegando meu lanche?
-**Deus:** Perdoar não é deixar ele continuar. Conte para a professora. Isso é justiça, e Eu amo a justiça. Perdoar é outra coisa: é tirar o James do seu coração e colocar nas Minhas mãos. *(cena: o Miguel abre as mãos e uma pedra escura sai delas e some na luz)*
-**Miguel:** *(curioso)* E o Senhor ama o James mesmo assim?
-**Deus:** No dia em que pregaram Jesus naquela cruz, a primeira coisa que Ele disse foi: "Pai, perdoa-lhes, porque não sabem o que fazem." Ele orou por quem estava martelando os pregos. *(cena: a cruz ao entardecer)*
-**Miguel:** *(espanto)* Pelos homens que estavam machucando Ele?
-**Deus:** Por eles. Pelo ladrão. Pelo James. *(pausa)* E por um menino que pegou um estojo sem pedir. *(Miguel: olhos brilhando)*
-**Miguel:** *(determinação)* Amanhã eu devolvo o estojo do João. E hoje à noite… vou orar pelo James.
-**Deus:** *(risinho)* Esse é o Meu filho.
-**Deus (frase final):** Inimigo, Miguel? Eu não tenho inimigos. Tenho filhos que ainda não voltaram pra casa. *(a câmera se afasta até mostrar a ilha inteira)*
+**Deus:** Uma vez, Jesus contou a história de um homem que devia ao rei uma fortuna. Nem trabalhando a vida inteira ele conseguiria pagar. Ele se ajoelhou, implorou… e o rei perdoou a dívida toda. *(cena: o homem ajoelhado diante do trono; o rei rasga o papel da dívida)*
+**Miguel:** *(surpresa)* A dívida toda?
+**Deus:** Toda. Mas, logo que saiu do palácio, ele encontrou um homem que devia pra ele umas poucas moedas. Agarrou o homem pelo pescoço e mandou prender. *(cena: na rua, ele segura o outro pela roupa)*
+**Miguel:** *(espanto)* Depois de ser perdoado de tudo?
+**Deus:** Os dois foram parar diante do rei. E quem acabou preso foi o homem que tinha sido perdoado. *(cena: o rei aponta; os guardas levam o homem)*
+**Miguel:** *(pensativo)* Então… eu sou o homem que devia ao rei.
+**Deus:** *(risinho)* E o James te deve um lanche.
+**Miguel:** *(dúvida)* Mas, Pai… se eu perdoar, ele vai continuar pegando meu lanche?
+**Deus:** Perdoar não é deixar ele continuar. Conte para a professora. Isso é justiça. Perdoar é tirar o James do seu coração e colocar nas Minhas mãos. *(cena: uma pedra escura sai das mãos do Miguel e some na luz)*
+**Miguel:** *(comovido)* Entendi, Pai! Mas será que ele um dia vai se arrepender?
+**Deus (final):** Ele já está se arrependendo, porque Me vê em você… em cada perdão, em cada vez que você responde o mal dele com a Minha luz. Eu quero que ele se arrependa e venha até Mim… até que a luz que Eu coloquei em você esteja nele também. *(cena: a luz do Miguel passa para o James; a câmera se afasta até mostrar a ilha inteira)*
 
 ## Notas
 - Estilo do vídeo 6: Deus responde com uma pergunta e o Miguel chega sozinho à resposta ("Que ele me perdoe… mesmo sem eu merecer").
 - Pergunta que "ferve" no público: "Se eu perdoar, ele vai continuar?" — e Deus separa perdão de deixar abusar (contar para a professora).
-- Arrepio: Jesus orando por quem pregava os pregos (Lucas 23:34), e a virada "e por um menino que pegou um estojo".
-- Final responde a headline: "Inimigo? Eu não tenho inimigos. Tenho filhos que ainda não voltaram pra casa."
+- 2º exemplo: a parábola do servo que não perdoou (Mateus 18:23-35), contada como "Jesus contou a história…".
+- Final escrito pelo usuário (luz do Miguel passa para o James).
 - Regra de exceção: bochechas vermelhas aqui foram pedidas pelo usuário (vergonha do estojo).
