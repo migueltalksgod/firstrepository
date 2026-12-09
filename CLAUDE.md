@@ -36,6 +36,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   `[shocked]` fortes — use `[a little frustrated]`, `[hesitant]`, `[respectfully]`, `[sheepishly]`. Na animação: evite `indignado`,
   `emburrado` e `[gesto: protesto]`/`cruzados` contra Deus; prefira `preocupacao`, `duvida`, `timido`, `vergonha`, `pensativo`.
 - 🆕 **Deus firme, justo, amoroso, misericordioso, sábio e absoluto** (não é psicólogo). Sem diminutivos ("little root", "pouquinho").
+- 🆕🆕 **MODELO CAMPEÃO (9/dez/2026, prevalece)**: 8 partes em `instagram/voice.md`, seção "MODELO CAMPEÃO" (contexto → pergunta → Deus já sabia e cita o contexto → perguntas do público → Deus explica → exemplos bíblicos tipo parábola → Miguel entende → frase final que crava). O contexto é o mais importante; antes de escrever, gerar 10 contextos para o usuário escolher.
 - 🆕 **Estrutura de todo roteiro novo (pedido do usuário, 6/dez/2026)**: em `instagram/voice.md`, seção "Structure of every episode".
   Resumo: dor humana real → algo aconteceu com o Miguel nos bastidores (só revelado depois) → Miguel pergunta, chamando
   Deus de "Father" → Deus responde de forma criativa mostrando que já sabia, citando o contexto → Miguel confirma rápido →

@@ -74,6 +74,21 @@
 - **Pace:** ~160 words per minute (medido nos 3 vídeos: 166, 157, 158). Slow and
   natural, with pauses. Videos run about 2 to 2.5 minutes. Use `beats.py --wpm 160`.
 
+## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
+
+Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
+
+1. **Contexto** — a situação que aconteceu com o Miguel ANTES da pergunta. Algo que acontece com muitas pessoas. É o que gera identificação.
+2. **A pergunta** — direta e rápida, conectada ao contexto, dúvida genuína de muita gente.
+3. **Resposta de Deus** — Ele já sabia. Responde com detalhes que viu/ouviu, CITANDO o contexto.
+4. **Mais perguntas do Miguel** — pensar com a cabeça de quem assiste e se identificou: o que ele mais iria querer perguntar? Cada uma seguida da explicação de Deus.
+5. **Deus explica como Deus** — a vontade dEle, a verdade por trás da pergunta, o porquê de tudo aquilo acontecer.
+6. **Exemplos de Deus** — estilo parábola: situações da Bíblia que aprofundam a explicação da parte 5.
+7. **Miguel entende tudo** — a vontade de Deus se mostra perfeita no cuidado, no amor e na verdade; a explicação satisfaz.
+8. **Conclusão de Deus** — o que Ele quer da pessoa. Fala com o Miguel, mas quem é impactado é o espectador. Última frase que crava na mente: a beleza do plano de Deus supera tudo o que os homens pensam.
+
+Fluxo de produção: gerar 10 contextos → o dono escolhe → escrever o texto neste modelo.
+
 ## Structure of every episode (estrutura definida pelo dono do canal, 6/dez/2026 — seguir em TODO roteiro novo)
 
 **God in this structure:** wise, and He loves Miguel. Never a psychologist. He *shows* that His way of seeing
