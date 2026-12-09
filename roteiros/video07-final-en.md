@@ -3,7 +3,7 @@
 **Headline:** If God is fair, why does a *thief* go to heaven?
 
 **Miguel:** Father, do bad people… go to heaven?
-**God:** Bad people… or James?
+**God:** Bad people or James?
 **Miguel:** How do You know?
 **God:** *(scene: James taking Miguel's lunch and shoving him, right there at school)* At recess, by the math classroom. I saw the whole thing.
 **Miguel:** He takes my lunch every day. I've forgiven him a bunch of times, but now I don't think he deserves to be forgiven anymore.
