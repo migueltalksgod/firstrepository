@@ -16,7 +16,7 @@ export const perfil = {
   // Voz do ElevenLabs (escolhida pelo usuário).
   voz: {
     provedor: "elevenlabs",
-    voice_id: "wyWA56cQNU2KqUW4eCsI", // "Clyde" (escolhida em 9/dez/2026). Eps antigos fixam "Will" (CstacWqMhJQlnfLPxRG4) no _padrao.deus.voice_id
+    voice_id: "CstacWqMhJQlnfLPxRG4", // "Will" (confirmada pelo usuário em 9/dez/2026, depois de testar Clyde, Quentin, Declan, Adam e Oliver)
     modelo: "eleven_multilingual_v2",
     idioma: "pt",
     estabilidade: 0.72, // base; cada fala pode ajustar com [voz: ...] no roteiro
