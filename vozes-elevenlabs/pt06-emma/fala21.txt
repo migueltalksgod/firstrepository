@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] Então deixa ela Me ver… e Me conhecer… através de você.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[warmly] Podia! [short pause] Mas Eu deixei ele ir. Se Eu obrigasse todo mundo a entrar no céu… Eu partiria o coração de quem nunca Me quis.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

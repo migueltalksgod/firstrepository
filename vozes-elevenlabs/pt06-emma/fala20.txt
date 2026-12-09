@@ -1,0 +1,1 @@
+{"texto":"[worried] Mas a Emma não vai mudar sem conhecer o Senhor… ela nunca viu o Senhor.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

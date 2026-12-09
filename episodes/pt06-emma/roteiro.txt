@@ -1,0 +1,80 @@
+titulo: Por que o Senhor criou quem não vai acreditar?
+idioma: pt
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Se Deus é amor, por que o *inferno existe*?
+marca: MIGUEL & DEUS
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Pai… se o Senhor já sabe de tudo… por que criou gente que nunca vai acreditar no Senhor?
+
+Deus: Você está perguntando isso… por causa da Emma? {Miguel: surpresa}
+
+# Miguel tenta falar de Deus para a Emma; ela sorri, mas balança a cabeça
+[cena: escola-emma]
+Miguel (preocupacao): Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. O Senhor já sabia que ela seria assim?
+
+[cena: ilha-flutuante]
+Deus: Sim… Eu sabia. {Miguel: tristeza}
+
+Miguel (confuso): Então por que o Senhor criou ela?
+
+Deus: Me responde… Quando você conheceu a Emma na escola… já sabia que ela não acreditava em Mim? {Miguel: pensativo}
+
+# a Emma ajuda o Miguel a juntar os livros que caíram; os dois riem
+[cena: escola-emma-2]
+Miguel (alegria): Sabia! Mas eu gosto dela… ela é tão legal.
+
+# Emma bebê no berço; uma bola de luz (Deus) gira em volta dela
+[cena: emma-berco]
+Deus: Então você chegou na resposta. Eu criei a Emma porque amo ela… mesmo sabendo que ela não iria Me amar de volta. {Miguel: comovido}
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Pai… ela vai queimar no inferno?
+
+# a bola de luz entra no coração do Miguel e o coração fica brilhando
+[cena: miguel-coracao]
+Deus: Essa não é a Minha vontade, Miguel. E esse aperto que você está sentindo… fui Eu mesmo que coloquei. É o mesmo que Eu sinto pela Emma. E a história dela ainda não acabou. {Miguel: comovido}
+
+[cena: ilha-flutuante]
+Miguel (curioso): Será que um dia ela vai sentir falta do Senhor?
+
+# o coração com um espaço do tamanho de Deus: nada mais encaixa
+[cena: coracao-vazio]
+Deus: Ela já sente falta de Mim. Todo ser humano tem um espaço no coração do tamanho exato de Mim… um espaço que só Eu consigo preencher.
+
+[acao: nada]
+Deus: Nada mais consegue preencher. Nem mesmo nas pessoas que não acreditam em Mim.
+
+[cena: ilha-flutuante]
+Miguel (duvida): Mas se o Senhor pode tudo… por que não faz elas acreditarem no Senhor, e leva todo mundo pro céu?
+
+# o jovem rico
+[cena: jovem-rico]
+Deus: Uma vez, um jovem rico chegou perto de Jesus dizendo: “Eu quero a vida eterna.”
+
+[acao: recusa]
+Deus: Então Jesus pediu que ele deixasse tudo o que tinha… e seguisse só a Jesus. O jovem recusou… e foi embora.
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Mas Jesus não podia ter obrigado ele a dizer sim?
+
+# Jesus bate à porta fechada, espera, deixa uma luzinha e recua — sem forçar
+[cena: porta-jesus]
+Deus: Podia! Mas Eu deixei ele ir. Se Eu obrigasse todo mundo a entrar no céu… Eu partiria o coração de quem nunca Me quis. {Miguel: pensativo}
+
+# quem confia em Deus: vovó lendo a Bíblia, família orando; a luz visita todos
+[cena: amor-todo-dia]
+Deus: O Meu desejo é que eles Me conheçam… e saibam que Eu cuido e amo quem confia em Mim… todos os dias, e por toda a eternidade. {Miguel: atento}
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): Mas a Emma não vai mudar sem conhecer o Senhor… ela nunca viu o Senhor.
+
+# Miguel com o coração brilhando; a luz passa dele para a Emma
+[cena: escola-emma-3]
+Deus: Então deixa ela Me ver… e Me conhecer… através de você.
+
+[cena: ilha-flutuante]

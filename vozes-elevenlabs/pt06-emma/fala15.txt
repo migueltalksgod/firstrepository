@@ -1,0 +1,1 @@
+{"texto":"[calmly] Uma vez, um jovem rico chegou perto de Jesus dizendo: “Eu quero a vida eterna.”","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

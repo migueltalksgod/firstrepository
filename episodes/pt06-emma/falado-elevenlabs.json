@@ -1,0 +1,35 @@
+{
+  "_info": "Vídeo 6 em português. Mesmas direções do inglês.",
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85
+    }
+  },
+  "fala01": "[curious] Pai… se o Senhor já sabe de tudo… por que criou gente que nunca vai acreditar no Senhor?",
+  "fala02": "[warmly] Você está perguntando isso… por causa da Emma?",
+  "fala03": "[frustrated] Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. [short pause] O Senhor já sabia que ela seria assim?",
+  "fala04": "[gently] Sim… Eu sabia.",
+  "fala05": "[confused] Então por que o Senhor criou ela?",
+  "fala06": "[warmly] Me responde… Quando você conheceu a Emma na escola… já sabia que ela não acreditava em Mim?",
+  "fala07": "[cheerfully] Sabia! Mas eu gosto dela… ela é tão legal.",
+  "fala08": "[tenderly] Então você chegou na resposta. [short pause] Eu criei a Emma porque amo ela… mesmo sabendo que ela não iria Me amar de volta.",
+  "fala09": "[worried] Pai… ela vai queimar no inferno?",
+  "fala10": "[gently] [slowly] Essa não é a Minha vontade, Miguel. E esse aperto que você está sentindo… fui Eu mesmo que coloquei. [short pause] É o mesmo que Eu sinto pela Emma. E a história dela ainda não acabou.",
+  "fala11": "[curious] Será que um dia ela vai sentir falta do Senhor?",
+  "fala12": "[tenderly] Ela já sente falta de Mim. [short pause] Todo ser humano tem um espaço no coração do tamanho exato de Mim… um espaço que só Eu consigo preencher.",
+  "fala13": "[warmly] Nada mais consegue preencher. Nem mesmo nas pessoas que não acreditam em Mim.",
+  "fala14": "[curious] Mas se o Senhor pode tudo… por que não faz elas acreditarem no Senhor, e leva todo mundo pro céu?",
+  "fala15": "[calmly] Uma vez, um jovem rico chegou perto de Jesus dizendo: “Eu quero a vida eterna.”",
+  "fala16": "[calmly] Então Jesus pediu que ele deixasse tudo o que tinha… e seguisse só a Jesus. [short pause] O jovem recusou… e foi embora.",
+  "fala17": "[indignant] Mas Jesus não podia ter obrigado ele a dizer sim?",
+  "fala18": "[warmly] Podia! [short pause] Mas Eu deixei ele ir. Se Eu obrigasse todo mundo a entrar no céu… Eu partiria o coração de quem nunca Me quis.",
+  "fala19": "[tenderly] O Meu desejo é que eles Me conheçam… e saibam que Eu cuido e amo quem confia em Mim… todos os dias, e por toda a eternidade.",
+  "fala20": "[worried] Mas a Emma não vai mudar sem conhecer o Senhor… ela nunca viu o Senhor.",
+  "fala21": "[tenderly] [slowly] Então deixa ela Me ver… e Me conhecer… através de você."
+}

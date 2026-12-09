@@ -1,0 +1,1 @@
+{"texto":"[curious] Mas se o Senhor pode tudo… por que não faz elas acreditarem no Senhor, e leva todo mundo pro céu?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

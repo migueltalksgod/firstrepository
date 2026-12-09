@@ -1,0 +1,1 @@
+{"texto":"[calmly] Então Jesus pediu que ele deixasse tudo o que tinha… e seguisse só a Jesus. [short pause] O jovem recusou… e foi embora.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

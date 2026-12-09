@@ -1,0 +1,1 @@
+{"texto":"[tenderly] Então você chegou na resposta. [short pause] Eu criei a Emma porque amo ela… mesmo sabendo que ela não iria Me amar de volta.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
