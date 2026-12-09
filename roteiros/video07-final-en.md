@@ -1,4 +1,4 @@
-# Vídeo 7 final (EN, público dos EUA) — 8/dez/2026
+# Vídeo 7 final (EN, público dos EUA) — 9/dez/2026 (v2: parábola do servo no lugar do ladrão na cruz)
 
 **Headline:** If God is fair, why does a *thief* go to heaven?
 
@@ -8,7 +8,8 @@
 **God:** *(scene: James taking Miguel's lunch and shoving him, right there at school)* At recess, by the math classroom. I saw the whole thing.
 **Miguel:** He takes my lunch every single day. I've forgiven him a bunch of times, but now I don't think he deserves it anymore.
 **God:** If forgiveness had to be earned, it wouldn't be called forgiveness, Miguel.
-**God:** Once, a man who also stole was sentenced to die on a cross. Hanging next to him were another thief… and Jesus. He knew there was no way to undo the damage he'd done to the people he robbed, no way to earn their forgiveness. So he asked Jesus for His. And Jesus forgave him right then and there. And that's how it is with every human being.
+**God:** Jesus once told a story about a man who owed the king a fortune. More than he could pay if he worked his whole life. He got down on his knees and begged… and the king canceled the whole debt. *(scene: the king tears up the debt)*
+**God:** But on his way out of the palace, he ran into a guy who owed him a few coins… and had him thrown in jail. When the king found out, the one who ended up locked up was him. *(scene: the guards take him away)* And every human being owes Me a debt like that.
 **Miguel:** Not me. I've never stolen anything. I mean… taking Jake's pencil pouch without asking doesn't count, right? *(red cheeks, embarrassed)*
 **God:** *(laughs)* Doesn't count, right?
 **God:** Then answer Me this: that day you came to Jesus crying… do you think He stopped to ask whether you deserved forgiveness?
