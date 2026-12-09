@@ -37,17 +37,17 @@ export function construir(THREE, kit) {
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const chega = smooth(0.12, 0.34, u);
     const abraca = smooth(0.32, 0.48, u);
-    const aperta = abraca * (0.9 + 0.1 * Math.sin(t * 2.2));
+    const aperta = abraca; // sem oscilação (o usuário achou a imagem tremida)
     // Jesus de frente para a cruz (olhando para -z), chega perto e abraça a madeira
     jesus.root.position.set(0.22, 0, -1.7 + 1.25 * chega);
     jesus.root.rotation.y = 0;
     jesus.pose(t, {
       andar: chega > 0.02 && chega < 0.98 ? 0.6 : 0, fase: t * 1.4,
-      bracos: { lx: -0.2 - 1.25 * abraca, lz: 0.12 - 0.55 * aperta, le: 1.1 * abraca, rx: -0.2 - 1.25 * abraca, rz: -0.12 + 0.55 * aperta, re: 1.1 * abraca },
+      bracos: { lx: -0.2 - 0.95 * abraca, lz: 0.12 - 0.5 * aperta, le: 1.0 * abraca, rx: -0.2 - 0.75 * abraca, rz: -0.12 + 0.5 * aperta, re: 0.6 * abraca },
       cabeca: { yaw: 0.6 * abraca, pitch: 0.12 - 0.25 * (1 - abraca) - 0.1 * (1 - chega) },
-      expr: { smile: 0.35 + 0.5 * abraca, fechados: 0.0, triste: 0.15 * (1 - abraca) },
+      expr: { smile: 0.45 + 0.55 * abraca, aberta: 0, fechados: 0.0, triste: 0.1 * (1 - abraca) }, // sorriso fechado, sem dentes
     });
-    for (const bm of brilhos) bm.material.emissiveIntensity = 1.0 + 1.2 * abraca + 0.3 * Math.sin(t * 5);
+    for (const bm of brilhos) bm.material.emissiveIntensity = 1.0 + 1.4 * abraca;
     rosto.position.set(1.6, 3.2, 1.6);
     return { miguel: { visivel: false } };
   }
@@ -59,7 +59,7 @@ export function construir(THREE, kit) {
       // ele abraça a cruz
       { de: 0.32, fn: plano(THREE, [3.0, 3.0, 3.6], [2.6, 3.0, 3.1], [0.3, 2.9, -0.4], [0.35, 3.0, -0.4], 42) },
       // close bem de perto do rosto: sorrindo, olhos brilhando
-      { de: 0.6, fn: plano(THREE, [2.3, 3.4, 2.0], [2.0, 3.38, 1.75], [0.4, 3.2, -0.42], [0.42, 3.22, -0.42], 36) },
+      { de: 0.6, fn: plano(THREE, [3.8, 4.3, 3.8], [3.5, 4.25, 3.5], [0.4, 3.5, -0.42], [0.42, 3.5, -0.42], 40) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };

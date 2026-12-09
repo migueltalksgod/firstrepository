@@ -163,7 +163,7 @@ const marcos = {};
 falas.forEach((f) => {
   // [cena: x @Palavra] -> a cena entra no meio da fala, na sílaba inicial dessa palavra (pedido do usuário, ep2 "Vitor")
   // [cena2: y @Palavra] -> uma 2ª troca dentro da mesma fala (ep13: culpa -> cruz em "sacrifice")
-  for (const cenaTx of [f.cena, f.cena2, f.cena3]) {
+  for (const cenaTx of [f.cena, f.cena2, f.cena3, f.cena4]) {
     let idCena = cenaTx, tCena = f.inicio - 0.3;
     if (cenaTx && cenaTx.includes("@")) {
       const [id, pal] = cenaTx.split("@").map((x) => x.trim());

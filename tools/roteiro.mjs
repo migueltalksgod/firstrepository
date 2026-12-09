@@ -69,6 +69,7 @@ export function lerRoteiro(texto, personagensConhecidos) {
         cena: pendente.cena || null, // troca de cenário a partir desta fala
         cena2: pendente.cena2 || null, // [cena2: x @Palavra] -> 2ª troca no meio da mesma fala
         cena3: pendente.cena3 || null, // [cena3: x @Palavra] -> 3ª troca no meio da mesma fala (ep07b)
+        cena4: pendente.cena4 || null,
         marco: pendente.acao || pendente.marco || null, // momento da coreografia da cena de ação
         gesto: pendente.gesto || null,
         // [olhar: frente>deus] -> para onde o Miguel olha nesta fala (sequência dividida no tempo)

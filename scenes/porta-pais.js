@@ -2,6 +2,7 @@
 // Sala de casa: a porta do quarto do Miguel (placa "MIGUEL") está aberta; ela bate com força. O pai e a
 // mãe, no meio da sala, levam um susto, depois se olham, bem tristes (a mãe põe a mão no peito).
 import { montarSala, criar, planosProporcionais, plano } from "./_casa.js";
+import { criarOrbe } from "./_luz.js";
 
 export const perfil = { id: "porta-pais", nome: "A porta batida e os pais tristes", tipo: "acao" };
 const fr = (c, f) => c.inicio + (c.fim - c.inicio) * f;
@@ -28,6 +29,9 @@ export function construir(THREE, kit) {
   const placa = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.34), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.6 }));
   placa.position.set(W / 2, 2.4, 0.07); dobra.add(placa);
   const pai = criar(THREE, kit, "pai"), mae = criar(THREE, kit, "mae2"); root.add(pai.root, mae.root);
+  // a luz (Jesus) observando a cena, no alto do quadro (pedido do usuário)
+  const orbe = criarOrbe(THREE, kit, { tamanho: 0.9, luz: 2.5, alcance: 6 });
+  root.add(orbe.root, orbe.trilha);
   let C = { inicio: 0, fim: 3 };
   const SEGS = [];
   function atualizar(t, { inicio }) {
@@ -45,6 +49,8 @@ export function construir(THREE, kit) {
     mae.root.position.set(5.0, 0, 1.6); mae.root.rotation.y = 2.89 - 0.5 * olham;
     mae.pose(t, { bracos: { lx: -0.15, lz: 0.1, le: 0, rx: -0.15 - 1.0 * olham, rz: 0.35 * olham, re: 1.2 * olham }, cabeca: { pitch: 0.1 * olham, yaw: -0.3 * olham },
       expr: { susto: susto, triste: 0.9 * olham, smile: 0 } });
+    const P0 = u < 0.4 ? [3.4, 5.4, -2.6] : [6.9, 4.6, 3.2];
+    orbe.mover((tt) => v3(P0[0] + Math.sin(tt * 0.9) * 0.15, P0[1] + Math.sin(tt * 1.3) * 0.1, P0[2]), t, { visivel: 1 });
     return { miguel: { visivel: false } };
   }
   function planos(marcos, fim, inicio) {
