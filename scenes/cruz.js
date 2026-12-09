@@ -54,8 +54,9 @@ export function construir(THREE, kit) {
   const L = luzes(THREE, root, { ceuCor: 0xffd8c0, chaoCor: 0x6a5a4a, hemi: 1.1, solCor: 0xffc890, sol: 2.0, pos: [-6, 7, 12], area: 12 });
 
   let C = { inicio: 0, fim: 9 };
+  const SEGS = [];
   function atualizar(t, { inicio }) {
-    if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((s) => Math.abs(s.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const braco = { lx: -0.05, lz: 1.5, le: 0, rx: -0.05, rz: -1.5, re: 0 }; // braços abertos (retos)
     const olha = smooth(0.25, 0.4, u);
@@ -67,7 +68,7 @@ export function construir(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(marcos, fim, inicio) {
-    C = { inicio, fim };
+    C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       // aberto: as três cruzes no alto da colina, ao entardecer
       { de: 0, fn: plano(THREE, [0, 4.2, 17], [0, 4.4, 15], [0, 4.5, -1], [0, 4.8, -1], 44) },
