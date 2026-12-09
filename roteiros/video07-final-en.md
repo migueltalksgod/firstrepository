@@ -1,4 +1,4 @@
-# Vídeo 7 final (EN, público dos EUA) — 9/dez/2026 (v2: parábola do servo no lugar do ladrão na cruz)
+# Vídeo 7 final (EN, público dos EUA) — 9/dez/2026 (v3: ladrão na cruz, versão "mistério")
 
 **Headline:** If God is fair, why does a *thief* go to heaven?
 
@@ -8,8 +8,8 @@
 **God:** *(scene: James taking Miguel's lunch and shoving him, right there at school)* At recess, by the math classroom. I saw the whole thing.
 **Miguel:** He takes my lunch every single day. I've forgiven him a bunch of times, but now I don't think he deserves it anymore.
 **God:** If forgiveness had to be earned, it wouldn't be called forgiveness, Miguel.
-**God:** Jesus once told a story about a man who owed the king a fortune. More than he could pay if he worked his whole life. He got down on his knees and begged… and the king canceled the whole debt. *(scene: the king tears up the debt)*
-**God:** But on his way out of the palace, he ran into a guy who owed him a few coins… and had him thrown in jail. When the king found out, the one who ended up locked up was him. *(scene: the guards take him away)* And every human being owes Me a debt like that.
+**God:** Do you know who Jesus promised heaven to on the day He died? *(pause)* A thief.
+**God:** He was nailed to a cross right next to Jesus. He couldn't give back a single thing he'd stolen. No way to fix it. No time left. So he turned his head and said: "Jesus… remember me." And Jesus said: "Today, you'll be with Me in paradise." And that's how it is with every human being.
 **Miguel:** Not me. I've never stolen anything. I mean… taking Jake's pencil pouch without asking doesn't count, right? *(red cheeks, embarrassed)*
 **God:** *(laughs)* Doesn't count, right?
 **God:** Then answer Me this: that day you came to Jesus crying… do you think He stopped to ask whether you deserved forgiveness?
