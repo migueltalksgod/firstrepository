@@ -4,7 +4,7 @@
 > decidido e aprovado pelo usuário na produção do episódio 001. Siga as regras
 > como estão; só mude algo se o usuário pedir.
 
-Fale com o usuário em **português do Brasil**. 🆕 **Horários sempre no horário de Brasília** (UTC−3), nunca em UTC. Ele é o criador do canal
+Fale com o usuário em **português do Brasil**. 🆕 **Vídeos para o Instagram são SEMPRE 100% em inglês** (falas, vozes, legendas, título-gancho, nomes, versículos KJV) — pedido do usuário, 9/dez/2026. Roteiros podem ser discutidos em português, mas o vídeo final é em inglês (personagens com nomes que funcionem em inglês). Português só se o usuário pedir explicitamente um teste/versão PT. 🆕 **Horários sempre no horário de Brasília** (UTC−3), nunca em UTC. Ele é o criador do canal
 (Miguel's Library / @migueltalksgod): vídeos curtos verticais em que o menino
 **Miguel** conversa com **Deus**.
 
