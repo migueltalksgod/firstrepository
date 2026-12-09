@@ -87,6 +87,8 @@ Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
 7. **Miguel entende tudo** — a vontade de Deus se mostra perfeita no cuidado, no amor e na verdade; a explicação satisfaz.
 8. **Conclusão de Deus** — o que Ele quer da pessoa. Fala com o Miguel, mas quem é impactado é o espectador. Última frase que crava na mente: a beleza do plano de Deus supera tudo o que os homens pensam.
 
+**Regra das partes 7 e 8 (dono do canal, 9/dez/2026):** a vontade de Deus aparece PERFEITA em três frentes: cuidado, amor e verdade. Miguel vê isso e a explicação satisfaz de verdade (o propósito faz sentido, nada fica solto). A fala final provoca o arrepio de "que incrível, é ESSE o meu Deus!": de preferência uma virada que revela a mão de Deus DENTRO do próprio contexto do início (plantar o detalhe no começo e colher no fim, como "eu mandei a Maju"). A virada precisa ter lógica e sentido profundo; nunca um detalhe solto.
+
 Fluxo de produção: gerar 10 contextos → o dono escolhe → escrever o texto neste modelo.
 
 ## Structure of every episode (estrutura definida pelo dono do canal, 6/dez/2026 — seguir em TODO roteiro novo)
