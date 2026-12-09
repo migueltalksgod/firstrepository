@@ -2,7 +2,7 @@ titulo: If God is fair, why does a thief go to heaven?
 idioma: en
 cenario: ilha-flutuante
 musica: assets/musica/musica-tema-suave.mp3
-gancho: If God is fair, why does a *thief* go to heaven?
+gancho: If God is just, why does He forgive *bad people*?
 marca: MIGUEL & GOD
 sem_livros: sim
 expressao_inicial: curioso
