@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers].",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[sad] [slowly] God… why is it so hard for me to love myself?",
   "fala02": "[warmly] It’s not hard at all… for Me.",
   "fala03": "[sad] It’s just that… no matter how hard I try… I always find something about myself that I don’t like.",

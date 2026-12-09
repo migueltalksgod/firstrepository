@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers]. Miguel: respectful, humble.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[hesitant] [respectfully] Dad… can You still love me… after I denied You at lunch?",
   "fala02": "[calmly] [warmly] What happened at lunch, my son?",
   "fala03": "[sad] [slowly] Noah prayed before he ate… and Lucas laughed at him. [short pause] Then Lucas turned to me. [short pause] “You don't believe that stuff… right?”",

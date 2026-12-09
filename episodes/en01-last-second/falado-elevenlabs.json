@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). Voice directions in brackets; NEVER [softly]/[whispers]. Subtitles use roteiro.txt.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] [slowly] Dad… if I ask for forgiveness a second before I die… will that count?",
   "fala02": "[warmly] [slowly] If it comes from the heart… it’ll count.",
   "fala03": "[surprised] Really?",

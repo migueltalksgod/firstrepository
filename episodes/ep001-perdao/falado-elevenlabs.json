@@ -1,6 +1,17 @@
 {
   "_info": "Texto FALADO de cada fala no ElevenLabs v4 (com direções de voz entre colchetes e reticências para pausas). A legenda usa o texto do roteiro.txt. Ajustes: modelo, estabilidade e similaridade valem para todas, salvo indicação.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] [slowly] Pai… se eu pedir perdão um segundo antes de morrer… vale?",
   "fala02": "[warmly] [slowly] Se for de coração… vale.",
   "fala03": "[surprised] Sério?",

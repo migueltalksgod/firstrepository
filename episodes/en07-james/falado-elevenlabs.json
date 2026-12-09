@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers].",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] Dad… do You even love bad people?",
   "fala02": "[chuckles softly] [warmly] Bad people… or James from your school?",
   "fala03": "[sad] It’s just that… he teases me every day.",

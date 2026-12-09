@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English, US audience). NEVER [softly]/[whispers].",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] [hesitant] Father, do bad people… go to heaven?",
   "fala02": "[warmly] Bad people or James?",
   "fala03": "[surprised] How do You know?",

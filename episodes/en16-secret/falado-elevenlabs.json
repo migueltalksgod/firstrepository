@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers]. Miguel: respectful, humble.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[hesitant] [respectfully] Dad… if Mom never finds out I lied… is it still a sin?",
   "fala02": "[knowingly] [warmly] Is this about the blue vase?",
   "fala03": "[sheepishly] Yes, Father. [short pause] Two weeks ago I broke it… playing ball in the living room. [short pause] When Mom asked… I said it was the cat.",

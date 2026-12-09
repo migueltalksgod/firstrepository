@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers]. Miguel: respectful, humble.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] [respectfully] Dad… why do I suffer for something that's still three days away?",
   "fala02": "[knowingly] [warmly] Is this about Monday?",
   "fala03": "[sad] Yes. I already lived it forty times in my head. [short pause] All forty went wrong. I walk into the new school… nobody talks to me… I sit alone… I get lost looking for my class.",

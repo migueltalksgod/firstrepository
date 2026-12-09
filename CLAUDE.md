@@ -98,7 +98,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Tamanho da etiqueta: nome em **30px** (o usuário pediu maior que os 24px originais), `.legenda .quem` em `tools/build.mjs`.
 
 ### Vozes (ElevenLabs)
-- Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will").
+- Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`wyWA56cQNU2KqUW4eCsI`** ("Clyde", grave e expressivo, escolhida em 9/dez/2026 — PT e EN). Episódios antigos continuam com "Will" (`CstacWqMhJQlnfLPxRG4`), fixada em `_padrao.deus.voice_id` do falado-elevenlabs.json.
 - Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
 - Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
 - Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.

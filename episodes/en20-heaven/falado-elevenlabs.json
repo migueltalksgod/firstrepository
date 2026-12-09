@@ -1,6 +1,17 @@
 {
   "_info": "Spoken text for ElevenLabs v4 (English). NEVER [softly]/[whispers]. Miguel: respectful, humble.",
-  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
   "fala01": "[curious] [respectfully] God… will I have to play a harp for a thousand years in heaven?",
   "fala02": "[chuckles softly] [warmly] A harp? [short pause] Who told you that?",
   "fala03": "[hesitant] Nobody. [short pause] But in the pictures, heaven is just clouds… and people in white robes playing harps. [short pause] Forever. [short pause] [sheepishly] And I don't even know how to play the harp.",
