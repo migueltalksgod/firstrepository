@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] Not that day. [short pause] But before… back when I didn't even believe in Him… He probably figured I didn't deserve it.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[respectfully] Not me. I've never stolen from anybody. [short pause] [sheepishly] I mean… taking Jake's pencil pouch without asking… doesn't count, right?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

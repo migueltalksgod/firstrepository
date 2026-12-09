@@ -1,0 +1,23 @@
+{
+  "_info": "Spoken text for ElevenLabs v4 (English, US audience). NEVER [softly]/[whispers].",
+  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85 }, "deus": { "estabilidade": 0.6, "similaridade": 0.85 } },
+  "fala01": "[curious] [hesitant] Father, do bad people… go to heaven?",
+  "fala02": "[warmly] Bad people or James?",
+  "fala03": "[surprised] How do You know?",
+  "fala04": "[calmly] At recess, by the math classroom. [short pause] I saw the whole thing.",
+  "fala05": "[sad] He takes my lunch every day. [a little frustrated] I've forgiven him a bunch of times… but now I don't think he deserves to be forgiven anymore.",
+  "fala06": "[gently] If forgiveness had to be earned… it wouldn't be called forgiveness, Miguel.",
+  "fala07": "[calmly] [slowly] Once, a thief was arrested and convicted. [short pause] The sentence: death on a cross. [pause] Hanging next to him was another thief… and Jesus, right in the middle.",
+  "fala08": "[confident] I already know that one. Jesus forgives him at the end. [short pause] But that's different… that thief was one of the good guys.",
+  "fala09": "[chuckles softly] One of the good guys?",
+  "fala10": "[calmly] Actually, he knew there was no way to undo the damage he'd done to the people he robbed… no way to earn their forgiveness, son. [short pause] So he looked at Jesus and said, \"Remember me\"… even though he knew he didn't deserve it. [warmly] And Jesus forgave him right then and there. [short pause] And that's how it is with every human being.",
+  "fala11": "[respectfully] Not me. I've never stolen from anybody. [short pause] [sheepishly] I mean… taking Jake's pencil pouch without asking… doesn't count, right?",
+  "fala12": "[chuckles softly] Doesn't count, right?",
+  "fala13": "[gently] Answer Me this: that day you came to Jesus crying… [short pause] do you think He stopped to ask whether you deserved forgiveness or not?",
+  "fala14": "[thoughtful] Not that day. [short pause] But before… back when I didn't even believe in Him… He probably figured I didn't deserve it.",
+  "fala15": "[chuckles softly] [warmly] Jesus knew He'd have to go to that cross for you before you were even born, son. [short pause] He saw every time you'd bad-mouth Him and run from Him… every time you'd argue with your parents and slam your bedroom door… every lie you'd tell… even taking Jake's pencil pouch.",
+  "fala16": "[tenderly] [slowly] So He looked at that cross… and hugged it with all His strength… because He knew your forgiveness was in it, son.",
+  "fala17": "[firmly] [gently] I don't approve of what James does to you. [short pause] But I want him, too.",
+  "fala18": "[hopeful] I get it, Father! [short pause] But… will he ever repent?",
+  "fala19": "[warmly] He's already repenting… because he sees Me in you every time you forgive him. [short pause] Only someone who's known My forgiveness can forgive the way I forgive. [tenderly] [slowly] And through you, I want him to repent and come to Me… until the light I put in you is in him, too."
+}

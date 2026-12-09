@@ -1,0 +1,1 @@
+{"texto":"[confident] I already know that one. Jesus forgives him at the end. [short pause] But that's different… that thief was one of the good guys.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

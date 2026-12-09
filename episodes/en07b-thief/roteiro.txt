@@ -1,0 +1,78 @@
+titulo: If God is fair, why does a thief go to heaven?
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: If God is fair, why does a *thief* go to heaven?
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (curioso): Father, do bad people… go to heaven?
+
+God: Bad people or James? {Miguel: surpresa}
+
+Miguel (surpresa): How do You know?
+
+# James pega o lanche do Miguel e o empurra, no recreio, perto da sala de Matemática
+[cena: escola-lanche-james]
+God: At recess, by the math classroom. I saw the whole thing.
+
+[cena: ilha-flutuante]
+Miguel (tristeza): He takes my lunch every day. I've forgiven him a bunch of times, but now I don't think he deserves to be forgiven anymore.
+
+God: If forgiveness had to be earned, it wouldn't be called forgiveness, Miguel. {Miguel: pensativo}
+
+# o ladrão preso e levado; depois as três cruzes
+[cena: ladrao-preso]
+[cena2: cruz @Hanging]
+God: Once, a thief was arrested and convicted. The sentence: death on a cross. Hanging next to him was another thief… and Jesus, right in the middle.
+
+[cena: ilha-flutuante]
+Miguel (esperto): I already know that one. Jesus forgives him at the end. But that's different… that thief was one of the good guys.
+
+God: (laughs) One of the good guys? {Miguel: duvida}
+
+# o mal que ele fez às vítimas; depois ele olha para Jesus na cruz
+[cena: ladrao-rouba]
+[cena2: cruz @looked]
+God: Actually, he knew there was no way to undo the damage he'd done to the people he robbed, no way to earn their forgiveness, son. So he looked at Jesus and said, "Remember me," even though he knew he didn't deserve it. And Jesus forgave him right then and there. And that's how it is with every human being.
+
+[cena: ilha-flutuante]
+[cena2: escola-estojo @taking]
+Miguel (vergonha): Not me. I've never stolen from anybody. I mean… taking Jake's pencil pouch without asking doesn't count, right?
+
+[cena: ilha-flutuante]
+God: (laughs) Doesn't count, right? {Miguel: vergonha}
+
+# o dia em que o Miguel foi até Jesus chorando
+[cena: quarto-noite]
+God: Answer Me this: that day you came to Jesus crying… do you think He stopped to ask whether you deserved forgiveness or not?
+
+[cena: ilha-flutuante]
+Miguel (pensativo): Not that day. But before, back when I didn't even believe in Him… He probably figured I didn't deserve it.
+
+# Jesus vê num telão tudo o que o Miguel faria; a porta batida e os pais tristes; de volta ao telão
+[cena: jesus-telao]
+[cena2: porta-pais @argue]
+[cena3: jesus-telao @lie]
+God: (laughs) Jesus knew He'd have to go to that cross for you before you were even born, son. He saw every time you'd bad-mouth Him and run from Him, every time you'd argue with your parents and slam your bedroom door, every lie you'd tell… even taking Jake's pencil pouch.
+
+# Jesus abraça a cruz sorrindo, olhos brilhando (close)
+[cena: jesus-abraca-cruz]
+God: So He looked at that cross and hugged it with all His strength, because He knew your forgiveness was in it, son.
+
+# o James sozinho no quarto; a luz de Deus chega nele
+[cena: james-quarto]
+God: I don't approve of what James does to you. But I want him, too. {Miguel: comovido}
+
+[cena: ilha-flutuante]
+Miguel (comovido): I get it, Father! But… will he ever repent?
+
+# o Miguel com a luz senta ao lado do James; a luz passa para o James
+[cena: escola-james-2]
+[cena2: escola-james-3 @until]
+God: He's already repenting, because he sees Me in you every time you forgive him. Only someone who's known My forgiveness can forgive the way I forgive. And through you, I want him to repent and come to Me… until the light I put in you is in him, too.
+
+[cena: ilha-flutuante]

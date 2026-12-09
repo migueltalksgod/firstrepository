@@ -1,0 +1,1 @@
+{"texto":"[calmly] [slowly] Once, a thief was arrested and convicted. [short pause] The sentence: death on a cross. [pause] Hanging next to him was another thief… and Jesus, right in the middle.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

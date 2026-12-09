@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [slowly] So He looked at that cross… and hugged it with all His strength… because He knew your forgiveness was in it, son.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[sad] He takes my lunch every day. [a little frustrated] I've forgiven him a bunch of times… but now I don't think he deserves to be forgiven anymore.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
