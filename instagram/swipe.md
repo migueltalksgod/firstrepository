@@ -79,3 +79,21 @@ Múltiplo ainda desconhecido (falta a mediana dos últimos reels da conta).
 - A palavra "hell" só aparece na fala aos ~30 s: a promessa do título segura a retenção.
 - Exemplo: Jesus e o jovem rico (livre-arbítrio). Final prático: "let her see Me through you".
 - Fórmula para repetir: grande objeção a Deus no título + uma pessoa concreta da vida do Miguel + resposta socrática + final prático.
+
+## Fórmula "plantar e colher" (9/dez/2026) — 2 reels do @niloeoinfinito com +500 mil views (média da conta ~200 mil → ~2,5x+)
+Amostra pequena (2 reels, 1 conta): é pista forte, não prova. Transcrições coladas pelo dono do canal.
+
+1. **Abre num OBJETO ou num PEDIDO absurdo, nunca na dor.** "Olha o que a Maju pintou pra mim" / "Me deixa doente amanhã.
+   Febre ou dor de barriga?" A dor real só aparece na 2ª/3ª fala ("fui o último escolhido no time").
+2. **Deus entra na brincadeira antes de corrigir** ("Febre ou dor de barriga?") e depois nomeia a verdade numa frase:
+   "Você não quer febre. Você quer fugir de amanhã."
+3. **Uma pessoa plantada no começo, como detalhe sem importância** (a Maju pintou / a Maju fez o cartaz).
+4. **Uma metáfora-objeto que carrega o vídeo inteiro** (o pote de lavar o pincel → água cinza → um copo de cada vez).
+5. **Falas curtíssimas, pingue-pongue**, a criança completando o raciocínio sozinha ("Nossa, igual eu, né? Eu tô olhando só pra onda").
+6. **Deus fala verdades duras pelo nome** ("É doença. E tem nome. Depressão.").
+7. **Final que liga ao início (colheita):** Deus revela que o detalhe do começo foi Ele: "Hoje, quando você ficou triste, eu mandei
+   a Maju." O público revê o começo com outros olhos → replay + comentário + compartilhamento. Alternativa: terminar numa pergunta
+   aberta da criança ("Mas pai, e se eu errar mesmo assim?") que vira parte 2 / comentários.
+
+**Regra para o Miguel:** todo roteiro novo planta, nos primeiros 15 s, um objeto ou pessoa que parece detalhe, e a última fala de
+Deus colhe esse detalhe ("Fui Eu que mandei"). Copiar a forma, nunca o texto, os objetos ou os personagens do Nilo.
