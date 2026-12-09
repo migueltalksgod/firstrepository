@@ -84,13 +84,13 @@ export function construir(THREE, kit) {
         // subida: das pedras e do manto caído até as três cruzes contra a tempestade
         { de: 0, fn: plano(THREE, [1.4, 2.8, 8.0], [2.0, 6.0, 18.0], [0.4, 2.4, 2.4], [-0.2, 5.0, -1.0], 48) },
         // Jesus, no meio
-        { de: 0.62, fn: plano(THREE, [3.0, 5.6, 9.0], [2.6, 5.6, 8.0], [0, 5.2, -1.0], [0, 5.3, -1.0], 44) },
+        { de: 0.62, fn: plano(THREE, [3.6, 5.8, 10.6], [3.2, 5.8, 9.8], [0, 5.0, -1.0], [0, 5.1, -1.0], 46) },
       ], inicio, fim);
     return planosProporcionais([
       // o ladrão vira o rosto para Jesus ("Remember me")
       { de: 0, fn: plano(THREE, [-7.6, 5.6, 8.6], [-7.0, 5.6, 7.8], [-1.8, 5.2, 0.0], [-1.6, 5.2, 0.0], 44) },
       // Jesus olha para ele e sorri
-      { de: 0.45, fn: plano(THREE, [-3.0, 5.8, 6.6], [-2.6, 5.8, 5.8], [-0.3, 5.4, -1.0], [-0.3, 5.4, -1.0], 42) },
+      { de: 0.45, fn: plano(THREE, [-4.4, 6.0, 9.2], [-4.0, 6.0, 8.6], [-0.4, 5.2, -1.0], [-0.4, 5.2, -1.0], 46) },
       // o feixe de sol abre as nuvens sobre os dois
       { de: 0.74, fn: plano(THREE, [1.5, 4.5, 13.0], [2.2, 5.5, 16.5], [-1.4, 5.8, -0.6], [-1.4, 6.6, -0.6], 46) },
     ], inicio, fim);

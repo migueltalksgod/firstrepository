@@ -57,9 +57,9 @@ export function construir(THREE, kit) {
       // aberto, de baixo: Jesus diante da cruz, contra o céu do entardecer
       { de: 0, fn: plano(THREE, [3.4, 1.6, 7.2], [3.0, 1.8, 6.4], [0, 3.0, -0.3], [0, 3.1, -0.3], 46) },
       // ele abraça a cruz
-      { de: 0.32, fn: plano(THREE, [3.0, 3.0, 3.6], [2.6, 3.0, 3.1], [0.3, 2.9, -0.4], [0.35, 3.0, -0.4], 42) },
+      { de: 0.32, fn: plano(THREE, [6.4, 3.6, 3.0], [6.0, 3.6, 2.6], [0.2, 3.0, -0.7], [0.25, 3.1, -0.7], 44) },
       // close bem de perto do rosto: sorrindo, olhos brilhando
-      { de: 0.6, fn: plano(THREE, [3.8, 4.3, 3.8], [3.5, 4.25, 3.5], [0.4, 3.5, -0.42], [0.42, 3.5, -0.42], 40) },
+      { de: 0.6, fn: plano(THREE, [4.6, 4.2, 5.2], [4.4, 4.15, 4.9], [0.3, 3.3, -0.4], [0.3, 3.3, -0.4], 44) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };

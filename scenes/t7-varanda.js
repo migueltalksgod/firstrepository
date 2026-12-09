@@ -84,7 +84,7 @@ export function construir(THREE, kit) {
       // aberto e baixo: a casa, o céu estrelado e a luz vindo de longe
       { de: 0, fn: plano(THREE, [3.2, 1.6, 8.6], [2.8, 1.8, 7.8], [-1.6, 3.6, -1.0], [-0.8, 3.0, -1.0], 48) },
       // o rosto do Miguel chorando; a luz chega
-      { de: 0.4, fn: plano(THREE, [-0.6, 1.5, 4.4], [-0.6, 1.55, 4.0], [-0.2, 2.5, -0.9], [-0.2, 2.55, -0.9], 42) },
+      { de: 0.4, fn: plano(THREE, [-0.8, 1.7, 5.8], [-0.8, 1.75, 5.4], [-0.2, 2.3, -0.9], [-0.2, 2.35, -0.9], 46) },
       // o abraço de luz envolvendo o Miguel
       { de: 0.72, fn: plano(THREE, [-2.6, 2.6, 5.2], [-3.0, 2.8, 6.0], [0, 2.0, -0.9], [0, 2.1, -0.9], 44) },
     ], inicio, fim);

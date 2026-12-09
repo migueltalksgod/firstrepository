@@ -69,6 +69,9 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - 🆕 **Escala**: o Miguel sentado tem ~2,5 de altura (rosto a ~2 m). Interiores pequenos usam `scenes/_quarto.js`
   (quarto escalado por E=1,7, pufe de 0,62 para ele sentar). No vertical 9:16 a largura visível é ~0,56× a altura:
   câmeras a 5–6 m com fov 44–50 para enquadrar rosto + cenário. Em `kit.box` a escala da malha É o tamanho (não use setScalar).
+- 🆕 **Nada de close com zoom imenso (pedido do usuário, ep7b)**: nenhum personagem perto demais da câmera — o rosto nunca enche a tela.
+  Nas cenas encenadas, câmera a ≥ 5 m do rosto (fov 44–50); **Jesus NUNCA em close apertado** (plano médio, corpo/ombros à mostra).
+  **Personagens nunca se atravessam**: crianças sentadas lado a lado a ≥ 2,2 de distância; confira por snapshot.
 - Quando alguém descreve algo (lembrança, exemplo), **mostrar a cena encenada** e depois **voltar para a conversa**.
 - 🆕 **Nenhum plano pode ficar parado muito tempo** (perde retenção). Quando o Miguel pergunta → foco nele; quando Deus responde → **trocar o ângulo**. Falas longas devem ter mais de um ângulo (já implementado em `dirigir()`).
 

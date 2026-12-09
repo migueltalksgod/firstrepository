@@ -48,8 +48,8 @@ export function construir(THREE, kit) {
     C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
       { de: 0, fn: plano(THREE, [-3.6, 2.8, 5.8], [-3.2, 2.6, 5.2], [0.4, 1.4, -0.6], [0.3, 1.3, -0.8], 44) },
-      { de: 0.42, fn: plano(THREE, [-1.0, 2.2, 3.2], [-0.9, 2.1, 2.9], [0.0, 1.1, -0.9], [-0.2, 1.2, -0.9], 40) },
-      { de: 0.72, fn: plano(THREE, [-2.6, 2.1, 2.8], [-2.4, 2.05, 2.5], [-0.6, 1.75, -1.15], [-0.6, 1.7, -1.15], 38) },
+      { de: 0.42, fn: plano(THREE, [-1.6, 2.6, 4.8], [-1.5, 2.5, 4.4], [0.0, 1.3, -0.9], [-0.2, 1.4, -0.9], 44) },
+      { de: 0.72, fn: plano(THREE, [-3.4, 2.4, 4.4], [-3.2, 2.35, 4.1], [-0.6, 1.8, -1.15], [-0.6, 1.75, -1.15], 44) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [-0.6, 0.62, -1.15], rotY: 0 } }, exposicao: 1.0 };

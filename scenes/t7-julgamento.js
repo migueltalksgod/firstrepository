@@ -88,7 +88,7 @@ export function construir(THREE, kit) {
       // diante do juiz (por trás dos soldados)
       { de: 0.36, fn: plano(THREE, [5.2, 5.4, 9.5], [4.6, 5.3, 8.6], [0, 3.2, -2.6], [0, 3.4, -2.8], 46) },
       // o rosto do ladrão ouvindo a sentença
-      { de: 0.66, fn: plano(THREE, [2.6, 4.2, -3.4], [2.2, 4.1, -2.9], [0, 3.6, 0.4], [0, 3.6, 0.4], 42) },
+      { de: 0.66, fn: plano(THREE, [3.4, 4.4, -4.4], [3.0, 4.35, -4.0], [0, 3.3, 0.4], [0, 3.3, 0.4], 46) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };

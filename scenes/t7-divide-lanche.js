@@ -42,7 +42,7 @@ export function construir(THREE, kit, { fase = 1 } = {}) {
   const auraJ = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE, "rgba(255,248,225,0.8)", "rgba(255,210,130,0.4)"), transparent: true, depthWrite: false, toneMapped: false, opacity: 0 }));
   const auraM = new THREE.Sprite(auraJ.material.clone()); root.add(auraJ, auraM);
   const luzM = new THREE.PointLight(0xffd890, 1.2, 4, 1.5), luzJ = new THREE.PointLight(0xffd890, 0, 4, 1.5); root.add(luzM, luzJ);
-  const MIG0 = -2.6, MIG1 = -0.9, JX = 0.6;
+  const MIG0 = -3.2, MIG1 = -1.4, JX = 1.0; // ~2,4 de distância: os bonecos nunca se atravessam
   let C = { inicio: 0, fim: 14 };
   const SEGS = [];
   function atualizar(t, { inicio }) {
@@ -70,7 +70,7 @@ export function construir(THREE, kit, { fase = 1 } = {}) {
     james.bracos[0].segura.getWorldPosition(a); james.bracos[1].segura.getWorldPosition(b);
     lanche.position.set(JX, 0.62, 1.7); lanche.rotation.set(0, 0, 0);
     // biscoitos: no bolso -> mão do Miguel estendida -> mão do James; o outro fica com o Miguel
-    const maoM = v3(mx + 0.55 + 0.35 * oferece, 1.35 + 0.15 * oferece, 1.25 + 0.2 * oferece);
+    const maoM = v3(mx + 0.6 + 0.9 * oferece, 1.35 + 0.15 * oferece, 1.25 + 0.2 * oferece);
     if (aceita < 0.5) bisc[0].position.copy(maoM); else bisc[0].position.copy(a).add(v3(0, 0.05, 0));
     bisc[0].visible = oferece > 0.05 || aceita > 0.5;
     bisc[1].position.set(mx + 0.25, 1.25, 1.35); bisc[1].visible = aceita > 0.5;
@@ -98,7 +98,7 @@ export function construir(THREE, kit, { fase = 1 } = {}) {
     if (fase === 2)
       return planosProporcionais([
         // os vagalumes passam a girar em volta do James
-        { de: 0, fn: plano(THREE, [-0.6, 2.6, 6.8], [-0.4, 2.6, 6.2], [-0.2, 2.2, 0.9], [-0.1, 2.2, 0.9], 46) },
+        { de: 0, fn: plano(THREE, [-0.2, 2.9, 8.6], [0.0, 2.9, 8.0], [-0.2, 2.1, 0.9], [-0.1, 2.1, 0.9], 52) },
         // a rua toda: postes acendendo, os dois na mesma luz
         { de: 0.55, fn: plano(THREE, [1.8, 2.6, 8.6], [2.4, 3.4, 11.0], [-0.2, 1.9, 0.9], [-0.2, 2.4, 0.9], 44) },
       ], inicio, fim);
@@ -106,11 +106,11 @@ export function construir(THREE, kit, { fase = 1 } = {}) {
       // aberto: o James sozinho no meio-fio; o Miguel chega com os vagalumes de luz
       { de: 0, fn: plano(THREE, [2.6, 2.4, 9.0], [2.0, 2.3, 8.0], [-1.0, 1.7, 0.8], [-0.6, 1.7, 0.8], 44) },
       // o Miguel oferece o biscoito (por cima do ombro do James)
-      { de: 0.28, fn: plano(THREE, [3.4, 2.8, 6.0], [3.1, 2.75, 5.5], [-0.8, 2.0, 0.9], [-0.7, 2.0, 0.9], 44) },
+      { de: 0.28, fn: plano(THREE, [3.0, 3.0, 8.0], [2.8, 2.95, 7.5], [-0.3, 2.0, 0.9], [-0.2, 2.0, 0.9], 50) },
       // o rosto do James aceitando
-      { de: 0.46, fn: plano(THREE, [-2.8, 2.6, 6.0], [-2.5, 2.55, 5.5], [0.4, 2.1, 0.9], [0.4, 2.1, 0.9], 44) },
+      { de: 0.46, fn: plano(THREE, [-2.0, 2.8, 8.0], [-1.8, 2.75, 7.5], [0.4, 2.0, 0.9], [0.4, 2.0, 0.9], 50) },
       // os dois comendo lado a lado
-      { de: 0.68, fn: plano(THREE, [0.4, 2.6, 7.2], [0.2, 2.55, 6.6], [-0.2, 2.0, 0.9], [-0.2, 2.0, 0.9], 44) },
+      { de: 0.68, fn: plano(THREE, [0.2, 2.8, 8.4], [0.0, 2.75, 7.8], [-0.2, 2.0, 0.9], [-0.2, 2.0, 0.9], 46) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [MIG1, 0.24, 0.85], rotY: 0 } }, exposicao: 1.0 };

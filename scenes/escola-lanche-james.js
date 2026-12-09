@@ -70,9 +70,9 @@ export function construir(THREE, kit) {
       // aberto: banco, Miguel, a porta da escola e a placa MATH ao fundo
       { de: 0, fn: plano(THREE, [-4.6, 3.3, 7.4], [-3.9, 3.0, 6.6], [-0.6, 2.0, -2.5], [-0.4, 1.8, -1.6], 44) },
       // o James arranca a lancheira
-      { de: 0.3, fn: plano(THREE, [-2.4, 2.3, 4.6], [-2.2, 2.2, 4.2], [0.2, 1.6, -0.6], [0.2, 1.65, -0.6], 42) },
+      { de: 0.3, fn: plano(THREE, [-3.0, 2.6, 5.8], [-2.8, 2.5, 5.4], [0.2, 1.8, -0.6], [0.2, 1.85, -0.6], 44) },
       // Miguel sozinho, triste, olhando o James ir embora
-      { de: 0.62, fn: plano(THREE, [-2.8, 2.1, 3.0], [-2.5, 2.05, 2.7], [-0.6, 1.8, -1.15], [-0.6, 1.75, -1.15], 38) },
+      { de: 0.62, fn: plano(THREE, [-3.4, 2.4, 4.4], [-3.2, 2.35, 4.1], [-0.6, 1.8, -1.15], [-0.6, 1.75, -1.15], 44) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [-0.6, 0.62, -1.15], rotY: 0 } }, exposicao: 1.0 };

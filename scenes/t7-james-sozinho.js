@@ -52,7 +52,7 @@ export function construir(THREE, kit) {
       // da rua: o James pequeno e sozinho no meio-fio, as casas ao fundo
       { de: 0, fn: plano(THREE, [3.4, 1.7, 10.5], [2.9, 1.7, 9.4], [0, 2.0, 0.6], [0, 2.0, 0.6], 44) },
       // a luz desce; ele ergue o rosto
-      { de: VEM - 0.22, fn: plano(THREE, [2.6, 2.7, 6.4], [2.3, 2.7, 5.8], [-0.6, 2.6, 1.0], [-0.7, 2.6, 1.0], 46) },
+      { de: VEM - 0.22, fn: plano(THREE, [3.2, 2.9, 8.0], [2.9, 2.85, 7.4], [-0.6, 2.4, 1.0], [-0.7, 2.4, 1.0], 46) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };

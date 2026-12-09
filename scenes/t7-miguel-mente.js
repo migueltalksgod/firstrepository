@@ -54,7 +54,7 @@ export function construir(THREE, kit) {
       // a mãe aponta o vaso quebrado; o Miguel nega; a luz na janela atrás dele
       { de: 0, fn: plano(THREE, [3.2, 4.0, 7.4], [2.8, 3.9, 6.8], [0.2, 2.6, -3.4], [0.0, 2.6, -3.4], 52) },
       // ele tira o estojo do Jake de trás da almofada (a luz continua lá fora)
-      { de: 0.56, fn: plano(THREE, [0.6, 3.0, 2.6], [0.3, 2.95, 2.2], [-2.0, 2.6, -4.4], [-2.0, 2.5, -4.4], 50) },
+      { de: 0.56, fn: plano(THREE, [1.2, 3.2, 3.8], [0.9, 3.15, 3.4], [-1.8, 2.4, -4.0], [-1.8, 2.3, -4.0], 50) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [MIG.x, MIG.y, MIG.z], rotY: 0 } }, exposicao: 1.0 };

@@ -59,7 +59,7 @@ export function construir(THREE, kit) {
       // a porta e os pais de costas, no meio da sala
       { de: 0, fn: plano(THREE, [1.2, 3.0, 6.6], [1.6, 2.9, 6.0], [5.8, 2.0, -3.6], [6.0, 2.0, -3.8], 44) },
       // os rostos dos pais, tristes
-      { de: 0.4, fn: plano(THREE, [4.4, 2.9, -2.6], [4.5, 2.85, -2.2], [5.5, 2.45, 1.0], [5.5, 2.45, 1.0], 42) },
+      { de: 0.4, fn: plano(THREE, [1.8, 3.9, -5.4], [2.0, 3.85, -5.1], [5.6, 2.8, 1.0], [5.6, 2.8, 1.0], 50) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };
