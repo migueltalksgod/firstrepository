@@ -5,7 +5,7 @@ Tela: God heard a *different* question.
 Miguel: [preocupado] Pai… quanto custa uma bicicleta?
 Deus: Mais do que o seu pai tem hoje. [cena: cozinha à noite, pai chorando] Foi isso que você pensou quando viu ele naquela mesa cheia de contas.
 Miguel: O Senhor viu…
-Deus: Vi o que você fez depois, Miguel. [cena: Miguel no quarto escrevendo um bilhete → corte → trocando a cartinha da bicicleta na geladeira pelo bilhete] Voltou pro quarto, escreveu um bilhete e trocou pela cartinha da bicicleta na geladeira.
+Deus: Vi o que você fez depois, Miguel. [cena: Miguel no quarto escrevendo um bilhete → corte → trocando a cartinha da bicicleta na geladeira pelo bilhete; dois papéis bem diferentes pra dar contraste] Voltou pro quarto, escreveu um bilhete, tirou seu pedido de Natal da geladeira e deixou ele no lugar.
 Miguel: Eu nunca tinha visto ele chorar. [cena: Miguel escondido na escada → corte → pai chorando na cozinha] Desci pra beber água e ouvi ele pedir baixinho: "Deus, me dá força pra aguentar mais um dia."
 Miguel: [baixo] E se ele não aguentar?
 Deus: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho.
