@@ -99,7 +99,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Tamanho da etiqueta: nome em **30px** (o usuário pediu maior que os 24px originais), `.legenda .quem` em `tools/build.mjs`.
 
 ### Vozes (ElevenLabs)
-- Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will"). Em 9/dez/2026 o usuário testou Clyde, Quentin, Declan, Adam e Oliver (PT e EN) e decidiu manter a Will.
+- Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will"). Em 9/dez/2026 o usuário testou Clyde, Quentin, Declan, Adam e Oliver (PT e EN) e decidiu manter a Will. Em 10/dez/2026 testou de novo (Clyde editada/regerada, Carlos `NFmEzNOony1UsEJGXLth`, Lucas `GIuLCSVfgJaUuh7hYOY8`, Arthur Freeman `5lrBPYY4YvMbKHTo8kvZ`, Sergio `rnJZLKxtlBZt77uIED10`) e decidiu de novo: **Will, normal, sem edição de áudio** (eco/ambiência rejeitados).
 - Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
 - Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
 - Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.
