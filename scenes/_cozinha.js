@@ -101,10 +101,13 @@ export function montarCozinha(THREE, kit, { dia = false, amanhecer = false } = {
   const lua = box(0.5, 0.5, 0.03, 0, { material: new THREE.MeshBasicMaterial({ color: 0xf4f1d6 }), castShadow: false });
   lua.position.set(-3.3, 5.2, -6.0); lua.visible = !dia; root.add(lua);
   // luminária pendente sobre a mesa
-  const cabo = box(0.04, 3.4, 0.04, 0x222222); cabo.position.set(0, 6.4, -1.2); root.add(cabo);
-  const cupula = box(1.1, 0.5, 1.1, 0x2a4a3a, { radius: 0.1 }); cupula.position.set(0, 4.6, -1.2); root.add(cupula);
-  const bulbo = box(0.3, 0.2, 0.3, 0, { material: new THREE.MeshBasicMaterial({ color: 0xffe0a0 }), castShadow: false }); bulbo.position.set(0, 4.32, -1.2); root.add(bulbo);
-  const luzLamp = new THREE.PointLight(0xffc87a, dia ? 0 : 16, 11, 1.3); luzLamp.position.set(0, 4.1, -1.2); root.add(luzLamp);
+  // (pendurada num pivô no teto: pode balançar de leve — pend.rotation.z/x)
+  const pend = new THREE.Group(); pend.position.set(0, 8.1, -1.2); root.add(pend);
+  const cabo = box(0.04, 3.4, 0.04, 0x222222); cabo.position.set(0, -1.7, 0); pend.add(cabo);
+  const cupula = box(1.1, 0.5, 1.1, 0x2a4a3a, { radius: 0.1 }); cupula.position.set(0, -3.5, 0); pend.add(cupula);
+  const bulbo = box(0.3, 0.2, 0.3, 0, { material: new THREE.MeshBasicMaterial({ color: 0xffe0a0 }), castShadow: false }); bulbo.position.set(0, -3.78, 0); pend.add(bulbo);
+  // luz da luminária mais contida (cabelo/barba do pai com a mesma cor em todas as cenas)
+  const luzLamp = new THREE.PointLight(0xffe2bc, dia ? 0 : 8, 11, 1.3); luzLamp.position.set(0, -4.0, 0); pend.add(luzLamp);
   // lista de Natal e bilhete (na porta da geladeira)
   const lista = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 1.33), new THREE.MeshStandardMaterial({ map: papelLista(THREE), roughness: 0.9 }));
   lista.position.set(5.85, 2.95, -4.16); root.add(lista);
@@ -122,11 +125,11 @@ export function montarCozinha(THREE, kit, { dia = false, amanhecer = false } = {
   const hemi = new THREE.HemisphereLight(dia ? 0xfff4e0 : 0x8a9ad8, 0x6a5a4a, dia ? 1.2 : 0.75); root.add(hemi);
   const sol = new THREE.DirectionalLight(dia ? 0xffe8c8 : 0x8a9ad0, dia ? 1.8 : 0.45); sol.position.set(-6, 9, 8); sol.castShadow = true;
   sol.shadow.mapSize.set(1024, 1024); Object.assign(sol.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10 }); root.add(sol, sol.target);
-  const frente = new THREE.PointLight(0xffe8c8, dia ? 4 : 5, 16, 1.3); frente.position.set(0, 4.5, 5); root.add(frente);
+  const frente = new THREE.PointLight(0xffe8c8, dia ? 4 : 6.5, 16, 1.3); frente.position.set(0, 4.5, 5); root.add(frente);
   // luz do amanhecer entrando pela janela (controlável)
   const aurora = new THREE.PointLight(0xffc070, 0, 14, 1.2); aurora.position.set(-4, 4.5, -4.5); root.add(aurora);
   const ceuNoite = new THREE.Color(0x0f1a40), ceuDia = new THREE.Color(0xffb878);
   const amanhecer_ = (v) => { vidro.material.color.copy(ceuNoite).lerp(ceuDia, v); aurora.intensity = 14 * v; lua.visible = !dia && v < 0.5; };
   if (amanhecer) amanhecer_(1);
-  return { root, lista, bilhete, cel, acenderCel, luzLamp, amanhecer: amanhecer_, hemi };
+  return { root, lista, bilhete, cel, acenderCel, luzLamp, pend, amanhecer: amanhecer_, hemi };
 }

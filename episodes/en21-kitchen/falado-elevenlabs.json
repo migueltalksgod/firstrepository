@@ -2,8 +2,15 @@
   "_info": "Spoken text for ElevenLabs v4 (English, US). NEVER [softly]/[whispers]. Miguel: respectful, humble.",
   "_padrao": {
     "modelo": "eleven_v4",
-    "miguel": { "estabilidade": 0.45, "similaridade": 0.85 },
-    "deus": { "estabilidade": 0.6, "similaridade": 0.85, "voice_id": "CstacWqMhJQlnfLPxRG4" }
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85
+    },
+    "deus": {
+      "estabilidade": 0.6,
+      "similaridade": 0.85,
+      "voice_id": "CstacWqMhJQlnfLPxRG4"
+    }
   },
   "fala01": "[worried] [hesitant] Father… how much is a bike?",
   "fala02": "[calmly] More than your dad has today. [short pause] [gently] That's what you were thinking… when you saw him at that kitchen table… buried in bills.",
@@ -21,5 +28,5 @@
   "fala14": "[chuckles softly] [warmly] Who said I haven't?",
   "fala15": "[warmly] When you went back to bed, your dad got up… and found your note where the list used to be. [pause] [tenderly] He'd been crying in secret so you wouldn't think he'd failed you. [short pause] Right there, he understood: even with nothing… he was still your hero. [pause] [warmly] Ten minutes later, his phone lit up. [short pause] It was Mr. Carter, his old boss: \"I need someone I can trust. You start Monday.\"",
   "fala16": "[happy] [amazed] Good thing I woke up thirsty right then!",
-  "fala17": "[chuckles softly] [warmly] I'm the One who woke you up, son. [short pause] [tenderly] Your dad asked for the strength to make it one more day… not a miracle on the spot. [pause] [slowly] You were the answer to his prayer. [short pause] [chuckles softly] And look… he already put your list back."
+  "fala17": "[chuckles softly] [warmly] I'm the One who woke you up, son. [short pause] [tenderly] Your dad asked for the strength to make it one more day… not a miracle on the spot. [pause] [slowly] You were the answer to his prayer."
 }

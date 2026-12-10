@@ -169,7 +169,9 @@ falas.forEach((f) => {
       const [id, pal] = cenaTx.split("@").map((x) => x.trim());
       idCena = id;
       const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(pal));
+      // "@Palavra#2" = 2ª ocorrência da palavra na fala
+      const [palB, nOc] = pal.split("#"); let oc = parseInt(nOc || "1");
+      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palB) && --oc === 0);
       if (w) tCena = f.inicio + w.inicio - f.corte - 0.04;
       else log(`⚠ palavra "${pal}" não encontrada na ${f.id}; a cena entra no começo da fala`);
     }

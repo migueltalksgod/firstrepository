@@ -221,13 +221,17 @@ export function boneco(THREE, kit, cfg = {}) {
     const brilho = box(0.055, 0.055, 0.02, 0xffffff, { radius: 0.01, castShadow: false, emissive: 0x777777 });
     brilho.position.set(0.03, 0.045, 0.02);
     g.add(brilho);
+    // 2º brilho (olhos brilhando, expr.brilho)
+    const brilho2 = box(0.035, 0.035, 0.02, 0xffffff, { radius: 0.008, castShadow: false, emissive: 0x999999 });
+    brilho2.position.set(-0.035, -0.05, 0.02); brilho2.visible = false;
+    g.add(brilho2);
     const fechado = box(0.17, 0.035, 0.03, 0, { material: matOlho, radius: 0.01, castShadow: false });
     fechado.position.y = -0.02;
     g.add(fechado);
     const sob = box(0.22, 0.06, 0.04, cfg.sobrancelha ?? shade(cfg.cabelo?.cor?.[0] ?? 0x3a2414, -0.1), { radius: 0.015, castShadow: false });
     sob.position.set(0.2 * lado, 0.19, 0.012); // uma sobrancelha sobre cada olho
     rosto.add(sob);
-    olhos.push({ g, olho, brilho, fechado, sob, lado });
+    olhos.push({ g, olho, brilho, brilho2, fechado, sob, lado });
   }
   if (cfg.oculos) {
     for (const lado of [1, -1]) {
@@ -415,6 +419,9 @@ export function boneco(THREE, kit, cfg = {}) {
       const abre = (1 - fech) * (1 + e.susto * 0.25);
       ol.olho.scale.set(0.16 * (1 + e.susto * 0.15), Math.max(0.0001, 0.2 * abre), 0.03);
       ol.brilho.visible = abre > 0.5;
+      const bri = e.brilho ?? 0;
+      ol.brilho.scale.set(0.055 * (1 + 0.7 * bri), 0.055 * (1 + 0.7 * bri), 0.02);
+      ol.brilho2.visible = abre > 0.5 && bri > 0.05;
       ol.fechado.visible = abre <= 0.5;
       const inc = e.triste * 0.3 - e.bravo * 0.35;
       ol.sob.rotation.z = -inc * ol.lado;

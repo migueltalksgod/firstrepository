@@ -54,13 +54,14 @@ Miguel (pensativo): My dad prays every single day… Why haven't You answered hi
 
 God: (chuckles) Who said I haven't? {Miguel: surpresa}
 
-# o pai levanta, acha o bilhete na geladeira (close do bilhete ≥ 4 s, texto legível) → o celular acende na mesa
+# o pai levanta, lê o bilhete (sem mostrar o texto), cobre os olhos, olhos brilhando → o celular acende na mesa
 [cena: k-pai-bilhete]
 God: When you went back to bed, your dad got up and found your note where the list used to be. He'd been crying in secret so you wouldn't think he'd failed you. Right there, he understood: even with nothing, he was still your hero. Ten minutes later, his phone lit up. It was Mr. Carter, his old boss: "I need someone I can trust. You start Monday."
 
 [cena: ilha-flutuante]
 Miguel (brilho): Good thing I woke up thirsty right then!
 
-# luz suave acordando o Miguel na cama → o pai colocando a lista de volta na geladeira, ao lado do bilhete
+# luz suave acordando o Miguel na cama → só o bilhete do Miguel na geladeira, ao amanhecer (último plano)
 [cena: k-acordar]
-God: (chuckles) I'm the One who woke you up, son. Your dad asked for the strength to make it one more day — not a miracle on the spot. You were the answer to his prayer. And look… he already put your list back.
+[cena2: k-final @You#2]
+God: (chuckles) I'm the One who woke you up, son. Your dad asked for the strength to make it one more day — not a miracle on the spot. You were the answer to his prayer.
