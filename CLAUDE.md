@@ -65,6 +65,16 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   móveis com curvas). O **Miguel continua exatamente o mesmo** (visual aprovado).
 - **Câmera dinâmica**: ângulos variados com zoom indo nos personagens; nada lento demais, nenhum plano arrastado.
 
+### 🆕🆕 Referência de ESTILO de animação (vídeo enviado pelo usuário, 10/dez/2026 — só o estilo, não a história/áudio)
+Copiar a fórmula visual, nunca o vídeo (personagens, objetos e roteiro são nossos):
+- **Cenas reais** (casa, escola): luz quente de sol, fundo desfocado (profundidade de campo), brilho suave, planos médios
+  perto dos personagens, câmera SEMPRE deslizando/aproximando (nunca parada).
+- **Cenas de metáfora/imaginação/exemplo**: visual de **pintura a óleo** (pinceladas), com **transição de pincelada**
+  (a tela "borra" de tinta e revela a cena seguinte).
+- **Um objeto-símbolo que volta o vídeo todo** e visualiza a ideia (no deles, um pote de água; no nosso en22, o copo d'água).
+- **Ritmo**: na abertura, cortes a cada ~1,5–3 s; depois, trechos longos e contínuos com a câmera se movendo dentro da cena.
+- **Personagens expressivos**: gestos com as mãos (mão no rosto, acenar), seguram objetos, reagem o tempo todo.
+
 ### Câmera / edição
 - 🆕 **SEM teaser bíblico (pedido do usuário, 6/dez/2026)**: os vídeos começam direto na 1ª pergunta do Miguel. Não usar `teaser:` no roteiro (o suporte continua em `tools/build.mjs`, mas desligado).
 - 🆕 **Abertura (versão final, a partir do vídeo 15)**: a câmera começa na distância do vídeo 5 (Miguel de corpo inteiro, já perto) e faz um zoom LENTO e progressivo durante a 1ª fala inteira — chega perto do Miguel quando ele termina a frase; na resposta de Deus troca o ângulo (`gancho` em `cameras/cameras.js`). O usuário testou começar bem longe e preferiu esta.
