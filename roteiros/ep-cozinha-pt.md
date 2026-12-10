@@ -1,12 +1,12 @@
-# EP — A COZINHA (PT, v12: 1ª resposta curta do usuário, 10/dez/2026)
+# EP — A COZINHA (PT, v13: abertura do usuário, 10/dez/2026)
 
 Tela: Why did God wake him at *3 AM*?
 
 MIGUEL: Pai… por que adulto chora escondido?
-DEUS: Hoje às três da manhã, na mesa da cozinha?
-MIGUEL (tristeza) [cena: cozinha à noite, pai chorando]: O Senhor viu… Eu nunca tinha visto meu pai chorar. Ele perdeu o emprego… e eu ouvi ele falando baixinho: "Deus, me mostra que vai ficar tudo bem."
-DEUS [cena: Miguel tirando a cartinha da geladeira]: E Eu vi o que você fez depois. Tirou sua cartinha de Natal da geladeira… pra ele não precisar comprar.
-MIGUEL (preocupacao): E se não ficar, Pai? E se faltar comida lá em casa?
+DEUS [cena: cozinha à noite, pai chorando]: Hoje às três da manhã? Na mesa da cozinha, depois de perder o emprego?
+MIGUEL (tristeza): Então o Senhor também viu…
+DEUS [cena: Miguel tirando a cartinha da geladeira]: Eu vi. E vi que, quando você viu, tirou sua cartinha de Natal da geladeira… pro seu pai não precisar mais comprar o presente que você pediu nela.
+MIGUEL (preocupacao): Eu ouvi ele pedindo baixinho: "Deus, me mostra que vai ficar tudo bem." E se não ficar, Pai? E se faltar comida lá em casa?
 DEUS: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho. E esse medo que você tá sentindo agora… Eu também vi.
 DEUS [cena: deserto, pão caindo do céu]: Uma vez, o Meu povo atravessou um deserto sem nada pra comer. E toda manhã, Eu fazia cair pão do céu. Só o suficiente para aquele dia.
 MIGUEL (curioso): Por que o Senhor não mandava pra semana toda? Ia ser mais fácil.
