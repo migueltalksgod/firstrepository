@@ -33,6 +33,7 @@ import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import * as kit from "./assets/engine/lib/kit.js";
+import { passesEstilo } from "./assets/engine/lib/estilo.js";
 import { expressao, gesto, nomeExpressao, amostrar } from "./assets/engine/lib/acting.js";
 import { FIGURINOS, criar } from "./assets/engine/lib/elenco.js";
 import * as Miguel from "./assets/characters/miguel.js";
@@ -45,17 +46,19 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const cam = new THREE.PerspectiveCamera(40, 1, 0.05, 1000);
-function compor(scene, W, H, exp = 0.95) {
+function compor(scene, W, H, exp = 0.95, estilo = null) {
   renderer.setSize(W, H, false);
   const c = new EffectComposer(renderer);
   c.setPixelRatio(1); c.setSize(W, H);
   c.addPass(new RenderPass(scene, cam));
   c.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.4, 0.5, 0.9));
+  if (estilo) passesEstilo(THREE, c, scene, cam, W, H, estilo);
   c.addPass(new OutputPass());
   renderer.toneMappingExposure = exp;
   return c;
 }
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const LARG = Number(new URLSearchParams(location.search).get("w") || 540);
 
 window.ELENCO = (lista) => {
   const s = new THREE.Scene();
@@ -106,7 +109,7 @@ window.CENA = async (id, dur, marcosFr, ts) => {
     const u = Math.min(1, Math.max(0, (t - p.inicio) / Math.max(0.01, p.fim - p.inicio)));
     const c = p.fn(t, kit.ease.inOut(u) * 0.6 + u * 0.4);
     cam.position.copy(c.pos); cam.fov = c.fov; cam.aspect = 1080 / 1920; cam.updateProjectionMatrix(); cam.lookAt(c.alvo);
-    compor(scene, 540, 960, cena.exposicao ?? 0.95).render();
+    compor(scene, LARG, LARG * 16 / 9, cena.exposicao ?? 0.95, typeof cena.estilo === "function" ? cena.estilo(t) : cena.estilo).render();
   };
 };
 window.PRONTO = true;
@@ -127,7 +130,7 @@ const page = await browser.newPage({ viewport: { width: 2400, height: 1920 } });
 let erro = false;
 page.on("pageerror", (e) => { erro = true; console.error("ERRO na página:", e.message); });
 page.on("console", (m) => m.type() === "error" && console.error("console:", m.text()));
-await page.goto(`http://localhost:${porta}/index.html`);
+await page.goto(`http://localhost:${porta}/index.html?w=${process.env.PREVIA_W || 540}`);
 await page.waitForFunction(() => window.PRONTO === true, null, { timeout: 120000 });
 const tirar = async (arq) => {
   const { w, h } = await page.evaluate(() => ({ w: document.getElementById("c").width, h: document.getElementById("c").height }));
@@ -151,8 +154,11 @@ if (modo === "elenco") {
     arqs.push(a);
   }
   const saida = path.join(IMGS, idCena + ".png");
-  execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...arqs.flatMap((f) => ["-i", f]), "-filter_complex", `hstack=inputs=${arqs.length}`, saida]);
-  for (const a of arqs) fs.unlinkSync(a);
+  if (arqs.length === 1) fs.renameSync(arqs[0], saida);
+  else {
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...arqs.flatMap((f) => ["-i", f]), "-filter_complex", `hstack=inputs=${arqs.length}`, saida]);
+    for (const a of arqs) fs.unlinkSync(a);
+  }
   console.log("▸", saida);
 }
 await browser.close();

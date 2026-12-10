@@ -49,6 +49,7 @@ export const FIGURINOS = {
   enfermeira: { adulto: true, pele: "morena", semente: 52, cabelo: { estilo: "rabo", cor: PRETO }, roupa: { tronco: 0x6ac0b0, calca: 0x6ac0b0, sapato: 0xffffff } },
   paciente: { pele: "clara", semente: 53, gorro: 0xf08ab8, cabelo: { estilo: "careca" }, roupa: { tronco: 0xbfe0f0, calca: 0xbfe0f0, sapato: 0xffffff } },
   pai: { adulto: true, pele: "clara", semente: 54, cabelo: { estilo: "curto", cor: CAST_ESCURO }, barba: [0x3e2311], roupa: { tronco: 0x6a8a4a, calca: 0x3a3a48, sapato: 0x5a3a22 } },
+  senhora: { adulto: true, pele: "clara", semente: 57, oculos: 0x6a4a3a, cabelo: { estilo: "curto", cor: [0xd8d4d0, 0xc8c4c0, 0xe4e0dc] }, sobrancelha: 0xb8b0a8, roupa: { tronco: 0x6a8ac8, estampa: { cor: 0xf2e6c8, w: 0.5, h: 0.12 }, calca: 0x5a4a6a, sapato: 0x3a2a22 }, expr: { smile: 0.35 } },
   mae2: { adulto: true, pele: "clara", semente: 55, cabelo: { estilo: "longo", cor: [0xc8934a, 0xb5823a] }, roupa: { tronco: 0xe07a8a, calca: 0x4a5f9a, sapato: 0xffffff } },
   // o "assassino disfarçado de médico": jaleco cinza-escuro, óculos escuros, sorriso torto (cena leve)
   impostor: { adulto: true, pele: "clara", semente: 56, oculos: 0x111111, cabelo: { estilo: "curto", cor: [0x1a1a1a, 0x222222] }, roupa: { tronco: 0x3a3a44, calca: 0x22222a, sapato: 0x111111, jaleco: 0x5a5a66 }, expr: { smile: 0.6 } },

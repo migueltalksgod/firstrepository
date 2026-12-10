@@ -69,8 +69,8 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 Copiar a fórmula visual, nunca o vídeo (personagens, objetos e roteiro são nossos):
 - **Cenas reais** (casa, escola): luz quente de sol, fundo desfocado (profundidade de campo), brilho suave, planos médios
   perto dos personagens, câmera SEMPRE deslizando/aproximando (nunca parada).
-- **Cenas de metáfora/imaginação/exemplo**: visual de **pintura a óleo** (pinceladas), com **transição de pincelada**
-  (a tela "borra" de tinta e revela a cena seguinte).
+- ~~Pintura a óleo nas metáforas~~ — **o usuário NÃO quer** (10/dez/2026). Aproveitar só os gráficos dos bonecos,
+  dos cenários e os movimentos.
 - **Um objeto-símbolo que volta o vídeo todo** e visualiza a ideia (no deles, um pote de água; no nosso en22, o copo d'água).
 - **Ritmo**: na abertura, cortes a cada ~1,5–3 s; depois, trechos longos e contínuos com a câmera se movendo dentro da cena.
 - **Personagens expressivos**: gestos com as mãos (mão no rosto, acenar), seguram objetos, reagem o tempo todo.
