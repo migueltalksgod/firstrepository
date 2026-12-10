@@ -1,0 +1,66 @@
+titulo: The night my dad cried
+idioma: en
+cenario: ilha-flutuante
+musica: assets/musica/musica-tema-suave.mp3
+gancho: God heard a *different* question.
+marca: MIGUEL & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Miguel (preocupacao): Father… how much is a bike?
+
+# cozinha de madrugada: o pai sentado à mesa cheia de contas, mão na testa, chorando
+[cena: k-cozinha @That's]
+God: More than your dad has today. That's what you were thinking when you saw him at that kitchen table, buried in bills. {Miguel: tristeza}
+
+[cena: ilha-flutuante]
+Miguel (tristeza): You saw…
+
+# quarto: Miguel escreve o bilhete → cozinha escura: troca a lista de Natal colorida (bicicleta vermelha) pelo bilhete pequeno dobrado
+[cena: k-bilhete]
+God: I saw what you did next, Miguel. You went back to your room, wrote a note, took your Christmas list off the fridge… and left the note in its place.
+
+# Miguel escondido na escada espiando → o pai chorando na mesa
+[cena: k-escada]
+Miguel (tristeza): I'd never seen him cry before. I went down for water… and heard him whisper: "God, give me the strength to make it one more day."
+
+[cena: ilha-flutuante]
+Miguel (preocupacao): What if he can't?
+
+God: No door closes without Me knowing which one opens, son. {Miguel: pensativo}
+
+# deserto ao amanhecer: tendas, pão (maná) caindo do céu como flocos brancos
+[cena: k-mana]
+God: Once, My people crossed a desert with nothing to eat. Every morning, I sent bread down from the sky. Just enough for that day.
+
+[cena: ilha-flutuante]
+Miguel (curioso): Just one day? Why not enough for the whole week, just in case?
+
+# pão guardado numa jarra estragando (verde) → pessoas saindo de mãos vazias de manhã e achando o chão coberto de pão
+[cena: k-mana-2]
+God: Because it was never the bread taking care of them, Miguel. It was the One who sent it. Whenever they tried to save some for later, it spoiled. Whoever walked out empty-handed the next morning found more.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): But my dad doesn't need bread from the sky. He needs a job.
+
+# mesa da cozinha com as contas espalhadas, de dia/vazia
+[cena: k-contas]
+God: A job is just bread. When it comes, you trust it instead of looking to the One who provided it. When it spoils, like the saved bread, you think it's all over. Bread runs out… I never do.
+
+[cena: ilha-flutuante]
+Miguel (pensativo): My dad prays every single day… Why haven't You answered him yet?
+
+God: (chuckles) Who said I haven't? {Miguel: surpresa}
+
+# o pai levanta, acha o bilhete na geladeira (close do bilhete ≥ 4 s, texto legível) → o celular acende na mesa
+[cena: k-pai-bilhete]
+God: When you went back to bed, your dad got up and found your note where the list used to be. He'd been crying in secret so you wouldn't think he'd failed you. Right there, he understood: even with nothing, he was still your hero. Ten minutes later, his phone lit up. It was Mr. Carter, his old boss: "I need someone I can trust. You start Monday."
+
+[cena: ilha-flutuante]
+Miguel (brilho): Good thing I woke up thirsty right then!
+
+# luz suave acordando o Miguel na cama → o pai colocando a lista de volta na geladeira, ao lado do bilhete
+[cena: k-acordar]
+God: (chuckles) I'm the One who woke you up, son. Your dad asked for the strength to make it one more day — not a miracle on the spot. You were the answer to his prayer. And look… he already put your list back.

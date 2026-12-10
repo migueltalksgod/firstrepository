@@ -1,0 +1,1 @@
+{"texto":"[warmly] Once, My people crossed a desert with nothing to eat. [short pause] Every morning, I sent bread down from the sky. [short pause] Just enough for that day.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

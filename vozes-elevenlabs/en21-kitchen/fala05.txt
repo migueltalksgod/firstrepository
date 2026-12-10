@@ -1,0 +1,1 @@
+{"texto":"[sad] [slowly] I'd never seen him cry before. [short pause] I went down for water… and heard him whisper: [sadly] \"God, give me the strength to make it one more day.\"","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[calmly] A job is just bread. [short pause] When it comes, you trust it… instead of looking to the One who provided it. [short pause] When it spoils, like the saved bread, you think it's all over. [pause] [firmly] [warmly] Bread runs out… [short pause] I never do.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

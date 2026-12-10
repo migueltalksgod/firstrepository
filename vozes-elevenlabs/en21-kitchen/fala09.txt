@@ -1,0 +1,1 @@
+{"texto":"[curious] Just one day? [short pause] Why not enough for the whole week… just in case?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

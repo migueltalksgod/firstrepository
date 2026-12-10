@@ -1,0 +1,1 @@
+{"texto":"[calmly] More than your dad has today. [short pause] [gently] That's what you were thinking… when you saw him at that kitchen table… buried in bills.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
