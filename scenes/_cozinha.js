@@ -28,6 +28,29 @@ export function papelLista(THREE) {
     g.fillStyle = "#e8b830"; for (const [x, y] of [[60, 240], [452, 250], [70, 630], [440, 620]]) { g.font = "40px sans-serif"; g.fillText("★", x, y); }
   });
 }
+// bilhete dobrado (por fora só "Dad" — não revela o que está escrito dentro)
+export function papelDobrado(THREE) {
+  return canvasTex(THREE, 512, 384, (g, w, h) => {
+    g.fillStyle = "#fdfdf8"; g.fillRect(0, 0, w, h);
+    g.fillStyle = "#e6e6dc"; g.fillRect(0, h / 2 - 3, w, 6); // vinco da dobra
+    g.fillStyle = "#ecece2"; g.beginPath(); g.moveTo(w, h); g.lineTo(w - 70, h); g.lineTo(w, h - 70); g.fill(); // cantinho
+    g.fillStyle = "#111118"; g.font = `bold 64px ${MAO}`; g.textAlign = "center"; g.fillText("Dad ♥", w / 2, h / 2 - 50);
+  });
+}
+// rascunho a lápis (linhas ilegíveis, para a folha na mesa do quarto)
+export function papelRabisco(THREE) {
+  return canvasTex(THREE, 640, 560, (g, w, h) => {
+    g.fillStyle = "#fdfdf8"; g.fillRect(0, 0, w, h);
+    g.strokeStyle = "#c8d8f0"; g.lineWidth = 3;
+    for (let y = 90; y < h; y += 72) { g.beginPath(); g.moveTo(20, y); g.lineTo(w - 20, y); g.stroke(); }
+    g.strokeStyle = "#55555e"; g.lineWidth = 5;
+    [[36, 200], [36, 470], [36, 380], [36, 400], [330, 560]].forEach(([x0, x1], i) => {
+      const y = 70 + i * 72; g.beginPath(); g.moveTo(x0, y);
+      for (let x = x0; x < x1; x += 14) g.lineTo(x, y + Math.sin(x * 0.35 + i) * 7);
+      g.stroke();
+    });
+  });
+}
 export function papelBilhete(THREE) {
   return canvasTex(THREE, 640, 560, (g, w, h) => {
     g.fillStyle = "#fdfdf8"; g.fillRect(0, 0, w, h);

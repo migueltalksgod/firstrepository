@@ -2,7 +2,7 @@
 // 1) Quarto à noite: o Miguel (sentado, pernas esticadas sob a mesinha) escreve o bilhete com o lápis.
 // 2) Cozinha escura: o Miguel (em pé) vai na ponta dos pés até a geladeira, tira a lista colorida e prende o bilhete.
 import { montarQuarto } from "./_quarto.js";
-import { montarCozinha, criar, planosProporcionais, plano, papelBilhete } from "./_cozinha.js";
+import { montarCozinha, criar, planosProporcionais, plano, papelDobrado, papelRabisco } from "./_cozinha.js";
 export const perfil = { id: "k-bilhete", nome: "O bilhete no lugar da lista", tipo: "acao" };
 export function sons(m, c) { return [{ som: "grilos", t: c.inicio, vol: 0.18, dur: Math.max(1, c.fim - c.inicio) }]; }
 export function expressoes(m, c) { return [{ t: c.inicio, expr: "determinacao" }]; }
@@ -12,12 +12,15 @@ export function construir(THREE, kit) {
   const Q = montarQuarto(THREE, kit, { mesa: true, tarde: false, pufe: [0, 0], luz: 0.55 });
   root.add(Q.root);
   const abajur = new THREE.PointLight(0xffd08a, 6, 6, 1.4); abajur.position.set(1.2, 2.4, 1.2); root.add(abajur);
-  const folha = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.54), new THREE.MeshStandardMaterial({ map: papelBilhete(THREE), roughness: 0.9 }));
+  const folha = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.54), new THREE.MeshStandardMaterial({ map: papelRabisco(THREE), roughness: 0.9 }));
   folha.rotation.x = -Math.PI / 2; folha.position.set(0, 1.04, 0.85); root.add(folha);
   const lapis = box(0.05, 0.05, 0.45, 0xf2c230, { radius: 0.01 }); root.add(lapis);
   // cozinha (longe, em x = 80)
   const K = montarCozinha(THREE, kit, {}); K.root.position.x = 80; root.add(K.root);
   K.luzLamp.intensity = 6;
+  // nesta cena o bilhete fica DOBRADO na geladeira: o texto só aparece no último plano (k-final)
+  K.bilhete.material = K.bilhete.material.clone(); K.bilhete.material.map = papelDobrado(THREE);
+  K.bilhete.scale.set(0.62, 0.5, 1);
   const mig = criar(THREE, kit, "miguelPe"); K.root.add(mig.root);
   const listaMao = K.lista.clone(); listaMao.scale.setScalar(0.7); K.root.add(listaMao);
   let C = { inicio: 0, fim: 10 }; const SEGS = [];
