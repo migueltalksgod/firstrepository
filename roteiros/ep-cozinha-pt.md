@@ -1,39 +1,21 @@
-# EP — A COZINHA (texto v6, com desfecho do emprego, 9/dez/2026)
+# EP — A COZINHA (PT para leitura/escrita, v7 com abertura e final do usuário, 10/dez/2026)
 
-Gancho: Deus vê quando a *conta não fecha*?
+Tela: Why did God wake him at *3 AM*?
 
-[ilha] MIGUEL (curioso): Pai, o Senhor ouve quando outro pai chora escondido?
+MIGUEL: Pai, quando um pai chora escondido, o Senhor vê?
+DEUS: Vejo. Igual vi você tirando sua cartinha de Natal da geladeira agora há pouco.
+MIGUEL [cena: cozinha à noite]: Eu desci pra beber água às três da manhã… e meu pai tava chorando na cozinha. Cheio de conta na mesa. Ele perdeu o emprego.
+MIGUEL [cena: Miguel tira a cartinha da geladeira]: Então amanhã eu vou falar pra ele que não preciso de presente esse ano.
 
-[ilha] DEUS: Ouço. E ontem ouvi também um menino guardando a cartinha de Natal na gaveta, não ouvi?
+MIGUEL: Se o Senhor cuida da gente… por que deixou ele perder o emprego?
+DEUS: Nenhuma porta se fecha sem Eu saber qual vai abrir. Eu nunca prometi que a vida seria fácil. Prometi nunca soltar a mão de vocês.
+MIGUEL: E se o dinheiro acabar de verdade?
+DEUS [cena: viúva e o pote]: Uma vez, uma viúva só tinha um punhado de farinha. Ela repartiu… e a farinha nunca acabou. Nunca sobrou, filho. Mas nunca faltou.
+MIGUEL: Mas meu pai ora todo dia… Por que o Senhor não respondeu ele?
+DEUS [cena: Jesus e os passarinhos]: (risinho) Jesus já disse: "Olhem os passarinhos. O Pai alimenta cada um." E quem disse que Eu não respondi?
+DEUS [cena: o pai vê o Miguel na escada → celular acende na mesa]: Seu pai viu você na escada, tirando a cartinha da geladeira. E dez minutos depois, o celular dele acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Pode começar segunda?"
 
-[cena: cozinha à noite] MIGUEL (tristeza): Ontem de madrugada eu desci pra beber água… e vi meu pai chorando na cozinha, cheio de conta na mesa. Ele perdeu o emprego… e mesmo assim deu dinheiro pro remédio do Seu Jorge, nosso vizinho.
+MIGUEL (olhos brilhando): Então ainda bem que eu acordei naquela noite.
+DEUS [cena: a luz acordando o Miguel na cama]: (risinho) Eu que te acordei, filho. Seu pai estava sentado naquela mesa me pedindo um sinal de que tudo ia ficar bem. E Eu mandei você descer a escada. Você foi a resposta da oração do seu pai.
 
-[cena: café da manhã] MIGUEL (tristeza): Aí eu falei que não quero presente esse ano.
-
-[ilha] MIGUEL (preocupacao): Se o Senhor cuida da gente… por que deixou ele perder o emprego?
-
-[ilha] DEUS: Nenhuma porta se fecha sem Eu saber qual vai abrir. Eu nunca prometi que a vida não ia apertar. Prometi nunca soltar a mão de vocês.
-
-[ilha] MIGUEL (preocupacao): E se o dinheiro acabar de verdade?
-
-[cena: viúva e o pote] DEUS: Uma vez, uma viúva só tinha um punhado de farinha. Repartiu com quem precisava… e a farinha nunca acabou. Não sobrava, filho. Mas nunca faltou.
-
-[ilha] MIGUEL (pensativo): Mas meu pai ora todo dia… Por que o Senhor ainda não respondeu?
-
-[ilha] DEUS: (risos) E quem disse que Eu não respondi? Você acha mesmo que acordou com sede naquela noite?
-
-[cena: luz acordando o Miguel] DEUS: Eu te acordei. Seu pai estava naquela mesa me pedindo um sinal. E Eu mandei você descer a escada.
-
-[ilha] MIGUEL (surpresa): E o emprego dele, Pai?
-
-[cena: Seu Jorge e o filho chegando] DEUS: Seu pai fez igual à viúva: repartiu o pouco que tinha com o Seu Jorge. Amanhã, o filho do Seu Jorge volta de viagem… procurando alguém de confiança pra trabalhar com ele.
-
-[ilha] MIGUEL (admirado): O meu pai?
-
-[cena: Jesus e os passarinhos] DEUS: (risos) Jesus já tinha avisado: o Pai alimenta até os passarinhos. A porta nova, Eu escolhi antes da velha fechar.
-
-[ilha] MIGUEL (brilho): Então o Senhor não prometeu sobrar… prometeu nunca faltar.
-
-[ilha] DEUS: O emprego chega amanhã, filho. Mas a resposta da oração do seu pai… foi você.
-
-[ilha] MIGUEL (comovido) — câmera se afasta.
+[CENA FINAL, sem falas: de manhã, Miguel desce a escada; o pai espera com a bicicleta da cartinha; abraço; câmera se afasta.]
