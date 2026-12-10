@@ -19,8 +19,11 @@ export function boneco(THREE, kit, cfg = {}) {
   const r = rng(cfg.semente ?? 7);
 
   // proporções (criança ≈ Miguel; adulto mais alto e de pernas longas)
+  // cfg.teen: adolescente mais crescido (pedido do usuário, 10/dez/2026: o Miguel em pé mais alto, quase do tamanho da mãe)
   const P = adulto
     ? { perna: 1.25, corpoH: 1.3, corpoW: 1.0, corpoD: 0.58, cab: 0.98, braco: 1.15, ombroY: 1.18 }
+    : cfg.teen
+    ? { perna: 1.1, corpoH: 1.12, corpoW: 0.94, corpoD: 0.54, cab: 1.0, braco: 1.02, ombroY: 1.01 }
     : { perna: 0.82, corpoH: 0.86, corpoW: 0.9, corpoD: 0.52, cab: 1.0, braco: 0.82, ombroY: 0.76 };
 
   const root = new THREE.Group();

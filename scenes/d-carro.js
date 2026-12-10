@@ -13,15 +13,15 @@ export function construir(THREE, kit) {
   const car = new THREE.Group(); root.add(car);
   const geo = new THREE.Group(); geo.scale.setScalar(0.85); car.add(geo);
   geo.add(em(rb(5.2, 0.4, 9, 0x3a3a48, 0.2), 0, 0.2, 0));
-  geo.add(em(rb(5.2, 0.3, 7, 0xe8e0d4, 0.15), 0, 5.6, 0.4));
-  for (const x of [2.6]) { geo.add(em(rb(0.3, 2.4, 9, 0xc8463a, 0.14), x, 1.4, 0)); geo.add(em(rb(0.3, 0.5, 9, 0xc8463a, 0.14), x, 5.3, 0)); for (const z of [-2.6, 1.2]) geo.add(em(rb(0.3, 2.9, 0.5, 0xc8463a, 0.14), x, 4.0, z)); }
+  geo.add(em(rb(5.2, 0.3, 7, 0xe8e0d4, 0.15), 0, 6.3, 0.4));
+  for (const x of [2.6]) { geo.add(em(rb(0.3, 2.4, 9, 0xc8463a, 0.14), x, 1.4, 0)); geo.add(em(rb(0.3, 0.5, 9, 0xc8463a, 0.14), x, 6.0, 0)); for (const z of [-2.6, 1.2]) geo.add(em(rb(0.3, 3.6, 0.5, 0xc8463a, 0.14), x, 4.35, z)); }
   geo.add(em(rb(5.2, 3.0, 0.4, 0xc8463a, 0.2), 0, 1.6, 4.4));
   // painel curvo, volante, retrovisor
   geo.add(em(rb(5.0, 1.2, 1.6, 0x4a4a5a, 0.5), 0, 2.6, -3.9));
   geo.add(em(bola(0.4, 0.25, 0.15, 0x7ac0e0, { emissive: 0x3a8ab0, emissiveIntensity: 0.6 }), 0.4, 3.0, -3.1));
   const vol = new THREE.Group(); vol.add(em(anel(0.62, 0.09, 0x2a2a30), 0, 0, 0)); vol.add(em(cil(0.16, 0.16, 0.12, 0x2a2a30), 0, 0, 0, Math.PI / 2));
   vol.position.set(-1.25, 3.05, -2.75); vol.rotation.x = -0.45; geo.add(vol);
-  geo.add(em(rb(0.9, 0.38, 0.12, 0x2a2a30, 0.12), 0, 4.95, -3.3)); geo.add(em(rb(0.78, 0.26, 0.04, 0xbfe0f0, 0.1, { emissive: 0x6a9ab0, emissiveIntensity: 0.3 }), 0, 4.95, -3.23));
+  geo.add(em(rb(0.9, 0.38, 0.12, 0x2a2a30, 0.12), 0, 5.6, -3.3)); geo.add(em(rb(0.78, 0.26, 0.04, 0xbfe0f0, 0.1, { emissive: 0x6a9ab0, emissiveIntensity: 0.3 }), 0, 5.6, -3.23));
   // bancos fofos (frente e trás)
   for (const x of [-1.25, 1.25]) { geo.add(em(rb(1.9, 0.6, 1.8, 0xe0a050, 0.28), x, 1.55, -1.3)); geo.add(em(rb(1.9, 2.0, 0.55, 0xe0a050, 0.26), x, 2.7, -0.35)); }
   geo.add(em(rb(4.6, 0.6, 1.8, 0xe0a050, 0.28), 0, 1.55, 2.4)); geo.add(em(rb(4.6, 2.4, 0.55, 0xe0a050, 0.26), 0, 2.9, 3.4));

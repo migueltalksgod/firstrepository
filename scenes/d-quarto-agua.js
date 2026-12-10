@@ -17,15 +17,15 @@ export function construir(THREE, kit) {
   function atualizar(t) {
     mae.root.position.set(0.55, 1.22, -3.1); mae.root.rotation.y = -0.75;
     mae.pose(t, { sentado: true, vivo: true, lean: 0.12, bracos: { lx: -0.9, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.6 }, cabeca: { yaw: -0.2, pitch: 0.18 }, expr: { smile: 0.05, triste: 0.85, fechados: 0.3 } });
-    mig.root.position.set(-0.75, 0, -1.85); mig.root.rotation.y = 2.15;
+    mig.root.position.set(-1.1, 0, -1.75); mig.root.rotation.y = 2.05;
     mig.pose(t, { vivo: true, bracos: { lx: -1.55, lz: -0.2, le: 0.15, rx: -1.55, rz: 0.2, re: 0.15 }, cabeca: { yaw: 0.05, pitch: -0.15 }, expr: { smile: 0.15, triste: 0.5 } });
-    copo.position.set(-0.08, 1.55, -2.45); copo.visible = true;
+    copo.position.set(-0.3, 1.6, -2.4); copo.visible = true;
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
     const W = (a) => a.map((v) => v * E);
-    return planosProporcionais([{ de: 0, fn: plano(THREE, W([-2.5, 2.5, 0.9]), W([-2.3, 2.4, 0.6]), W([0.0, 1.5, -2.5]), W([0.0, 1.5, -2.5]), 44) }], inicio, fim);
+    return planosProporcionais([{ de: 0, fn: plano(THREE, W([3.4, 4.0, 2.9]), W([3.2, 3.9, 2.6]), W([-0.5, 1.7, -2.5]), W([-0.5, 1.7, -2.5]), 40) }], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, 0, 0], rotY: 0 } }, exposicao: 1.0,
-    estilo: { dof: { foco: 8.0, abertura: 0.005, max: 0.012 }, quente: 0.45 } };
+    estilo: { dof: { foco: 13.0, abertura: 0.004, max: 0.012 }, quente: 0.45 } };
 }

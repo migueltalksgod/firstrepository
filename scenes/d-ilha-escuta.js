@@ -5,7 +5,7 @@ export const perfil = { id: "d-ilha-escuta", nome: "Ilha: o Miguel ouve", tipo: 
 export function sons() { return []; }
 export function expressoes() { return [{ t: 0, expr: "tristeza" }]; }
 export function construir(THREE, kit) {
-  const I = ilha(THREE, kit);
+  const I = ilha(THREE, kit, { semLivros: true });
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   return {
     ...I,
