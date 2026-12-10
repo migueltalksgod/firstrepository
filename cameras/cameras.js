@@ -35,13 +35,13 @@ export const PLANOS = {
   }),
   // Close no rosto, do lado para onde ele olha (lado direito do rosto dele)
   close: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.6 + u * 0.25, 0.25 - u * 0.05, 5.5 - u * 1.0)),
+    pos: a.rosto.clone().add(v(THREE, -1.8 + u * 0.25, 0.3 - u * 0.05, 6.4 - u * 0.9)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
   // Close quase de frente (para variar entre falas seguidas)
   close2: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.65 + u * 0.2, 0.4 - u * 0.05, 5.4 - u * 1.0)),
+    pos: a.rosto.clone().add(v(THREE, -0.75 + u * 0.2, 0.45 - u * 0.05, 6.3 - u * 0.9)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),

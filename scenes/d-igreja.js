@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 export const perfil = { id: "d-igreja", nome: "Porta da igreja", tipo: "acao" };
-export function sons(m, c) { return [{ som: "passaros", t: c.inicio, vol: 0.12, dur: Math.max(1, c.fim - c.inicio) }]; }
+export function sons(m, c) { return [{ som: "passaro", t: c.inicio + 0.5, vol: 0.12 }]; }
 export function expressoes() { return [{ t: 0, expr: "preocupacao" }]; }
 export function construir(THREE, kit) {
   const { smooth, clamp01 } = kit;

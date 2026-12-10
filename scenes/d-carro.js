@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 export const perfil = { id: "d-carro", nome: "Carro: a mãe chorando", tipo: "acao" };
-export function sons(m, c) { return [{ som: "vento", t: c.inicio, vol: 0.08, dur: Math.max(1, c.fim - c.inicio) }]; }
+export function sons(m, c) { return [{ som: "motor-aproxima", t: c.inicio, vol: 0.06 }]; }
 export function expressoes() { return [{ t: 0, expr: "tristeza" }]; }
 export function construir(THREE, kit) {
   const { rb, bola, cil, capsula, anel, em } = pecas(THREE, kit);
@@ -50,11 +50,7 @@ export function construir(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
-    return planosProporcionais([
-      // do lado do passageiro da frente, olhando pra trás: a mãe de perfil chorando e o Miguel atrás olhando pra ela
-      { de: 0, fn: plano(THREE, [-6.6, 2.9, 2.4], [-6.0, 2.8, 2.0], [-0.9, 2.5, 1.2], [-0.9, 2.5, 1.2], 46) },
-      { de: 0.5, fn: plano(THREE, [-6.0, 3.1, -4.4], [-5.4, 3.0, -3.9], [-1.0, 2.8, -0.9], [-1.0, 2.8, -0.9], 44) },
-    ], inicio, fim);
+    return planosProporcionais([{ de: 0, fn: plano(THREE, [-6.0, 3.1, -4.4], [-5.4, 3.0, -3.9], [-1.0, 2.8, -0.9], [-1.0, 2.8, -0.9], 44) }], inicio, fim);
   }
   const hemi = new THREE.HemisphereLight(0xffe8c8, 0x6a5a4a, 1.3); root.add(hemi);
   const sol = new THREE.DirectionalLight(0xffc888, 2.4); sol.position.set(-8, 6, -10); root.add(sol);

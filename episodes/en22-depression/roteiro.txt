@@ -14,11 +14,11 @@ cauda: 4
 # Cenários novos LISOS (prefixo d-), animação viva (bonecos e câmera sempre em movimento, sem correria).
 
 Miguel (preocupacao): Father… is my mom sick because she doesn't have enough faith?
-God: No, son. And I know that question didn't come from you. {Miguel: surpresa}
-
-# porta da igreja (a senhora segura as mãos da mãe) → em "cried": o carro, a mãe dirigindo e chorando, o Miguel atrás
+# porta da igreja (a senhora segura as mãos da mãe e fala) desde a 1ª resposta de Deus → em "Sunday": o carro,
+# a mãe dirigindo e chorando, o Miguel no banco de trás
 [cena: d-igreja]
-[cena2: d-carro @cried]
+God: No, son. And I know that question didn't come from you.
+[cena2: d-carro @Sunday]
 God: That's what the lady at church told your mom on Sunday… and she cried the whole ride home.
 
 # três manhãs seguidas (relógio 6:30): o Miguel entra e deixa um copo d'água cheio e um prato no criado-mudo; a mãe deitada de lado
@@ -31,8 +31,8 @@ Miguel (duvida): But can someone who believes in You suffer like this?
 
 # deserto liso: o profeta debaixo da árvore, cabeça baixa → em "sermon": a bola de luz traz pão e jarra d'água
 [cena: d-profeta]
-[cena2: d-profeta-pao @sermon]
-[versiculo: 1 Kings 19:4 (KJV) | It is enough; now, O LORD, take away my life @tree]
+[cena2: d-profeta-pao @didn't]
+[versiculo: 1 Kings 19:4 | It is enough; now, O LORD, take away my life @tree]
 God: Once, My bravest prophet watched Me send fire down from heaven when he asked… and not long after, he sat under a tree and asked Me to let him die. I didn't send him a sermon. I sent him bread and water.
 
 [cena: ilha-flutuante]
@@ -40,11 +40,13 @@ Miguel (espanto): Even a prophet?
 
 # jardim de oliveiras à noite: Jesus de joelhos junto à pedra, os amigos dormindo ao fundo (Jesus em plano médio, nunca close)
 [cena: d-getsemani]
-[versiculo: Matthew 26:38 (KJV) | My soul is exceeding sorrowful, even unto death @sorrowful]
+[versiculo: Matthew 26:38 | My soul is exceeding sorrowful, even unto death @sorrowful]
 God: Even My own Son, Miguel. The night before the cross, Jesus said: "My soul is exceeding sorrowful, even unto death."
 
+# a bola de luz (Deus) chega e fica ao lado da mãe no quarto escuro
+[cena: d-quarto-fica]
+God: Sadness isn't a lack of faith, son. Sometimes it's where faith holds on the hardest. Whoever has Me holds on to Me… and I don't leave when the sadness comes. I stay.
 [cena: ilha-flutuante]
-God: Sadness isn't a lack of faith, son. Sometimes it's where faith holds on the hardest. Whoever has Me holds on to Me… and I don't leave when the sadness comes. I stay. {Miguel: comovido}
 Miguel (tristeza): And what can I do to help? You can do anything… but I can't do anything that helps.
 
 # PARTE 8: noite, a mãe na cama sussurrando → em "every": amanhecer, o braço do Miguel estende o copo cheio, a mão da mãe encosta
