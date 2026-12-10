@@ -64,7 +64,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - **Cenários novos mais ARREDONDADOS**, menos quadrados (cantos arredondados, formas suaves/orgânicas, morros e
   móveis com curvas). O **Miguel continua exatamente o mesmo** (visual aprovado).
 - **Câmera dinâmica**: ângulos variados com zoom indo nos personagens; nada lento demais, nenhum plano arrastado.
-- 🆕 **TODOS os cenários LISOS (pedido do usuário, 10/dez/2026)**: nada de "pecinhas"/voxels nos cenários — chão
+- 🆕 **TODOS os cenários LISOS, em QUALQUER cena (pedido do usuário, 10/dez/2026, reforçado)**: nada de "pecinhas"/voxels nos cenários — chão
   contínuo e liso, objetos em formas suaves (esferas, cápsulas, caixas de canto bem redondo: `scenes/_redondo.js`).
   Só os personagens mantêm o visual de sempre.
 - 🆕 **Ilha lisa** (`ilha_redonda: sim` no roteiro → `scenes/_ilha-lisa.js`): chão verde contínuo e liso, ilha achatada

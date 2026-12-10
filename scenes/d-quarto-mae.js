@@ -15,7 +15,7 @@ export function montarQuartoMae(THREE, kit, { dia = false } = {}) {
   const root = new THREE.Group();
   const parede = dia ? 0xc8b8e8 : 0x6a5a98, rodape = 0xf2e8f6;
   // piso de madeira arredondado (tábuas largas de cantos macios)
-  for (let i = -4; i <= 4; i++) root.add(em(rb(1.18, 0.2, 12, i % 2 ? 0xa8744a : 0x9a6a42, 0.09), i * 1.2, -0.1, 0));
+  root.add(em(rb(11, 0.2, 12, 0xa0704a, 0.1), 0, -0.1, 0)); // piso liso e contínuo (cenários lisos, sem pecinhas)
   // paredes: fundo e esquerda, com cantos arredondados e uma "curva" no canto
   root.add(em(rb(11, 7, 0.5, parede, 0.25), 0, 3.4, -5.2));
   root.add(em(rb(0.5, 7, 11, parede, 0.25), -5.2, 3.4, 0.3));
