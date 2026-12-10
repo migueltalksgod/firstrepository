@@ -1,8 +1,8 @@
-# EP — THE KITCHEN (EN, versão do usuário, 10/dez/2026)
+# EP — THE KITCHEN (EN, FINAL aprovado, 10/dez/2026)
 
 Hook (on screen): God heard a *different* question.
 
-MIGUEL (worried): Dad… how much is a bike?
+MIGUEL (worried): Father… how much is a bike?
 GOD: More than your dad has today. [scene: kitchen at night, dad crying] That's what you were thinking when you saw him at that kitchen table, buried in bills.
 MIGUEL: You saw…
 GOD: I saw what you did next, Miguel. [scene: Miguel writing the note in his room → cut → swapping the colorful Christmas list on the fridge for the small folded note] You went back to your room, wrote a note, took your Christmas list off the fridge… and left the note in its place.
@@ -17,5 +17,5 @@ GOD [scene: kitchen table, bills everywhere]: A job is just bread. When it comes
 MIGUEL: My dad prays every single day… Why haven't You answered him yet?
 GOD: (chuckles) Who said I haven't?
 GOD [scene: dad finds the note on the fridge; clean text on screen for 4 s: "Dad, I don't need a bike. I already have the best dad. — Miguel" → phone lights up]: When you went back to bed, your dad got up and found your note where the list used to be. He'd been crying in secret so you wouldn't think he'd failed you. Right there, he understood: even with nothing, he was still your hero. Ten minutes later, his phone lit up. It was Mr. Carter, his old boss: "I need someone I can trust. You start Monday."
-MIGUEL (eyes shining): Tomorrow's bread… Good thing I woke up.
+MIGUEL (eyes shining): Good thing I woke up thirsty right then!
 GOD [scene: soft light waking Miguel → cut → dad putting the Christmas list back next to the note]: (chuckles) I'm the One who woke you up, son. Your dad asked for the strength to make it one more day — not a miracle on the spot. You were the answer to his prayer. And look… he already put your list back.
