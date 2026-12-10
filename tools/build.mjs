@@ -411,6 +411,24 @@ const versosHtml = versos.map((v, i) =>
   `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vr">${esc(v.ref)} (KJV)</span></div></div>`
 ).join("\n    ");
 
+// letreiro: palavra "digitada" bem rápido no meio da tela, com fundo escurecido, e depois volta pra cena
+const letreiros = [];
+falas.forEach((f) => {
+  if (!f.letreiro) return;
+  let texto = f.letreiro.trim(), ini = f.inicio;
+  const m = texto.match(/\s@(\S+)$/);
+  if (m) {
+    texto = texto.slice(0, m.index).trim();
+    const w = (f.palavrasTx || []).find((x) => nzV(x.texto) === nzV(m[1]));
+    if (w) ini = f.inicio + w.inicio - f.corte - 0.05; else log(`⚠ letreiro: palavra "${m[1]}" não encontrada na ${f.id}`);
+  }
+  const dig = 0.045 * texto.length;
+  letreiros.push({ texto, inicio: ini, dig, fim: ini + dig + 1.5 });
+});
+const letreirosHtml = letreiros.map((l, i) =>
+  `<div id="letr${i}" class="clip letreiro" data-start="${l.inicio.toFixed(2)}" data-duration="${(l.fim - l.inicio).toFixed(2)}" data-track-index="8"><div class="fundo"></div><div class="t">${[...l.texto].map((ch, k) => `<span id="letr${i}c${k}">${esc(ch)}</span>`).join("")}<span class="cursor" id="letr${i}cur">|</span></div></div>`
+).join("\n    ");
+
 // clarão rápido nas trocas de cena (entrada/saída do flashback)
 const flashes = cenas.slice(1).map((c, i) =>
   `<div id="flash${i}" class="clip flash" data-start="${Math.max(0, c.inicio - 0.06).toFixed(2)}" data-duration="0.4" data-track-index="6"><div class="luz"></div></div>`
@@ -440,6 +458,12 @@ versos.forEach((v, i) => {
   tweens.push(`tl.fromTo("#verso${i} .caixa",{opacity:0,y:-8},{opacity:1,y:0,duration:0.35,ease:"power2.out"},${v.inicio.toFixed(3)});`);
   tweens.push(`tl.to("#verso${i} .caixa",{opacity:0,duration:0.2,ease:"power2.in"},${Math.max(v.inicio + 0.4, v.fim - 0.22).toFixed(3)});`);
 });
+letreiros.forEach((l, i) => {
+  tweens.push(`tl.fromTo("#letr${i} .fundo",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},${l.inicio.toFixed(3)});`);
+  [...l.texto].forEach((_, k) => tweens.push(`tl.set("#letr${i}c${k}",{display:"inline"},${(l.inicio + 0.08 + k * 0.045).toFixed(3)});`));
+  tweens.push(`tl.fromTo("#letr${i}cur",{opacity:1},{opacity:0,duration:0.01,repeat:6,yoyo:true,repeatDelay:0.18},${(l.inicio + 0.08 + l.dig).toFixed(3)});`);
+  tweens.push(`tl.to("#letr${i}",{opacity:0,duration:0.25,ease:"power2.in"},${(l.fim - 0.27).toFixed(3)});`);
+});
 if (finalTxt) tweens.push(`tl.fromTo("#fim .t",{opacity:0,y:16},{opacity:1,y:0,duration:0.9,ease:"power3.out"},${fimIni});`);
 
 const html = `<!doctype html>
@@ -467,6 +491,13 @@ const html = `<!doctype html>
     #marca { position: absolute; left: 0; top: 165px; width: ${W}px; text-align: center; z-index: 6; }
     #marca span { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.42em; color: #e9c77a;
       text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+    .letreiro { position: absolute; inset: 0; z-index: 9; display: flex; align-items: center; justify-content: center; }
+    .letreiro .fundo { position: absolute; inset: 0; background: rgba(8,6,20,0.62); }
+    .letreiro .t { position: relative; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 128px; letter-spacing: 0.02em; color: #ffffff;
+      text-shadow: 0 0 28px rgba(255,255,255,0.35), 0 6px 0 rgba(0,0,0,0.35); }
+    .letreiro .t span { display: none; }
+    .letreiro .t .cursor { display: inline; }
+    .letreiro .cursor { color: #F2C230; font-weight: 400; margin-left: 6px; }
     .verso { position: absolute; left: 0; top: 215px; width: ${W}px; padding: 0 80px; box-sizing: border-box; text-align: center; z-index: 6; }
     .verso .caixa { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 22px 12px; border-radius: 14px;
       background: rgba(12,9,24,0.55); opacity: 0; }
@@ -492,6 +523,7 @@ const html = `<!doctype html>
     ${marcaHtml}
     ${ganchoHtml}
     ${versosHtml}
+    ${letreirosHtml}
     ${grupos}
     ${flashes}
     ${finalHtml}

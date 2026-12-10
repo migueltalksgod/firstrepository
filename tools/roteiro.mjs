@@ -82,6 +82,8 @@ export function lerRoteiro(texto, personagensConhecidos) {
         // [versiculo: Genesis 37:3 | texto] -> versículo na tela, abaixo da marca, até o fim da cena (pedido do usuário, ep15)
         versiculo: pendente.versiculo || null,
         versiculo2: pendente.versiculo2 || null, // 2º versículo na mesma fala: [versiculo2: Ref | texto @Palavra]
+        // [letreiro: Depression @depression] -> a palavra é "digitada" rápido no meio da tela e some (pedido do usuário, en22)
+        letreiro: pendente.letreiro || null,
       });
       pendente = {};
       continue;

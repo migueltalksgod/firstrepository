@@ -26,6 +26,8 @@ God: That's what the lady at church told your mom on Sunday… and she cried the
 Miguel (tristeza): She hasn't gotten out of bed in two weeks. I call her, but she doesn't come… so I bring her water and food and leave them next to her. At church, they say it's a punishment.
 
 [cena: ilha-flutuante]
+# a palavra DEPRESSION é digitada rápido no meio da tela quando Deus diz "depression", e some
+[letreiro: Depression @depression]
 God: What your mom has isn't sin, and it isn't punishment, Miguel. It has a name: depression. It's an illness… not a lack of faith. {Miguel: pensativo}
 Miguel (duvida): But can someone who believes in You suffer like this?
 
