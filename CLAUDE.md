@@ -43,8 +43,8 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
   2 a 3 exemplos (Bíblia e fora dela; Jesus na maioria dos vídeos) → depois de cada exemplo Deus diz o que o coração dEle quer
   (melhor que o humano) → perguntas de continuação que "fervem" no público → Deus ri suavemente nos momentos certos →
   informação nova o tempo todo → frase final que arrepia → amor de Deus totalmente entendido. Duração média: 2 min.
-  🆕 Personagens bíblicos SEM nome e sem "lembra de…" ("Uma vez, um rei…"), exceto **Jesus, sempre pelo nome**; a 1ª resposta de Deus é
-  sempre uma PERGUNTA curta e criativa que mostra que Ele sabe o que aconteceu; exemplos fáceis para qualquer pessoa (nada de detalhe sem contexto).
+  🆕 Personagens bíblicos SEM nome e sem "lembra de…" ("Uma vez, um rei…"), exceto **Jesus, sempre pelo nome**; a 1ª resposta de Deus
+  mostra que Ele sabe o que aconteceu (🆕 10/dez/2026: pode ser AFIRMAÇÃO curta e firme, não precisa ser pergunta); exemplos fáceis para qualquer pessoa (nada de detalhe sem contexto).
 - 🆕 **Olhar variado** (`trilhaOlhar` em `engine/lib/acting.js`): o Miguel NÃO fica o tempo todo olhando para cima. Alterna entre
   Deus (cima), frente/lado (nunca direto na câmera), baixo, pensando e vergonha (cora + mão perto da boca). Sempre termina olhando para Deus.
   Forçar por fala: `[olhar: frente>deus]` (modos: deus, frente, frente2, lado, pensando, baixo, vergonha).
