@@ -1,6 +1,6 @@
 # EP — A COZINHA (PT, v18 = bilhete na tela + risinhos, 10/dez/2026)
 
-Tela: The night my dad *cried*.
+Tela: God heard a *different* question.
 
 Miguel: [preocupado] Pai… quanto custa uma bicicleta?
 Deus: Mais do que o seu pai tem hoje. [cena: cozinha à noite, pai chorando] Foi isso que você pensou quando viu ele naquela mesa cheia de contas.
