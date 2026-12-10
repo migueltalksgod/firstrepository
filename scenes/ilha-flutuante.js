@@ -17,7 +17,12 @@ const P = {
 };
 
 export function construir(THREE, kit, opcoes = {}) {
-  const { Batch, rng, jitter, box, mat, voxelSphere, miniIsland, noise1 } = kit;
+  const { Batch: BatchK, rng, jitter, box: boxK, mat, voxelSphere, miniIsland: miniK, noise1 } = kit;
+  // opcoes.redonda (pedido do usuário, 10/dez/2026): mesma ilha, com todas as peças bem arredondadas (formas macias)
+  const RED = opcoes.redonda ? 5 : 1;
+  const Batch = class extends BatchK { constructor(o = {}) { super({ ...o, radius: Math.min(0.42, (o.radius ?? 0.05) * RED) }); } };
+  const box = (sx, sy, sz, c, o = {}) => boxK(sx, sy, sz, c, { ...o, radius: Math.min(0.42, (o.radius ?? 0.04) * RED) });
+  const miniIsland = (s, n, seed, pal) => { const m = miniK(s, n, seed, pal); if (RED > 1) m.geometry = kit.roundedBox(0.4); return m; };
   const root = new THREE.Group();
   root.name = "ilha";
   const r = rng(4242);
@@ -350,10 +355,10 @@ export function construir(THREE, kit, opcoes = {}) {
   const terraP = voxelSphere(4.5, 0.75, (x, y, z) => {
     const n = Math.sin(x * 0.9 + z * 0.6) + Math.cos(y * 0.8 - x * 0.3);
     return n > 0.55 ? jitter(0x6fbf4a, r, 0.1) : n > 0.25 ? jitter(0xd9c56a, r, 0.1) : jitter(0x3a5fd0, r, 0.1);
-  }, { roughness: 0.7 });
+  }, { roughness: 0.7, ...(RED > 1 ? { radius: 0.42 } : {}) });
   terraP.position.set(16, 13, -34);
   terraP.castShadow = terraP.receiveShadow = false;
-  const roxoP = voxelSphere(3.2, 0.65, () => jitter(r() < 0.5 ? 0x5a3fb0 : 0x6c4cc8, r, 0.12), { roughness: 0.8 });
+  const roxoP = voxelSphere(3.2, 0.65, () => jitter(r() < 0.5 ? 0x5a3fb0 : 0x6c4cc8, r, 0.12), { roughness: 0.8, ...(RED > 1 ? { radius: 0.42 } : {}) });
   roxoP.position.set(-18, 17, -42);
   roxoP.castShadow = roxoP.receiveShadow = false;
   root.add(terraP, roxoP);

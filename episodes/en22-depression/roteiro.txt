@@ -5,6 +5,7 @@ musica: assets/musica/musica-tema-suave.mp3
 gancho: What she *whispered* every night…
 marca: MIGUEL & GOD
 sem_livros: sim
+ilha_redonda: sim
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 5

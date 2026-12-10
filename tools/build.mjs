@@ -341,6 +341,8 @@ const episodio = {
   expressaoFinal: meta.expressao_final || "pensativo",
   // "sem_livros: sim" no roteiro tira a pilha de livros ao lado do Miguel (ilha)
   semLivros: /^(sim|yes|true|1)$/i.test(meta.sem_livros || ""),
+  // "ilha_redonda: sim" deixa a ilha com as peças arredondadas (padrão dos vídeos novos, 10/dez/2026)
+  ilhaRedonda: /^(sim|yes|true|1)$/i.test(meta.ilha_redonda || ""),
   personagens: usados.map((id) => ({ id, tipo: perfilDe[id].tipo })),
   falas: falas.map((f) => ({
     id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera, olhar: f.olhar,
