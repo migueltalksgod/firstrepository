@@ -1,4 +1,4 @@
-# EP — A COZINHA (PT, v15 = versão A editada pelo usuário, 10/dez/2026)
+# EP — A COZINHA (PT, v16 = versão do usuário + pedido do sinal, 10/dez/2026)
 
 Tela: The night my dad *cried*.
 
@@ -6,7 +6,7 @@ Miguel: [preocupado] Pai… quanto custa uma bicicleta?
 Deus: Mais do que o seu pai tem hoje. [cena: cozinha à noite, pai chorando] Foi isso que você pensou quando viu ele chorando na mesa da cozinha que estava cheia de contas.
 Miguel: O Senhor viu…
 Deus: Eu vi o que você fez depois. [cena: Miguel tirando a cartinha da geladeira durante a noite e sai correndo] Tirou da geladeira a cartinha de Natal… a da bicicleta. Pro seu pai não precisar comprar.
-Miguel [Miguel descendo as escadas → corte → ele vendo o pai chorando na cozinha]: Eu nunca tinha visto meu pai chorar. Eu tava com sede e desci pra beber água então vi ele chorando com um monte de conta na mesa.
+Miguel [Miguel descendo as escadas → corte → ele vendo o pai chorando na cozinha]: Eu nunca tinha visto meu pai chorar. Eu tava com sede e desci pra beber água então vi ele chorando com um monte de conta na mesa. E ouvi ele pedindo baixinho: "Deus, me mostra que vai ficar tudo bem."
 Miguel: Pai e se faltar comida aqui em casa?
 Deus: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho.
 Deus [cena: deserto, pão caindo do céu]: Uma vez, o Meu povo atravessou um deserto sem nada pra comer. E toda manhã, Eu fazia cair pão do céu o suficiente para aquele dia.
