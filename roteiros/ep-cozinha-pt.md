@@ -13,7 +13,7 @@ Deus [cena: deserto, pão caindo do céu]: Uma vez, o Meu povo atravessou um des
 Miguel: Só pra um dia? Por que não mandava pra semana toda, por segurança?
 Deus [cena: pão guardado estragando → povo saindo de mãos vazias de manhã e encontrando pão no chão]: Porque quem cuidava deles não era o pão, Miguel. Era Quem mandava. Quando tentavam guardar pra depois, estragava; quem saía de mão vazia na manhã seguinte, confiando em Mim, sempre achava de novo.
 Miguel: [pensativo] Mas o meu pai não precisa de pão caindo do céu. Ele precisa de trabalho.
-Deus [cena: mesa da cozinha, contas espalhadas]: O emprego é só o pão, Miguel. Quando ele vem, vocês confiam nele. Quando some, acham que acabou tudo. Seu pai chora porque olha pro mês inteiro; Eu preparo o pão de amanhã.
+Deus [cena: mesa da cozinha, contas espalhadas]: O emprego é só o pão. Quando ele vem, vocês confiam nele em vez de olhar para Quem o preparou. Quando estraga, como o pão guardado, acham que acabou — porque o pão passa, mas Eu nunca passo.
 Miguel: Ele ora todo dia… Por que o Senhor ainda não respondeu?
 Deus: (risinho) E quem disse que Eu não respondi?
 Deus [cena: o pai vê o bilhete na geladeira — texto na tela: "Pai, eu não preciso de bicicleta. Eu já tenho o melhor pai. — Miguel" (EN: "Dad, I don't need a bike. I already have the best dad. — Miguel") → o celular acende]: Quando você voltou pra cama, seu pai levantou e viu o bilhete no lugar da cartinha. Ele chorava escondido pra você não achar que ele tinha falhado. Ali ele entendeu: mesmo sem nada, ainda era o seu herói. Dez minutos depois, o celular acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Você começa na segunda."
