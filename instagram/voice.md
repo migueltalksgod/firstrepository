@@ -91,6 +91,8 @@ Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
 
 Fluxo de produção: gerar 10 contextos → o dono escolhe → escrever o texto neste modelo.
 
+**Perguntas obrigatórias (dono do canal, 10/dez/2026):** além das 8 partes, todo vídeo precisa girar em torno de uma pergunta "ferida de fé", do tipo que a pessoa tem vergonha de fazer em voz alta: "Depressão é falta de fé?", "Por que eu finjo estar bem?", "Por que eu me escondo de Deus?", "Lembrar de Deus só na dor?", "Por que eu tenho medo de Deus?", "Deus parece estar longe de mim?". Contexto (parte 1) e final (parte 8) são as armas principais: o final colhe um detalhe plantado no contexto.
+
 ## Structure of every episode (estrutura definida pelo dono do canal, 6/dez/2026 — seguir em TODO roteiro novo)
 
 **God in this structure:** wise, and He loves Miguel. Never a psychologist. He *shows* that His way of seeing
