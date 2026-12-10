@@ -54,9 +54,11 @@ const PINTURA = {
 
 // Acrescenta os passes de estilo ao composer (antes do OutputPass).
 export function passesEstilo(THREE, composer, scene, cam, W, H, estilo = {}) {
+  const out = { bokeh: null };
   if (estilo.dof) {
     const d = estilo.dof;
-    composer.addPass(new BokehPass(scene, cam, { focus: d.foco ?? 5, aperture: d.abertura ?? 0.0025, maxblur: d.max ?? 0.008 }));
+    out.bokeh = new BokehPass(scene, cam, { focus: d.foco ?? 5, aperture: d.abertura ?? 0.0025, maxblur: d.max ?? 0.008 });
+    composer.addPass(out.bokeh);
   }
   if ((estilo.pintura ?? 0) > 0 || (estilo.quente ?? 0) > 0) {
     const p = new ShaderPass(PINTURA);
@@ -65,4 +67,5 @@ export function passesEstilo(THREE, composer, scene, cam, W, H, estilo = {}) {
     p.uniforms.quente.value = estilo.quente ?? 0;
     composer.addPass(p);
   }
+  return out;
 }

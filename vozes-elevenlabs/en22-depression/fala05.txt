@@ -1,0 +1,1 @@
+{"texto":"[firmly] [warmly] What your mom has isn't sin, and it isn't punishment, Miguel. [short pause] It has a name: depression. [short pause] It's an illness… not a lack of faith.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

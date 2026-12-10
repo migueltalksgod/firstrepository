@@ -1,0 +1,1 @@
+{"texto":"[gently] That's what the lady at church told your mom on Sunday… [short pause] and she cried the whole ride home.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

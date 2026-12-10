@@ -1,0 +1,1 @@
+{"texto":"[sad] [clearly] She hasn't gotten out of bed in two weeks. [short pause] I call her, but she doesn't come… so I bring her water and food and leave them next to her. [short pause] At church, they say it's a punishment.","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

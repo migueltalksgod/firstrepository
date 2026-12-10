@@ -13,6 +13,7 @@ import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+import { passesEstilo } from "./lib/estilo.js";
 import * as kit from "./lib/kit.js";
 import { expressao, gesto, nomeExpressao, GESTO_DA_EXPRESSAO, amostrar, piscar, amplitude, trilhaOlhar, respeitarCortes } from "./lib/acting.js";
 import { PLANOS, dirigir, tremor } from "../cameras/cameras.js";
@@ -182,6 +183,24 @@ export async function iniciar(ep, canvas, base) {
   composer.addPass(passo);
   composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.4, 0.5, 0.9));
   composer.addPass(new OutputPass());
+  // estilo por cenário (fundo desfocado / luz quente): cada mundo com estilo ganha o seu composer.
+  // A ilha lisa (ilha_redonda) usa desfoque leve + luz quente. O foco acompanha a distância da câmera ao alvo.
+  const composers = new Map();
+  function composerDe(m) {
+    if (composers.has(m.id)) return composers.get(m.id);
+    const est = m.cena.estilo ?? (m.tipo !== "acao" && ep.ilhaRedonda ? { dof: { abertura: 0.0035, max: 0.009 }, quente: 0.3 } : null);
+    let K = null;
+    if (est) {
+      const c = new EffectComposer(renderer); c.setPixelRatio(1); c.setSize(W, H);
+      c.addPass(new RenderPass(m.scene, camera));
+      c.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.4, 0.5, 0.9));
+      const extra = passesEstilo(THREE, c, m.scene, camera, W, H, est);
+      c.addPass(new OutputPass());
+      K = { c, bokeh: extra.bokeh };
+    }
+    composers.set(m.id, K);
+    return K;
+  }
 
   // ---------- desenhar o instante t ----------
   function render(t) {
@@ -239,8 +258,14 @@ export async function iniciar(ep, canvas, base) {
     camera.lookAt(c.alvo);
 
     renderer.toneMappingExposure = m.exposicao;
-    passo.scene = m.scene;
-    composer.render();
+    const K = composerDe(m);
+    if (K) {
+      if (K.bokeh) K.bokeh.uniforms.focus.value = camera.position.distanceTo(c.alvo);
+      K.c.render();
+    } else {
+      passo.scene = m.scene;
+      composer.render();
+    }
   }
 
   return { render, trechos, renderer, camera };

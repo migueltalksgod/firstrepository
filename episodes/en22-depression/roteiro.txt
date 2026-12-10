@@ -1,60 +1,54 @@
-titulo: Is sadness a lack of faith?
+titulo: Is depression a lack of faith?
 idioma: en
 cenario: ilha-flutuante
 musica: assets/musica/musica-tema-suave.mp3
-gancho: What she *whispered* every night…
+gancho: Is depression a lack of *faith*?
 marca: MIGUEL & GOD
 sem_livros: sim
 ilha_redonda: sim
 expressao_inicial: curioso
 expressao_final: comovido
-cauda: 5
+cauda: 4
 
-# RASCUNHO v2 (1min30) PARA APROVAÇÃO — cenas novas com prefixo d-
+# Texto final aprovado pelo usuário (10/dez/2026), traduzido para inglês americano (público dos EUA).
+# Cenários novos LISOS (prefixo d-), animação viva (bonecos e câmera sempre em movimento, sem correria).
 
-Miguel (curioso): Father… is my mom sick because she doesn't have enough faith?
+Miguel (preocupacao): Father… is my mom sick because she doesn't have enough faith?
+God: No, son. And I know that question didn't come from you. {Miguel: surpresa}
 
-# porta da igreja: a senhora segura a mão da mãe → carro: a mãe dirige chorando; o Miguel vê pelo retrovisor
+# porta da igreja (a senhora segura as mãos da mãe) → em "cried": o carro, a mãe dirigindo e chorando, o Miguel atrás
 [cena: d-igreja]
-[cena2: d-carro @cry]
-God: That's what the lady at church told her on Sunday… and you watched her cry the whole way home.
+[cena2: d-carro @cried]
+God: That's what the lady at church told your mom on Sunday… and she cried the whole ride home.
 
-# quarto escuro: a mãe virada pra parede; o Miguel deixa um copo d'água no criado-mudo (DETALHE PLANTADO)
-[cena: d-quarto-mae]
-Miguel (tristeza): She hasn't left her bed in two weeks.
-
-# calçada: homem de muletas e perna engessada; o Miguel segura a porta pra ele
-[cena: d-muletas]
-God: What your mom has is a sickness, son. Depression. Like a broken leg… in a place no one can see. Nobody tells a man on crutches he just needs more faith to walk.
+# três manhãs seguidas (relógio 6:30): o Miguel entra e deixa um copo d'água cheio e um prato no criado-mudo; a mãe deitada de lado
+[cena: d-manhas]
+Miguel (tristeza): She hasn't gotten out of bed in two weeks. I call her, but she doesn't come… so I bring her water and food and leave them next to her. At church, they say it's a punishment.
 
 [cena: ilha-flutuante]
-Miguel (duvida): But she loves You. How can she feel so empty?
+God: What your mom has isn't sin, and it isn't punishment, Miguel. It has a name: depression. It's an illness… not a lack of faith. {Miguel: pensativo}
+Miguel (duvida): But can someone who believes in You suffer like this?
 
-# deserto: o Miguel atravessa a duna e encontra o profeta debaixo da árvore → a bola de luz traz pão e jarra d'água
+# deserto liso: o profeta debaixo da árvore, cabeça baixa → em "sermon": a bola de luz traz pão e jarra d'água
 [cena: d-profeta]
 [cena2: d-profeta-pao @sermon]
 [versiculo: 1 Kings 19:4 (KJV) | It is enough; now, O LORD, take away my life @tree]
-God: My bravest prophet once watched fire fall from heaven… then he sat under a tree and asked Me to let him die. I didn't send a sermon. I sent bread and water. I let him sleep. Then I spoke.
+God: Once, My bravest prophet watched Me send fire down from heaven when he asked… and not long after, he sat under a tree and asked Me to let him die. I didn't send him a sermon. I sent him bread and water.
 
 [cena: ilha-flutuante]
-Miguel (espanto): Even Your prophet felt like that?
+Miguel (espanto): Even a prophet?
 
-# jardim de oliveiras à noite: Jesus de joelhos; os amigos dormindo; o Miguel sentado acordado, de longe
+# jardim de oliveiras à noite: Jesus de joelhos junto à pedra, os amigos dormindo ao fundo (Jesus em plano médio, nunca close)
 [cena: d-getsemani]
 [versiculo: Matthew 26:38 (KJV) | My soul is exceeding sorrowful, even unto death @sorrowful]
-God: Even My Son. The night before the cross, Jesus said: "My soul is exceeding sorrowful, even unto death." Sadness isn't a lack of faith, Miguel. Sometimes it's where faith holds on the hardest.
+God: Even My own Son, Miguel. The night before the cross, Jesus said: "My soul is exceeding sorrowful, even unto death."
 
 [cena: ilha-flutuante]
-Miguel (determinacao): Then what can I do?
+God: Sadness isn't a lack of faith, son. Sometimes it's where faith holds on the hardest. Whoever has Me holds on to Me… and I don't leave when the sadness comes. I stay. {Miguel: comovido}
+Miguel (tristeza): And what can I do to help? You can do anything… but I can't do anything that helps.
 
-# quarto da mãe de dia: o Miguel abre a cortina, senta ao lado da cama e segura a mão dela
-[cena: d-ajuda]
-God: Stay close to her. Help her see a doctor; that's My care too. And keep doing what you're already doing.
-
-[cena: ilha-flutuante]
-Miguel (confuso): What I'm already doing?
-
-# PARTE 8: noite, a mãe sussurra → amanhecer, o copo cheio na luz, a mão dela pegando → volta pra ilha em "asked", olhos brilhando, câmera se afasta
-[cena: d-copo]
-[cena2: ilha-flutuante @asked]
-God: She's not failing Me, Miguel. Some nights she can't even pray… she just whispers: "Father, I can't even get up for a glass of water." And every morning, there was a full glass beside her bed. She asked. I answered. I just used your hands.
+# PARTE 8: noite, a mãe na cama sussurrando → em "every": amanhecer, o braço do Miguel estende o copo cheio, a mão da mãe encosta
+# e em "Me": o braço do Miguel brilha branco e vira o braço de Jesus (manga branca, marca do cravo), sem rosto; termina nessa cena
+[cena: d-quarto-noite]
+[cena2: d-maos @every]
+God: You already do. On the nights your mom can't even pray… she always whispers: "Father, I can't even get up to get a glass of water." And I hear her. That's why, every morning, she reaches out… and finds a full glass. She sees your hands, Miguel… but the One handing her that water… is Me, through you.

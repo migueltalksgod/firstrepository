@@ -1,0 +1,1 @@
+{"texto":"[calmly] Even My own Son, Miguel. [short pause] The night before the cross, Jesus said: [slowly] \"My soul is exceeding sorrowful… even unto death.\"","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[warmly] [firmly] Sadness isn't a lack of faith, son. [short pause] Sometimes it's where faith holds on the hardest. [short pause] Whoever has Me holds on to Me… [short pause] [tenderly] and I don't leave when the sadness comes. [short pause] I stay.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
