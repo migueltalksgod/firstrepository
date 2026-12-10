@@ -16,10 +16,13 @@ const P = {
   madeira: [0x8a5a2e, 0x7a4b22, 0x9c6a38],
 };
 
+import { ilhaLisa, ilhaLisaFundo } from "./_ilha-lisa.js";
+
 export function construir(THREE, kit, opcoes = {}) {
   const { Batch: BatchK, rng, jitter, box: boxK, mat, voxelSphere, miniIsland: miniK, noise1 } = kit;
   // opcoes.redonda (pedido do usuário, 10/dez/2026): mesma ilha, com todas as peças bem arredondadas (formas macias)
-  const RED = opcoes.redonda ? 5 : 1;
+  const LISA = !!opcoes.redonda; // tudo liso: chão verde contínuo, pedras/árvore/arco em formas suaves (sem pecinhas)
+  const RED = LISA ? 5 : 1;
   const Batch = class extends BatchK { constructor(o = {}) { super({ ...o, radius: Math.min(0.42, (o.radius ?? 0.05) * RED) }); } };
   const box = (sx, sy, sz, c, o = {}) => boxK(sx, sy, sz, c, { ...o, radius: Math.min(0.42, (o.radius ?? 0.04) * RED) });
   const miniIsland = (s, n, seed, pal) => { const m = miniK(s, n, seed, pal); if (RED > 1) m.geometry = kit.roundedBox(0.4); return m; };
@@ -52,7 +55,7 @@ export function construir(THREE, kit, opcoes = {}) {
         terra.add(x, -S / 2 - y * S, z, S * enc, S, S * enc, jitter(cor, r, 0.07));
       }
     }
-  ilha.add(grama.build(), terra.build());
+  if (!LISA) ilha.add(grama.build(), terra.build());
 
   // ---------------- banco de pedra (assento do Miguel) ----------------
   const pedra = new Batch({ radius: 0.07, roughness: 0.92 });
@@ -83,7 +86,7 @@ export function construir(THREE, kit, opcoes = {}) {
     if (px > 1.1 && px < 3.7 && pz > 0.4 && pz < 2.8) continue; // não cair no laguinho
     pedra.add(px, s / 2 - 0.05, pz, s, s, s, jitter(pick(P.pedra), r, 0.06));
   }
-  ilha.add(pedra.build());
+  if (!LISA) ilha.add(pedra.build());
 
   const folhas = new Batch({ radius: 0.04 });
   // trepadeira descendo pelos pilares e pelo topo
@@ -117,7 +120,7 @@ export function construir(THREE, kit, opcoes = {}) {
       folhas.cube(bx + (r() - 0.5) * 0.6, s2 / 2 + r() * 0.25, bz + (r() - 0.5) * 0.5, s2, jitter(pick(P.folha), r, 0.1));
     }
   }
-  ilha.add(folhas.build());
+  if (!LISA) ilha.add(folhas.build());
 
   // ---------------- flores ----------------
   const flores = new Batch({ radius: 0.03 });
@@ -143,7 +146,7 @@ export function construir(THREE, kit, opcoes = {}) {
     const s3 = 0.42 + r() * 0.2;
     arvore.cube(AX + Math.cos(ang) * rad, 3.0 + r() * 1.3 - rad * 0.25, AZ + Math.sin(ang) * rad * 0.9, s3, jitter(pick([0x4f9a33, 0x5aa83a, 0x6cbd45, 0x3f8f35]), r, 0.08));
   }
-  root.add(arvore.build());
+  if (!LISA) root.add(arvore.build());
   const lant2 = new THREE.Group();
   lant2.position.set(AX - 0.7, 2.0, AZ + 0.1);
   const h2 = box(0.03, 0.3, 0.03, 0x3b2b22, { radius: 0.01 });
@@ -169,7 +172,7 @@ export function construir(THREE, kit, opcoes = {}) {
       if (d > 1.05) continue;
       if (d > 0.78) lago.add(LX + i * 0.25, 0.06, LZ + k * 0.25, 0.27, 0.14, 0.27, jitter(pick(P.pedra), r, 0.06));
     }
-  root.add(lago.build());
+  if (!LISA) root.add(lago.build());
   const agua = new THREE.Mesh(
     new THREE.CircleGeometry(1, 32),
     new THREE.MeshStandardMaterial({ color: 0x2c5fb8, roughness: 0.15, metalness: 0.1, emissive: 0x0d1d55, emissiveIntensity: 0.6 })
@@ -184,7 +187,7 @@ export function construir(THREE, kit, opcoes = {}) {
     vit.add(LX + dx, 0.05, LZ + dz, 0.3, 0.03, 0.26, 0x4fa83a);
     if (cor) vit.add(LX + dx, 0.09, LZ + dz, 0.09, 0.06, 0.09, 0xf29ab8);
   }
-  root.add(vit.build());
+  if (!LISA) root.add(vit.build());
 
   // ---------------- cogumelos e luzinhas no chão ----------------
   const cog = new Batch({ radius: 0.02 });
@@ -193,7 +196,7 @@ export function construir(THREE, kit, opcoes = {}) {
     cog.add(cx, 0.17, cz, 0.18, 0.07, 0.18, 0xd8423a);
     cog.add(cx + 0.04, 0.21, cz + 0.03, 0.04, 0.02, 0.04, 0xffffff);
   }
-  root.add(cog.build());
+  if (!LISA) root.add(cog.build());
   const matLuzinha = mat(0xffe08a, { emissive: 0xffc04a, emissiveIntensity: 2.4 });
   for (const [lx, lz] of [[-1.9, 1.7], [1.0, 2.6], [-3.3, -1.6], [3.9, 0.4]]) {
     const c = box(0.14, 0.14, 0.14, 0, { material: matLuzinha, radius: 0.02, castShadow: false });
@@ -237,7 +240,7 @@ export function construir(THREE, kit, opcoes = {}) {
   root.add(bau);
   const pedestal = new Batch({ radius: 0.07 });
   for (let i = 0; i < 2; i++) for (let k = 0; k < 2; k++) for (let y = 0; y < 3; y++) pedestal.add(2.1 + i * 0.33, 0.165 + y * 0.33, -1.25 + k * 0.33, 0.33, 0.33, 0.33, jitter(pick(P.pedra), r, 0.06));
-  root.add(pedestal.build());
+  if (!LISA) root.add(pedestal.build());
   const estrela = new THREE.Group();
   estrela.position.set(2.27, 1.38, -1.08);
   const matEstrela = mat(0xffd23a, { emissive: 0xffb300, emissiveIntensity: 1.4, roughness: 0.5 });
@@ -250,7 +253,7 @@ export function construir(THREE, kit, opcoes = {}) {
       estrela.add(c);
     })
   );
-  root.add(estrela);
+  if (!LISA) root.add(estrela);
   const luzEstrela = new THREE.PointLight(0xffc54a, 4, 5, 1.6);
   luzEstrela.position.set(2.27, 1.45, -0.8);
   root.add(luzEstrela);
@@ -259,7 +262,7 @@ export function construir(THREE, kit, opcoes = {}) {
   const cerca = new Batch({ radius: 0.04 });
   for (const x of [-3.7, -3.05]) cerca.add(x, 0.35, 0.5, 0.14, 0.7, 0.14, P.madeira[1]);
   for (const y of [0.3, 0.55]) cerca.add(-3.37, y, 0.5, 0.8, 0.09, 0.08, P.madeira[0]);
-  root.add(cerca.build());
+  if (!LISA) root.add(cerca.build());
 
   // ---------------- lanterna pendurada no arco ----------------
   const lanterna = new THREE.Group();
@@ -361,7 +364,7 @@ export function construir(THREE, kit, opcoes = {}) {
   const roxoP = voxelSphere(3.2, 0.65, () => jitter(r() < 0.5 ? 0x5a3fb0 : 0x6c4cc8, r, 0.12), { roughness: 0.8, ...(RED > 1 ? { radius: 0.42 } : {}) });
   roxoP.position.set(-18, 17, -42);
   roxoP.castShadow = roxoP.receiveShadow = false;
-  root.add(terraP, roxoP);
+  if (!LISA) root.add(terraP, roxoP);
   planetas.push(terraP, roxoP);
 
   // ---------------- ilhas ao fundo ----------------
@@ -375,6 +378,7 @@ export function construir(THREE, kit, opcoes = {}) {
     const m = miniIsland(s, n, 900 + i, palIlha);
     m.position.set(x, y, z);
     m.castShadow = m.receiveShadow = false;
+    if (LISA) { const g = ilhaLisaFundo(THREE, kit, s, n, i); g.position.copy(m.position); ilhas.push({ m: g, y, fase: i * 1.3 }); root.add(g); return; }
     root.add(m);
     ilhas.push({ m, y, fase: i * 1.3 });
     if (i % 2 === 0) {
@@ -386,6 +390,12 @@ export function construir(THREE, kit, opcoes = {}) {
       m.add(am);
     }
   });
+
+  if (LISA) {
+    const L = ilhaLisa(THREE, kit, { ARCO, A, AX, AZ, LX, LZ, P });
+    root.add(L.root);
+    planetas.length = 0; planetas.push(...L.planetas);
+  }
 
   // ---------------- vagalumes / brilhos ----------------
   const NV = 34;
