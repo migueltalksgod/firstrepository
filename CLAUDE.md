@@ -57,6 +57,14 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Cenário da ilha: **sem gramas altas** (só relevos rentes), árvore com lanterna, laguinho com vitórias-régias, arco de pedra com trepadeiras e lanterna, livros, baú, estrela dourada, cogumelos, luzinhas, céu com via-láctea, planetas e ilhas voxel ao fundo.
 - Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
 
+### 🆕🆕 Animação viva e cenários arredondados (pedido do usuário, 10/dez/2026 — vale para TODOS os vídeos novos)
+- **Personagens vivos, sempre se mexendo**: nada de boneco parado. Movimentos rápidos e elásticos tipo
+  "squash & stretch" (o corpo infla/estica e volta, como se respirasse ou se inchasse) em reações, chegadas e gestos.
+- **Andar mais rápido**, quase um trotezinho (ainda andando, não correndo), balançando bem braços e pernas.
+- **Cenários novos mais ARREDONDADOS**, menos quadrados (cantos arredondados, formas suaves/orgânicas, morros e
+  móveis com curvas). O **Miguel continua exatamente o mesmo** (visual aprovado).
+- **Câmera dinâmica**: ângulos variados com zoom indo nos personagens; nada lento demais, nenhum plano arrastado.
+
 ### Câmera / edição
 - 🆕 **SEM teaser bíblico (pedido do usuário, 6/dez/2026)**: os vídeos começam direto na 1ª pergunta do Miguel. Não usar `teaser:` no roteiro (o suporte continua em `tools/build.mjs`, mas desligado).
 - 🆕 **Abertura (versão final, a partir do vídeo 15)**: a câmera começa na distância do vídeo 5 (Miguel de corpo inteiro, já perto) e faz um zoom LENTO e progressivo durante a 1ª fala inteira — chega perto do Miguel quando ele termina a frase; na resposta de Deus troca o ângulo (`gancho` em `cameras/cameras.js`). O usuário testou começar bem longe e preferiu esta.
