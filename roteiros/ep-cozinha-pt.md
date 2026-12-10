@@ -1,4 +1,4 @@
-# EP — A COZINHA (PT, v18 = bilhete na tela + risinhos, 10/dez/2026)
+# EP — A COZINHA (PT, v19 FINAL para tradução, 10/dez/2026)
 
 Tela: God heard a *different* question.
 
@@ -17,6 +17,6 @@ Deus [cena: mesa da cozinha, contas espalhadas]: O emprego é só o pão. Quando
 Miguel: Mas o meu pai ora todo dia… Por que o Senhor ainda não respondeu?
 Deus: (risinho) E quem disse que Eu não respondi?
 Deus [cena: o pai vê o bilhete na geladeira — texto na tela, por no mínimo 4 s (tempo pra ler com calma), close no papel: "Pai, eu não preciso de bicicleta. Eu já tenho o melhor pai. — Miguel" (EN: "Dad, I don't need a bike. I already have the best dad. — Miguel") → o celular acende]: Quando você voltou pra cama, seu pai levantou e viu o bilhete no lugar da cartinha. Ele chorava escondido pra você não achar que ele tinha falhado. Ali ele entendeu: mesmo sem nada, ainda era o seu herói. Dez minutos depois, o celular acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Você começa na segunda."
-Miguel: [olhos brilhando] O pão de amanhã… Ainda bem que eu acordei de noite.
+Miguel: [olhos brilhando] Ainda bem que eu acordei naquela hora com sede!
 Deus [cena: luz suave acordando o Miguel → corte → pai colocando a cartinha de volta na geladeira]: (risinho) Fui Eu que te acordei, filho. Seu pai me pediu força pra aguentar mais um dia, então Eu fiz você descer. E você foi a resposta da oração dele.
 [CENA FINAL, sem falas: close no bilhete na geladeira, visível pelo tempo que for preciso pra ler com calma (≥ 4 s): "Dad, I don't need a bike. I already have the best dad. — Miguel"]
