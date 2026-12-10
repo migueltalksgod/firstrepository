@@ -1,41 +1,34 @@
-# EP — THE KITCHEN (EN, texto v2 com provisão e presente, 10/dez/2026)
+# EP — THE KITCHEN (EN, texto v3, 10/dez/2026)
 
-Linha do tempo: madrugada → Miguel desce, vê o pai chorando (o pai pede um sinal a Deus), tira a cartinha
-da geladeira e volta pro quarto → não consegue dormir e ora (= a conversa na ilha) → enquanto isso Deus acorda
-o Mr. George, que manda mensagem oferecendo emprego → de manhã o pai espera o Miguel no pé da escada com o
-presente da cartinha (a bicicleta).
+Hook (on screen): Why did God wake him at *3 AM*?
 
-Hook (on screen): Will God let us *run out*?
+[island] MIGUEL (curioso): Father… were You awake at 3 AM too?
 
-[island] MIGUEL (curioso): Father… are You going to let us run out of things at home?
+[island] GOD: I'm always awake, son. I saw you on the stairs… and I saw what you did with your Christmas letter.
 
-[island] GOD: It was hard to take your Christmas letter off the fridge tonight, wasn't it?
+[scene: kitchen at night, dad crying] MIGUEL (tristeza): You saw… I went down to get some water… and my dad was crying in the kitchen. Bills all over the table. He lost his job.
 
-[scene: kitchen at night, dad crying] MIGUEL (tristeza): You saw… I came down for water, and my dad was crying at the kitchen table. Bills everywhere. He lost his job, Father.
+[scene: Miguel takes the letter off the fridge → kneels by his bed] MIGUEL (tristeza): So I took my letter off the fridge. Tomorrow I'm going to tell him I don't need a present this year.
 
-[scene: Miguel kneeling by his bed, puts the letter in the drawer] MIGUEL (tristeza): So tomorrow I'm going to tell him I don't want a present this year.
+[island] MIGUEL (preocupacao): But Father… if You take care of us… why did You let him lose his job?
 
-[island] MIGUEL (preocupacao): If You take care of us… why did You let him lose his job?
+[island] GOD: No door closes without Me knowing which one will open. I never promised life would be easy. I promised I'd never let go of your hands.
 
-[island] GOD: No door closes without Me knowing which one will open. I never promised life wouldn't get hard. I promised I would never let go of your hands.
+[island] MIGUEL (preocupacao): What if the money runs out for real?
 
-[island] MIGUEL (preocupacao): But what if the money really runs out?
+[scene: widow and the jar] GOD: Once, a widow had just one handful of flour left. She shared it… and the flour never ran out. Not one single day.
 
-[scene: desert, bread falling] GOD: Once, My people crossed a desert with nothing to eat. And every morning, I made bread fall from the sky. Only enough for that day.
+[island] MIGUEL (surpresa): Not one day?
 
-[island] MIGUEL (surpresa): Just one day?
+[island] GOD: (chuckles) Not one. There was never extra, son. But there was never too little.
 
-[scene: spoiled bread] GOD: (chuckles) Just one. I wanted them to trust Me, not the bread they saved.
+[island] MIGUEL (pensativo): My dad prays every day… Why didn't You answer him?
 
-[scene: widow and the jar] GOD: Another time, a widow had one handful of flour left. She shared it… and the flour never ran out. There was never extra, son. But there was never too little.
+[scene: Jesus and the birds] GOD: Jesus said it: "Look at the birds. The Father feeds every one of them." And your dad is worth so much more than a bird.
 
-[island] MIGUEL (pensativo): My dad prays every day… Why haven't You answered him?
+[island] MIGUEL (brilho): So You never said there'd be extra… just that we'd never run out.
 
-[scene: Jesus and the birds] GOD: Jesus said it: "Look at the birds. The Father feeds every one of them." And your dad is worth so much more than they are.
-
-[island] MIGUEL (brilho): So You never promised extra… just that we'd never run out.
-
-[island] GOD: (chuckles) And who said I haven't answered? Do you really think you woke up thirsty tonight?
+[island] GOD: (chuckles) And who said I didn't answer him? Do you really think you woke up thirsty tonight?
 
 [island] MIGUEL (confuso): I… just woke up, Father.
 
@@ -47,6 +40,6 @@ Hook (on screen): Will God let us *run out*?
 
 [island] GOD: Son… you were the answer to your father's prayer.
 
-[island] GOD: (chuckles) Now go downstairs. He's been waiting for you.
+[island] GOD: (chuckles) Now go downstairs. He's waiting for you.
 
-[scene final, no dialogue: morning, Miguel comes down the stairs; dad waiting at the bottom with the bike from the letter, big bow; Miguel runs and hugs him] — camera pulls back.
+[final scene, no dialogue: morning; Miguel comes down the stairs; dad waiting at the bottom with the bike from the letter, big red bow; Miguel runs and hugs him] — camera pulls back.
