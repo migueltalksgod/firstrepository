@@ -67,8 +67,9 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - 🆕 **TODOS os cenários LISOS (pedido do usuário, 10/dez/2026)**: nada de "pecinhas"/voxels nos cenários — chão
   contínuo e liso, objetos em formas suaves (esferas, cápsulas, caixas de canto bem redondo: `scenes/_redondo.js`).
   Só os personagens mantêm o visual de sempre.
-- 🆕 **Ilha = pequeno planeta**: o chão da ilha é uma ESFERA verde lisa e o Miguel fica sentado no alto
-  (`ilha_redonda: sim` no roteiro → `scenes/_ilha-lisa.js`; os objetos se assentam na curva com `assentar`/`seguir`).
+- 🆕 **Ilha lisa** (`ilha_redonda: sim` no roteiro → `scenes/_ilha-lisa.js`): chão verde contínuo e liso, ilha achatada
+  com base de terra em cone suave. O usuário testou a ilha como ESFERA (pequeno planeta) e **preferiu a achatada**
+  (`USAR_ESFERA = false`).
 
 ### 🆕🆕 Referência de ESTILO de animação (vídeo enviado pelo usuário, 10/dez/2026 — só o estilo, não a história/áudio)
 Copiar a fórmula visual, nunca o vídeo (personagens, objetos e roteiro são nossos):

@@ -5,6 +5,8 @@ import { pecas } from "./_redondo.js";
 
 // raio da esfera-chão (pedido do usuário, 10/dez/2026: o chão vira uma esfera verde e o Miguel fica em cima)
 export const ESFERA = 6.5;
+// o usuário testou a esfera e preferiu a ilha lisa achatada (10/dez/2026): esfera DESLIGADA
+export const USAR_ESFERA = false;
 // move um objeto junto com o objeto assentado em (cx, cz) (ex.: lanterna pendurada no arco): mesma descida e giro,
 // mas ele continua "de pé" (pendurado na vertical)
 export function seguir(THREE, obj, cx, cz) {
@@ -14,6 +16,7 @@ export function seguir(THREE, obj, cx, cz) {
 }
 // coloca um objeto "assentado" na esfera: desce até a superfície e inclina acompanhando a curva
 export function assentar(obj, inclinar = true) {
+  if (!USAR_ESFERA) return;
   const x = obj.position.x, z = obj.position.z, R = ESFERA, r2 = x * x + z * z;
   if (r2 >= R * R) return;
   obj.position.y += Math.sqrt(R * R - r2) - R;
@@ -50,9 +53,12 @@ export function ilhaLisa(THREE, kit, { ARCO, A, AX, AZ, LX, LZ, P }) {
     root.add(g);
   };
   // chão: uma ESFERA verde lisa (pequeno planeta) com o topo em y = 0; o Miguel senta no alto dela
-  const RS = ESFERA;
-  const chao = new THREE.Mesh(new THREE.SphereGeometry(RS, 96, 64), kit.mat(verde, { roughness: 0.85 }));
-  chao.position.set(0, -RS, 0); chao.receiveShadow = true; chao.castShadow = false; root.add(chao);
+  let chao;
+  if (USAR_ESFERA) {
+    chao = new THREE.Mesh(new THREE.SphereGeometry(ESFERA, 96, 64), kit.mat(verde, { roughness: 0.85 }));
+    chao.position.set(0, -ESFERA, 0); chao.receiveShadow = true; chao.castShadow = false;
+  } else { chao = perfilIlha(THREE, verde, 0x8a5032); chao.scale.set(4.75, 1, 3.75); } // ilha lisa achatada (a preferida)
+  root.add(chao);
   // manchinhas de grama mais clara (lisas, rentes)
   const manchas = [[-1.6, 1.4, 0.9], [1.0, -1.4, 0.8], [-2.8, -0.6, 0.7], [0.4, 2.2, 0.7], [3.2, 0.2, 0.6]];
   for (const [x, z, s] of manchas) { const m = cil(s, s, 0.02, verdeClaro); m.scale.z = 0.75; m.position.set(x, 0.005, z); m.castShadow = false; root.add(m); }
