@@ -1,9 +1,9 @@
-# EP — A COZINHA (PT, v9: história mais trabalhada, só o maná, 10/dez/2026)
+# EP — A COZINHA (PT, v10: abertura "por que adulto chora escondido?", 10/dez/2026)
 
 Tela: Why did God wake him at *3 AM*?
 
-MIGUEL: Pai, quando um pai chora escondido, o Senhor vê?
-DEUS [cena: cozinha à noite, pai chorando]: Vejo. Vi o seu, hoje, às três da manhã, na mesa da cozinha. [cena2: Miguel tirando a cartinha da geladeira @E] E vi você também… tirando sua cartinha de Natal da geladeira, pra ele não precisar comprar.
+MIGUEL: Pai… por que adulto chora escondido?
+DEUS [cena: cozinha à noite, pai chorando]: Pra não assustar quem ama. Igual o seu pai, hoje, às três da manhã, na mesa da cozinha. [cena2: Miguel tirando a cartinha da geladeira @E] E igual você… tirando sua cartinha de Natal da geladeira escondido, pra ele não precisar comprar.
 MIGUEL (tristeza): Eu nunca tinha visto meu pai chorar. Ele perdeu o emprego… e eu ouvi ele falando baixinho: "Deus, me mostra que vai ficar tudo bem."
 MIGUEL (preocupacao): E se não ficar, Pai? E se faltar comida lá em casa?
 DEUS: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho. E esse medo que você tá sentindo agora… Eu também vi.
