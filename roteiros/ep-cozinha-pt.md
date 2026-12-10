@@ -1,4 +1,4 @@
-# EP — A COZINHA (PT, v17 = versão do usuário com bilhete, 10/dez/2026)
+# EP — A COZINHA (PT, v18 = bilhete na tela + risinhos, 10/dez/2026)
 
 Tela: The night my dad *cried*.
 
@@ -15,7 +15,7 @@ Deus: Porque quem cuidava deles não era o pão, Miguel. Era Quem mandava.
 Miguel: [pensativo] Mas o meu pai não precisa de pão caindo do céu. Ele precisa de trabalho.
 Deus [cena: mesa da cozinha, contas espalhadas]: O emprego é só o pão, Miguel. Quando ele vem, vocês confiam nele. Quando some, acham que acabou tudo. Seu pai chora porque olha pro mês inteiro; Eu preparo o pão de amanhã.
 Miguel: Ele ora todo dia… Por que o Senhor ainda não respondeu?
-Deus: E quem disse que Eu não respondi?
-Deus [cena: o pai vê o bilhete na geladeira → o celular acende]: Quando você voltou pra cama, seu pai levantou e viu o bilhete no lugar da cartinha. Ele chorava escondido pra você não achar que ele tinha falhado. Ali ele entendeu: mesmo sem nada, ainda era o seu herói. Dez minutos depois, o celular acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Você começa na segunda."
+Deus: (risinho) E quem disse que Eu não respondi?
+Deus [cena: o pai vê o bilhete na geladeira — texto na tela: "Pai, eu não preciso de bicicleta. Eu já tenho o melhor pai. — Miguel" (EN: "Dad, I don't need a bike. I already have the best dad. — Miguel") → o celular acende]: Quando você voltou pra cama, seu pai levantou e viu o bilhete no lugar da cartinha. Ele chorava escondido pra você não achar que ele tinha falhado. Ali ele entendeu: mesmo sem nada, ainda era o seu herói. Dez minutos depois, o celular acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Você começa na segunda."
 Miguel: [olhos brilhando] O pão de amanhã… Ainda bem que eu acordei de noite.
-Deus [cena: luz suave acordando Miguel → corte → pai colocando a cartinha de volta na geladeira]: Fui Eu que te acordei, filho. Ele pediu força pra aguentar mais um dia — não um milagre na hora. Você foi a resposta da oração dele. E olha lá… ele já colocou a cartinha de volta.
+Deus [cena: luz suave acordando Miguel → corte → pai colocando a cartinha de volta na geladeira]: Fui Eu que te acordei, filho. Ele pediu força pra aguentar mais um dia — não um milagre na hora. Você foi a resposta da oração dele. (risinho) E olha lá… ele já colocou a cartinha de volta.
