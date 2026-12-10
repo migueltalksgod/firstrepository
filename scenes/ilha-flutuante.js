@@ -16,7 +16,7 @@ const P = {
   madeira: [0x8a5a2e, 0x7a4b22, 0x9c6a38],
 };
 
-import { ilhaLisa, ilhaLisaFundo } from "./_ilha-lisa.js";
+import { ilhaLisa, ilhaLisaFundo, assentar, seguir } from "./_ilha-lisa.js";
 
 export function construir(THREE, kit, opcoes = {}) {
   const { Batch: BatchK, rng, jitter, box: boxK, mat, voxelSphere, miniIsland: miniK, noise1 } = kit;
@@ -134,7 +134,7 @@ export function construir(THREE, kit, opcoes = {}) {
     for (const [dx, dz] of [[0.07, 0], [-0.07, 0], [0, 0.07], [0, -0.07]]) flores.add(x + dx, 0.16, z + dz, 0.08, 0.04, 0.08, 0xf7f4ee);
     flores.add(x, 0.175, z, 0.07, 0.05, 0.07, 0xf2c330);
   }
-  ilha.add(flores.build());
+  if (!LISA) ilha.add(flores.build());
 
   // ---------------- árvore com lanterna (direita, atrás) ----------------
   const arvore = new Batch({ radius: 0.05 });
@@ -394,6 +394,12 @@ export function construir(THREE, kit, opcoes = {}) {
   if (LISA) {
     const L = ilhaLisa(THREE, kit, { ARCO, A, AX, AZ, LX, LZ, P });
     root.add(L.root);
+    // o que é da ilha original e fica no chão acompanha a curva da esfera
+    for (const o of [bau, agua, livros]) assentar(o);
+    for (const o of root.children) if (o.isMesh && o.material === matLuzinha) assentar(o);
+    for (const o of [lanterna, luzLanterna]) seguir(THREE, o, (ARCO.x0 + ARCO.x1) / 2, ARCO.z - A / 2);
+    for (const o of [lant2, luzArvore]) seguir(THREE, o, AX, AZ);
+    seguir(THREE, luzEstrela, 2.27, -1.08);
     planetas.length = 0; planetas.push(...L.planetas);
   }
 
