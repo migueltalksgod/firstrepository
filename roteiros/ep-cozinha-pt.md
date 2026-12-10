@@ -1,11 +1,11 @@
-# EP — A COZINHA (PT, v13: abertura do usuário, 10/dez/2026)
+# EP — A COZINHA (PT, v14: gancho "The night my dad cried" + abertura da bicicleta, 10/dez/2026)
 
-Tela: Why did God wake him at *3 AM*?
+Tela: The night my dad *cried*.
 
-MIGUEL: Pai… por que adulto chora escondido?
-DEUS [cena: cozinha à noite, pai chorando]: Hoje às três da manhã? Na mesa da cozinha, depois de perder o emprego?
-MIGUEL (tristeza): Então o Senhor também viu…
-DEUS [cena: Miguel tirando a cartinha da geladeira]: Eu vi. E vi que, quando você viu, tirou sua cartinha de Natal da geladeira… pro seu pai não precisar mais comprar o presente que você pediu nela.
+MIGUEL (curioso): Pai… quanto custa uma bicicleta?
+DEUS [cena: cozinha à noite, pai chorando]: Mais do que o seu pai tem hoje? Foi isso que você pensou quando viu ele chorando na mesa da cozinha, às três da manhã?
+MIGUEL (tristeza): O Senhor viu… Eu nunca tinha visto meu pai chorar. Ele perdeu o emprego.
+DEUS [cena: Miguel tirando a cartinha da geladeira]: E vi o que você fez depois. Tirou da geladeira a cartinha de Natal… a da bicicleta. Pro seu pai não precisar comprar.
 MIGUEL (preocupacao): Eu ouvi ele pedindo baixinho: "Deus, me mostra que vai ficar tudo bem." E se não ficar, Pai? E se faltar comida lá em casa?
 DEUS: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho. E esse medo que você tá sentindo agora… Eu também vi.
 DEUS [cena: deserto, pão caindo do céu]: Uma vez, o Meu povo atravessou um deserto sem nada pra comer. E toda manhã, Eu fazia cair pão do céu. Só o suficiente para aquele dia.
@@ -17,7 +17,7 @@ MIGUEL (admirado): Quarenta anos?
 DEUS: Quarenta. Eles aprenderam que quem cuidava deles não era o pão. Era Quem mandava o pão.
 DEUS: O emprego do seu pai era bom. Mas nunca foi ele que cuidou da sua casa. Fui Eu. O emprego acabou. Eu não.
 MIGUEL (pensativo): Mas meu pai ora todo dia… Por que o Senhor ainda não respondeu?
-DEUS: (risinho) Lembra da sua primeira pergunta? Adulto chora escondido pra não assustar quem ama. Mas ninguém chora escondido de Mim. E quem disse que Eu não respondi?
+DEUS: (risinho) E quem disse que Eu não respondi?
 DEUS [cena: o pai vê a geladeira sem a cartinha → celular acende na mesa]: Quando você voltou pra cama, seu pai viu que a cartinha tinha sumido. Ele entendeu tudo. E dez minutos depois, o celular dele acendeu. Era o Mr. George, o antigo chefe dele: "Preciso de alguém de confiança. Pode começar segunda?"
 MIGUEL (brilho): O pão de amanhã… Então ainda bem que eu acordei hoje.
 DEUS [cena: a luz acordando o Miguel na cama]: (risinho) Eu que te acordei, filho. Seu pai me pediu um sinal de que tudo ia ficar bem… e Eu mandei você descer a escada. Você foi a resposta da oração do seu pai.
