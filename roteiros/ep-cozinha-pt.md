@@ -11,7 +11,7 @@ Miguel: [baixo] E se ele não aguentar?
 Deus: Nenhuma porta se fecha sem Eu saber qual vai abrir, filho.
 Deus [cena: deserto, pão caindo do céu]: Uma vez, o Meu povo atravessou um deserto sem nada pra comer. Toda manhã, Eu fazia cair pão do céu — só o suficiente pra aquele dia.
 Miguel: Só pra um dia? Por que não mandava pra semana toda, por segurança?
-Deus: Porque quem cuidava deles não era o pão, Miguel. Era Quem mandava.
+Deus [cena: pão guardado estragando → povo saindo de mãos vazias de manhã e encontrando pão no chão]: Porque quem cuidava deles não era o pão, Miguel. Era Quem mandava. Quando tentavam guardar pra depois, estragava; quem saía de mão vazia na manhã seguinte, confiando em Mim, sempre achava de novo.
 Miguel: [pensativo] Mas o meu pai não precisa de pão caindo do céu. Ele precisa de trabalho.
 Deus [cena: mesa da cozinha, contas espalhadas]: O emprego é só o pão, Miguel. Quando ele vem, vocês confiam nele. Quando some, acham que acabou tudo. Seu pai chora porque olha pro mês inteiro; Eu preparo o pão de amanhã.
 Miguel: Ele ora todo dia… Por que o Senhor ainda não respondeu?
