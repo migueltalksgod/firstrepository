@@ -89,6 +89,7 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 ### Legenda / texto na tela (estilo do vídeo de referência)
 - 🆕 **Versículos = SÓ a citação (pedido do usuário, ep15 em diante)**: ex. "Genesis 37:3 (KJV)", logo abaixo de "MIGUEL & GOD", visível (38px, branco, caixa escura), entra na fala marcada e some quando a cena muda. NÃO escrever o texto do versículo (`[versiculo: Ref | texto @Palavra]` continua igual no roteiro; o texto é ignorado na tela).
 - 🆕 **Título-gancho menor (a partir do vídeo 15)**: 62px (era 84px), mais alto (top 250px), para não tampar o rosto do Miguel durante o zoom de abertura (`#gancho` em `tools/build.mjs`).
+- 🆕 **Gancho da tela ≠ fala do Miguel (pedido do usuário, 10/dez/2026)**: o título-gancho NUNCA repete a 1ª pergunta. É outra frase, curtíssima (≤ 7 palavras), lida num relance, que abre uma pergunta que só o FINAL responde (loop aberto) — a pessoa não consegue sair sem saber a resposta. Não entregar a virada.
 - Selo "MIGUEL & DEUS" no topo; título-gancho grande no começo (`gancho:` no roteiro, `*palavra*` = vermelho).
 - Legenda central, branca, em "karaokê" (palavra futura apagada, acende quando é falada), com etiqueta do nome de quem fala acima.
 - **Etiquetas de nome com cores diferentes**: **DEUS = fundo amarelo (`#F2C230`) + texto preto**; **MIGUEL = fundo azul (`#2F7BEB`) + texto branco**. Cores em `perfil.etiqueta` de cada personagem (`characters/*.js`), aplicadas em `tools/build.mjs`. Personagem novo: definir `etiqueta: { fundo, texto }`.
