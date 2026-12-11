@@ -12,7 +12,7 @@ import { pecas } from "./_redondo.js";
 import { textoGlow } from "./_luz.js";
 
 export const perfil = { id: "d-maos", nome: "As mãos e o copo d'água", tipo: "acao" };
-const T_TOQUE = 1.9, T_BRILHO = 2.7, T_JESUS = 4.9; // cena entra em "She sees": hands 0,6 · Miguel 1,0 · handing 2,6 · Me 4,4
+const T_TOQUE = 1.9, T_BRILHO = 2.6, T_JESUS = 4.5; // "She" → hand 0,9 · but the hand 1,9 · gives 2,6 · Mine 4,4 // cena entra em "She sees": hands 0,6 · Miguel 1,0 · handing 2,6 · Me 4,4
 export function sons(m, c) { return [{ som: "brilho", t: c.inicio + T_BRILHO, vol: 0.45 }, { som: "brilho", t: c.inicio + T_JESUS, vol: 0.35 }]; }
 export function expressoes(m, c) { return [{ t: c.inicio, expr: "comovido" }]; }
 
