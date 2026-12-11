@@ -57,7 +57,7 @@ export function construirDeserto(THREE, kit, { pao = false } = {}) {
     const rosto = pao ? 0 : smooth(0.74, 0.84, u), infla = pao ? 0 : Math.exp(-Math.pow((u - 0.8) / 0.04, 2));
     prof.pose(t, { sentado: true, vivo: true, lean: 0.22 - 0.2 * levanta + 0.1 * rosto,
       bracos: { lx: -0.4 - 0.9 * come, lz: 0.2, le: 0.9 + 0.8 * come, rx: -0.4, rz: -0.2, re: 0.9 },
-      cabeca: { yaw: 0.1 - 0.4 * levanta * (1 - come), pitch: 0.26 - 0.36 * levanta - 0.12 * rosto }, expr: { smile: 0.4 * come, triste: 0.9 * (1 - levanta * 0.7), fechados: 0.4 * (1 - levanta) } });
+      cabeca: { yaw: 0.1 - 0.4 * levanta * (1 - come), pitch: 0.26 - 0.36 * levanta - 0.12 * rosto - (pao ? 0 : 0.6 * smooth(0.0, 0.1, u) * (1 - smooth(0.74, 0.84, u))) }, expr: { smile: 0.4 * come, triste: 0.9 * (1 - levanta * 0.7), fechados: 0.4 * (1 - levanta) } });
     paoM.visible = jarra.visible = aparece > 0.01;
     const pop = aparece * (1 + Math.sin(Math.min(1, aparece) * Math.PI) * 0.25);
     paoM.scale.setScalar(Math.max(0.001, 1.5 * pop * (1 - 0.6 * come))); jarra.scale.setScalar(Math.max(0.001, pop));
@@ -66,7 +66,7 @@ export function construirDeserto(THREE, kit, { pao = false } = {}) {
       return v3(-6 + 7.6 * k + Math.cos(a) * 0.4 * k, 9 - 6.2 * k + Math.sin(a * 1.3) * 0.15, -3 + 3.3 * k + Math.sin(a) * 0.3 * k); };
     if (pao) orbe.mover(caminho, t, { visivel: smooth(0, 0.06, u) }); else orbe.mover(caminho, t, { visivel: 0 });
     arbusto.visible = !pao; arbusto.position.set(-9 + 22 * u, 0.5 + Math.abs(Math.sin(t * 4)) * 0.25, -3); arbusto.rotation.z = -t * 3.5;
-    aves.forEach(({ g, a1, a2 }, i) => { const a = t * 0.5 + i * Math.PI; g.position.set(Math.cos(a) * 6, 11 + i * 1.2, -2 + Math.sin(a) * 6); g.rotation.y = -a;
+    aves.forEach(({ g, a1, a2 }, i) => { const a = t * 0.5 + i * Math.PI; g.position.set(-3 + Math.cos(a) * 4, 10 + i * 1.2, -12 + Math.sin(a) * 4); g.rotation.y = -a;
       const bate = Math.sin(t * 5 + i) * 0.35; a1.rotation.z = bate; a2.rotation.z = -bate; });
     return { miguel: { visivel: false } };
   }
@@ -78,14 +78,14 @@ export function construirDeserto(THREE, kit, { pao = false } = {}) {
       { de: 0.3, fn: plano(THREE, [2.6, 1.3, 5.0], [1.5, 1.2, 5.3], [0.0, 0.6, 0.6], [0.0, 0.6, 0.6], 46) },
       { de: 0.55, fn: plano(THREE, [3.6, 2.6, 6.6], [3.1, 2.5, 6.0], [0, 1.6, -0.2], [0, 1.6, -0.2], 44) },
     ] : [
-      // o sol forte sobre as dunas, um arbusto seco rolando (câmera rente ao chão)
-      { de: 0, fn: plano(THREE, [-3.0, 0.8, 7.0], [-1.6, 0.9, 7.0], [-8, 3.5, -30], [-6, 4.0, -30], 48) },
-      // muito aberto: o profeta pequenininho debaixo da árvore, aves rodeando, as pegadas chegando
-      { de: 0.27, fn: plano(THREE, [9, 7.5, 20], [8, 6.6, 18], [-1, 2, -1], [-0.6, 2, -1], 46) },
-      // rente à areia: o cantil vazio largado, o profeta desfocado ao fundo
-      { de: 0.52, fn: plano(THREE, [4.9, 0.7, 5.2], [4.3, 0.75, 5.6], [2.4, 0.3, 2.2], [2.0, 0.6, 1.6], 44) },
-      // o profeta, mão no rosto, cabeça baixa (deslizando de lado)
-      { de: 0.75, fn: plano(THREE, [-3.6, 2.0, 5.4], [-2.5, 2.0, 5.8], [0, 1.9, -0.6], [0, 1.9, -0.6], 44) },
+      // o CÉU que ele olha: sol forte, aves rodeando (câmera baixa olhando pra cima)
+      { de: 0, fn: plano(THREE, [3.5, 0.6, 2.0], [3.2, 0.8, 1.6], [-6, 13, -28], [-4, 14, -26], 50) },
+      // muito aberto: o profeta pequenininho debaixo da árvore, no deserto imenso
+      { de: 0.28, fn: plano(THREE, [9, 7.5, 20], [8, 6.6, 18], [-1, 2, -1], [-0.6, 2, -1], 46) },
+      // o rosto dele, cansado, olhando pro céu
+      { de: 0.52, fn: plano(THREE, [1.4, 1.7, 4.6], [1.0, 1.8, 4.0], [0, 2.0, -0.6], [0, 2.1, -0.6], 44) },
+      // ele abaixa a cabeça e pede pra morrer (deslizando de lado)
+      { de: 0.76, fn: plano(THREE, [-3.6, 2.0, 5.4], [-2.5, 2.0, 5.8], [0, 1.9, -0.6], [0, 1.9, -0.6], 44) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, 0, 0], rotY: 0 } }, exposicao: 1.0,

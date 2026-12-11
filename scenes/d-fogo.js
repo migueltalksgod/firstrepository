@@ -19,8 +19,9 @@ export function construir(THREE, kit) {
     fragmentShader: "varying vec3 d; void main(){ float y = d.y; vec3 c = mix(vec3(0.95,0.62,0.42), vec3(0.28,0.3,0.42), smoothstep(-0.05,0.5,y)); gl_FragColor = vec4(c,1.); }" }));
   root.add(ceu);
   // nuvens carregadas (bolhas cinza) e o topo do monte liso
+  const nuvens = new THREE.Group(); root.add(nuvens);
   for (const [x, y, z, s] of [[-8, 16, -14, 4], [-2, 18, -16, 5], [5, 17, -13, 4.2], [11, 15, -18, 5], [0, 20, -6, 3.6], [-12, 14, -8, 3.4]])
-    for (let k = 0; k < 3; k++) root.add(em(bola(s * (1 - k * 0.2), s * 0.45, s * 0.7, [0x8a8a9a, 0x9a9aaa, 0x7a7a8c][k], { emissive: 0x7a7488, emissiveIntensity: 0.6 }), x + k * s * 0.7, y + k * 0.3, z));
+    for (let k = 0; k < 3; k++) nuvens.add(em(bola(s * (1 - k * 0.2), s * 0.45, s * 0.7, [0x8a8a9a, 0x9a9aaa, 0x7a7a8c][k], { emissive: 0x7a7488, emissiveIntensity: 0.6 }), x + k * s * 0.7, y + k * 0.3, z));
   root.add(em(bola(40, 6, 40, 0xb89a72), 0, -5.6, -4));
   for (const [x, z, sx, sy, c] of [[-30, -50, 22, 9, 0x8a7a8a], [26, -55, 26, 11, 0x7a6e80], [0, -80, 40, 14, 0x9a8a96]]) root.add(em(bola(sx, sy, sx * 0.6, c), x, -2, z));
   for (const [x, z, s] of [[3.5, 2.5, 0.4], [-3.4, 1.8, 0.3], [5, -2, 0.55], [-5, -3, 0.5]]) root.add(em(bola(s * 1.3, s * 0.7, s, 0x9a8466), x, s * 0.3, z));
@@ -39,6 +40,9 @@ export function construir(THREE, kit) {
     altar.add(c); chamas.push([c, (i / 9) * Math.PI * 2, 0.15 + (i % 3) * 0.18]); }
   const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE, "rgba(255,240,190,1)", "rgba(255,140,40,0.5)"), transparent: true, depthWrite: false, toneMapped: false, opacity: 0 }));
   glow.position.y = 1.6; altar.add(glow);
+  // o céu se abre: um clarão dourado entre as nuvens antes do fogo cair
+  const clarao = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE, "rgba(255,250,220,1)", "rgba(255,190,90,0.45)"), transparent: true, depthWrite: false, toneMapped: false, opacity: 0 }));
+  clarao.position.set(0.8, 21, -0.6); root.add(clarao);
   const luzFogo = new THREE.PointLight(0xffa040, 0, 18, 1.3); luzFogo.position.y = 2; altar.add(luzFogo);
   // o profeta (de braços erguidos) e o povo ao fundo
   const prof = criar(THREE, kit, "elias"); root.add(prof.root);
@@ -51,6 +55,8 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((s) => Math.abs(s.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
+    nuvens.rotation.y = Math.sin(t * 0.15) * 0.06; nuvens.position.x = Math.sin(t * 0.3) * 0.6;
+    const abre = smooth(0.24, 0.48, u); clarao.material.opacity = 0.95 * abre * (1 - smooth(0.7, 0.85, u)); clarao.scale.setScalar(4 + 10 * abre + Math.sin(t * 3) * 0.4);
     const desce = smooth(0.5, 0.6, u), some = smooth(0.66, 0.82, u), arde = smooth(0.56, 0.62, u);
     // coluna: cresce do céu (y=22) até o altar
     const topo = 22, base = topo - (topo - 0.9) * desce, h = Math.max(0.01, topo - base);
@@ -79,14 +85,14 @@ export function construir(THREE, kit) {
   function planos(m, fim, inicio) {
     C = { inicio, fim }; SEGS.push(C);
     return planosProporcionais([
-      // 1) de baixo: o profeta de braços erguidos contra o céu carregado (câmera subindo)
-      { de: 0, fn: plano(THREE, [5.0, 1.0, 5.5], [4.4, 1.6, 5.0], [2.0, 2.8, -2.6], [2.1, 3.2, -2.6], 50) },
-      // 2) o altar de perto: pedras, lenha, água no rego (deslizando de lado)
-      { de: 0.26, fn: plano(THREE, [-1.8, 2.4, 3.4], [-0.5, 2.3, 3.9], [0.8, 0.9, -0.6], [0.8, 0.9, -0.6], 46) },
-      // 3) o fogo descendo do céu sobre o altar (aberto, câmera baixa recuando)
-      { de: 0.48, fn: plano(THREE, [-2.5, 1.5, 11.0], [-3.0, 1.8, 12.5], [0.8, 5.0, -0.6], [0.8, 3.8, -0.6], 52) },
-      // 4) o rosto do profeta iluminado pelo fogo, o povo ao fundo
-      { de: 0.72, fn: plano(THREE, [0.4, 2.6, 4.6], [1.0, 2.6, 4.0], [2.4, 2.7, -2.6], [2.5, 2.7, -2.6], 46) },
+      // 1) o rosto do profeta, de braços erguidos, olhando pro céu (câmera baixa, de frente)
+      { de: 0, fn: plano(THREE, [0.6, 1.5, 2.8], [1.1, 1.8, 2.2], [2.5, 3.0, -2.6], [2.5, 3.2, -2.6], 46) },
+      // 2) o que ele vê: o CÉU carregado se abrindo num clarão dourado (câmera olhando pra cima)
+      { de: 0.25, fn: plano(THREE, [2.6, 2.2, 3.0], [2.4, 2.6, 2.6], [1.0, 16, -2.0], [0.8, 20, -1.0], 50) },
+      // 3) o fogo descendo do céu sobre o altar (aberto)
+      { de: 0.5, fn: plano(THREE, [-2.5, 1.5, 11.0], [-3.0, 1.8, 12.5], [0.8, 5.0, -0.6], [0.8, 3.8, -0.6], 52) },
+      // 4) o rosto dele iluminado pelo fogo
+      { de: 0.74, fn: plano(THREE, [0.4, 2.6, 4.6], [1.0, 2.6, 4.0], [2.4, 2.7, -2.6], [2.5, 2.7, -2.6], 46) },
     ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, 0, 0], rotY: 0 } }, exposicao: 1.0,

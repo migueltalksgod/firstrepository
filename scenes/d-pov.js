@@ -20,7 +20,7 @@ export function construir(THREE, kit) {
   Q.copo.visible = false;
   const copo = Q.copo.clone(); copo.visible = true; Q.root.add(copo);
   const mig = criar(THREE, kit, "miguelPe"); Q.root.add(mig.root); mig.root.scale.setScalar(1.3 / E);
-  const PORTA = v3(-3.9, 0, 1.8), LADO = v3(-1.9, 0, -0.7), OLHO = v3(1.45, 2.3, -3.0);
+  const PORTA = v3(-3.9, 0, 1.8), LADO = v3(-1.6, 0, -0.6), OLHO = v3(1.45, 2.3, -3.0);
   const rotPara = (de, para) => Math.atan2(para.x - de.x, para.z - de.z);
 
   let C = { inicio: 0, fim: 4.6 }; const SEGS = [];
@@ -39,7 +39,7 @@ export function construir(THREE, kit) {
     mig.root.rotation.y = rAnda + (rOlha - rAnda) * smooth(0.45 * D, 0.6 * D, s);
     // chegou do lado da cama: um "boing" rápido (parada de lado)
     const para = Math.exp(-Math.pow((s - 0.52 * D) / 0.12, 2));
-    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 3.4, vivo: true, squash: -0.05 * para,
+    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 2.0, vivo: true, squash: -0.05 * para,
       bracos: { lx: -0.6 - 0.95 * ergue, lz: 0.12 - 0.42 * ergue, le: 0.7 * (1 - ergue), rx: -0.6 - 0.95 * ergue, rz: -0.12 + 0.42 * ergue, re: 0.7 * (1 - ergue) },
       cabeca: { yaw: 0, pitch: -0.12 * olha }, expr: { smile: 0.15 + 0.45 * olha, triste: 0.2 * (1 - olha), brilho: olha } });
     // o copo nas duas mãos, na frente do peito; sobe quando ele oferece

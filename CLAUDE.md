@@ -60,7 +60,9 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 ### 🆕🆕 Animação viva e cenários arredondados (pedido do usuário, 10/dez/2026 — vale para TODOS os vídeos novos)
 - **Personagens vivos, sempre se mexendo**: nada de boneco parado. Movimentos rápidos e elásticos tipo
   "squash & stretch" (o corpo infla/estica e volta, como se respirasse ou se inchasse) em reações, chegadas e gestos.
-- **Andar mais rápido**, quase um trotezinho (ainda andando, não correndo), balançando bem braços e pernas.
+- 🆕 **Andar SEM correr (11/dez/2026, prevalece)**: o personagem só se desloca andando com calma e bem animado (`fase: t * 2`), nunca atravessando móveis (desviar com pontos de passagem). Movimento sempre, mas nada apressado.
+- 🆕 **Inflar (squash) só em gestos pontuais** (mão no rosto/boca, parar de lado), nunca como respiração constante.
+- 🆕 **Cenas de personagem bíblico**: foco no ROSTO dele e no que ele vê (ex.: Elias olhando o CÉU → mostrar o céu de verdade); várias cenas, não só troca de ângulos.
 - **Cenários novos mais ARREDONDADOS**, menos quadrados (cantos arredondados, formas suaves/orgânicas, morros e
   móveis com curvas). O **Miguel continua exatamente o mesmo** (visual aprovado).
 - **Câmera dinâmica**: ângulos variados com zoom indo nos personagens; nada lento demais, nenhum plano arrastado.
@@ -124,6 +126,9 @@ Copiar a fórmula visual, nunca o vídeo (personagens, objetos e roteiro são no
 
 ### Vozes (ElevenLabs)
 - Miguel: voice_id **`VCgLBmBjldJmfphyB8sZ`** ("Liam"). Deus: voice_id **`CstacWqMhJQlnfLPxRG4`** ("Will"). Em 9/dez/2026 o usuário testou Clyde, Quentin, Declan, Adam e Oliver (PT e EN) e decidiu manter a Will. Em 10/dez/2026 testou de novo (Clyde editada/regerada, Carlos `NFmEzNOony1UsEJGXLth`, Lucas `GIuLCSVfgJaUuh7hYOY8`, Arthur Freeman `5lrBPYY4YvMbKHTo8kvZ`, Sergio `rnJZLKxtlBZt77uIED10`) e decidiu de novo: **Will, normal, sem edição de áudio** (eco/ambiência rejeitados).
+- 🆕🆕 **Jeito de Deus falar (aprovado 11/dez/2026, estilo "D")**: pai amoroso que EXPLICA com paciência — autoridade com
+  misericórdia e paciência com o Miguel. Comece as falas de Deus com `[patiently] [like a loving father explaining] [warmly]`,
+  use `[gently]` e `[calmly] [with quiet authority]` nas frases-chave; estabilidade 0.55, similaridade 0.9. Sem eco/efeitos.
 - Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
 - Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
 - Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.

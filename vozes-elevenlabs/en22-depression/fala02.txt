@@ -1,1 +1,1 @@
-{"texto":"[calmly] [firmly] No, son. [short pause] [warmly] And I know that question didn't come from you.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
+{"texto":"[patiently] [like a loving father explaining] [warmly] No, son. [short pause] [gently] And I know that question didn't come from you.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
