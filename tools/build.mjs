@@ -151,6 +151,14 @@ falas.forEach((f, i) => {
   f.corte = v.corte || 0;
   const txArq = path.join(RAIZ, "vozes-elevenlabs", epId, f.id + ".palavras.json");
   if (fs.existsSync(txArq)) f.palavrasTx = JSON.parse(fs.readFileSync(txArq, "utf8"));
+  // voz acelerada só na fala (ritmo, voz.py): leva os tempos das palavras para a nova linha do tempo
+  if (f.palavrasTx && v.mapa && v.mapa.length > 2) {
+    const M = v.mapa, ms = (t) => { // t no áudio aparado (após o corte do início)
+      for (let k = 1; k < M.length; k++) if (t <= M[k][0] || k === M.length - 1) {
+        const [a0, b0] = M[k - 1], [a1, b1] = M[k]; return b0 + (a1 > a0 ? (Math.min(t, a1) - a0) / (a1 - a0) : 0) * (b1 - b0); }
+      return t; };
+    f.palavrasTx = f.palavrasTx.map((w) => ({ ...w, inicio: +(ms(w.inicio - f.corte) + f.corte).toFixed(3), fim: +(ms(w.fim - f.corte) + f.corte).toFixed(3) }));
+  }
   const prox = falas[i + 1];
   t = f.fim + (prox && prox.personagem === f.personagem ? GAP_MESMO : GAP_TROCA);
 });

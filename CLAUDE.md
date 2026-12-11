@@ -141,6 +141,8 @@ Copiar a fórmula visual, nunca o vídeo (personagens, objetos e roteiro são no
 - 🆕🆕 **Jeito de Deus falar (aprovado 11/dez/2026, estilo "D")**: pai amoroso que EXPLICA com paciência — autoridade com
   misericórdia e paciência com o Miguel. Comece as falas de Deus com `[patiently] [like a loving father explaining] [warmly]`,
   use `[gently]` e `[calmly] [with quiet authority]` nas frases-chave; estabilidade 0.55, similaridade 0.9. Sem eco/efeitos.
+  🆕 **Ritmo (11/dez/2026)**: as pausas estão perfeitas, mas a FALA deve ser um pouco mais rápida → `ritmo: 1.1` em
+  `characters/deus.js` (o `tools/voz.py` acelera só os trechos de fala, pausas intactas; o build reajusta a legenda).
 - Modelo: **`eleven_v4`** (o mais avançado) com direções de voz entre colchetes no texto falado. Idioma `pt`.
 - Ajustes: Miguel estabilidade 0.45, Deus 0.6, similaridade 0.85.
 - Ritmo **lento e natural, sem correr**: usar `[slowly]`, reticências `…` e `[pause]`/`[short pause]`.

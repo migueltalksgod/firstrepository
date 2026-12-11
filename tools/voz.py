@@ -104,6 +104,43 @@ def sem_respiracao(x, sr, abaixo_db=28.0, folga=0.06):
     return y[a:b], a / sr
 
 
+def acelerar_fala(x, sr, fator, pausa_min=0.16):
+    """Acelera SÓ os trechos de fala (pedido do usuário, 11/dez/2026: Deus fala um pouco mais rápido,
+    mas as pausas continuam iguais). Silêncios >= pausa_min ficam intactos; a fala passa pelo atempo
+    do ffmpeg (sem mudar o tom). Devolve (áudio, mapa) onde mapa = [[t_original, t_novo], ...]."""
+    if abs(fator - 1.0) < 1e-3 or len(x) == 0:
+        return x, [[0.0, 0.0], [len(x) / sr, len(x) / sr]]
+    passo = int(sr * 0.01)
+    n = len(x) // passo
+    rms = np.array([np.sqrt(np.mean(x[i * passo:(i + 1) * passo] ** 2)) + 1e-9 for i in range(n)])
+    sil = 20 * np.log10(rms) < 20 * np.log10(np.percentile(rms, 95)) - 38
+    # trechos: lista de (inicio_amostra, fim_amostra, é_pausa)
+    trechos, i = [], 0
+    while i < n:
+        j = i
+        while j < n and sil[j] == sil[i]:
+            j += 1
+        pausa = bool(sil[i]) and (j - i) * 0.01 >= pausa_min
+        a, b = i * passo, (j * passo if j < n else len(x))
+        if trechos and trechos[-1][2] == pausa:
+            trechos[-1] = (trechos[-1][0], b, pausa)
+        else:
+            trechos.append((a, b, pausa))
+        i = j
+    saida, mapa, t_novo = [], [[0.0, 0.0]], 0.0
+    for a, b, pausa in trechos:
+        seg = x[a:b]
+        if not pausa and len(seg) > sr * 0.05:
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                                "-af", f"atempo={fator}", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-"],
+                               input=seg.astype(np.float32).tobytes(), capture_output=True, check=True)
+            seg = np.frombuffer(r.stdout, dtype=np.float32).copy()
+        saida.append(seg)
+        t_novo += len(seg) / sr
+        mapa.append([round(b / sr, 4), round(t_novo, 4)])
+    return np.concatenate(saida), mapa
+
+
 def carregar(arquivo, sr=24000):
     bruto = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", arquivo, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
                            check=True, capture_output=True).stdout
@@ -123,6 +160,7 @@ def main():
             # voz pronta (ElevenLabs): só apara, normaliza e mede
             bruto, sr = carregar(f["arquivo"])
             bruto, corte = sem_respiracao(bruto, sr)
+            bruto, mapa = acelerar_fala(bruto, sr, float(v.get("ritmo", 1.0)))
             inicios = frases_por_silencio(bruto, sr, len(f["frases"]))
             with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
                 sf.write(tmp.name, bruto, sr)
@@ -131,7 +169,7 @@ def main():
             final, sr2 = sf.read(f["saida"])
             res.append({"id": f["id"], "duracao": round(len(final) / sr2, 3), "duracaoFala": round(len(bruto) / sr, 3),
                         "frases": [round(x, 3) for x in inicios], "envelope": envelope(final, sr2, fps), "envFps": fps,
-                        "corte": round(corte, 3)})
+                        "corte": round(corte, 3), "mapa": mapa})
             print(f"  voz {f['id']} (ElevenLabs): {len(final) / sr2:.2f}s", file=sys.stderr)
             continue
         estilo = sum(k.get_voice_style(nome) * peso for nome, peso in v["mistura"])

@@ -24,6 +24,9 @@ export const perfil = {
     estilo: 0.12,
     velocidade: 0.88, // um pouco mais lento que o normal (1.0)
     lang: "pt-br",
+    // 11/dez/2026 (pedido do usuário): estilo "Pai misericordioso" com a FALA ~10% mais rápida e as pausas iguais
+    // (tools/voz.py acelera só os trechos de fala; a legenda é reajustada no build)
+    ritmo: 1.1,
   },
   // Reserva offline (Kokoro), usada se trocar provedor por "kokoro":
   vozKokoro: {
