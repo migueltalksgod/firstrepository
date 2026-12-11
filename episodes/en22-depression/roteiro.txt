@@ -36,10 +36,10 @@ Miguel (duvida): But can someone who believes in You suffer like this?
 # deserto liso: o profeta debaixo da árvore, cabeça baixa → em "sermon": a bola de luz traz pão e jarra d'água
 # fogo do céu no altar → o profeta sentado no deserto (sol, arbusto rolando, aves, cantil vazio) → pão e água
 [cena: d-fogo]
-[cena2: d-profeta @and]
+[cena2: d-profeta @not]
 [cena3: d-profeta-pao @didn't]
 [versiculo: 1 Kings 19:4 | It is enough; now, O LORD, take away my life @tree]
-God: Once, My bravest prophet watched Me send fire down from heaven when he asked… and not long after, he sat under a tree and asked Me to let him die. I didn't send him a sermon. I sent him bread and water.
+God: Even My bravest prophet, who watched Me send fire down from heaven when he asked… not long after, sat under a tree and asked Me to let him die. I didn't send him a sermon. I sent him bread and water.
 
 [cena: ilha-flutuante]
 Miguel (espanto): Even a prophet?

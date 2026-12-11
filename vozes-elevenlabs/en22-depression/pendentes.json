@@ -1,14 +1,14 @@
 [
   {
-    "id": "fala12",
+    "id": "fala07",
     "personagem": "deus",
-    "texto": "[patiently] [like a loving father explaining] [warmly] You already do. [short pause] On the nights your mom can't even pray… she always whispers: \"Father, I can't even get up to get a glass of water.\" [short pause] And I hear her. [pause] [gently] That's why, every morning, she reaches out… and finds a full glass. [pause] [slowly] She sees your hand… [short pause] but the hand that gives her that water… [short pause] [calmly] [with quiet authority] is Mine… through yours.",
+    "texto": "[patiently] [like a loving father explaining] [warmly] Even My bravest prophet, who watched Me send fire down from heaven when he asked… [short pause] not long after, sat under a tree and asked Me to let him die. [pause] [calmly] [with quiet authority] I didn't send him a sermon. [short pause] I sent him bread and water.",
     "voice_id": "CstacWqMhJQlnfLPxRG4",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.55,
     "similaridade": 0.9,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en22-depression/fala12.mp3",
-    "assinatura": "{\"texto\":\"[patiently] [like a loving father explaining] [warmly] You already do. [short pause] On the nights your mom can't even pray… she always whispers: \\\"Father, I can't even get up to get a glass of water.\\\" [short pause] And I hear her. [pause] [gently] That's why, every morning, she reaches out… and finds a full glass. [pause] [slowly] She sees your hand… [short pause] but the hand that gives her that water… [short pause] [calmly] [with quiet authority] is Mine… through yours.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/en22-depression/fala07.mp3",
+    "assinatura": "{\"texto\":\"[patiently] [like a loving father explaining] [warmly] Even My bravest prophet, who watched Me send fire down from heaven when he asked… [short pause] not long after, sat under a tree and asked Me to let him die. [pause] [calmly] [with quiet authority] I didn't send him a sermon. [short pause] I sent him bread and water.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
   }
 ]
