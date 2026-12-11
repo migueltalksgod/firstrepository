@@ -31,7 +31,10 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - **Sentado com as pernas ESTICADAS para frente** (sola do tênis virada para a câmera) — nunca joelhos dobrados (`PERNA_ESTICADA` em `characters/miguel.js`).
 - **Braços RETOS** (cotovelo esticado) em todos os gestos da conversa, sem exceção (nem "queixo"/"peito"). Os gestos só mudam o ângulo do ombro (`GESTOS` em `engine/lib/acting.js`). Cenas de ação (bicicleta, lâmpada, quarto) têm pose própria.
 - 🆕 **1ª fala do Miguel é SEMPRE uma dúvida/pergunta** (pedido do usuário, todos os vídeos novos), como nos vídeos 5 e 13 — nunca uma afirmação ou confissão. O detalhe pessoal vem na 2ª fala dele, depois da resposta curta de Deus.
-- 🆕🆕 **Miguel é CRIANÇA, não filósofo (11/dez/2026)**: perguntas simples, ingênuas, do jeito que uma criança fala com o pai
+- 🆕🆕🆕 **Miguel é um JOVEM ADULTO (11/dez/2026, prevalece sobre a regra 'criança' abaixo)**: mais personalidade, voz Liam
+  mantida. Continua humilde, sincero e respeitoso, com perguntas diretas e naturais (paradoxo simples, tipo o vídeo campeão);
+  quem traz os conceitos profundos continua sendo DEUS.
+- (histórico) **Miguel é CRIANÇA, não filósofo (11/dez/2026)**: perguntas simples, ingênuas, do jeito que uma criança fala com o pai
   ("Minha mãe tá triste porque fez algo errado?", "Mas lá fora tá sol…"). NUNCA metáforas ou frases elaboradas na boca do Miguel.
   Quem traz os conceitos (filosofia aplicada, imagens como raiz/chuva/sol) é DEUS, explicando coisas profundas com palavras simples.
 - 🆕 **Miguel humilde e respeitoso (pedido do usuário, todos os vídeos novos)**: ele é um menino cristão que respeita Deus.
