@@ -57,6 +57,15 @@ Cada episódio é só uma pasta `episodes/<ep>/` com `roteiro.txt` (+ `falado-el
 - Cenário da ilha: **sem gramas altas** (só relevos rentes), árvore com lanterna, laguinho com vitórias-régias, arco de pedra com trepadeiras e lanterna, livros, baú, estrela dourada, cogumelos, luzinhas, céu com via-láctea, planetas e ilhas voxel ao fundo.
 - Mostrar mais o **lado direito do rosto do Miguel** (as câmeras ficam do lado `-x`, para onde ele olha).
 
+### 🆕🆕🆕 VOLTA AO VOXEL (11/dez/2026 — PREVALECE sobre tudo de "liso/arredondado" abaixo)
+- O usuário decidiu: **todos os vídeos voltam ao padrão VOXEL dos vídeos antigos** (ilha de quadradinhos original,
+  cenas de lembrança em voxel com `kit.box`/`kit.Batch`, como nos vídeos 5, 6, 13 etc.). É a marca única do perfil.
+- **NÃO usar** `ilha_redonda: sim`, `_ilha-lisa.js`, `_redondo.js` nem cenários lisos (prefixo `d-`) em vídeos novos.
+  As regras de "cenário liso/arredondado" abaixo ficam só como histórico.
+- **Abertura = distância do vídeo 6 campeão** ("If God is love, why does hell exist?", 42 mil views): Miguel sentado
+  de corpo inteiro, já perto, zoom lento na 1ª fala.
+- Continua valendo: voz de Deus estilo "D", andar sem correr, squash só em gestos, várias cenas, foco no rosto.
+
 ### 🆕🆕 Animação viva e cenários arredondados (pedido do usuário, 10/dez/2026 — vale para TODOS os vídeos novos)
 - **Personagens vivos, sempre se mexendo**: nada de boneco parado. Movimentos rápidos e elásticos tipo
   "squash & stretch" (o corpo infla/estica e volta, como se respirasse ou se inchasse) em reações, chegadas e gestos.
