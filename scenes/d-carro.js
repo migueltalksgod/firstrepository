@@ -43,14 +43,15 @@ export function construir(THREE, kit) {
     const sol = Math.sin(t * 0.9) * 0.5 + 0.5;
     car.position.y = Math.sin(t * 7) * 0.02; // o carro chacoalha de leve
     mae.root.position.set(-1.06, 1.58, -1.0); mae.root.rotation.y = Math.PI;
-    mae.pose(t, { sentado: true, vivo: true, squash: -0.03 * Math.max(0, Math.sin(t * 3.1)), lean: 0.05, bracos: { lx: -1.15, lz: 0.18, le: 0.4, rx: -1.15, rz: -0.25, re: 0.4 },
+    mae.pose(t, { sentado: true, vivo: true, lean: 0.05, bracos: { lx: -1.15, lz: 0.18, le: 0.4, rx: -1.15, rz: -0.25, re: 0.4 },
       cabeca: { yaw: 0.35 + Math.sin(t * 0.7) * 0.05, pitch: 0.12 }, expr: { smile: 0, triste: 1, lagrima: 0.9, fechados: 0.2 } });
-    mig.root.position.set(-0.9, 1.58, 2.05); mig.root.rotation.y = Math.PI;
+    mig.root.position.set(-0.9, 1.58, 2.05); mig.root.rotation.y = Math.PI + 0.55;
     mig.pose(t, { sentado: true, vivo: true, bracos: { lx: 0.1, lz: 0.1, le: 0.2, rx: 0.1, rz: -0.1, re: 0.2 }, cabeca: { yaw: 0.1, pitch: -0.05 }, expr: { smile: 0, triste: 0.8 } });
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
-    return planosProporcionais([{ de: 0, fn: plano(THREE, [-6.0, 3.1, -4.4], [-5.4, 3.0, -3.9], [-1.0, 2.8, -0.9], [-1.0, 2.8, -0.9], 44) }], inicio, fim);
+    return planosProporcionais([{ de: 0, fn: plano(THREE, [-6.0, 3.1, -4.4], [-5.4, 3.0, -3.9], [-1.0, 2.8, -0.9], [-1.0, 2.8, -0.9], 44) },
+      { de: 0.5, fn: plano(THREE, [-6.6, 4.0, 2.4], [-6.0, 3.9, 2.2], [-0.9, 2.9, 1.9], [-0.9, 2.9, 1.9], 44) }], inicio, fim);
   }
   const hemi = new THREE.HemisphereLight(0xffe8c8, 0x6a5a4a, 1.3); root.add(hemi);
   const sol = new THREE.DirectionalLight(0xffc888, 2.4); sol.position.set(-8, 6, -10); root.add(sol);

@@ -404,7 +404,8 @@ export function boneco(THREE, kit, cfg = {}) {
     pernas.forEach((p) => (p.coxa.rotation.x = sent ? -Math.PI / 2 + 0.1 : passo * 0.55 * amp * p.lado));
     corpoG.position.y = Math.abs(Math.cos(fase * Math.PI * 2)) * 0.06 * amp * S + (o.pulo ?? 0);
     // squash & stretch (pedido do usuário, 10/dez/2026): o.squash > 0 estica, < 0 achata; o.vivo liga a "respiração" elástica
-    const sq = (o.squash ?? 0) + (o.vivo ? Math.sin(t * 2.6 + (cfg.semente ?? 0)) * 0.02 + Math.abs(Math.sin(fase * Math.PI * 2)) * 0.05 * amp : 0);
+    // 11/dez/2026: sem respiração constante — só estica em gestos pontuais (mão no rosto, ir pro lado), via o.squash
+    const sq = (o.squash ?? 0) + (o.vivo ? Math.abs(Math.sin(fase * Math.PI * 2)) * 0.012 * amp : 0);
     corpoG.scale.set(1 - sq * 0.5, 1 + sq, 1 - sq * 0.5);
     tronco.rotation.x = (o.lean ?? 0) + resp;
     tronco.rotation.y = o.giro ?? 0;

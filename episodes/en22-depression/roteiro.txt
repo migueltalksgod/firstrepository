@@ -23,6 +23,8 @@ God: That's what the lady at church told your mom on Sunday… and she cried the
 
 # três manhãs seguidas (relógio 6:30): o Miguel entra e deixa um copo d'água cheio e um prato no criado-mudo; a mãe deitada de lado
 [cena: d-manhas]
+# em "At church": volta rápido pra porta da igreja (a senhora falando)
+[cena2: d-igreja @At]
 Miguel (tristeza): She hasn't gotten out of bed in two weeks. I call her, but she doesn't come… so I bring her water and food and leave them next to her. At church, they say it's a punishment.
 
 [cena: ilha-flutuante]
@@ -32,8 +34,10 @@ God: What your mom has isn't sin, and it isn't punishment, Miguel. It has a name
 Miguel (duvida): But can someone who believes in You suffer like this?
 
 # deserto liso: o profeta debaixo da árvore, cabeça baixa → em "sermon": a bola de luz traz pão e jarra d'água
-[cena: d-profeta]
-[cena2: d-profeta-pao @didn't]
+# fogo do céu no altar → o profeta sentado no deserto (sol, arbusto rolando, aves, cantil vazio) → pão e água
+[cena: d-fogo]
+[cena2: d-profeta @and]
+[cena3: d-profeta-pao @didn't]
 [versiculo: 1 Kings 19:4 | It is enough; now, O LORD, take away my life @tree]
 God: Once, My bravest prophet watched Me send fire down from heaven when he asked… and not long after, he sat under a tree and asked Me to let him die. I didn't send him a sermon. I sent him bread and water.
 
@@ -53,6 +57,8 @@ Miguel (tristeza): And what can I do to help? You can do anything… but I can't
 
 # PARTE 8: noite, a mãe na cama sussurrando → em "every": amanhecer, o braço do Miguel estende o copo cheio, a mão da mãe encosta
 # e em "Me": o braço do Miguel brilha branco e vira o braço de Jesus (manga branca, marca do cravo), sem rosto; termina nessa cena
+# em "every": o que a MÃE vê (Miguel entra com o copo e olha pra câmera) → em "She sees": os braços
 [cena: d-quarto-noite]
-[cena2: d-maos @every]
+[cena2: d-pov @every]
+[cena3: d-maos @She#3]
 God: You already do. On the nights your mom can't even pray… she always whispers: "Father, I can't even get up to get a glass of water." And I hear her. That's why, every morning, she reaches out… and finds a full glass. She sees your hands, Miguel… but the One handing her that water… is Me, through you.

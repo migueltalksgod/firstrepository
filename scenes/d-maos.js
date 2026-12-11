@@ -12,20 +12,24 @@ import { pecas } from "./_redondo.js";
 import { textoGlow } from "./_luz.js";
 
 export const perfil = { id: "d-maos", nome: "As mãos e o copo d'água", tipo: "acao" };
-const T_TOQUE = 4.6, T_BRILHO = 7.0, T_JESUS = 9.0;
+const T_TOQUE = 1.8, T_BRILHO = 2.6, T_JESUS = 4.4; // cena entra em "She sees": hands 0,6 · Miguel 1,0 · handing 2,6 · Me 4,4
 export function sons(m, c) { return [{ som: "brilho", t: c.inicio + T_BRILHO, vol: 0.45 }, { som: "brilho", t: c.inicio + T_JESUS, vol: 0.35 }]; }
 export function expressoes(m, c) { return [{ t: c.inicio, expr: "comovido" }]; }
 
 function braco(THREE, kit, { manga, pele, punho, cravo = false }) {
+  // braço GORDINHO e fofo (pedido do usuário, 11/dez/2026): manga larga com dobrinha, punho redondo, mão cheinha,
+  // dedos roliços e polegar separado
   const { rb, capsula, bola, em } = pecas(THREE, kit);
   const g = new THREE.Group();                 // origem = mão; o braço segue pra -Y local
-  const mg = capsula(0.17, 1.6, manga); mg.position.y = -1.05; g.add(mg);
-  const pu = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.05, 10, 24), kit.mat(punho)); pu.rotation.x = Math.PI / 2; pu.position.y = -0.22; g.add(pu);
-  const pulso = capsula(0.11, 0.12, pele); pulso.position.y = -0.14; g.add(pulso);
-  const mao = rb(0.26, 0.26, 0.16, pele, 0.07); g.add(mao);
-  const dedao = capsula(0.045, 0.1, pele); dedao.position.set(-0.15, 0.04, 0.03); dedao.rotation.z = 0.6; g.add(dedao);
-  for (let i = 0; i < 4; i++) { const d = capsula(0.04, 0.1, pele); d.position.set(-0.09 + i * 0.06, 0.16, 0.06); g.add(d); }
-  if (cravo) { const m = bola(0.045, 0.045, 0.02, 0x8a1e22); m.position.set(0, 0.02, -0.085); g.add(m); const m2 = bola(0.045, 0.045, 0.02, 0x8a1e22); m2.position.set(-0.03, 0.0, 0.085); g.add(m2); }
+  const mg = capsula(0.28, 1.5, manga); mg.position.y = -1.12; g.add(mg);
+  const dobra = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.045, 10, 28), kit.mat(manga)); dobra.rotation.x = Math.PI / 2; dobra.position.y = -0.95; g.add(dobra);
+  const pu = new THREE.Mesh(new THREE.TorusGeometry(0.25, 0.085, 12, 28), kit.mat(punho)); pu.rotation.x = Math.PI / 2; pu.position.y = -0.34; g.add(pu);
+  const pulso = capsula(0.17, 0.14, pele); pulso.position.y = -0.2; g.add(pulso);
+  const mao = rb(0.38, 0.34, 0.24, pele, 0.11); g.add(mao);
+  const palma = bola(0.17, 0.15, 0.11, pele); palma.position.set(0.02, -0.03, 0.04); g.add(palma);
+  const dedao = capsula(0.07, 0.12, pele); dedao.position.set(-0.22, 0.03, 0.05); dedao.rotation.z = 0.65; g.add(dedao);
+  for (let i = 0; i < 4; i++) { const d = capsula(0.058, 0.1 - Math.abs(i - 1.5) * 0.015, pele); d.position.set(-0.13 + i * 0.087, 0.22 - Math.abs(i - 1.5) * 0.015, 0.06); g.add(d); }
+  if (cravo) { const m = bola(0.06, 0.06, 0.02, 0x8a1e22); m.position.set(0, 0.02, -0.125); g.add(m); const m2 = bola(0.06, 0.06, 0.02, 0x8a1e22); m2.position.set(-0.03, 0.0, 0.125); g.add(m2); }
   const mats = []; g.traverse((o) => o.isMesh && mats.push(o.material));
   return { g, mats };
 }
@@ -44,7 +48,7 @@ export function construir(THREE, kit) {
   const copo = new THREE.Group();
   copo.add(em(cil(0.2, 0.16, 0.52, 0xdff4ff, { transparent: true, opacity: 0.45, roughness: 0.1 }), 0, 0, 0));
   const agua = em(cil(0.18, 0.15, 0.38, 0x8ad0f6, { transparent: true, opacity: 0.8, emissive: 0x3a8ac0, emissiveIntensity: 0.35 }), 0, -0.06, 0); copo.add(agua);
-  root.add(copo);
+  copo.scale.setScalar(1.3); root.add(copo);
   // braços
   const mig = braco(THREE, kit, { manga: 0xf6b52b, pele: 0xf2b88c, punho: 0xe0a020 });
   const jes = braco(THREE, kit, { manga: 0xf6f2ea, pele: 0xd9a27a, punho: 0xe8e2d4, cravo: true });
@@ -64,14 +68,14 @@ export function construir(THREE, kit) {
     if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((s) => Math.abs(s.inicio - inicio) < 0.01) || { ...C, inicio };
     const s = t - C.inicio;
     // braço do Miguel sobe de baixo-esquerda até o centro (0–2,4 s), segurando o copo; respiração leve
-    const sobe = kit.ease.inOut(clamp01(s / 2.4));
+    const sobe = kit.ease.inOut(clamp01(s / 1.0));
     const resp = Math.sin(t * 1.8) * 0.015;
     const maoM = v3(-0.12 - 0.9 * (1 - sobe), -0.32 - 1.6 * (1 - sobe) + resp, 0.05);
     for (const b of [mig, jes]) { b.g.position.copy(maoM); b.g.rotation.set(0, 0, -0.45); }
-    copo.position.copy(maoM).add(v3(0.19, 0.12, 0.1)); // o copo na frente da palma: a mão segura firme
+    copo.position.copy(maoM).add(v3(0.26, 0.12, -0.04)); // atrás dos dedos: a mão abraça o copo // o copo na frente da palma: a mão segura firme
     // a mãe: a mão desce do alto-direita (2,0–4,6 s) e encosta no copo; os dedos tremem de leve
-    const desce = kit.ease.inOut(clamp01((s - 2.0) / 2.6));
-    const alvoMae = copo.position.clone().add(v3(0.3, 0.2, 0.02));
+    const desce = kit.ease.inOut(clamp01((s - 0.5) / 1.3));
+    const alvoMae = copo.position.clone().add(v3(0.4, 0.26, 0.04));
     const maoMae = v3(alvoMae.x + 0.9 * (1 - desce), alvoMae.y + 1.7 * (1 - desce) + Math.sin(t * 7) * 0.006 * desce, alvoMae.z);
     mae.g.position.copy(maoMae); mae.g.rotation.set(0, 0, Math.PI - 0.55);
     // transformação: brilho branco sobe (7,0→8,2), troca no pico, assenta em Jesus (8,2→9,4)
@@ -97,9 +101,11 @@ export function construir(THREE, kit) {
   function planos(marcos, fim, inicio) {
     C = { inicio, fim }; SEGS.push(C);
     // câmera sempre se movendo devagar: aproxima até o toque, recua um pouco na transformação, e segue
+    // aproxima até o toque → recua na transformação → outro ângulo (de baixo, mais perto da luz) até o fim
     return [
-      { inicio, fim: inicio + 6.2, fn: plano(THREE, [0.35, -0.15, 5.0], [0.15, -0.05, 4.2], [0.1, 0.0, 0], [0.05, 0.0, 0], 42) },
-      { inicio: inicio + 6.2, fim, fn: plano(THREE, [-0.25, 0.05, 4.4], [-0.1, 0.05, 4.9], [0.0, -0.05, 0], [0.0, -0.05, 0], 42) },
+      { inicio, fim: inicio + 2.4, fn: plano(THREE, [0.45, -0.2, 5.4], [0.2, -0.05, 4.6], [0.1, 0.0, 0], [0.05, 0.0, 0], 42) },
+      { inicio: inicio + 2.4, fim: inicio + 6.0, fn: plano(THREE, [-0.3, 0.05, 4.6], [-0.1, 0.05, 5.2], [0.0, -0.05, 0], [0.0, -0.05, 0], 42) },
+      { inicio: inicio + 6.0, fim, fn: plano(THREE, [1.6, -1.0, 4.6], [1.0, -0.6, 5.4], [0.0, 0.0, 0], [0.0, 0.05, 0], 42) },
     ];
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 0, 0) }, lugares: { principal: { pos: [0, 0, 0], rotY: 0 } }, exposicao: 1.0,

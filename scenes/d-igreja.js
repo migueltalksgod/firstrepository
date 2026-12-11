@@ -43,19 +43,25 @@ export function construir(THREE, kit) {
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     const fala = Math.sin(t * 5) * 0.5 + 0.5;
     sen.root.position.set(1.05, 0, 0.2); sen.root.rotation.y = -1.25;
-    sen.pose(t, { vivo: true, squash: 0.02 * fala, bracos: { lx: -0.95, lz: 0.05, le: 0.55, rx: -0.95 - 0.12 * fala, rz: -0.05, re: 0.55 }, cabeca: { yaw: 0.05, pitch: 0.05 + 0.04 * fala }, expr: { smile: 0.4, aberta: 0.25 * fala } });
+    sen.pose(t, { vivo: true, bracos: { lx: -0.95, lz: 0.05, le: 0.55, rx: -0.95 - 0.12 * fala, rz: -0.05, re: 0.55 }, cabeca: { yaw: 0.05, pitch: 0.05 + 0.04 * fala }, expr: { smile: 0.4, aberta: 0.25 * fala } });
     const baixa = smooth(0.2, 0.5, u);
     mae.root.position.set(-0.75, 0, 0.45); mae.root.rotation.y = 1.15;
-    mae.pose(t, { vivo: true, squash: -0.05 * baixa, lean: 0.12 * baixa, bracos: { lx: -0.8, lz: 0.05, le: 0.45, rx: -0.8, rz: -0.05, re: 0.45 }, cabeca: { yaw: -0.2, pitch: 0.12 + 0.32 * baixa }, expr: { smile: 0.1, triste: 0.5 + 0.45 * baixa } });
+    mae.pose(t, { vivo: true, lean: 0.12 * baixa, bracos: { lx: -0.8, lz: 0.05, le: 0.45, rx: -0.8, rz: -0.05, re: 0.45 }, cabeca: { yaw: -0.2, pitch: 0.12 + 0.32 * baixa }, expr: { smile: 0.1, triste: 0.5 + 0.45 * baixa } });
     mig.root.position.set(-2.3, 0, 1.5); mig.root.rotation.y = 0.75;
     mig.pose(t, { vivo: true, bracos: { lx: 0.05, lz: 0.12, le: 0, rx: -0.15, rz: -0.12, re: 0.2 }, cabeca: { yaw: 0.35, pitch: -0.35 }, expr: { smile: 0, triste: 0.7 } });
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
     C = { inicio, fim }; SEGS.push(C);
+    // trecho curto (volta da igreja em "At church, they say it's a punishment"): a senhora falando e a mãe baixando a cabeça
+    if (fim - inicio < 4) return planosProporcionais([
+      { de: 0, fn: plano(THREE, [-2.2, 3.1, 9.6], [-1.7, 3.0, 8.8], [0.3, 2.2, 0.2], [0.2, 2.2, 0.2], 44) },
+    ], inicio, fim);
     return planosProporcionais([
-      { de: 0, fn: plano(THREE, [-2.6, 2.7, 10.4], [-2.2, 2.6, 9.4], [-0.7, 2.2, 0.3], [-0.7, 2.1, 0.3], 46) },
-      { de: 0.5, fn: plano(THREE, [4.6, 2.9, 9.2], [4.2, 2.8, 8.4], [-1.0, 2.2, 0.6], [-1.0, 2.1, 0.6], 44) },
+      // a igreja (aberto, descendo do sino até a porta) → a senhora falando com a mãe → o Miguel ouvindo, triste
+      { de: 0, fn: plano(THREE, [-3.4, 6.5, 14.0], [-2.6, 3.0, 11.0], [0, 7.5, -4.0], [-0.7, 2.3, 0.3], 46) },
+      { de: 0.34, fn: plano(THREE, [-1.4, 2.8, 7.0], [-1.0, 2.7, 6.3], [0.5, 2.3, 0.2], [0.4, 2.3, 0.2], 44) },
+      { de: 0.67, fn: plano(THREE, [1.6, 2.4, 6.8], [1.1, 2.3, 6.2], [-2.3, 2.1, 1.5], [-2.3, 2.1, 1.5], 44) },
     ], inicio, fim);
   }
   const hemi = new THREE.HemisphereLight(0xfff4e0, 0x8ab86a, 1.4); root.add(hemi);

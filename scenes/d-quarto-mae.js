@@ -95,7 +95,7 @@ export function construir(THREE, kit) {
     // mãe: sentada na cama encostada nos travesseiros, encolhida, cabeça baixa; um suspiro (achata e volta) no meio
     const suspiro = Math.exp(-Math.pow((u - 0.55) / 0.06, 2));
     mae.root.position.set(1.4, 1.22, -3.25); mae.root.rotation.y = -0.45;
-    mae.pose(t, { sentado: true, vivo: true, squash: -0.06 * suspiro, lean: 0.25, bracos: { lx: -0.5, lz: 0.25, le: 0.9, rx: -0.5, rz: -0.25, re: 0.9 },
+    mae.pose(t, { sentado: true, vivo: true, lean: 0.25, bracos: { lx: -0.5, lz: 0.25, le: 0.9, rx: -0.5, rz: -0.25, re: 0.9 },
       cabeca: { yaw: -0.25, pitch: 0.38 - 0.12 * suspiro }, expr: { smile: 0, triste: 0.9, fechados: 0.35 } });
     // Miguel: entra num trotezinho (0–0.35), estica o braço e põe o copo (0.35–0.55), dá um passinho pra trás e olha pra mãe
     const vai = smooth(0.0, 0.35, u), poe = smooth(0.38, 0.52, u), recua = smooth(0.58, 0.72, u);
@@ -105,7 +105,7 @@ export function construir(THREE, kit) {
     const andando = (vai > 0.02 && vai < 0.98) || (recua > 0.02 && recua < 0.98);
     const estende = Math.sin(Math.PI * poe);
     const chega = Math.exp(-Math.pow((u - 0.36) / 0.03, 2)); // "freadinha" elástica ao chegar
-    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 3.2, vivo: true, squash: -0.08 * chega,
+    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 3.2, vivo: true, squash: -0.03 * chega,
       bracos: { lx: -0.15, lz: 0.12, le: 0, rx: -0.5 - 1.0 * estende + 0.35 * (1 - poe) * vai, rz: -0.12, re: 0.25 * (1 - estende) },
       cabeca: { yaw: recua > 0.3 ? -0.5 * recua : 0, pitch: -0.1 + 0.15 * estende }, expr: { smile: 0.05, triste: 0.6 } });
     // copo: na mão até pousar; depois fica no criado-mudo

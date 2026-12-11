@@ -42,38 +42,52 @@ export function construir(THREE, kit) {
   const mig = criar(THREE, kit, "miguelPe"); Q.root.add(mig.root); mig.root.scale.setScalar(1.3 / E);
   const NS = { copo: v3(-1.4, 1.53, -3.05), prato: v3(-1.9, 1.53, -3.45) }; // em cima do criado-mudo
 
+  // calendário na parede com 14 dias riscados ("two weeks")
+  const cal = new THREE.Group();
+  cal.add(em(rb(1.1, 1.2, 0.06, 0xfffaf0, 0.08), 0, 0, 0)); cal.add(em(rb(1.1, 0.26, 0.08, 0xe86a7a, 0.08), 0, 0.5, 0.01));
+  const xis = [];
+  for (let d = 0; d < 21; d++) { const cx = -0.4 + (d % 7) * 0.133, cy = 0.22 - Math.floor(d / 7) * 0.26;
+    cal.add(em(rb(0.09, 0.09, 0.02, 0xe8e0d0, 0.02), cx, cy, 0.04));
+    if (d < 14) { const x1 = rb(0.13, 0.025, 0.02, 0xd03030, 0.01), x2 = rb(0.13, 0.025, 0.02, 0xd03030, 0.01);
+      x1.position.set(cx, cy, 0.06); x2.position.set(cx, cy, 0.06); x1.rotation.z = 0.8; x2.rotation.z = -0.8; cal.add(x1, x2); xis.push(x1, x2); } }
+  cal.position.set(-1.9, 3.7, -4.9); Q.root.add(cal);
+
+  // UMA manhã, várias cenas (pedido do usuário, 11/dez/2026: troca de cena, sempre informação nova):
+  // quarto escuro → calendário (2 semanas riscadas) e relógio 6:30 → Miguel chama da porta (mãos na boca) →
+  // a mãe não se mexe → ele entra com copo e prato → deixa no criado-mudo (o copo de perto)
   let C = { inicio: 0, fim: 9 }; const SEGS = [];
+  const PORTA = v3(-3.9, 0, 1.8), FIM = v3(-2.95, 0, -2.95);
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = SEGS.find((s) => Math.abs(s.inicio - inicio) < 0.01) || { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
-    const k = Math.min(2, Math.floor(u * 3)), w = u * 3 - k; // manhã k (0..2), progresso w (0..1)
-    // relógio 6:30 (o ponteiro dos minutos anda um pouquinho em cada manhã)
-    ponteiroH.rotation.z = -(6.5 / 12) * Math.PI * 2; ponteiroM.rotation.z = -(0.5 + w * 0.05) * Math.PI * 2;
-    // mãe: encolhida, virada pra janela, respiração lenta; na 3ª manhã um suspiro
-    const suspiro = k === 2 ? Math.exp(-Math.pow((w - 0.7) / 0.08, 2)) : 0;
+    ponteiroH.rotation.z = -(6.5 / 12) * Math.PI * 2; ponteiroM.rotation.z = -(0.5 + u * 0.03) * Math.PI * 2;
+    // o último X do calendário se desenha quando a câmera chega nele
+    const risca = smooth(0.2, 0.28, u); xis.slice(-2).forEach((x) => x.scale.set(Math.max(0.01, risca), 1, 1));
     mae.root.position.set(1.7, 1.22, -3.3); mae.root.rotation.y = -1.1;
-    mae.pose(t, { sentado: true, vivo: true, squash: -0.05 * suspiro, lean: 0.32, bracos: { lx: -0.55, lz: 0.25, le: 1.0, rx: -0.55, rz: -0.25, re: 1.0 },
-      cabeca: { yaw: -0.15, pitch: 0.42 }, expr: { smile: 0, triste: 0.9, fechados: 0.55 } });
-    // Miguel: entra (0–0.32), estende e deixa copo e prato (0.36–0.6), dá um passinho atrás e olha pra mãe (0.66–1)
-    const vai = smooth(0.02, 0.32, w), poe = smooth(0.36, 0.58, w), recua = smooth(0.66, 0.82, w);
-    const x = -3.9 + 0.95 * vai - 0.3 * recua, z = 1.8 - 4.75 * vai + 0.35 * recua;
-    mig.root.position.set(x, 0, z);
-    mig.root.rotation.y = vai < 0.97 ? Math.PI * 0.92 : Math.PI / 2 - 0.15 + 0.55 * recua;
+    const ouve = Math.exp(-Math.pow((u - 0.56) / 0.04, 2)); // quase reage ao chamado, mas não consegue
+    mae.pose(t, { sentado: true, vivo: true, lean: 0.32, bracos: { lx: -0.55, lz: 0.25, le: 1.0, rx: -0.55, rz: -0.25, re: 1.0 },
+      cabeca: { yaw: -0.15 - 0.1 * ouve, pitch: 0.42 - 0.1 * ouve }, expr: { smile: 0, triste: 0.9, fechados: 0.55 - 0.25 * ouve } });
+    // Miguel: chama da porta (0.35–0.55) com as mãos em volta da boca (aqui ele "infla" no chamado);
+    // entra com copo e prato (0.6–0.8), pousa (0.8–0.92), dá um passinho pra trás e olha pra mãe
+    const chama = smooth(0.36, 0.4, u) * (1 - smooth(0.5, 0.54, u));
+    const grita = Math.exp(-Math.pow((u - 0.42) / 0.025, 2)) + Math.exp(-Math.pow((u - 0.48) / 0.025, 2));
+    const vai = smooth(0.6, 0.8, u), poe = smooth(0.8, 0.9, u), recua = smooth(0.92, 0.98, u);
+    const pos = PORTA.clone().lerp(FIM, vai).add(v3(-0.3 * recua, 0, 0.35 * recua)); mig.root.position.copy(pos);
+    mig.root.rotation.y = u < 0.58 ? 2.31 : (vai < 0.97 ? Math.PI * 0.92 : Math.PI / 2 - 0.15 + 0.55 * recua);
     const andando = (vai > 0.02 && vai < 0.97) || (recua > 0.02 && recua < 0.98);
-    const estende = Math.sin(Math.PI * poe);
-    const chega = Math.exp(-Math.pow((w - 0.33) / 0.03, 2));
-    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 2.6, vivo: true, squash: -0.07 * chega,
-      bracos: { lx: -0.55 - 0.85 * estende, lz: 0.1, le: 0.5 * (1 - estende), rx: -0.55 - 0.85 * estende, rz: -0.1, re: 0.5 * (1 - estende) },
-      cabeca: { yaw: recua > 0.2 ? 0.55 * recua : 0, pitch: -0.05 + 0.2 * estende }, expr: { smile: 0.05, triste: 0.65 } });
-    // copo e prato: nas mãos até pousar; depois ficam no criado-mudo (com um "plim" elástico ao pousar)
+    const estende = Math.sin(Math.PI * poe), leva = u >= 0.58 ? 1 : 0;
+    mig.pose(t, { andar: andando ? 1 : 0, fase: t * 3.2, vivo: true, squash: 0.05 * grita,
+      bracos: chama > 0.01 ? { lx: -0.55 - 1.3 * chama, lz: 0.1 - 0.4 * chama, le: 0.5 + 1.4 * chama, rx: -0.55 - 1.3 * chama, rz: -0.1 + 0.4 * chama, re: 0.5 + 1.4 * chama }
+        : { lx: -0.55 - 0.85 * estende, lz: 0.1, le: 0.5 * (1 - estende), rx: -0.55 - 0.85 * estende, rz: -0.1, re: 0.5 * (1 - estende) },
+      cabeca: { yaw: recua > 0.2 ? 0.55 * recua : 0, pitch: -0.05 + 0.2 * estende - 0.1 * chama }, expr: { smile: 0.05, triste: 0.65, aberta: 0.5 * chama } });
     const pousou = poe >= 0.55;
     const maos = v3(0.55, 1.32 + 0.15 * estende, 0).applyAxisAngle(v3(0, 1, 0), mig.root.rotation.y).add(mig.root.position);
-    copoMao.visible = pratoMao.visible = !pousou;
+    copoMao.visible = pratoMao.visible = leva && !pousou;
     copoMao.position.lerpVectors(maos.clone().add(v3(0, 0, 0.12)), NS.copo, smooth(0.15, 0.55, poe));
     pratoMao.position.lerpVectors(maos.clone().add(v3(0, -0.05, -0.14)), NS.prato, smooth(0.15, 0.55, poe));
     Q.copo.visible = prato.visible = pousou;
     Q.copo.position.copy(NS.copo); prato.position.copy(NS.prato);
-    const plim = pousou ? Math.exp(-((poe - 0.55) * 20)) * Math.sin((w - 0.5) * 60) * 0.12 : 0;
+    const plim = pousou ? Math.exp(-((poe - 0.55) * 20)) * Math.sin((u - 0.85) * 120) * 0.12 : 0;
     Q.copo.scale.set(1 - plim * 0.5, 1 + plim, 1 - plim * 0.5);
     Q.cortE.rotation.z = Math.sin(t * 1.3) * 0.04; Q.cortD.rotation.z = -Math.sin(t * 1.1 + 1) * 0.04;
     return { miguel: { visivel: false } };
@@ -81,20 +95,14 @@ export function construir(THREE, kit) {
   function planos(marcos, fim, inicio) {
     C = { inicio, fim }; SEGS.push(C);
     const W = (a) => a.map((v) => v * E);
-    const L = [];
-    // cada manhã: plano aberto do Miguel entrando → fecha devagar no criado-mudo quando ele deixa o copo
-    const abertos = [
-      [W([-0.6, 3.9, 4.9]), W([-0.5, 3.7, 4.3]), W([-0.2, 1.5, -2.6]), W([-0.3, 1.5, -2.8])],
-      [W([-0.2, 2.9, 2.8]), W([-0.4, 2.8, 2.3]), W([-1.6, 1.5, -2.2]), W([-1.6, 1.5, -2.6])],
-      [W([1.0, 3.4, 2.4]), W([0.7, 3.2, 1.9]), W([-1.3, 1.5, -2.6]), W([-1.4, 1.5, -2.8])],
-    ];
-    for (let k = 0; k < 3; k++) {
-      const [p0, p1, a0, a1] = abertos[k];
-      L.push({ de: k / 3, fn: plano(THREE, p0, p1, a0, a1, 46) });
-      // fechando no copo (bem claro): câmera baixa, de frente pro criado-mudo
-      L.push({ de: k / 3 + 0.36 / 3, fn: plano(THREE, W([0.6, 2.9, 0.4]), W([0.25, 2.7, -0.1]), W([-2.0, 1.45, -3.0]), W([-1.8, 1.5, -3.1]), 46) });
-    }
-    return planosProporcionais(L, inicio, fim);
+    return planosProporcionais([
+      { de: 0, fn: plano(THREE, W([-0.6, 3.9, 4.9]), W([-0.4, 3.6, 4.2]), W([0.6, 1.6, -2.8]), W([0.8, 1.6, -3.0]), 46) },          // quarto, a mãe de costas
+      { de: 0.17, fn: plano(THREE, W([-1.4, 3.7, -0.4]), W([-1.0, 3.8, -0.7]), W([-1.9, 3.7, -4.9]), W([-0.7, 4.0, -4.9]), 40) },   // calendário → relógio
+      { de: 0.35, fn: plano(THREE, W([-1.0, 2.5, -1.1]), W([-1.4, 2.4, -0.8]), W([-3.9, 2.0, 1.8]), W([-3.9, 2.0, 1.8]), 44) },     // Miguel chama da porta
+      { de: 0.52, fn: plano(THREE, W([-2.5, 2.9, -0.9]), W([-2.1, 2.8, -1.2]), W([1.7, 2.0, -3.3]), W([1.7, 2.0, -3.3]), 44) },     // a mãe não se mexe
+      { de: 0.6, fn: plano(THREE, W([0.6, 2.6, 1.6]), W([0.4, 2.5, -0.4]), W([-3.6, 1.6, 0.8]), W([-3.0, 1.6, -2.3]), 46) },       // ele entra com copo e prato
+      { de: 0.8, fn: plano(THREE, W([0.6, 2.9, 0.4]), W([0.25, 2.7, -0.1]), W([-2.0, 1.45, -3.0]), W([-1.8, 1.5, -3.1]), 46) },     // o copo no criado-mudo
+    ], inicio, fim);
   }
   return { root, atualizar, planos, ancoras: { centro: () => v3(0, 2, 0) }, lugares: { principal: { pos: [0, 0, 0], rotY: 0 } }, exposicao: 1.0,
     estilo: { dof: { abertura: 0.004, max: 0.01 }, quente: 0.45 } };
