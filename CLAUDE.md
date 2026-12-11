@@ -250,6 +250,10 @@ A legenda usa o texto do roteiro; a VOZ usa este texto, com direções do v4:
    ```
    Progresso: `grep -o '"done":[0-9]*,"total":[0-9]*' render.log | tail -1`.
 
+7b. 🆕 **Render em FATIAS (10/dez/2026)**: o container reinicia sozinho no meio de renders longos e perde tudo.
+   Use `tools/fatias/` (fatiar.py + rodar-en22.sh como modelo): renderiza fatias de 10 s (cada uma fica salva),
+   continua da que falta se reiniciar, e no fim junta tudo com o `mix-referencia.wav` como áudio.
+
 8. **Entregar** o mp4 (cópia em `entregas/`) com `SendUserFile`.
 
 Imagens de aprovação (cenário + Miguel em 4 ângulos + 16 expressões): `node tools/imagens.mjs` → `out/imagens/`.
