@@ -552,7 +552,7 @@ export function construir(THREE, kit) {
       estrela: V(2.2, 1.4, -1.0),
       lanterna: V(-1.2, 2.2, 1.6),
     },
-    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: 0 } },
+    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: -0.38 } }, // Elam virado para a esquerda (lado contrário à árvore)
     nevoa: { cor: 0x05060f, densidade: 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     estilo: { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },

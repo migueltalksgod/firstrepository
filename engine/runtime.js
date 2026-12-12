@@ -271,18 +271,18 @@ export async function iniciar(ep, canvas, base) {
           // (v5) falando: a cabeça mexe mais, acompanhando a voz (pequenos acenos e viradas); no fim de uma PERGUNTA
           // inclina a cabeça de lado e sobe um pouco o queixo ("movimento de pergunta")
           const amp = falaDe(id, t);
-          const fala2 = { yaw: Math.sin(t * 0.55) * 0.11 + Math.sin(t * 1.3 + 2) * 0.03, pitch: -0.08 + Math.sin(t * 0.9 + 1) * 0.035 - amp * 0.05,
-                          tilt: Math.sin(t * 0.47) * 0.06 };
+          // (v7, pedido do usuário) cabeça QUASE parada: quem se move é a câmera; ele olha um pouco mais pra cima
+          const fala2 = { yaw: Math.sin(t * 0.4) * 0.02, pitch: -0.16 + Math.sin(t * 0.6 + 1) * 0.01 - amp * 0.01, tilt: 0 };
           let perg = 0;
           for (const f of falas) if (f.personagem === id && /\?\s*$/.test(f.texto || ""))
             perg = Math.max(perg, sm(f.fim - 1.3, f.fim - 0.5, t) * (1 - sm(f.fim + 0.6, f.fim + 1.4, t)));
-          fala2.tilt += perg * 0.2; fala2.pitch -= perg * 0.12; fala2.yaw += perg * 0.08;
-          const ouve = { yaw: 0.02, pitch: 0.0, tilt: 0 };
+          fala2.tilt += perg * 0.05; fala2.pitch -= perg * 0.03; // (v7) inclinação de pergunta bem sutil
+          const ouve = { yaw: 0.0, pitch: -0.14, tilt: 0 };
           // ouvindo: em falas longas de Deus, ele olha pro lado por um momento, tentando entender, e volta
           for (const f of falas) if (f.personagem !== id && f.fim - f.inicio > 4) {
             const a0 = f.inicio + (f.fim - f.inicio) * 0.42, a1 = a0 + 1.6;
             const k = sm(a0, a0 + 0.5, t) * (1 - sm(a1, a1 + 0.6, t));
-            ouve.yaw += k * 0.42; ouve.pitch += k * 0.06; ouve.tilt += k * 0.1;
+            if (window.ELAM_OLHA_LADO) { ouve.yaw += k * 0.42; ouve.pitch += k * 0.06; ouve.tilt += k * 0.1; } // (v7) desligado
           }
           // plano de baixo (do queixo pra cima): ele olha para cima, para Deus
           let pq = tr.planos[0]; for (const q of tr.planos) if (t >= q.inicio) pq = q;

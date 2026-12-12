@@ -52,6 +52,10 @@
 > 🔴 **Expressões REMOVIDAS do Elam (12/dez/2026, pedido do usuário)**: dúvida, desconfiado, "levei vantagem", irônico, esperto e surpresa.
 > Não usar nos roteiros do Elam; se aparecerem, a engine troca (`ELAM_REMOVIDAS` em `engine/lib/acting.js`): dúvida/desconfiado → pensativo,
 > vantagem/irônico/esperto → sorriso, surpresa → `el_uau` (😯).
+> 🔴 **Elam v7 (12/dez/2026, PREVALECE sobre a cabeça do v5)**: cabeça QUASE PARADA (o usuário achou estranho tanto movimento) — quem se
+> move é a CÂMERA, que chega no foco do rosto; ele olha um pouco mais PRA CIMA (pitch −0,14/−0,16); inclinação de pergunta bem sutil;
+> olhar pro lado ouvindo DESLIGADO (`window.ELAM_OLHA_LADO`). Elam sentado VIRADO PARA A ESQUERDA, lado contrário à árvore (`rotY: −0.38`
+> em `ilha-elam`). Braço erguido na 1ª pergunta continua. **Voz de Deus em velocidade NORMAL (`ritmo: 1.0`)** — o 1,1 foi desfeito.
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.
