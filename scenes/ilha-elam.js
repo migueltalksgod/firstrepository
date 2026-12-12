@@ -21,7 +21,7 @@ export function construir(THREE, kit) {
     azulclaro: { baixo: "vec3(0.12,0.26,0.52)", meio: "vec3(0.16,0.34,0.64)", alto: "vec3(0.07,0.15,0.38)", neb: "vec3(0.2,0.4,0.72)", v1: "vec3(0.4,0.6,1.0)", v2: "vec3(0.5,0.8,1.0)", brilho: "vec3(0.7,0.85,1.0)", hemi: 0x8fb8ff },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
-  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "azul"] || CEUS.azul;
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "roxo"] || CEUS.roxo; // (12/dez) céu azul NÃO aprovado: fica o roxo
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
@@ -563,7 +563,7 @@ export function construir(THREE, kit) {
     lugares: { principal: { pos: [0, 0.62, -0.42], rotY: -0.38 } }, // Elam virado para a esquerda (lado contrário à árvore)
     nevoa: { cor: 0x05060f, densidade: 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
-    // (12/dez) cores menos fortes, mais suaves e confortáveis de assistir
-    estilo: { ao: { raio: 0.55, forca: 0.6 }, grade: { contraste: 1.0, saturacao: 0.86, vinheta: 0.2 }, quente: 0.03 },
+    // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
+    estilo: { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }

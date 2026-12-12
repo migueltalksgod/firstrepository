@@ -68,7 +68,7 @@
 > 🔴 **Elam v9 (12/dez/2026, PREVALECE)**: SEM efeito de inchar; ele olha pro LADO e pra CIMA (para Deus) falando e ouvindo, cabeça estável;
 > closes de corte BEM perto, enquadrando da BARRIGA pra cima (`closePerto`, `closeFixo`, `closeFixo2`); reações no tempo certo (nada de
 > tristeza total com braços em V sem motivo — `el_triste`/`el_baixo` só quando o roteiro pedir pelo nome); o Elam usa TODAS as expressões do
-> Miguel (a lista `ELAM_REMOVIDAS` foi esvaziada; força 1,25×); cores menos fortes e mais suaves (saturação 0,86, contraste 1,0, vinheta 0,2, AO 0,6).
+> Miguel (a lista `ELAM_REMOVIDAS` foi esvaziada; força 1,25×); cores: o teste mais suave foi DESFEITO — o usuário prefere as cores FORTES de antes (saturação 1,0, contraste 1,1, vinheta 0,3, AO 0,9). Céu AZUL testado e NÃO aprovado: fica o roxo (`window.ELAM_CEU`, opções em `ilha-elam`). ✅ Take v9 aprovado ("excelente, perfeito").
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.
