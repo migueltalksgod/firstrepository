@@ -54,6 +54,29 @@ export const PLANOS = {
       fov: 40,
     };
   },
+  // ELAM: close parado (só um respiro mínimo), foco nas expressões
+  closeFixo: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -1.0 + u * 0.06, 0.15, 5.0)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
+    fov: 40,
+  }),
+  closeFixo2: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -0.3 + u * 0.06, 0.3, 5.1)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
+    fov: 40,
+  }),
+  // ELAM: de baixo, do queixo pra cima (ele olhando pra cima) — perto, mas sem o rosto encher a tela
+  queixo: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -1.2 + u * 0.08, -1.25, 4.7)),
+    alvo: a.rosto.clone().add(v(THREE, 0, 0.05, 0)),
+    fov: 42,
+  }),
+  // ELAM: mais próximo mostrando ele e o corpo (braços), parado — foco nas expressões e nos braços
+  corpoFixo: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -1.6 + u * 0.08, -0.1, 6.6)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)),
+    fov: 42,
+  }),
   // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
   closeUau: (THREE, a, u) => ({
     pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.15, 4.4 - u * 0.5)),
@@ -148,8 +171,9 @@ function cortesDaFala(f, s, e) {
 }
 
 export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral = null } = {}) {
-  CICLO_MIGUEL = ELAM() ? ["close2", "aproxima", "close"] : CICLO_MIGUEL_PADRAO;
-  CICLO_DEUS = ELAM() ? ["aproxima", "close2", "aproxima2", "close"] : CICLO_DEUS_PADRAO;
+  // (v4, 12/dez) closes parados, plano de baixo (queixo, ele olhando pra cima) e plano próximo com o corpo — sem zoom
+  CICLO_MIGUEL = ELAM() ? ["closeFixo", "corpoFixo", "queixo"] : CICLO_MIGUEL_PADRAO;
+  CICLO_DEUS = ELAM() ? ["queixo", "closeFixo", "corpoFixo", "closeFixo2"] : CICLO_DEUS_PADRAO;
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };

@@ -89,7 +89,7 @@ export function construir(THREE, kit) {
   const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || "c"] || null;
   C = VAR ? { ...COR, ...VAR.cores } : COR;
   const ARRED = VAR ? VAR.arred : 1;
-  const ESTILO = VAR ? VAR.cabelo : "cacheado";
+  const ESTILO = VAR ? ((typeof window !== "undefined" && window.ELAM_CABELO) || VAR.cabelo) : "cacheado";
   // o raio do roundedBox é relativo ao cubo unitário (antes de escalar): até ~0.4 fica bem redondinho
   const box = (sx, sy, sz, c, o = {}) => kit.box(sx, sy, sz, c, { ...o, radius: VAR ? Math.min(0.4, (o.radius ?? 0.04) * ARRED) : o.radius });
   const { Batch, rng, jitter, mat } = kit;
@@ -248,6 +248,29 @@ export function construir(THREE, kit) {
     } else if (ESTILO === "franja") { // franja reta, estilo tigelinha
       cabelo.add(0, HH * 0.9, HD / 2 + 0.04, W2, 0.2, 0.12, cor());
       for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.04) * lado, HH * 0.74, 0.2, 0.1, HH * 0.22, 0.3, cor());
+    } else if (ESTILO === "topete") { // topete: volume levantado na frente
+      cabelo.add(0.05, topo + 0.2, 0.22, 0.86, 0.26, 0.42, cor());
+      cabelo.add(0.12, topo + 0.34, 0.3, 0.6, 0.16, 0.3, cor());
+      cabelo.add(0, HH * 0.97, HD / 2 + 0.03, W2 * 0.9, 0.1, 0.08, cor());
+    } else if (ESTILO === "baguncado") { // bagunçado: mechas em alturas diferentes e caindo na testa
+      for (const [x, z, h] of [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26]])
+        cabelo.add(x, topo + 0.12 + h / 2, z, 0.3, h, 0.3, cor());
+      for (const [x, y, w, h] of [[-0.33, 0.9, 0.24, 0.24], [-0.08, 0.93, 0.22, 0.18], [0.16, 0.88, 0.2, 0.28], [0.36, 0.94, 0.16, 0.14]])
+        cabelo.add(x, HH * y, HD / 2 + 0.04, w, h, 0.1, cor());
+    } else if (ESTILO === "ondulado") { // ondulado/fofo: calombos macios no topo e franja em ondas
+      for (let i = -1; i <= 1; i++) for (let k = -1; k <= 1; k++)
+        cabelo.add(i * 0.32, topo + 0.16 + ((i + k + 2) % 2) * 0.06, k * 0.3, 0.36, 0.22, 0.36, cor());
+      for (const [x, y, h] of [[-0.36, 0.9, 0.22], [-0.12, 0.88, 0.26], [0.12, 0.9, 0.22], [0.36, 0.88, 0.26]])
+        cabelo.add(x, HH * y, HD / 2 + 0.05, 0.25, h, 0.12, cor());
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.07) * lado, HH * 0.78, 0.05, 0.14, HH * 0.34, 0.5, cor());
+    } else if (ESTILO === "cortina") { // repartido no meio, caindo para os lados
+      cabelo.add(0, topo + 0.14, 0.05, W2 * 0.95, 0.12, D2 * 0.85, cor());
+      for (const lado of [1, -1]) {
+        cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
+        cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
+      }
+    } else if (ESTILO === "raspado") { // bem curtinho, rente
+      cabelo.add(0, HH * 0.97, HD / 2 + 0.02, W2 * 0.92, 0.07, 0.05, cor());
     }
   }
   const cabeloMesh = cabelo.build();

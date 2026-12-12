@@ -52,11 +52,12 @@ export async function iniciar(ep, canvas, base) {
     falas.forEach((f, i) => {
       const prox = falas[i + 1];
       if (f.personagem === id) {
-        const e = nomeExpressao(f.emocao) || "neutro";
-        te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e) });
+        const elam = (window.ELAM_BONECO || "c") !== "miguel";
+        const e = nomeExpressao(f.emocao) || (elam ? null : "neutro");
+        if (e) te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e), transicao: elam ? 0.6 : undefined });
         // ELAM (12/dez/2026): troca de expressão DURANTE a fala (nas pausas entre frases, ou a cada ~2,6 s),
         // variando em torno da emoção da fala e voltando a ela
-        if ((window.ELAM_BONECO || "c") !== "miguel" && f.fim - f.inicio > 3.2) {
+        if (window.ELAM_VARIA && f.fim - f.inicio > 3.2) { // DESLIGADO (12/dez): o usuário achou antinatural
           const VARIA = { curioso: ["duvida", "pensativo", "curioso"], preocupacao: ["tristeza", "duvida", "preocupacao"],
             confuso: ["duvida", "pensativo", "confuso"], tristeza: ["preocupacao", "pensativo", "tristeza"],
             alegria: ["sorriso", "alegria"], sorriso: ["alegria", "sorriso"], surpresa: ["curioso", "surpresa"],
@@ -66,10 +67,11 @@ export async function iniciar(ep, canvas, base) {
           if (!marcas.length) for (let c = f.inicio + 2.6; c < f.fim - 1.0; c += 2.6) marcas.push(c);
           marcas.forEach((c, k) => te.push({ t: c, v: expressao(lista[k % lista.length]), transicao: 0.55 }));
         }
-        tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
+        if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
         if (e === "risada") risos.push([f.inicio, f.fim]);
+        if (elam && !prox) te.push({ t: f.fim + 0.7, v: expressao(nomeExpressao(ep.expressaoFinal) || "pensativo"), transicao: 0.9 });
         const fimSegurar = f.fim + 0.7;
-        if (!prox || prox.personagem !== id || prox.inicio > fimSegurar) {
+        if (!elam && (!prox || prox.personagem !== id || prox.inicio > fimSegurar)) {
           const depois = !prox ? ep.expressaoFinal || "pensativo" : f.depois || "atento";
           te.push({ t: fimSegurar, v: expressao(nomeExpressao(depois) || "atento"), transicao: 0.7 });
           tg.push({ t: f.fim + 0.3, v: gesto(!prox ? GESTO_DA_EXPRESSAO[nomeExpressao(depois)] || "repouso" : "repouso"), transicao: 0.8 });
@@ -263,6 +265,9 @@ export async function iniciar(ep, canvas, base) {
           // ouvindo, fica parada de frente. A câmera é que vem aproximando.
           const fala2 = { yaw: Math.sin(t * 0.5) * 0.06, pitch: -0.08 + Math.sin(t * 0.7 + 1) * 0.02, tilt: Math.sin(t * 0.43) * 0.04 };
           const ouve = { yaw: 0.02, pitch: 0.0, tilt: 0 };
+          // plano de baixo (do queixo pra cima): ele olha para cima, para Deus
+          let pq = tr.planos[0]; for (const q of tr.planos) if (t >= q.inicio) pq = q;
+          if (pq.tipo === "queixo") { ouve.pitch = -0.38; fala2.pitch -= 0.3; }
           olhar = { yaw: ouve.yaw + (fala2.yaw - ouve.yaw) * w2, pitch: ouve.pitch + (fala2.pitch - ouve.pitch) * w2,
                     tilt: fala2.tilt * w2, ex: 0, ey: 0, mao: 0, elamMov: 1 };
         }
