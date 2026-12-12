@@ -98,7 +98,7 @@ export function construir(THREE, kit) {
   for (let i = 0; i < NG; i++) {
     let x, z;
     if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
-      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx - 2.9, tz + 2.0) < 1.1 || Math.hypot(tx + 2.5, tz + 1.8) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6); }
+      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx - 2.9, tz + 2.0) < 1.1 || Math.hypot(tx + 2.5, tz + 1.8) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6 || Math.hypot(tx + 1.05, tz - 0.25) < 0.5 || Math.hypot(tx - 2.5, tz + 0.1) < 0.4 || Math.hypot(tx - 1.1, tz + 2.2) < 0.4); }
     x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
@@ -196,6 +196,73 @@ export function construir(THREE, kit) {
   alinhar(bau, 1.75, -0.75, -0.35);
   root.add(bau);
   const luzPortal = new THREE.PointLight(0xffa64a, 3.2, 6, 1.5); luzPortal.position.set(-2.3, 2.0, -1.3); root.add(luzPortal);
+
+  // ---------------- elementos extras (12/dez/2026) ----------------
+  // livros empilhados ao lado da pedra (herança do Miguel)
+  const livros = new THREE.Group();
+  [[0xb8312b, 0.62], [0x2f56a8, 0.58], [0x3f8f5a, 0.52]].forEach(([capa, w], i) => {
+    const l = kit.box(w, 0.12, 0.42, 0, { material: new THREE.MeshStandardMaterial({ color: capa, roughness: 0.7 }), radius: 0.04 });
+    l.position.y = 0.06 + i * 0.125; l.rotation.y = (r() - 0.5) * 0.35;
+    const pg = kit.box(w - 0.05, 0.085, 0.4, 0, { material: new THREE.MeshStandardMaterial({ color: 0xf2e6cf }), radius: 0.02 });
+    pg.position.set(0.03, l.position.y, 0.015); pg.rotation.y = l.rotation.y;
+    livros.add(l, pg);
+  });
+  alinhar(livros, -1.05, 0.25, 0.3); root.add(livros);
+
+  // estrela dourada flutuando sobre um pedestal redondo (herança do Miguel)
+  const pedestal = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.26, 0.7, 24), new THREE.MeshStandardMaterial({ color: 0xa49cbc, roughness: 0.8 }));
+  pedestal.position.y = 0.35;
+  const pedG = new THREE.Group(); pedG.add(pedestal); alinhar(pedG, 2.5, -0.1); root.add(pedG);
+  const estrelaForma = new THREE.Shape();
+  for (let k = 0; k < 10; k++) { const a2 = (k / 10) * Math.PI * 2 + Math.PI / 2, rr = k % 2 ? 0.11 : 0.26; k ? estrelaForma.lineTo(Math.cos(a2) * rr, Math.sin(a2) * rr) : estrelaForma.moveTo(Math.cos(a2) * rr, Math.sin(a2) * rr); }
+  const estrelaGeo = new THREE.ExtrudeGeometry(estrelaForma, { depth: 0.08, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 3 });
+  estrelaGeo.center();
+  const estrelaD = new THREE.Mesh(estrelaGeo, new THREE.MeshStandardMaterial({ color: 0xffd23a, emissive: 0xffb300, emissiveIntensity: 1.3, roughness: 0.45 }));
+  const pedTop = naSuperficie(2.5, -0.1).pos; estrelaD.position.set(pedTop.x, pedTop.y + 1.05, pedTop.z); root.add(estrelaD);
+  const luzEstrela = new THREE.PointLight(0xffc54a, 2.5, 4, 1.6); luzEstrela.position.copy(estrelaD.position); root.add(luzEstrela);
+
+  // luneta no tripé, apontando pro céu (atrás, à direita)
+  const luneta = new THREE.Group();
+  const matTri = new THREE.MeshStandardMaterial({ color: 0x5a4636, roughness: 0.7 });
+  for (const a2 of [0, 2.1, 4.2]) { const perna = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.025, 0.95, 8), matTri); perna.position.set(Math.cos(a2) * 0.16, 0.45, Math.sin(a2) * 0.16); perna.rotation.set(Math.sin(a2) * 0.2, 0, -Math.cos(a2) * 0.2); luneta.add(perna); }
+  const tubo = new THREE.Group(); tubo.position.y = 0.92; tubo.rotation.set(0, 0.6, 0.85);
+  const tb1 = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.85, 20), new THREE.MeshStandardMaterial({ color: 0xc9a24a, roughness: 0.35, metalness: 0.3 })); tb1.position.y = 0.25;
+  const tb2 = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.1, 20), new THREE.MeshStandardMaterial({ color: 0x3a3a48 })); tb2.position.y = 0.68;
+  tubo.add(tb1, tb2); luneta.add(tubo);
+  alinhar(luneta, 1.1, -2.2, 0.3); root.add(luneta);
+
+  // canteiros de flores coloridas (bolinhas lisas)
+  const canteiros = new THREE.Group();
+  for (const [cx, cz, cor1] of [[-2.0, 1.9, 0xffb3c8], [2.6, 1.9, 0xfff0a0], [-3.4, 0.2, 0xc8b8ff], [0.7, 3.0, 0xffd0b0]]) {
+    for (let k = 0; k < 7; k++) {
+      const g = new THREE.Group();
+      const caule = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.2, 5), new THREE.MeshStandardMaterial({ color: 0x3f8f35 })); caule.position.y = 0.1;
+      const fl = new THREE.Mesh(new THREE.SphereGeometry(0.055, 12, 8), new THREE.MeshStandardMaterial({ color: k % 3 ? cor1 : 0xffffff, emissive: cor1, emissiveIntensity: 0.12 }));
+      fl.position.y = 0.21; g.add(caule, fl);
+      canteiros.add(alinhar(g, cx + (r() - 0.5) * 0.5, cz + (r() - 0.5) * 0.4));
+    }
+  }
+  root.add(canteiros);
+
+  // borboletas de luz (duas asinhas que batem) voando pela ilha
+  const borboletas = [];
+  const matAsa = new THREE.MeshBasicMaterial({ color: 0xbfe6ff, transparent: true, opacity: 0.9, side: THREE.DoubleSide });
+  for (let k = 0; k < 6; k++) {
+    const b = new THREE.Group();
+    const asaGeo = new THREE.CircleGeometry(0.07, 12); asaGeo.translate(0.07, 0, 0);
+    const a1 = new THREE.Mesh(asaGeo, matAsa), a2 = new THREE.Mesh(asaGeo, matAsa); a2.rotation.y = Math.PI;
+    b.add(a1, a2); root.add(b);
+    borboletas.push({ b, a1, a2, f: r() * 6.28, rr: 1.4 + r() * 2.2, h: 0.7 + r() * 1.6, v: 0.25 + r() * 0.25 });
+  }
+
+  // pedrinhas orbitando o planetinha
+  const orbita = new THREE.Group(); orbita.position.copy(C); root.add(orbita);
+  for (let k = 0; k < 6; k++) {
+    const m = new THREE.Mesh(pedraGeo, new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.85 }));
+    const a2 = (k / 6) * Math.PI * 2, rr = R + 1.6 + (k % 2) * 0.6;
+    m.position.set(Math.cos(a2) * rr, (k % 3 - 1) * 1.2, Math.sin(a2) * rr); m.scale.setScalar(0.18 + r() * 0.16);
+    orbita.add(m);
+  }
 
   // florzinhas lisas (poucas, delicadas)
   const flores = new THREE.Group();
@@ -355,6 +422,14 @@ export function construir(THREE, kit) {
     }
     grama.instanceMatrix.needsUpdate = true;
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
+    estrelaD.rotation.y = t * 0.8; estrelaD.position.y = naSuperficie(2.5, -0.1).pos.y + 1.05 + Math.sin(t * 1.3) * 0.05;
+    orbita.rotation.y = t * 0.06;
+    borboletas.forEach(({ b, a1, a2, f, rr, h, v }, i) => {
+      const ang = f + t * v;
+      b.position.set(Math.cos(ang) * rr, h + Math.sin(t * 1.7 + i) * 0.25, Math.sin(ang) * rr * 0.8 - 0.4);
+      b.rotation.y = -ang + Math.PI / 2;
+      const bate = 0.3 + 0.9 * Math.abs(Math.sin(t * 9 + i)); a1.rotation.y = -bate; a2.rotation.y = Math.PI + bate;
+    });
     luzinhas.forEach((l, i) => { l.material.emissiveIntensity = 1.8 + 0.6 * Math.sin(t * 2 + i * 1.4); l.position.x += Math.sin(t * 1.2 + i) * 0.0008; });
     vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lanternaA.rotation.z = Math.sin(t * 0.8) * 0.05; luzArvore.intensity = 4.5 + Math.sin(t * 7.1) * 0.25; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
     veu.material.opacity = 0.14 + 0.06 * Math.sin(t * 1.3);
