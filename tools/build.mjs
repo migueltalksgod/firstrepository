@@ -66,15 +66,16 @@ if (falado) {
     process.exit(1);
   }
 }
-// REGRA do usuário (12/dez/2026): pronúncia americana de "Elam" = /ˈiː.ləm/ ("EE-lum", rima com o fim de "freedom").
+// REGRA do usuário (12/dez/2026): pronúncia de "Elam" = "Í-la + m" (/ˈiː.lɑm/: "ee" longo, "la" aberto e fecha os lábios num "m" discreto).
+// Aprovada de ouvido: grafia "Eelaam" no eleven_v4 (testes A–D em entregas/elam-vozes-pt/nome-*.mp3; venceu a D).
 // Só no texto enviado ao ElevenLabs (legenda, títulos e etiquetas continuam "Elam"). Vale para vídeos em inglês.
-//  - modelos com tag de fonema (eleven_flash_v2 / eleven_turbo_v2): <phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>
-//  - demais (eleven_v4, eleven_v3, eleven_multilingual_v2…): grafia fonética "Eelum"
-//  - Deus chamando o Elam no COMEÇO da fala: reticências logo após o nome ("Eelum… ") para fechar o "m" com uma pausa curta.
+//  - modelos com tag de fonema (eleven_flash_v2 / eleven_turbo_v2): <phoneme alphabet="cmu-arpabet" ph="IY1 L AA0 M">Elam</phoneme>
+//  - demais (eleven_v4, eleven_v3, eleven_multilingual_v2…): grafia fonética "Eelaam"
+//  - Deus chamando o Elam no COMEÇO da fala: reticências logo após o nome ("Eelaam… ") para fechar o "m" com uma pausa curta.
 const pronunciaElam = (texto, modelo) => {
   if (IDIOMA !== "en" || !/\bElam\b/.test(texto)) return texto;
   const fonema = /^eleven_(flash|turbo)_v2$/.test(modelo || "");
-  const nome = fonema ? '<phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>' : "Eelum";
+  const nome = fonema ? '<phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>' : "Eelaam";
   // nome no começo da fala (depois das [direções]): troca vírgula/espaço por reticências
   const MARCA = "\u0000NOME\u0000"; // evita trocar o "Elam" de dentro da própria tag de fonema
   let t = texto.replace(/^((?:\s*\[[^\]]*\])*\s*)Elam\b\s*[,…]*(?:\.\.\.)?\s*/, (_, tags) => `${tags}${MARCA}… `);
