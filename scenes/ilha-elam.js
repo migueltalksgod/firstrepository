@@ -35,6 +35,8 @@ export function construir(THREE, kit) {
     rosa: { baixo: "vec3(0.30,0.05,0.22)", meio: "vec3(0.36,0.07,0.32)", alto: "vec3(0.08,0.02,0.12)", neb: "vec3(0.65,0.15,0.48)", v1: "vec3(0.95,0.3,0.65)", v2: "vec3(0.55,0.3,0.95)", brilho: "vec3(1.0,0.6,0.9)", hemi: 0xff8fd0, mult: "0.5", estrelas: 5000 },
     oceano: { baixo: "vec3(0.03,0.30,0.34)", meio: "vec3(0.02,0.17,0.24)", alto: "vec3(0.0,0.03,0.08)", neb: "vec3(0.05,0.40,0.45)", v1: "vec3(0.2,0.85,0.85)", v2: "vec3(0.3,0.55,1.0)", brilho: "vec3(0.6,1.0,1.0)", hemi: 0x7fe0e0, mult: "0.55", estrelas: 5000 },
     ambar: { baixo: "vec3(0.45,0.24,0.06)", meio: "vec3(0.22,0.10,0.08)", alto: "vec3(0.04,0.03,0.06)", neb: "vec3(0.55,0.32,0.10)", v1: "vec3(1.0,0.72,0.3)", v2: "vec3(0.95,0.5,0.3)", brilho: "vec3(1.0,0.85,0.5)", hemi: 0xffc98a, mult: "0.5", estrelas: 5000 },
+    // (12/dez) "suave": azul-índigo médio (não preto), estilo céu de estúdio; vai desfocado atrás do personagem (ELAM_LUZ = "suave")
+    suave: { baixo: "vec3(0.20,0.25,0.62)", meio: "vec3(0.16,0.20,0.55)", alto: "vec3(0.08,0.10,0.34)", neb: "vec3(0.24,0.26,0.62)", v1: "vec3(0.40,0.38,0.85)", v2: "vec3(0.30,0.45,0.95)", brilho: "vec3(0.7,0.7,1.0)", hemi: 0xb8b8ff, mult: "0.55", estrelas: 4000 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
   const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "noite2"] || CEUS.noite2; // (12/dez) céu azul NÃO aprovado: fica o roxo
@@ -507,19 +509,22 @@ export function construir(THREE, kit) {
 
   // ---------------- luzes ----------------
   // iluminação (12/dez): luz-chave quente bem definida + contraluz lilás que recorta a silhueta + ambiente baixo (sombras com volume)
-  root.add(new THREE.HemisphereLight(CEU.hemi, 0x0e1220, 0.42));
+  // (12/dez) ELAM_LUZ = "suave": luz difusa e macia (pedido do usuário com foto de referência): ambiente alto, sem contraluz forte,
+  // sombras macias e fundo desfocado (foco no personagem)
+  const SUAVE = typeof window !== "undefined" && window.ELAM_LUZ === "suave";
+  root.add(new THREE.HemisphereLight(SUAVE ? 0xc0c4ff : CEU.hemi, SUAVE ? 0x3a3858 : 0x0e1220, SUAVE ? 1.0 : 0.42));
   // contraluz (rim) mais forte, vindo de trás pelos dois lados: contorna cabeça, cabelo, ombros e braços
-  const lua = new THREE.DirectionalLight(0xa8bcff, 2.0); lua.position.set(4, 5, -7); root.add(lua);
-  const rim2 = new THREE.DirectionalLight(0xc6a8ff, 1.3); rim2.position.set(-5, 4, -6); root.add(rim2);
+  const lua = new THREE.DirectionalLight(0xa8bcff, SUAVE ? 0.5 : 2.0); lua.position.set(4, 5, -7); root.add(lua);
+  const rim2 = new THREE.DirectionalLight(0xc6a8ff, SUAVE ? 0.3 : 1.3); rim2.position.set(-5, 4, -6); root.add(rim2);
   // luz de destaque só no personagem (spot suave de frente/lado): o Elam fica mais iluminado que o cenário
-  const foco = new THREE.SpotLight(0xfff0e0, 9, 14, 0.32, 0.9, 1.2);
+  const foco = new THREE.SpotLight(0xfff0e0, SUAVE ? 3.5 : 9, 14, SUAVE ? 0.5 : 0.32, 1.0, 1.2);
   foco.position.set(-2.4, 4.6, 6.5); foco.target.position.set(0, 1.5, -0.45); root.add(foco, foco.target);
-  const chave = new THREE.DirectionalLight(0xffe2c4, 1.8);
+  const chave = new THREE.DirectionalLight(0xffe8d6, SUAVE ? 1.1 : 1.8);
   chave.position.set(-5, 8, 6); chave.castShadow = true; chave.shadow.mapSize.set(2048, 2048);
   Object.assign(chave.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: 1, far: 30 });
-  chave.shadow.bias = -0.0005; chave.shadow.normalBias = 0.025; root.add(chave);
-  const preench = new THREE.DirectionalLight(0xb9a8ff, 0.22); preench.position.set(5, 2, 8); root.add(preench);
-  const brilhoQuente = new THREE.PointLight(0xffc27a, 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
+  if (SUAVE) chave.shadow.radius = 8; chave.shadow.bias = -0.0005; chave.shadow.normalBias = 0.025; root.add(chave);
+  const preench = new THREE.DirectionalLight(0xd8d0ff, SUAVE ? 0.7 : 0.22); preench.position.set(5, 2, 8); root.add(preench);
+  const brilhoQuente = new THREE.PointLight(0xffc27a, SUAVE ? 1.0 : 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
 
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
   function atualizar(t, { escalaPontos = 1 } = {}) {
@@ -583,6 +588,8 @@ export function construir(THREE, kit) {
     nevoa: { cor: 0x05060f, densidade: 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
-    estilo: { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
+    estilo: (typeof window !== "undefined" && window.ELAM_LUZ === "suave")
+      ? { dof: { abertura: 0.006, max: 0.014 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
+      : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }
