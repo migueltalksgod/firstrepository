@@ -14,6 +14,14 @@ export function construir(THREE, kit) {
   const root = new THREE.Group();
   root.name = "ilha-elam";
   const r = rng(7272);
+  // (12/dez) o moletom é roxo → céu AZUL estrelado (mesmos elementos). Opções: azul (padrão), azulclaro, azulnoite, roxo (antigo)
+  const CEUS = {
+    roxo: { baixo: "vec3(0.15,0.10,0.34)", meio: "vec3(0.20,0.12,0.43)", alto: "vec3(0.08,0.08,0.26)", neb: "vec3(0.31,0.15,0.50)", v1: "vec3(0.45,0.18,0.75)", v2: "vec3(0.2,0.3,0.95)", brilho: "vec3(0.5,0.4,0.9)", hemi: 0x8a80ff },
+    azul: { baixo: "vec3(0.06,0.14,0.36)", meio: "vec3(0.08,0.18,0.46)", alto: "vec3(0.03,0.07,0.24)", neb: "vec3(0.10,0.24,0.52)", v1: "vec3(0.25,0.45,0.95)", v2: "vec3(0.35,0.7,1.0)", brilho: "vec3(0.6,0.8,1.0)", hemi: 0x7fa8ff },
+    azulclaro: { baixo: "vec3(0.12,0.26,0.52)", meio: "vec3(0.16,0.34,0.64)", alto: "vec3(0.07,0.15,0.38)", neb: "vec3(0.2,0.4,0.72)", v1: "vec3(0.4,0.6,1.0)", v2: "vec3(0.5,0.8,1.0)", brilho: "vec3(0.7,0.85,1.0)", hemi: 0x8fb8ff },
+    azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
+  };
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "azul"] || CEUS.azul;
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
@@ -361,7 +369,7 @@ export function construir(THREE, kit) {
         float fbm(vec3 p){ float a=.5, s=0.; for(int i=0;i<5;i++){ s+=a*n3(p); p*=2.03; a*=.5; } return s; }
         void main(){
           vec3 d = normalize(vDir); float y = d.y;
-          vec3 baixo = vec3(0.15,0.10,0.34), meio = vec3(0.20,0.12,0.43), alto = vec3(0.08,0.08,0.26), roxo = vec3(0.31,0.15,0.50); // céu mais claro (12/dez)
+          vec3 baixo = ${CEU.baixo}, meio = ${CEU.meio}, alto = ${CEU.alto}, roxo = ${CEU.neb}; // cores do céu (CEU, 12/dez)
           vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
@@ -369,9 +377,9 @@ export function construir(THREE, kit) {
           // faixa da via-láctea inclinada (como no céu do Miguel)
           vec3 eixo = normalize(vec3(0.55, 0.35, 0.75));
           float faixa = exp(-pow(dot(d, eixo) / 0.22, 2.0));
-          vec3 roxoV = vec3(0.45, 0.18, 0.75), azulV = vec3(0.2, 0.3, 0.95);
+          vec3 roxoV = ${CEU.v1}, azulV = ${CEU.v2};
           c += faixa * (mix(azulV, roxoV, nuv) * (0.65 * nuv + 0.45 * nuv2));
-          c += faixa * smoothstep(0.62, 0.9, nuv2) * vec3(0.5,0.4,0.9) * 0.35;
+          c += faixa * smoothstep(0.62, 0.9, nuv2) * ${CEU.brilho} * 0.35;
           c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
           gl_FragColor = vec4(c, 1.0);
         }`,
@@ -480,7 +488,7 @@ export function construir(THREE, kit) {
 
   // ---------------- luzes ----------------
   // iluminação (12/dez): luz-chave quente bem definida + contraluz lilás que recorta a silhueta + ambiente baixo (sombras com volume)
-  root.add(new THREE.HemisphereLight(0x8a80ff, 0x120e20, 0.42));
+  root.add(new THREE.HemisphereLight(CEU.hemi, 0x0e1220, 0.42));
   // contraluz (rim) mais forte, vindo de trás pelos dois lados: contorna cabeça, cabelo, ombros e braços
   const lua = new THREE.DirectionalLight(0xa8bcff, 2.0); lua.position.set(4, 5, -7); root.add(lua);
   const rim2 = new THREE.DirectionalLight(0xc6a8ff, 1.3); rim2.position.set(-5, 4, -6); root.add(rim2);
