@@ -79,7 +79,7 @@ const VARIANTES = {
        cabelo: [0x3a2416, 0x3f2818, 0x352012], sobrancelha: 0x3a2416, pele: 0xf0b58a, peleSombra: 0xdf9d6f } },
   b: { arred: 1.4, escala: 1.18, cabelo: "espetado", cores: { moletom: 0x3f8f5a, moletomEscuro: 0x33764a, calca: 0x4a4a58, tenis: 0xf4f0ea, sola: 0xe0b040,
        cabelo: [0x141216, 0x18161b, 0x100e12], sobrancelha: 0x141216, pele: 0xc68a5e, peleSombra: 0xb0764c } },
-  c: { arred: 1.4, escala: 1.18, cabelo: "baguncado", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0xcfc6d8,
+  c: { arred: 1.4, escala: 1.18, cabelo: "bagcheio3", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0xcfc6d8,
        cabelo: [0xc8944a, 0xd0a058, 0xbf8a42], sobrancelha: 0xa8743a, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
 };
 let C = COR;
