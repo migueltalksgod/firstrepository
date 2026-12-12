@@ -430,6 +430,15 @@ export function construir(THREE, kit) {
       c.position.set(s * (w / 2 + 0.018), sobe + bocaMeio.position.y * 0.5, 0);
       c.scale.set(0.04, 0.035, 0.03);
     }
+    // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz
+    const q = e.bocaQuad || 0;
+    if (q > 0) {
+      bocaMeio.scale.set(w + (0.1 - w) * q, bocaMeio.scale.y + (0.075 - bocaMeio.scale.y) * q, 0.03);
+      bocaMeio.position.y *= 1 - q;
+      bocaDentro.scale.set(bocaDentro.scale.x + (0.075 - bocaDentro.scale.x) * q, bocaDentro.scale.y + (0.048 - bocaDentro.scale.y) * q, 0.031);
+      bocaDentro.position.y = bocaMeio.position.y;
+      for (const c of [cantoE, cantoD]) c.scale.set(0.04 * (1 - q) + 0.0001, 0.035 * (1 - q) + 0.0001, 0.03);
+    }
   }
 
   if (VAR) {
