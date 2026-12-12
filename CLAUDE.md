@@ -10,11 +10,10 @@
 > leia "Elam". O perfil novo terá personagem, gráficos, cenário, música e vozes NOVOS (em definição).
 > **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde LISO (facetas bem sutis), estilo
 > 'liso, simples, não agressivo': POUCOS tufinhos de grama pequenos e macios (nada pontudo/enorme), árvore suave de copa redonda com luzinhas,
-> arbustos redondos, cogumelos, PORTAL (arco liso com trepadeira, lanterna e véu de luz) e BAÚ liso
-> (herdados do Miguel); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
-> Layout como a ilha do Miguel (aprovado): PORTAL à esquerda-atrás, ÁRVORE com lanterna quente à direita-atrás, BAÚ ao lado da
+> arbustos redondos e BAÚ liso (herdado do Miguel); SEM portal e SEM livros (removidos a pedido); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
+> Layout como a ilha do Miguel (aprovado): ÁRVORE com lanterna quente à direita-atrás, BAÚ ao lado da
 > pedra, luzinhas no chão, verdes vivos, céu com VIA-LÁCTEA,
-> livros, estrela dourada no pedestal, luneta, canteiros de flores, borboletas de luz e pedrinhas orbitando. Para não parecer o canal Nilo: SEM planetas facetados verde/vinho,
+> estrela dourada no pedestal, luneta, canteiros de flores, borboletas de luz e pedrinhas orbitando. Para não parecer o canal Nilo: SEM planetas facetados verde/vinho,
 > SEM cogumelos, SEM brilho de galáxia no centro (no lugar: Terra, lua crescente e planetinha alaranjado, lisos).
 > Referência de clima enviada pelo usuário (outro canal): copiar só a atmosfera, nunca objetos/personagens. O boneco do Elam será um pouco mais ARREDONDADO que o do Miguel (em criação).
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma

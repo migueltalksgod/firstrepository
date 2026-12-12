@@ -181,7 +181,7 @@ export function construir(THREE, kit) {
   alinhar(portal, -2.5, -1.8, 0.45);
   portal.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.45); // em pé (sem inclinar com a curva)
   portal.position.y -= 0.12; // pilares bem apoiados no chão
-  root.add(portal);
+  // (portal removido a pedido do usuário, 12/dez)
 
   // ---------------- BAÚ (como o do Miguel, mas liso e arredondado) ----------------
   const bau = new THREE.Group();
@@ -195,7 +195,7 @@ export function construir(THREE, kit) {
   for (const m of bau.children) m.castShadow = true;
   alinhar(bau, 1.75, -0.75, -0.35);
   root.add(bau);
-  const luzPortal = new THREE.PointLight(0xffa64a, 3.2, 6, 1.5); luzPortal.position.set(-2.3, 2.0, -1.3); root.add(luzPortal);
+  
 
   // ---------------- elementos extras (12/dez/2026) ----------------
   // livros empilhados ao lado da pedra (herança do Miguel)
@@ -207,7 +207,7 @@ export function construir(THREE, kit) {
     pg.position.set(0.03, l.position.y, 0.015); pg.rotation.y = l.rotation.y;
     livros.add(l, pg);
   });
-  alinhar(livros, -1.05, 0.25, 0.3); root.add(livros);
+  // (livros removidos a pedido do usuário, 12/dez)
 
   // estrela dourada flutuando sobre um pedestal redondo (herança do Miguel)
   const pedestal = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.26, 0.7, 24), new THREE.MeshStandardMaterial({ color: 0xa49cbc, roughness: 0.8 }));
