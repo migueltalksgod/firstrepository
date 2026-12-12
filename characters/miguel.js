@@ -399,12 +399,12 @@ export function construir(THREE, kit) {
   if (VAR) {
     // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
     root.scale.setScalar(VAR.escala || 1);
-    const TS = [1.3, 1.2, 1.25];
+    const TS = [1.14, 1.12, 1.08];
     tronco.scale.set(...TS);
     cabeca.scale.set(1.06 / TS[0], 1.05 / TS[1], 1.05 / TS[2]); // cabeça mantém o tamanho, só o corpo cresce
     pescoco.visible = false;
     pescocoPivo.position.y = 0.86;
-    for (const { coxa } of pernas) coxa.scale.set(1.25, 1.2, 1.12);
+    for (const { coxa } of pernas) coxa.scale.set(1.03, 1.06, 1.02);
   }
   return { root, atualizar, ancoras, cabeca };
 }
