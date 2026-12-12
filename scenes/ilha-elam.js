@@ -18,9 +18,9 @@ export function construir(THREE, kit) {
   const C = new THREE.Vector3(0, -R, 0);
 
   // ---------------- o mundinho: esfera verde lisa com variação suave de tom ----------------
-  const geo = new THREE.IcosahedronGeometry(R, 7).toNonIndexed(); // low-poly facetado (pedido do usuário, 12/dez)
+  const geo = new THREE.IcosahedronGeometry(R, 12).toNonIndexed(); // liso, com facetas bem sutis
   const cores = [], p = new THREE.Vector3();
-  const verdes = [new THREE.Color(0x4f9e4a), new THREE.Color(0x63b35a), new THREE.Color(0x3f8a44), new THREE.Color(0x74c26a)];
+  const verdes = [new THREE.Color(0x5c9e5a), new THREE.Color(0x6aad66), new THREE.Color(0x528f52), new THREE.Color(0x77b872)];
   for (let i = 0; i < geo.attributes.position.count; i++) {
     p.fromBufferAttribute(geo.attributes.position, i);
     const n = 0.5 + 0.25 * Math.sin(p.x * 0.9 + p.z * 0.7) + 0.25 * Math.cos(p.y * 1.1 - p.x * 0.5);
@@ -53,7 +53,7 @@ export function construir(THREE, kit) {
   };
 
   // ---------------- a pedra onde o Elam senta (lisa, arredondada) ----------------
-  const pedraGeo = new THREE.IcosahedronGeometry(1, 1); // pedra facetada, tipo bloco
+  const pedraGeo = new THREE.IcosahedronGeometry(1, 3);
   const pp = pedraGeo.attributes.position;
   for (let i = 0; i < pp.count; i++) {
     p.fromBufferAttribute(pp, i);
@@ -61,12 +61,14 @@ export function construir(THREE, kit) {
     pp.setXYZ(i, p.x * k, p.y * k, p.z * k);
   }
   pedraGeo.computeVertexNormals();
-  const matPedra = new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.9, flatShading: true });
-  const pedra = new THREE.Mesh(pedraGeo, matPedra);
-  pedra.scale.set(1.0, 0.5, 0.78);
-  pedra.position.set(0, 0.16, -0.45); // topo ≈ 0.62
+  const matPedra = new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.9 });
+  const matBloco = new THREE.MeshStandardMaterial({ color: 0x9d97b5, roughness: 0.9 });
+  const pedra = kit.box(1.75, 0.66, 1.1, 0, { material: matBloco, radius: 0.16 }); // bloco liso e arredondado
+  pedra.position.set(0, 0.29, -0.5); // topo ≈ 0.62
   pedra.castShadow = pedra.receiveShadow = true;
   root.add(pedra);
+  const degrau = kit.box(0.6, 0.3, 0.55, 0, { material: matBloco, radius: 0.1 });
+  degrau.position.set(0.95, 0.12, 0.05); degrau.rotation.y = -0.25; degrau.castShadow = true; root.add(degrau);
   // pedrinhas lisas espalhadas
   for (const [x, z, s] of [[-2.4, 0.9, 0.28], [2.6, -0.6, 0.22], [1.6, 1.9, 0.16], [-1.5, -2.2, 0.24], [3.2, 1.4, 0.18], [-3.3, -0.8, 0.2]]) {
     const m = new THREE.Mesh(pedraGeo, matPedra);
@@ -77,22 +79,25 @@ export function construir(THREE, kit) {
   }
 
   // ---------------- grama que balança (tufos finos instanciados) ----------------
-  const laminaGeo = new THREE.ConeGeometry(0.06, 0.5, 4, 1);
-  laminaGeo.translate(0, 0.25, 0); // base no chão
-  const NG = 420; // tufos grossos e esparsos
-  const grama = new THREE.InstancedMesh(laminaGeo, new THREE.MeshStandardMaterial({ roughness: 0.85, flatShading: true }), NG);
+  // folhinha macia: cápsula achatada e curta (nada pontudo)
+  const laminaGeo = new THREE.CapsuleGeometry(0.035, 0.14, 4, 8);
+  laminaGeo.scale(1, 1, 0.45); laminaGeo.translate(0, 0.1, 0);
+  const NG = 150; // poucos tufinhos espalhados (3 folhinhas cada = 50 tufos)
+  const grama = new THREE.InstancedMesh(laminaGeo, new THREE.MeshStandardMaterial({ roughness: 0.85 }), NG);
   grama.castShadow = false;
   const laminas = [];
-  const tonsG = [0x4f9e4a, 0x63b35a, 0x3f8a44, 0x7cc46e, 0x56a85a];
+  const tonsG = [0x5fa35a, 0x6fb368, 0x7cbd72, 0x569a52];
   const cor = new THREE.Color();
+  let tx = 0, tz = 0;
   for (let i = 0; i < NG; i++) {
     let x, z;
-    do { const a = r() * 6.283, d = Math.sqrt(r()) * 5.6; x = Math.cos(a) * d; z = Math.sin(a) * d; }
-    while (Math.abs(x) < 1.0 && z > -1.0 && z < 0.2); // não nascer embaixo da pedra/do Elam
+    if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
+      while (Math.abs(tx) < 1.4 && tz > -1.3 && tz < 0.6); }
+    x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
-    const esc = 0.5 + r() * 0.8;
-    laminas.push({ pos, q, nrm, esc, giro: r() * 6.28, fase: r() * 6.28 + x * 0.6 + z * 0.4 });
+    const esc = 1.0 + r() * 0.6;
+    laminas.push({ pos, q, nrm, esc, giro: (i % 3) * 2.1 + r() * 0.4, incl: 0.35, fase: r() * 0.5 + tx * 0.6 + tz * 0.4 });
     grama.setColorAt(i, cor.setHex(tonsG[Math.floor(r() * tonsG.length)]));
   }
   root.add(grama);
@@ -127,12 +132,16 @@ export function construir(THREE, kit) {
         float fbm(vec3 p){ float a=.5, s=0.; for(int i=0;i<5;i++){ s+=a*n3(p); p*=2.03; a*=.5; } return s; }
         void main(){
           vec3 d = normalize(vDir); float y = d.y;
-          vec3 baixo = vec3(0.16,0.10,0.34), meio = vec3(0.22,0.12,0.42), alto = vec3(0.10,0.07,0.26), roxo = vec3(0.34,0.16,0.52);
+          vec3 baixo = vec3(0.09,0.06,0.24), meio = vec3(0.14,0.08,0.32), alto = vec3(0.04,0.04,0.16), roxo = vec3(0.24,0.10,0.40);
           vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
           c = mix(c, roxo, smoothstep(0.45, 0.85, nuv) * 0.6);
-          c += vec3(0.12,0.08,0.20) * smoothstep(0.6, 0.95, nuv2) * 0.5;
+          // núcleo da galáxia: brilho suave e quente atrás do Elam
+          vec3 nucleo = normalize(vec3(0.05, 0.38, -1.0));
+          float g = max(dot(d, nucleo), 0.0);
+          c += vec3(1.0, 0.85, 0.7) * pow(g, 90.0) * 0.8 + vec3(0.45, 0.28, 0.65) * pow(g, 22.0) * 0.25;
+          c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
           gl_FragColor = vec4(c, 1.0);
         }`,
     })
@@ -141,13 +150,13 @@ export function construir(THREE, kit) {
   root.add(ceu);
 
   // estrelas (as mesmas da ilha antiga: pontinhos cintilantes)
-  const NE = 1500;
+  const NE = 900;
   const pos = new Float32Array(NE * 3), tam = new Float32Array(NE), fase = new Float32Array(NE), corE = new Float32Array(NE * 3);
-  const paleta = [[1, 1, 1], [0.7, 0.8, 1], [1, 0.85, 0.5], [0.85, 0.7, 1]];
+  const paleta = [[1, 1, 1], [0.85, 0.85, 1], [0.95, 0.9, 1], [0.85, 0.75, 1]];
   for (let i = 0; i < NE; i++) {
     const u = r() * 2 - 1, a = r() * 6.283, s = Math.sqrt(1 - u * u);
     pos.set([Math.cos(a) * s * 250, u * 250, Math.sin(a) * s * 250], i * 3);
-    tam[i] = r() < 0.06 ? 6 + r() * 5 : 1.6 + r() * 3; fase[i] = r() * 50;
+    tam[i] = r() < 0.12 ? 9 + r() * 10 : 2 + r() * 3.5; fase[i] = r() * 50;
     corE.set(paleta[Math.floor(r() * paleta.length)], i * 3);
   }
   const ge = new THREE.BufferGeometry();
@@ -161,7 +170,7 @@ export function construir(THREE, kit) {
     vertexShader: `attribute float tam; attribute float fase; attribute vec3 cor; uniform float uT; uniform float uEsc; varying vec3 vC; varying float vA;
       void main(){ vC = cor; vA = 0.55 + 0.45*sin(uT*1.7 + fase); gl_PointSize = tam * uEsc; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
     fragmentShader: `varying vec3 vC; varying float vA;
-      void main(){ vec2 q = gl_PointCoord - 0.5; float a = smoothstep(0.5, 0.15, length(q)); gl_FragColor = vec4(vC * vA * a * 1.3, 1.0); }`,
+      void main(){ vec2 q = gl_PointCoord - 0.5; float a = exp(-dot(q,q) * 22.0); gl_FragColor = vec4(vC * vA * a * 0.9, 1.0); }`,
   });
   const estrelas = new THREE.Points(ge, matE);
   estrelas.renderOrder = -9;
@@ -220,7 +229,7 @@ export function construir(THREE, kit) {
     // grama balançando: vento suave que passa em ondas
     for (let i = 0; i < NG; i++) {
       const L = laminas[i];
-      const vento = Math.sin(t * 1.8 + L.fase) * 0.22 + Math.sin(t * 3.1 + L.fase * 1.7) * 0.06;
+      const vento = L.incl + Math.sin(t * 1.6 + L.fase) * 0.12 + Math.sin(t * 2.7 + L.fase * 1.7) * 0.04;
       qs.setFromAxisAngle(eixoX, vento);
       Qv.copy(L.q).multiply(new THREE.Quaternion().setFromAxisAngle(um.set(0, 1, 0), L.giro)).multiply(qs);
       Mx.compose(L.pos, Qv, Sv.set(L.esc, L.esc, L.esc));

@@ -8,9 +8,9 @@
 > "Miguel" virou meme ruim nos EUA ("Miguel Phonk"). Selo **ELAM & GOD**, etiqueta **ELAM**, e Deus o chama de "Elam".
 > Nos roteiros novos use `Elam (emoção): …`. O id interno na engine continua `miguel`. Onde este arquivo diz "Miguel",
 > leia "Elam". O perfil novo terá personagem, gráficos, cenário, música e vozes NOVOS (em definição).
-> **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde em LOW-POLY suave (facetado, fosco,
-> sem quadradinhos), tufos de grama grossos e esparsos que balançam, SEM árvore, Elam sentado numa pedra facetada; céu ROXO/violeta
-> suave com estrelas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
+> **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde LISO (facetas bem sutis), estilo
+> 'liso, simples, não agressivo': POUCOS tufinhos de grama pequenos e macios (nada pontudo/enorme), SEM árvore, Elam sentado num
+> BLOCO de pedra liso e arredondado com degrauzinho; céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
 > Referência de clima enviada pelo usuário (outro canal): copiar só a atmosfera, nunca objetos/personagens. O boneco do Elam será um pouco mais ARREDONDADO que o do Miguel (em criação).
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
 > **ilha no espaço**, com tons novos no fundo e na ilha. Estilo gráfico novo em teste (low-poly / massinha / voxel com nova paleta).
