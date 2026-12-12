@@ -88,6 +88,8 @@ export function construir(THREE, kit) {
   // 12/dez/2026: o usuário escolheu a variante C para o ELAM (perfil novo) → padrão. "miguel" = visual original.
   const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || "c"] || null;
   C = VAR ? { ...COR, ...VAR.cores } : COR;
+  const COR_CAB = { mel: [0xc8944a, 0xd0a058, 0xbf8a42], claro: [0xe0b868, 0xe8c478, 0xd6ad5c], escuro: [0xa8743a, 0xb07c40, 0x9a6a34], ruivo: [0xc0703a, 0xc87a42, 0xb46434] };
+  if (VAR && typeof window !== "undefined" && window.ELAM_CABELO_COR && COR_CAB[window.ELAM_CABELO_COR]) C = { ...C, cabelo: COR_CAB[window.ELAM_CABELO_COR] };
   const ARRED = VAR ? VAR.arred : 1;
   const ESTILO = VAR ? ((typeof window !== "undefined" && window.ELAM_CABELO) || VAR.cabelo) : "cacheado";
   // o raio do roundedBox é relativo ao cubo unitário (antes de escalar): até ~0.4 fica bem redondinho
@@ -269,6 +271,28 @@ export function construir(THREE, kit) {
         cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
         cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
       }
+    } else if (ESTILO.startsWith("bag")) { // variações do BAGUNÇADO (escolhido): topo, franja e direção diferentes
+      const VB = {
+        bag1: { topo: [[-0.3, 0.2, 0.12], [-0.05, 0.28, 0.16], [0.22, 0.18, 0.13], [0.3, -0.12, 0.1], [-0.2, -0.15, 0.14], [0.06, -0.05, 0.18]],
+                franja: [[-0.33, 0.9, 0.24, 0.24], [-0.08, 0.93, 0.22, 0.18], [0.16, 0.88, 0.2, 0.28], [0.36, 0.94, 0.16, 0.14]] }, // mais baixo
+        bag2: { topo: [[-0.3, 0.2, 0.24], [-0.05, 0.28, 0.32], [0.22, 0.18, 0.26], [0.34, -0.1, 0.2], [-0.2, -0.15, 0.28], [0.08, -0.05, 0.36]],
+                franja: [[-0.33, 0.9, 0.24, 0.24], [-0.08, 0.93, 0.22, 0.18], [0.16, 0.88, 0.2, 0.28], [0.36, 0.94, 0.16, 0.14]] }, // mais volume
+        bag3: { topo: [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26]],
+                franja: [[-0.3, 0.86, 0.3, 0.34], [-0.02, 0.88, 0.26, 0.28], [0.24, 0.85, 0.26, 0.34]] }, // franja mais comprida
+        bag4: { topo: [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26]],
+                franja: [[-0.38, 0.88, 0.22, 0.3], [-0.16, 0.9, 0.24, 0.26], [0.06, 0.93, 0.2, 0.18]] }, // franja jogada pra um lado
+        bag5: { topo: [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26]],
+                franja: [[-0.25, 0.95, 0.2, 0.12], [0.05, 0.96, 0.24, 0.1], [0.3, 0.95, 0.2, 0.12]] }, // franja curtinha (testa à mostra)
+        bag6: { topo: [[-0.34, 0.24, 0.2], [-0.12, 0.3, 0.26], [0.1, 0.3, 0.3], [0.3, 0.2, 0.22], [-0.25, 0.0, 0.24], [0.0, 0.05, 0.3], [0.25, 0.0, 0.22], [-0.15, -0.25, 0.18], [0.15, -0.25, 0.2]],
+                franja: [[-0.33, 0.9, 0.24, 0.24], [-0.08, 0.93, 0.22, 0.18], [0.16, 0.88, 0.2, 0.28], [0.36, 0.94, 0.16, 0.14]] }, // mais mechas (bem bagunçado)
+        bag7: { topo: [[-0.22, 0.1, 0.22], [0.0, 0.2, 0.3], [0.22, 0.1, 0.24], [0.0, -0.12, 0.26]],
+                franja: [[-0.28, 0.9, 0.3, 0.24], [0.02, 0.92, 0.26, 0.2], [0.3, 0.9, 0.26, 0.24]] }, // mechas maiores, mais simples
+        bag8: { topo: [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26]],
+                franja: [[-0.33, 0.9, 0.24, 0.24], [-0.08, 0.93, 0.22, 0.18], [0.16, 0.88, 0.2, 0.28], [0.36, 0.94, 0.16, 0.14]], lados: true }, // com costeletas mais cheias
+      }[ESTILO] || {};
+      for (const [x, z, h] of VB.topo || []) cabelo.add(x, topo + 0.12 + h / 2, z, 0.3, h, 0.3, cor());
+      for (const [x, y, w, h] of VB.franja || []) cabelo.add(x, HH * y, HD / 2 + 0.04, w, h, 0.1, cor());
+      if (VB.lados) for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.07) * lado, HH * 0.76, 0.08, 0.14, HH * 0.36, 0.5, cor());
     } else if (ESTILO === "cachinhos") { // cachinhos pequenos por todo o topo
       for (let i = -2; i <= 2; i++) for (let k = -2; k <= 2; k++) cabelo.add(i * 0.2, topo + 0.12 + ((i * 7 + k * 3 + 10) % 3) * 0.035, k * 0.19, 0.2, 0.2, 0.2, cor());
       for (let i = -2; i <= 2; i++) cabelo.add(i * 0.2, HH * 0.92, HD / 2 + 0.04, 0.18, 0.18, 0.12, cor());

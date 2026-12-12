@@ -24,7 +24,7 @@ fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html><html><head><meta
 <script type="importmap">{ "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }</script>
 <style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
 <canvas id="c"></canvas>
-<script>window.ELAM_LADO = ${JSON.stringify(process.env.LADO || "")}; window.ELAM_BONECO = ${JSON.stringify(process.env.BONECO || "")}; window.ELAM_CABELO = ${JSON.stringify(process.env.CABELO || "")};</script>
+<script>window.ELAM_LADO = ${JSON.stringify(process.env.LADO || "")}; window.ELAM_BONECO = ${JSON.stringify(process.env.BONECO || "")}; window.ELAM_CABELO = ${JSON.stringify(process.env.CABELO || "")}; window.ELAM_CABELO_COR = ${JSON.stringify(process.env.CABCOR || "")};</script>
 <script type="module">
 import * as THREE from "three";
 import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
@@ -129,7 +129,7 @@ REACOES.forEach((n, i) => {
 });
 // cabelo do Elam (CABELO=<estilo> SO=cabelo node tools/imagens.mjs): frente e 3/4
 window.TOMADAS["cabelo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
-  olhar(V(0.0, 2.5, 4.9), V(0, 2.0, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+  olhar(V(0.0, 2.9, 5.3), V(0, 2.4, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 for (const gn of ["explicar", "surpresa", "esperto", "abrir"]) window.TOMADAS["bracos-" + gn] = () => { mE.atualizar(1, { e: expressao("atento"), g: gesto(gn), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
   olhar(V(-0.8, 2.3, 6.6), V(0, 1.6, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["corpo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
@@ -137,7 +137,7 @@ window.TOMADAS["corpo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso
 window.TOMADAS["corpo-lado"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(-6.2, 2.2, 2.6), V(0, 1.5, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["cabelo-34"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
-  olhar(V(-3.0, 2.8, 4.0), V(0, 2.05, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+  olhar(V(-3.2, 3.2, 4.3), V(0, 2.45, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 // expressões
 const EXPR = ["neutro", "sorriso", "alegria", "risada", "surpresa", "espanto", "tristeza", "preocupacao", "medo", "curioso", "pensativo", "esperto", "confuso", "vergonha", "lembrando", "paz"];
 EXPR.forEach((e, i) => {
