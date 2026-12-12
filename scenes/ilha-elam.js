@@ -19,6 +19,10 @@ export function construir(THREE, kit) {
     roxo: { baixo: "vec3(0.15,0.10,0.34)", meio: "vec3(0.20,0.12,0.43)", alto: "vec3(0.08,0.08,0.26)", neb: "vec3(0.31,0.15,0.50)", v1: "vec3(0.45,0.18,0.75)", v2: "vec3(0.2,0.3,0.95)", brilho: "vec3(0.5,0.4,0.9)", hemi: 0x8a80ff },
     azul: { baixo: "vec3(0.06,0.14,0.36)", meio: "vec3(0.08,0.18,0.46)", alto: "vec3(0.03,0.07,0.24)", neb: "vec3(0.10,0.24,0.52)", v1: "vec3(0.25,0.45,0.95)", v2: "vec3(0.35,0.7,1.0)", brilho: "vec3(0.6,0.8,1.0)", hemi: 0x7fa8ff },
     azulclaro: { baixo: "vec3(0.12,0.26,0.52)", meio: "vec3(0.16,0.34,0.64)", alto: "vec3(0.07,0.15,0.38)", neb: "vec3(0.2,0.4,0.72)", v1: "vec3(0.4,0.6,1.0)", v2: "vec3(0.5,0.8,1.0)", brilho: "vec3(0.7,0.85,1.0)", hemi: 0x8fb8ff },
+    // (12/dez) mistura roxo + azul: dois gradientes. misto = roxo embaixo -> azul em cima; misto2 = diagonal (roxo à esquerda, azul à direita)
+    misto: { baixo: "vec3(0.20,0.10,0.40)", meio: "vec3(0.15,0.13,0.46)", alto: "vec3(0.04,0.09,0.30)", neb: "vec3(0.28,0.16,0.52)", v1: "vec3(0.48,0.20,0.80)", v2: "vec3(0.25,0.5,1.0)", brilho: "vec3(0.6,0.6,1.0)", hemi: 0x8494ff },
+    misto2: { baixo: "vec3(0.17,0.10,0.37)", meio: "vec3(0.21,0.12,0.45)", alto: "vec3(0.09,0.08,0.28)", neb: "vec3(0.30,0.15,0.50)", v1: "vec3(0.48,0.20,0.80)", v2: "vec3(0.25,0.5,1.0)", brilho: "vec3(0.6,0.6,1.0)", hemi: 0x8494ff,
+      b2: "vec3(0.06,0.15,0.40)", m2: "vec3(0.08,0.19,0.50)", a2: "vec3(0.03,0.07,0.26)", eixo2: "vec3(-0.75,0.45,-0.2)" },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
   const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "roxo"] || CEUS.roxo; // (12/dez) céu azul NÃO aprovado: fica o roxo
@@ -371,6 +375,8 @@ export function construir(THREE, kit) {
           vec3 d = normalize(vDir); float y = d.y;
           vec3 baixo = ${CEU.baixo}, meio = ${CEU.meio}, alto = ${CEU.alto}, roxo = ${CEU.neb}; // cores do céu (CEU, 12/dez)
           vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
+          ${CEU.b2 ? `{ vec3 c2 = mix(${CEU.b2}, ${CEU.m2}, smoothstep(-0.3, 0.2, y)); c2 = mix(c2, ${CEU.a2}, smoothstep(0.3, 0.95, y));
+            c = mix(c, c2, smoothstep(-0.55, 0.55, dot(d, normalize(${CEU.eixo2})))); }` : ""}
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
           c = mix(c, roxo, smoothstep(0.45, 0.85, nuv) * 0.6);
