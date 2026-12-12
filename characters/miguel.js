@@ -271,6 +271,22 @@ export function construir(THREE, kit) {
         cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
         cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
       }
+    } else if (ESTILO.startsWith("bagcheio")) { // o BAGUNÇADO escolhido (nº 5), agora PREENCHIDO: casco fechado + mechas por cima, sem falhas
+      const curto = ESTILO === "bagcheio3", sim = ESTILO === "bagcheio2";
+      const B = 0.14, F = 0.12, k = curto ? 0.65 : 1;
+      cabelo.add(0, topo + B / 2 - 0.02, -0.01, W2 + 0.02, B, D2 + 0.02, cor());                          // calota cheia
+      cabelo.add(0, topo - F / 2 + 0.02, HD / 2 + 0.04, W2 + 0.02, F, 0.12, cor());                       // faixa da testa contínua
+      const yBaixo = HH * 0.56, yAlto = topo + B * 0.6, hL = yAlto - yBaixo;
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.05) * lado, yBaixo + hL / 2, -0.02, 0.13, hL, D2 + 0.02, cor());
+      cabelo.add(0, HH * 0.5 + (yAlto - HH * 0.5) / 2, -HD / 2 - 0.05, W2 + 0.02, yAlto - HH * 0.5, 0.13, cor());
+      // mechas bagunçadas no topo (as mesmas do nº 5), assentadas na calota
+      const topoM = sim ? [[-0.3, 0.18, 0.2], [0.3, 0.18, 0.2], [-0.1, 0.26, 0.26], [0.1, 0.26, 0.26], [-0.22, -0.14, 0.2], [0.22, -0.14, 0.2], [0, 0.02, 0.28]]
+                        : [[-0.3, 0.2, 0.16], [-0.05, 0.28, 0.24], [0.22, 0.18, 0.18], [0.34, -0.1, 0.14], [-0.2, -0.15, 0.2], [0.08, -0.05, 0.26], [-0.34, -0.05, 0.14], [0.2, -0.28, 0.16]];
+      for (const [x, z, h] of topoM) cabelo.add(x, topo + B - 0.04 + (h * k) / 2, z, 0.3, h * k + 0.04, 0.3, cor());
+      // franja bagunçada colada na faixa (pontas de comprimentos diferentes, sem buracos entre elas)
+      const fr = sim ? [0.18, 0.26, 0.2, 0.2, 0.26, 0.18] : [0.22, 0.16, 0.26, 0.14, 0.24, 0.12];
+      const wD = (W2 + 0.02) / fr.length;
+      fr.forEach((h, i) => cabelo.add(-(W2 + 0.02) / 2 + wD * (i + 0.5), topo - F + 0.04 - (h * k) / 2, HD / 2 + 0.045, wD + 0.003, h * k + 0.04, 0.11, cor()));
     } else if (ESTILO.startsWith("cheio")) { // CHEIOS e simétricos (sem falhas): base contínua + franja dentada colada + textura no topo
       const VC = {
         cheio1: { base: 0.12, faixa: 0.12, dentes: [0.06, 0.09, 0.07, 0.09, 0.06], tex: 0.0 },               // curto liso
