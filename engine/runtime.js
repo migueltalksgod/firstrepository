@@ -54,6 +54,18 @@ export async function iniciar(ep, canvas, base) {
       if (f.personagem === id) {
         const e = nomeExpressao(f.emocao) || "neutro";
         te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e) });
+        // ELAM (12/dez/2026): troca de expressão DURANTE a fala (nas pausas entre frases, ou a cada ~2,6 s),
+        // variando em torno da emoção da fala e voltando a ela
+        if ((window.ELAM_BONECO || "c") !== "miguel" && f.fim - f.inicio > 3.2) {
+          const VARIA = { curioso: ["duvida", "pensativo", "curioso"], preocupacao: ["tristeza", "duvida", "preocupacao"],
+            confuso: ["duvida", "pensativo", "confuso"], tristeza: ["preocupacao", "pensativo", "tristeza"],
+            alegria: ["sorriso", "alegria"], sorriso: ["alegria", "sorriso"], surpresa: ["curioso", "surpresa"],
+            pensativo: ["duvida", "pensativo"], duvida: ["pensativo", "curioso", "duvida"] };
+          const lista = VARIA[e] || ["pensativo", e];
+          let marcas = (f.cortes || []).filter((c) => c > f.inicio + 1.2 && c < f.fim - 0.8);
+          if (!marcas.length) for (let c = f.inicio + 2.6; c < f.fim - 1.0; c += 2.6) marcas.push(c);
+          marcas.forEach((c, k) => te.push({ t: c, v: expressao(lista[k % lista.length]), transicao: 0.55 }));
+        }
         tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
         if (e === "risada") risos.push([f.inicio, f.fim]);
         const fimSegurar = f.fim + 0.7;

@@ -20,7 +20,8 @@ export const PLANOS = {
     const u2 = Math.min(1, u * 1.08);
     const k = u2 * (0.6 + 0.4 * u2 * (3 - 2 * u2)) ;
     const de = v(THREE, -1.5, 0.5, 7.4), ate = v(THREE, -0.75, 0.15, 4.3);
-    const alvoDe = v(THREE, 0.15, 0.05, 0), alvoAte = v(THREE, 0, -0.5, 0);
+    // ELAM: o alvo fica mais alto para o rosto ficar mais baixo no quadro, abaixo do título-gancho do topo
+    const alvoDe = ELAM() ? v(THREE, 0.15, 0.55, 0) : v(THREE, 0.15, 0.05, 0), alvoAte = ELAM() ? v(THREE, 0, 0.1, 0) : v(THREE, 0, -0.5, 0);
     return {
       pos: a.rosto.clone().add(de.lerp(ate, k)),
       alvo: a.rosto.clone().add(alvoDe.lerp(alvoAte, k)),
