@@ -13,7 +13,7 @@ const BASE = {
   smile: 0, open: 0, mouthW: 1,
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
-  eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
+  eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, ladoSorriso: 0, onda: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -24,13 +24,13 @@ export const EXPRESSOES = {
   risada: { smile: 1, happy: 1, open: 0.5, bLy: 0.05, bRy: 0.05, tilt: 0.06 },
   surpresa: { bLy: 0.09, bRy: 0.09, wide: 0.6, open: 0.35, mouthW: 0.6, nod: -0.05 },
   espanto: { bLy: 0.12, bRy: 0.12, wide: 1, open: 0.6, mouthW: 0.7, nod: -0.08 },
-  tristeza: { bLr: 0.3, bRr: 0.3, bLy: 0.01, bRy: 0.01, smile: -0.6, eye: 0.85, nod: 0.08 },
-  preocupacao: { bLr: 0.28, bRr: 0.28, bLy: 0.03, bRy: 0.03, smile: -0.3, mouthW: 0.8 },
+  tristeza: { bLr: 0.3, bRr: 0.3, bLy: 0.01, bRy: 0.01, smile: -0.6, eye: 0.85, nod: 0.08, onda: 0.35 },
+  preocupacao: { bLr: 0.28, bRr: 0.28, bLy: 0.03, bRy: 0.03, smile: -0.3, mouthW: 0.8, onda: 0.5 },
   medo: { bLr: 0.35, bRr: 0.35, bLy: 0.08, bRy: 0.08, wide: 0.8, open: 0.25, smile: -0.5, mouthW: 0.8 },
   curioso: { bLy: 0.07, bRy: 0.0, bRr: -0.08, tilt: -0.08, mouthW: 0.8 },
   pensativo: { bLy: -0.01, bRy: 0.05, bLr: -0.1, bRr: 0.12, eye: 0.85, smile: -0.1, mouthW: 0.8, tilt: 0.05 },
-  esperto: { bLy: 0.08, bRy: -0.02, bRr: -0.18, smile: 0.65, eye: 0.82, tilt: 0.07 },
-  confuso: { bLy: 0.08, bRy: -0.02, bLr: 0.15, bRr: -0.15, smile: -0.2, tilt: -0.1 },
+  esperto: { bLy: 0.08, bRy: -0.02, bRr: -0.18, smile: 0.65, eye: 0.82, tilt: 0.07, ladoSorriso: 0.6 },
+  confuso: { bLy: 0.08, bRy: -0.02, bLr: 0.15, bRr: -0.15, smile: -0.2, tilt: -0.1, onda: 0.7, mouthW: 0.75 },
   determinacao: { bLr: -0.25, bRr: -0.25, bLy: -0.02, bRy: -0.02, smile: -0.1 },
   paz: { happy: 1, smile: 0.6, bLy: 0.01, bRy: 0.01 },
   vergonha: { bLr: 0.2, bRr: 0.2, blush: 1, smile: 0.2, eye: 0.85, nod: 0.06 },
@@ -41,10 +41,10 @@ export const EXPRESSOES = {
   brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
   bravo: { bLr: -0.35, bRr: -0.35, bLy: -0.03, bRy: -0.03, smile: -0.45, mouthW: 0.85, eye: 0.9 },
   // ---- novas (pedido do usuário: mais gestos de rosto) ----
-  desconfiado: { bLy: 0.06, bRy: -0.03, bLr: 0.05, bRr: -0.25, eye: 0.62, eyeR: 0.8, mx: 0.03, smile: -0.12, mouthW: 0.7 },
-  ironico: { bLy: 0.09, bRy: -0.01, bRr: -0.12, smile: 0.5, mx: -0.035, eye: 0.78, mouthW: 0.85, tilt: 0.05 },
+  desconfiado: { bLy: 0.06, bRy: -0.03, bLr: 0.05, bRr: -0.25, eye: 0.62, eyeR: 0.8, mx: 0.03, smile: -0.12, mouthW: 0.7, ladoSorriso: -0.5 },
+  ironico: { bLy: 0.09, bRy: -0.01, bRr: -0.12, smile: 0.5, mx: -0.035, eye: 0.78, mouthW: 0.85, tilt: 0.05, ladoSorriso: 0.9 },
   emburrado: { bLr: -0.32, bRr: -0.32, bLy: -0.03, bRy: -0.03, smile: -0.55, mouthW: 0.55, eye: 0.88, blush: 0.25, nod: 0.03 },
-  duvida: { bLy: 0.12, bRy: -0.02, bRr: -0.1, mx: 0.035, mouthW: 0.6, smile: -0.15, eyeL: 1.08, eyeR: 0.85, tilt: -0.06 },
+  duvida: { bLy: 0.12, bRy: -0.02, bRr: -0.1, mx: 0.035, mouthW: 0.6, smile: -0.15, eyeL: 1.08, eyeR: 0.85, tilt: -0.06, ladoSorriso: -0.6 },
   admirado: { bLy: 0.1, bRy: 0.1, wide: 0.6, open: 0.45, mouthW: 0.5, shine: 0.55, smile: 0.2, nod: -0.05 },
   aliviado: { happy: 0.85, smile: 0.55, bLr: 0.18, bRr: 0.18, bLy: 0.02, bRy: 0.02, nod: 0.05 },
   timido: { smile: 0.5, blush: 0.75, eye: 0.82, bLr: 0.15, bRr: 0.15, mx: -0.015, nod: 0.05 },
@@ -65,6 +65,10 @@ export const EXPRESSOES = {
   el_eu: { bLy: 0.13, bRy: 0.13, wide: 0.45, smile: 0.05, mouthW: 0.55, open: 0.15, tilt: -0.06 },
   el_piscadinha: { smile: 0.85, mx: -0.03, eyeL: 1.0, eyeR: 0.05, bLy: 0.07, bRy: -0.02, tilt: 0.08 },
   el_coracao: { smile: 0.6, shine: 1, bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, nod: 0.04 },
+  // "levei vantagem" (sorriso de canto, olhos meio fechados, uma sobrancelha erguida, queixo pra cima) — com braços cruzados
+  el_vantagem: { bLy: 0.11, bRy: -0.03, bRr: -0.16, eye: 0.68, smile: 0.5, mx: -0.03, ladoSorriso: 1, tilt: 0.07, nod: -0.09 },
+  // vergonha (bochechas coradas, olhos pra baixo, boquinha ondulada)
+  el_vergonha: { bLr: 0.26, bRr: 0.26, bLy: 0.02, bRy: 0.02, blush: 1, eye: 0.8, smile: 0.1, onda: 1, mouthW: 0.7, olhoY: -0.035, nod: 0.12 },
   // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
@@ -137,7 +141,7 @@ export const GESTO_DA_EXPRESSAO = {
   curioso: "explicar", surpresa: "surpresa", espanto: "surpresa", esperto: "esperto",
   pensativo: "queixo", lembrando: "queixo", risada: "rir", medo: "medo", assustado: "medo",
   confuso: "encolher", vergonha: "peito",
-  emburrado: "cruzados", desconfiado: "cruzados", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
+  emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
 export function gesto(nome) {
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };

@@ -44,6 +44,11 @@
 > queixo gira um pouco, corpoFixo aproxima); cabeça: falando, acena e vira mais (acompanha a voz); no FIM DE UMA PERGUNTA inclina a cabeça de
 > lado e sobe o queixo; na 1ª PERGUNTA ele SEMPRE levanta UM braço (`el_pergunta`, `soUm` = o outro não espelha); ouvindo falas longas de
 > Deus, olha pro lado por ~1,6 s tentando entender e volta.
+> **Elam v6 — mais VIDA no rosto (12/dez/2026)**: expressões com mais FORÇA (sobrancelhas ×1,6, sorriso/olhos/boca mais marcados, bloco VAR em
+> `atualizar`); sobrancelhas ficam À FRENTE da franja (senão a franja escondia a sobrancelha erguida da dúvida); bocas por situação: sorriso de
+> canto (`ladoSorriso`: irônico, esperto, "levei vantagem"; negativo em dúvida/desconfiado) e boca ondulada (`onda`: vergonha, confuso,
+> preocupação, tristeza); novas `el_vantagem` ("levei vantagem", com BRAÇOS CRUZADOS) e `el_vergonha` (corado, olhos pra baixo, boca ondulada).
+> Braços cruzados também em `desconfiado`/`emburrado`. Folhas: `entregas/elam-expressoes-rostos.png`, `entregas/elam-expressoes-fortes.png`.
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.

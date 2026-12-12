@@ -448,6 +448,13 @@ export function construir(THREE, kit) {
   // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
   const MAO_BOCA = { rx: -1.52, rz: 0.42, re: 0.55, ry: 0 };
   function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null, pulso = 0 }) {
+    if (VAR) {
+      // ELAM (12/dez/2026): expressões com mais FORÇA (sobrancelhas, sorriso, olhos e boca mais marcados)
+      const K = 1.6;
+      e = { ...e, bLy: (e.bLy || 0) * K, bRy: (e.bRy || 0) * K, bLr: (e.bLr || 0) * 1.4, bRr: (e.bRr || 0) * 1.4,
+            smile: Math.max(-1, Math.min(1, (e.smile || 0) * 1.25)), wide: (e.wide || 0) * 1.3, mx: (e.mx || 0) * 1.3,
+            ladoSorriso: (e.ladoSorriso || 0) * 1.2, tilt: (e.tilt || 0) * 1.3 };
+    }
     if (VAR && window.ELAM_JEITO) { // DESLIGADO (12/dez): o usuário quer o Elam com as MESMAS ações/movimentos do Miguel
       // ---- jeito próprio do ELAM (12/dez/2026): pisca mais (às vezes duas vezes), fica curioso, "incha" nas reações ----
       piscada = Math.max(piscada, piscarElam(t));
@@ -540,6 +547,12 @@ export function construir(THREE, kit) {
       o.arco.scale.setScalar(Math.max(0.0001, feliz));
       o.arco.position.y = -0.02;
       o.sob.position.y = 0.2 + (o.lado === 1 ? e.bLy : e.bRy) + e.wide * 0.02;
+      if (VAR) {
+        // ELAM: a franja cobre a testa — a sobrancelha fica um pouco mais baixa e À FRENTE do cabelo,
+        // para a sobrancelha erguida (dúvida/surpresa) aparecer sempre
+        o.sob.position.y = 0.15 + Math.min(0.13, (o.lado === 1 ? e.bLy : e.bRy)) + e.wide * 0.02;
+        o.sob.position.z = 0.1;
+      }
       // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
       const rr = o.lado === 1 ? e.bLr : e.bRr;
       o.sob.rotation.z = -rr * o.lado;
@@ -560,10 +573,14 @@ export function construir(THREE, kit) {
     bocaDentro.position.y = bocaMeio.position.y;
     bocaDentro.position.z = 0.002;
     const sobe = e.smile * 0.03;
+    const ls = e.ladoSorriso || 0, ond = e.onda || 0;
     for (const [c, s] of [[cantoE, 1], [cantoD, -1]]) {
-      c.position.set(s * (w / 2 + 0.018), sobe + bocaMeio.position.y * 0.5, 0);
+      // sorriso de canto (um canto sobe, o outro desce) e boca ondulada (vergonha/preocupação)
+      c.position.set(s * (w / 2 + 0.018), sobe + bocaMeio.position.y * 0.5 + s * ls * 0.028 - ond * 0.012, 0);
       c.scale.set(0.04, 0.035, 0.03);
     }
+    bocaMeio.rotation.z = ls * 0.12 + ond * 0.16 * Math.sin(t * 0.0 + 1);
+    bocaDentro.rotation.z = bocaMeio.rotation.z;
     // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz
     const q = e.bocaQuad || 0;
     if (q > 0) {
