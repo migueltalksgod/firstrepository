@@ -1,0 +1,17 @@
+{
+ "_padrao": {
+  "modelo": "eleven_v4",
+  "miguel": {
+   "estabilidade": 0.45,
+   "similaridade": 0.85
+  },
+  "deus": {
+   "estabilidade": 0.6,
+   "similaridade": 0.85,
+   "voice_id": "CstacWqMhJQlnfLPxRG4"
+  }
+ },
+ "fala01": "[curious] Pai… se o Senhor já sabe de tudo… por que criou gente que nunca vai acreditar no Senhor?",
+ "fala02": "[warmly] Você está perguntando isso… por causa da Emma?",
+ "fala03": "[frustrated] Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. [short pause] O Senhor já sabia que ela seria assim?"
+}

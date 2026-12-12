@@ -239,6 +239,18 @@ export async function iniciar(ep, canvas, base) {
           pitch: w * m.pitchLuz * k * 0.75 + nw * o.pitch + Math.sin(t * 0.29 + 1) * 0.025,
           ex: o.ex + vai * 0.12, ey: o.ey, mao: o.mao,
         };
+        if (window.ELAM_MOV) {
+          // ELAM (12/dez/2026): quando ELE fala, levanta a cabeça meio de lado e olha para o lado (sem esticar o pescoço);
+          // quando Deus responde, a cabeça fica parada (não vira para lugar nenhum) — ele só reage e ouve com atenção.
+          const sm = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+          let w2 = 0;
+          for (const f of falas) if (f.personagem === id) w2 = Math.max(w2, sm(f.inicio - 0.45, f.inicio + 0.35, t) * (1 - sm(f.fim - 0.1, f.fim + 0.7, t)));
+          const lado = Math.sign(m.yawLuz || -1);
+          const fala2 = { yaw: lado * 0.85 + Math.sin(t * 0.55) * 0.07, pitch: -0.32 + Math.sin(t * 0.8 + 1) * 0.025, tilt: lado * -0.16 };
+          const ouve = { yaw: 0.05, pitch: -0.02, tilt: 0 };
+          olhar = { yaw: ouve.yaw + (fala2.yaw - ouve.yaw) * w2, pitch: ouve.pitch + (fala2.pitch - ouve.pitch) * w2,
+                    tilt: fala2.tilt * w2, ex: fala2.yaw * 0.07 * w2, ey: 0, mao: 0, elamMov: 1 };
+        }
       }
       // na cena de ação o personagem é a "lembrança": não fala, só age
       const fala = m.tipo === "acao" ? 0 : falaDe(id, t);

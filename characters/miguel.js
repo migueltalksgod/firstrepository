@@ -358,6 +358,12 @@ export function construir(THREE, kit) {
       // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
       e.tilt * (VAR && window.ELAM_JEITO ? 0.6 : 0.3) + Math.sin(t * 0.53 + 1) * 0.005
     );
+    if (olhar.elamMov) {
+      cabeca.rotation.z += olhar.tilt || 0;
+      // corpo se mexendo sempre, bem suave (balanço leve do tronco)
+      tronco.rotation.z = Math.sin(t * 0.5) * 0.025;
+      tronco.rotation.y = Math.sin(t * 0.37 + 0.6) * 0.035;
+    }
 
     // braços (cada lado com fase diferente — nunca em uníssono)
     // vergonha: mão direita perto da boca (pedido do usuário; único gesto da conversa com o cotovelo dobrado)
@@ -374,6 +380,12 @@ export function construir(THREE, kit) {
       const pp = pose?.pernas?.[i];
       p.coxa.rotation.x = pp ? pp.coxa : PERNA_ESTICADA.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
       p.joelho.rotation.x = pp ? pp.joelho : PERNA_ESTICADA.joelho;
+      if (olhar.elamMov && !pp) {
+        // pés balançando devagar (cada perna num ritmo), sem parar
+        p.coxa.rotation.y = Math.sin(t * 0.9 + p.lado * 1.3) * 0.07;
+        p.coxa.rotation.x += Math.sin(t * 0.7 + p.lado * 2.1) * 0.03;
+        p.joelho.rotation.z = Math.sin(t * 1.1 + p.lado) * 0.08;
+      }
     });
 
     // olhos
@@ -439,7 +451,8 @@ export function construir(THREE, kit) {
       }
       o.material = halo.get(o.material);
     });
-    if (typeof window !== "undefined") window.ELAM_CAM = 1.3; // câmeras da conversa recuam 30% (o Elam é maior)
+    if (typeof window !== "undefined") window.ELAM_CAM = 1.3;
+    if (typeof window !== "undefined") window.ELAM_MOV = true; // movimentos do Elam (cabeça ao falar / parado ouvindo, pés e corpo) // câmeras da conversa recuam 30% (o Elam é maior)
     // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
     root.scale.setScalar(VAR.escala || 1);
     const TS = [1.14, 1.12, 1.08];

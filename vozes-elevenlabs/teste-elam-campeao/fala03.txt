@@ -1,0 +1,1 @@
+{"texto":"[frustrated] Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. [short pause] O Senhor já sabia que ela seria assim?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

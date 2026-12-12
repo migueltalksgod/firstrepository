@@ -1,0 +1,15 @@
+titulo: Teste Elam - abertura do vídeo campeão
+idioma: pt
+cenario: ilha-elam
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Se Deus é amor, por que o *inferno existe*?
+marca: ELAM & DEUS
+expressao_inicial: curioso
+expressao_final: preocupacao
+cauda: 1
+
+Elam (curioso): Pai… se o Senhor já sabe de tudo… por que criou gente que nunca vai acreditar no Senhor?
+
+Deus: Você está perguntando isso… por causa da Emma? {Elam: surpresa}
+
+Elam (preocupacao): Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. O Senhor já sabia que ela seria assim?
