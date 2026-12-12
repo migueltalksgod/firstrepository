@@ -467,7 +467,7 @@ export function construir(THREE, kit) {
     }
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
     if (pose?.bracos) g = { ...g, ...pose.bracos };
-    if (VAR && !pose && window.ELAM_MOV) {
+    if (VAR && !pose && window.ELAM_MOV && !(g.soUm > 0.5)) {
       // ELAM (12/dez/2026): gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha de leve,
       // espelhado (45%) e um pouco mais baixo, como uma pessoa faz; mão na cabeça / apontar não espelha
       const dL = Math.abs(g.lx + 0.15) + Math.abs(g.lz - 0.12) + Math.abs(g.le || 0);

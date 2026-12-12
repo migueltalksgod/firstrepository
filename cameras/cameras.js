@@ -56,24 +56,24 @@ export const PLANOS = {
   },
   // ELAM: close parado (só um respiro mínimo), foco nas expressões
   closeFixo: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.0 + u * 0.06, 0.15, 5.0)),
+    pos: a.rosto.clone().add(v(THREE, -1.25 + u * 0.45, 0.2 - u * 0.08, 5.5 - u * 0.6)), // (v5) desliza de lado e aproxima um pouco
     alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
     fov: 40,
   }),
   closeFixo2: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.3 + u * 0.06, 0.3, 5.1)),
+    pos: a.rosto.clone().add(v(THREE, -0.05 - u * 0.5, 0.32, 5.5 - u * 0.5)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
     fov: 40,
   }),
   // ELAM: de baixo, do queixo pra cima (ele olhando pra cima) — perto, mas sem o rosto encher a tela
   queixo: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.2 + u * 0.08, -1.25, 4.7)),
+    pos: a.rosto.clone().add(v(THREE, -1.5 + u * 0.55, -1.25 + u * 0.1, 4.9 - u * 0.3)), // gira um pouco em volta
     alvo: a.rosto.clone().add(v(THREE, 0, 0.05, 0)),
     fov: 42,
   }),
   // ELAM: mais próximo mostrando ele e o corpo (braços), parado — foco nas expressões e nos braços
   corpoFixo: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.6 + u * 0.08, -0.1, 6.6)),
+    pos: a.rosto.clone().add(v(THREE, -1.9 + u * 0.5, -0.1 + u * 0.1, 7.1 - u * 0.8)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)),
     fov: 42,
   }),

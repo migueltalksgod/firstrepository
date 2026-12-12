@@ -114,6 +114,8 @@ export const GESTOS = {
   apontar: { ...RETO, rx: -3.0, rz: -0.18 },
   protesto: { lx: -0.95, lz: 0.08, le: 0, rx: -0.95, rz: -0.08, re: 0, lean: 0.06 },
   // ---- ELAM: gestos com cotovelo dobrado (só dele; o Miguel continua com braços retos) ----
+  // 1ª pergunta do Elam: levanta UM braço (mão aberta à frente, cotovelo levemente dobrado); soUm = o outro não espelha
+  el_pergunta: { ...RETO, rx: -1.45, rz: -0.32, re: 0.4, soUm: 1 },
   el_fofura: { lx: -1.0, lz: -0.32, le: 2.2, ly: -0.3, rx: -1.0, rz: 0.32, re: 2.2, ry: 0.3, lean: 0.02 },
   el_testa: { ...RETO, rx: -2.2, rz: 0.25, re: 1.9, lean: 0.06 },
   el_vitoria: { lx: -2.9, lz: 0.35, le: 0.2, rx: -2.9, rz: -0.35, re: 0.2, lean: -0.08, shrug: 0.03 },

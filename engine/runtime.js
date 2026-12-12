@@ -67,7 +67,12 @@ export async function iniciar(ep, canvas, base) {
           if (!marcas.length) for (let c = f.inicio + 2.6; c < f.fim - 1.0; c += 2.6) marcas.push(c);
           marcas.forEach((c, k) => te.push({ t: c, v: expressao(lista[k % lista.length]), transicao: 0.55 }));
         }
-        if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
+        const primeira = elam && falas.findIndex((x) => x.personagem === id) === i;
+        if (primeira && !f.gesto) {
+          // ELAM: na 1ª pergunta ele SEMPRE levanta um braço (no meio da frase) e depois baixa
+          tg.push({ t: f.inicio + Math.min(1.2, (f.fim - f.inicio) * 0.25), v: gesto("el_pergunta"), transicao: 0.7 });
+          tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.9 });
+        } else if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gesto(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso"), transicao: 0.5 });
         if (e === "risada") risos.push([f.inicio, f.fim]);
         if (elam && !prox) te.push({ t: f.fim + 0.7, v: expressao(nomeExpressao(ep.expressaoFinal) || "pensativo"), transicao: 0.9 });
         const fimSegurar = f.fim + 0.7;
@@ -263,8 +268,22 @@ export async function iniciar(ep, canvas, base) {
           for (const f of falas) if (f.personagem === id) w2 = Math.max(w2, sm(f.inicio - 0.45, f.inicio + 0.35, t) * (1 - sm(f.fim - 0.1, f.fim + 0.7, t)));
           // (v2, pedido do usuário) olha para a FRENTE: falando, a cabeça sobe só um pouquinho e mexe de leve;
           // ouvindo, fica parada de frente. A câmera é que vem aproximando.
-          const fala2 = { yaw: Math.sin(t * 0.5) * 0.06, pitch: -0.08 + Math.sin(t * 0.7 + 1) * 0.02, tilt: Math.sin(t * 0.43) * 0.04 };
+          // (v5) falando: a cabeça mexe mais, acompanhando a voz (pequenos acenos e viradas); no fim de uma PERGUNTA
+          // inclina a cabeça de lado e sobe um pouco o queixo ("movimento de pergunta")
+          const amp = falaDe(id, t);
+          const fala2 = { yaw: Math.sin(t * 0.55) * 0.11 + Math.sin(t * 1.3 + 2) * 0.03, pitch: -0.08 + Math.sin(t * 0.9 + 1) * 0.035 - amp * 0.05,
+                          tilt: Math.sin(t * 0.47) * 0.06 };
+          let perg = 0;
+          for (const f of falas) if (f.personagem === id && /\?\s*$/.test(f.texto || ""))
+            perg = Math.max(perg, sm(f.fim - 1.3, f.fim - 0.5, t) * (1 - sm(f.fim + 0.6, f.fim + 1.4, t)));
+          fala2.tilt += perg * 0.2; fala2.pitch -= perg * 0.12; fala2.yaw += perg * 0.08;
           const ouve = { yaw: 0.02, pitch: 0.0, tilt: 0 };
+          // ouvindo: em falas longas de Deus, ele olha pro lado por um momento, tentando entender, e volta
+          for (const f of falas) if (f.personagem !== id && f.fim - f.inicio > 4) {
+            const a0 = f.inicio + (f.fim - f.inicio) * 0.42, a1 = a0 + 1.6;
+            const k = sm(a0, a0 + 0.5, t) * (1 - sm(a1, a1 + 0.6, t));
+            ouve.yaw += k * 0.42; ouve.pitch += k * 0.06; ouve.tilt += k * 0.1;
+          }
           // plano de baixo (do queixo pra cima): ele olha para cima, para Deus
           let pq = tr.planos[0]; for (const q of tr.planos) if (t >= q.inicio) pq = q;
           if (pq.tipo === "queixo") { ouve.pitch = -0.38; fala2.pitch -= 0.3; }

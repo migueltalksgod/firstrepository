@@ -40,6 +40,10 @@
 >   ELE OLHANDO PRA CIMA — sem o rosto encher a tela). Abertura `gancho` (zoom) e `closeUau` (😯) continuam.
 > - Cabelos do Elam em teste (`window.ELAM_CABELO`, `CABELO=<estilo> SO=cabelo node tools/imagens.mjs`): franja (atual), lado,
 >   espetado, topete, baguncado, ondulado, cortina, raspado — folha em `entregas/elam-cabelos.png`. ESCOLHIDO: nº 5 "baguncado" (padrão da variante c); variações em teste: bag1..bag8 + cor (`window.ELAM_CABELO_COR`/`CABCOR=` claro/escuro/ruivo) — `entregas/elam-cabelos-bagunçado.png`. O usuário achou o bagunçado com FALHAS e pouca simetria → novos CHEIOS e simétricos `cheio1..cheio8` (base contínua + franja dentada colada, inclui curtos) — v2: CASCO FECHADO nas laterais e na nuca (sem aberturas mostrando a cabeça) + cheio9..cheio12 (cachinhos, topete, repartido de lado, tigelinha): `entregas/elam-cabelos-cheios-v2.png`. O usuário pediu o nº 5 (bagunçado) PREENCHIDO: `bagcheio1` (fiel), `bagcheio2` (simétrico), `bagcheio3` (mais curto) — `entregas/elam-cabelo-5-preenchido.png`. ✅ ESCOLHIDO: `bagcheio3` (padrão da variante c). 4 lados: `entregas/elam-cabelo-4-lados.png`. Corpo comprido aprovado ("excelente").
+> **Elam v5 (12/dez/2026)**: mais MOVIMENTO — câmera: os planos parados agora deslizam de lado e aproximam devagar (closeFixo, closeFixo2,
+> queixo gira um pouco, corpoFixo aproxima); cabeça: falando, acena e vira mais (acompanha a voz); no FIM DE UMA PERGUNTA inclina a cabeça de
+> lado e sobe o queixo; na 1ª PERGUNTA ele SEMPRE levanta UM braço (`el_pergunta`, `soUm` = o outro não espelha); ouvindo falas longas de
+> Deus, olha pro lado por ~1,6 s tentando entender e volta.
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.
