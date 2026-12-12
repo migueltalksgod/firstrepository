@@ -323,7 +323,7 @@ export function construir(THREE, kit) {
   // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
   const MAO_BOCA = { rx: -1.52, rz: 0.42, re: 0.55, ry: 0 };
   function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null, pulso = 0 }) {
-    if (VAR) {
+    if (VAR && window.ELAM_JEITO) { // DESLIGADO (12/dez): o usuário quer o Elam com as MESMAS ações/movimentos do Miguel
       // ---- jeito próprio do ELAM (12/dez/2026): pisca mais (às vezes duas vezes), fica curioso, "incha" nas reações ----
       piscada = Math.max(piscada, piscarElam(t));
       const ouvindo = fala < 0.05 ? 1 : 0;
@@ -356,7 +356,7 @@ export function construir(THREE, kit) {
       // pedido do usuário: o pescoço NUNCA gira 360° (trava em ±65°)
       Math.max(-1.13, Math.min(1.13, e.turn + olhar.yaw)) + Math.sin(t * 0.7) * 0.02,
       // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
-      e.tilt * (VAR ? 0.6 : 0.3) + Math.sin(t * 0.53 + 1) * 0.005
+      e.tilt * (VAR && window.ELAM_JEITO ? 0.6 : 0.3) + Math.sin(t * 0.53 + 1) * 0.005
     );
 
     // braços (cada lado com fase diferente — nunca em uníssono)
