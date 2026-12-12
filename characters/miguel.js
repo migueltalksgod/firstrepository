@@ -555,8 +555,10 @@ export function construir(THREE, kit) {
       if (VAR) {
         // ELAM: a franja cobre a testa — a sobrancelha fica um pouco mais baixa e À FRENTE do cabelo,
         // para a sobrancelha erguida (dúvida/surpresa) aparecer sempre
-        o.sob.position.y = 0.15 + Math.min(0.13, (o.lado === 1 ? e.bLy : e.bRy)) + e.wide * 0.02;
-        o.sob.position.z = 0.1;
+        // (12/dez) sobrancelha COLADA na pele, chapada (não 3D); a altura máxima fica abaixo da franja para nunca sumir
+        o.sob.position.y = 0.15 + Math.min(0.085, (o.lado === 1 ? e.bLy : e.bRy)) + e.wide * 0.015;
+        o.sob.position.z = 0.004;
+        o.sob.scale.z = 0.006;
       }
       // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
       const rr = o.lado === 1 ? e.bLr : e.bRr;
