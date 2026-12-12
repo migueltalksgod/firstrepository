@@ -361,7 +361,7 @@ export function construir(THREE, kit) {
         float fbm(vec3 p){ float a=.5, s=0.; for(int i=0;i<5;i++){ s+=a*n3(p); p*=2.03; a*=.5; } return s; }
         void main(){
           vec3 d = normalize(vDir); float y = d.y;
-          vec3 baixo = vec3(0.09,0.06,0.24), meio = vec3(0.14,0.08,0.32), alto = vec3(0.04,0.04,0.16), roxo = vec3(0.24,0.10,0.40);
+          vec3 baixo = vec3(0.20,0.14,0.42), meio = vec3(0.26,0.16,0.52), alto = vec3(0.12,0.11,0.34), roxo = vec3(0.38,0.20,0.58); // céu mais claro (12/dez)
           vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
@@ -370,7 +370,7 @@ export function construir(THREE, kit) {
           vec3 eixo = normalize(vec3(0.55, 0.35, 0.75));
           float faixa = exp(-pow(dot(d, eixo) / 0.22, 2.0));
           vec3 roxoV = vec3(0.45, 0.18, 0.75), azulV = vec3(0.2, 0.3, 0.95);
-          c += faixa * (mix(azulV, roxoV, nuv) * (0.45 * nuv + 0.3 * nuv2));
+          c += faixa * (mix(azulV, roxoV, nuv) * (0.65 * nuv + 0.45 * nuv2));
           c += faixa * smoothstep(0.62, 0.9, nuv2) * vec3(0.5,0.4,0.9) * 0.35;
           c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
           gl_FragColor = vec4(c, 1.0);
@@ -381,13 +381,13 @@ export function construir(THREE, kit) {
   root.add(ceu);
 
   // estrelas (as mesmas da ilha antiga: pontinhos cintilantes)
-  const NE = 900;
+  const NE = 2400; // mais estrelas (12/dez)
   const pos = new Float32Array(NE * 3), tam = new Float32Array(NE), fase = new Float32Array(NE), corE = new Float32Array(NE * 3);
   const paleta = [[1, 1, 1], [0.85, 0.85, 1], [0.95, 0.9, 1], [0.85, 0.75, 1]];
   for (let i = 0; i < NE; i++) {
     const u = r() * 2 - 1, a = r() * 6.283, s = Math.sqrt(1 - u * u);
     pos.set([Math.cos(a) * s * 250, u * 250, Math.sin(a) * s * 250], i * 3);
-    tam[i] = r() < 0.12 ? 9 + r() * 10 : 2 + r() * 3.5; fase[i] = r() * 50;
+    tam[i] = r() < 0.18 ? 14 + r() * 14 : 4 + r() * 5; fase[i] = r() * 50;
     corE.set(paleta[Math.floor(r() * paleta.length)], i * 3);
   }
   const ge = new THREE.BufferGeometry();
@@ -401,7 +401,7 @@ export function construir(THREE, kit) {
     vertexShader: `attribute float tam; attribute float fase; attribute vec3 cor; uniform float uT; uniform float uEsc; varying vec3 vC; varying float vA;
       void main(){ vC = cor; vA = 0.55 + 0.45*sin(uT*1.7 + fase); gl_PointSize = tam * uEsc; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
     fragmentShader: `varying vec3 vC; varying float vA;
-      void main(){ vec2 q = gl_PointCoord - 0.5; float a = exp(-dot(q,q) * 22.0); gl_FragColor = vec4(vC * vA * a * 0.9, 1.0); }`,
+      void main(){ vec2 q = gl_PointCoord - 0.5; float a = exp(-dot(q,q) * 22.0); gl_FragColor = vec4(vC * vA * a * 2.6, 1.0); }`,
   });
   const estrelas = new THREE.Points(ge, matE);
   estrelas.renderOrder = -9;

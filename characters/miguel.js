@@ -422,6 +422,23 @@ export function construir(THREE, kit) {
   }
 
   if (VAR) {
+    // HALO nas bordas (pedido do usuário, 12/dez): brilho de contorno (fresnel) em todo o boneco — as bordas
+    // arredondadas e as faces de lado acendem com uma luz clara lilás, separando o Elam do fundo
+    const halo = new Map();
+    root.traverse((o) => {
+      if (!o.isMesh || !o.material || !o.material.isMeshStandardMaterial || o.material.transparent) return;
+      if (!halo.has(o.material)) {
+        const m = o.material.clone();
+        m.onBeforeCompile = (sh) => {
+          sh.fragmentShader = sh.fragmentShader.replace("#include <dithering_fragment>",
+            "float rimF = 1.0 - abs(dot(normalize(normal), normalize(vViewPosition)));\n" +
+            "gl_FragColor.rgb += vec3(0.85, 0.78, 1.0) * pow(rimF, 5.0) * 1.1;\n#include <dithering_fragment>");
+        };
+        m.customProgramCacheKey = () => "halo-elam";
+        halo.set(o.material, m);
+      }
+      o.material = halo.get(o.material);
+    });
     if (typeof window !== "undefined") window.ELAM_CAM = 1.3; // câmeras da conversa recuam 30% (o Elam é maior)
     // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
     root.scale.setScalar(VAR.escala || 1);
