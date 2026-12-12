@@ -216,8 +216,10 @@ export async function iniciar(ep, canvas, base) {
       const ator = m.atores[id];
       const td = trilhasDialogo[id];
       const pz = poses[id];
-      let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35);
-      const g = amostrar(td.tg, t, 0.45);
+      // ELAM: transições suaves numa velocidade boa (nem rápida nem lenta)
+      const vel = window.ELAM_MOV ? 1.7 : 1;
+      let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35 * vel);
+      const g = amostrar(td.tg, t, 0.45 * vel);
       const risada = !m.trilhaAcao && td.risos.some(([a, b]) => t >= a && t <= b) ? 1 : 0;
       // cena de ação pode esconder o personagem (ex.: flashback sem o Miguel): { visivel: false }
       ator.root.visible = !(pz && pz.visivel === false);
@@ -245,11 +247,12 @@ export async function iniciar(ep, canvas, base) {
           const sm = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
           let w2 = 0;
           for (const f of falas) if (f.personagem === id) w2 = Math.max(w2, sm(f.inicio - 0.45, f.inicio + 0.35, t) * (1 - sm(f.fim - 0.1, f.fim + 0.7, t)));
-          const lado = Math.sign(m.yawLuz || -1);
-          const fala2 = { yaw: lado * 0.85 + Math.sin(t * 0.55) * 0.07, pitch: -0.32 + Math.sin(t * 0.8 + 1) * 0.025, tilt: lado * -0.16 };
-          const ouve = { yaw: 0.05, pitch: -0.02, tilt: 0 };
+          // (v2, pedido do usuário) olha para a FRENTE: falando, a cabeça sobe só um pouquinho e mexe de leve;
+          // ouvindo, fica parada de frente. A câmera é que vem aproximando.
+          const fala2 = { yaw: Math.sin(t * 0.5) * 0.06, pitch: -0.08 + Math.sin(t * 0.7 + 1) * 0.02, tilt: Math.sin(t * 0.43) * 0.04 };
+          const ouve = { yaw: 0.02, pitch: 0.0, tilt: 0 };
           olhar = { yaw: ouve.yaw + (fala2.yaw - ouve.yaw) * w2, pitch: ouve.pitch + (fala2.pitch - ouve.pitch) * w2,
-                    tilt: fala2.tilt * w2, ex: fala2.yaw * 0.07 * w2, ey: 0, mao: 0, elamMov: 1 };
+                    tilt: fala2.tilt * w2, ex: 0, ey: 0, mao: 0, elamMov: 1 };
         }
       }
       // na cena de ação o personagem é a "lembrança": não fala, só age

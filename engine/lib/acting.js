@@ -13,7 +13,7 @@ const BASE = {
   smile: 0, open: 0, mouthW: 1,
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
-  eyeL: 1, eyeR: 1, mx: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
+  eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -65,6 +65,8 @@ export const EXPRESSOES = {
   el_eu: { bLy: 0.13, bRy: 0.13, wide: 0.45, smile: 0.05, mouthW: 0.55, open: 0.15, tilt: -0.06 },
   el_piscadinha: { smile: 0.85, mx: -0.03, eyeL: 1.0, eyeR: 0.05, bLy: 0.07, bRy: -0.02, tilt: 0.08 },
   el_coracao: { smile: 0.6, shine: 1, bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, nod: 0.04 },
+  // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
+  el_uau: { open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro

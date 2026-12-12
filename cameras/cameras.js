@@ -45,6 +45,30 @@ export const PLANOS = {
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
+  // ELAM: distância média vindo devagar até perto do rosto (quase de frente)
+  aproxima: (THREE, a, u) => {
+    const k = u * u * (3 - 2 * u) * 0.7 + u * 0.3;
+    return {
+      pos: a.rosto.clone().add(v(THREE, -1.3, 0.45, 8.6).lerp(v(THREE, -0.55, 0.12, 5.0), k)),
+      alvo: a.rosto.clone().add(v(THREE, 0, -0.75, 0).lerp(v(THREE, 0, -0.4, 0), k)),
+      fov: 40,
+    };
+  },
+  // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
+  closeUau: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.15, 4.4 - u * 0.5)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.3, 0)),
+    fov: 40,
+  }),
+  // ELAM: a mesma aproximação, de um ângulo um pouco mais baixo e mais de lado
+  aproxima2: (THREE, a, u) => {
+    const k = u * u * (3 - 2 * u) * 0.7 + u * 0.3;
+    return {
+      pos: a.rosto.clone().add(v(THREE, -2.3, -0.35, 8.2).lerp(v(THREE, -1.0, -0.05, 5.1), k)),
+      alvo: a.rosto.clone().add(v(THREE, 0, -0.7, 0).lerp(v(THREE, 0, -0.38, 0), k)),
+      fov: 40,
+    };
+  },
   // Plano de Deus: câmera atrás do Miguel, olhando para a luz no céu.
   deus: (THREE, a, u) => {
     const alvo = a.cabeca.clone().lerp(a.fonte, 0.42 + u * 0.04);
@@ -97,8 +121,11 @@ export const PLANOS = {
 //  - fala longa (> FALA_LONGA s) é dividida em 2+ planos, cortando de preferência quando a legenda troca de frase;
 //  - abertura: zoom lento (gancho); última fala: termina no "lento" e depois "afastar".
 const FALA_LONGA = 4.0, PLANO_MAX = 3.6, PLANO_MIN = 1.6;
-const CICLO_MIGUEL = ["close", "close2"];
-const CICLO_DEUS = ["medio", "contraplongee", "perfil", "alto"];
+const CICLO_MIGUEL_PADRAO = ["close", "close2"];
+const CICLO_DEUS_PADRAO = ["medio", "contraplongee", "perfil", "alto"];
+// ELAM (12/dez/2026): foco em closes nele e em planos de distância média que vêm aproximando (zoom pra perto)
+const ELAM = () => typeof window !== "undefined" && window.ELAM_MOV;
+let CICLO_MIGUEL = CICLO_MIGUEL_PADRAO, CICLO_DEUS = CICLO_DEUS_PADRAO;
 
 // tempos de corte dentro de uma fala [s, e]
 function cortesDaFala(f, s, e) {
@@ -121,6 +148,8 @@ function cortesDaFala(f, s, e) {
 }
 
 export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral = null } = {}) {
+  CICLO_MIGUEL = ELAM() ? ["close2", "aproxima", "close"] : CICLO_MIGUEL_PADRAO;
+  CICLO_DEUS = ELAM() ? ["aproxima", "close2", "aproxima2", "close"] : CICLO_DEUS_PADRAO;
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };

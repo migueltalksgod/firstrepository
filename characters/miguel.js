@@ -382,9 +382,8 @@ export function construir(THREE, kit) {
       p.joelho.rotation.x = pp ? pp.joelho : PERNA_ESTICADA.joelho;
       if (olhar.elamMov && !pp) {
         // pés balançando devagar (cada perna num ritmo), sem parar
-        p.coxa.rotation.y = Math.sin(t * 0.9 + p.lado * 1.3) * 0.07;
-        p.coxa.rotation.x += Math.sin(t * 0.7 + p.lado * 2.1) * 0.03;
-        p.joelho.rotation.z = Math.sin(t * 1.1 + p.lado) * 0.08;
+        // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
+        p.coxa.rotation.x += Math.sin(t * 0.55) * p.lado * 0.018;
       }
     });
 
@@ -393,7 +392,7 @@ export function construir(THREE, kit) {
     for (const o of olhos) {
       const abre = abre0 * ((o.lado === 1 ? e.eyeL : e.eyeR) ?? 1);
       const feliz = e.happy;
-      o.g.position.set(0.2 * o.lado + (olhar.ex || 0), olhar.ey || 0, 0); // os olhos acompanham o olhar
+      o.g.position.set(0.2 * o.lado + (olhar.ex || 0), (olhar.ey || 0) + (e.olhoY || 0), 0); // os olhos acompanham o olhar
       o.olho.scale.set(0.17 * (1 + e.wide * 0.15), 0.22 * abre * (1 - feliz) + 0.0001, 0.03);
       o.brilho.visible = abre * (1 - feliz) > 0.5;
       // olhos brilhando: o brilho cresce e "cintila" de leve; aparece o segundo brilho
@@ -444,7 +443,7 @@ export function construir(THREE, kit) {
         m.onBeforeCompile = (sh) => {
           sh.fragmentShader = sh.fragmentShader.replace("#include <dithering_fragment>",
             "float rimF = 1.0 - abs(dot(normalize(normal), normalize(vViewPosition)));\n" +
-            "gl_FragColor.rgb += vec3(0.85, 0.78, 1.0) * pow(rimF, 6.0) * 0.55;\n#include <dithering_fragment>");
+            "gl_FragColor.rgb += vec3(0.85, 0.78, 1.0) * pow(rimF, 7.0) * 0.28;\n#include <dithering_fragment>");
         };
         m.customProgramCacheKey = () => "halo-elam";
         halo.set(o.material, m);

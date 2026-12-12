@@ -482,8 +482,8 @@ export function construir(THREE, kit) {
   // iluminação (12/dez): luz-chave quente bem definida + contraluz lilás que recorta a silhueta + ambiente baixo (sombras com volume)
   root.add(new THREE.HemisphereLight(0x8a80ff, 0x120e20, 0.42));
   // contraluz (rim) mais forte, vindo de trás pelos dois lados: contorna cabeça, cabelo, ombros e braços
-  const lua = new THREE.DirectionalLight(0xa8bcff, 3.2); lua.position.set(4, 5, -7); root.add(lua);
-  const rim2 = new THREE.DirectionalLight(0xc6a8ff, 2.2); rim2.position.set(-5, 4, -6); root.add(rim2);
+  const lua = new THREE.DirectionalLight(0xa8bcff, 2.0); lua.position.set(4, 5, -7); root.add(lua);
+  const rim2 = new THREE.DirectionalLight(0xc6a8ff, 1.3); rim2.position.set(-5, 4, -6); root.add(rim2);
   // luz de destaque só no personagem (spot suave de frente/lado): o Elam fica mais iluminado que o cenário
   const foco = new THREE.SpotLight(0xfff0e0, 9, 14, 0.32, 0.9, 1.2);
   foco.position.set(-2.4, 4.6, 6.5); foco.target.position.set(0, 1.5, -0.45); root.add(foco, foco.target);
