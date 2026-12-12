@@ -79,7 +79,7 @@ export const PLANOS = {
   }),
   // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
   closeUau: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.15, 4.4 - u * 0.5)),
+    pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.1, 5.4 - u * 0.4)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.3, 0)),
     fov: 40,
   }),
