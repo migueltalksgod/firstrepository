@@ -8,6 +8,14 @@
 > "Miguel" virou meme ruim nos EUA ("Miguel Phonk"). Selo **ELAM & GOD**, etiqueta **ELAM**, e Deus o chama de "Elam".
 > Nos roteiros novos use `Elam (emoção): …`. O id interno na engine continua `miguel`. Onde este arquivo diz "Miguel",
 > leia "Elam". O perfil novo terá personagem, gráficos, cenário, música e vozes NOVOS (em definição).
+> 🔴🔴 **ELAM = UNIVERSO 100% NOVO (regra do usuário, 12/dez/2026, vale para TODOS os vídeos do Elam)**:
+> - O **Miguel NÃO aparece** em nenhum momento (nem em cena, nem citado, nem como lembrança).
+> - **NENHUM personagem do Miguel** volta: Emma, James, John, Vitor e todos os outros dos vídeos antigos estão proibidos. Cada história nova
+>   ganha personagens NOVOS (nomes, visuais e roupas novos, criados para aquele roteiro).
+> - **NENHUM cenário do Miguel** (nem parecido): nada de reaproveitar `rua-bicicleta`, `lampada-magica`, `quarto-noite`, `_quarto`, `emma-berco`,
+>   `miguel-coracao`, `ilha-flutuante`, as cenas bíblicas dos vídeos antigos etc. Toda cena encenada do Elam é criada do zero conforme as
+>   histórias chegam (arquivo novo em `scenes/`, de preferência com prefixo `elam-`). A única base compartilhada é a ENGINE (código).
+> - A conversa acontece sempre na ilha do Elam (`ilha-elam`). O take de teste `teste-elam-campeao` (com a Emma) foi só TESTE técnico, não é conteúdo.
 > **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde LISO (facetas bem sutis), estilo
 > 'liso, simples, não agressivo': POUCOS tufinhos de grama pequenos e macios (nada pontudo/enorme), árvore suave de copa redonda com luzinhas,
 > arbustos redondos e BAÚ liso (herdado do Miguel); SEM portal e SEM livros (removidos a pedido); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
