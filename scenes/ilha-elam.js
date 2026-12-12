@@ -20,7 +20,7 @@ export function construir(THREE, kit) {
   // ---------------- o mundinho: esfera verde lisa com variação suave de tom ----------------
   const geo = new THREE.IcosahedronGeometry(R, 12).toNonIndexed(); // liso, com facetas bem sutis
   const cores = [], p = new THREE.Vector3();
-  const verdes = [new THREE.Color(0x5c9e5a), new THREE.Color(0x6aad66), new THREE.Color(0x528f52), new THREE.Color(0x77b872)];
+  const verdes = [new THREE.Color(0x5aa83a), new THREE.Color(0x6cbf3f), new THREE.Color(0x4f9a33), new THREE.Color(0x7ccc45)];
   for (let i = 0; i < geo.attributes.position.count; i++) {
     p.fromBufferAttribute(geo.attributes.position, i);
     const n = 0.5 + 0.25 * Math.sin(p.x * 0.9 + p.z * 0.7) + 0.25 * Math.cos(p.y * 1.1 - p.x * 0.5);
@@ -98,7 +98,7 @@ export function construir(THREE, kit) {
   for (let i = 0; i < NG; i++) {
     let x, z;
     if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
-      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx + 2.6, tz + 1.9) < 1.1 || Math.hypot(tx - 2.6, tz + 2.1) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6); }
+      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx - 2.9, tz + 2.0) < 1.1 || Math.hypot(tx + 2.5, tz + 1.8) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6); }
     x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
@@ -113,7 +113,7 @@ export function construir(THREE, kit) {
   const matTronco = new THREE.MeshStandardMaterial({ color: 0x7a5a48, roughness: 0.85 });
   const t1 = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.24, 2.5, 16), matTronco); t1.position.y = 1.25;
   arvore.add(t1);
-  const tonsCopa = [0x5f9f73, 0x6aab7c, 0x78b886, 0x568f68];
+  const tonsCopa = [0x4f9a33, 0x5aa83a, 0x6cbd45, 0x3f8f35];
   for (const [x, y, z, rr] of [[0, 2.9, 0, 1.0], [0.75, 2.6, 0.2, 0.72], [-0.7, 2.65, -0.1, 0.75], [0.15, 3.45, -0.15, 0.7], [-0.2, 2.5, 0.6, 0.6]]) {
     const b = new THREE.Mesh(new THREE.SphereGeometry(rr, 32, 24), new THREE.MeshStandardMaterial({ color: tonsCopa[Math.floor(r() * 4)], roughness: 0.85 }));
     b.position.set(x, y, z); b.castShadow = true; arvore.add(b);
@@ -124,11 +124,17 @@ export function construir(THREE, kit) {
     const l = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), new THREE.MeshStandardMaterial({ color: 0xffd9a0, emissive: 0xffb860, emissiveIntensity: 2.2 }));
     l.position.set(x, y, z); arvore.add(fio, l); luzinhas.push(l);
   }
-  alinhar(arvore, -2.6, -1.9, 0.4);
-  arvore.quaternion.slerp(new THREE.Quaternion(), 0.65); // quase reta (o planetinha é pequeno e a curva inclinava demais)
+  const galho = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 0.9, 10), matTronco);
+  galho.position.set(-0.5, 2.05, 0.15); galho.rotation.z = 1.2; arvore.add(galho);
+  const lanternaA = new THREE.Group(); lanternaA.position.set(-0.85, 1.95, 0.2);
+  const fioA = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.25, 6), matTronco); fioA.position.y = -0.12;
+  const vidroA = kit.box(0.22, 0.26, 0.22, 0, { material: new THREE.MeshStandardMaterial({ color: 0xffd36b, emissive: 0xffae3a, emissiveIntensity: 2.6 }), radius: 0.06 });
+  vidroA.position.y = -0.38; lanternaA.add(fioA, vidroA); arvore.add(lanternaA);
+  alinhar(arvore, 2.9, -2.0, -0.5);
+  arvore.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), -0.5); // em pé
   arvore.position.y -= 0.05;
   root.add(arvore);
-  const luzArvore = new THREE.PointLight(0xffc27a, 2.5, 5, 1.6); luzArvore.position.set(-2.4, 2.0, -1.2); root.add(luzArvore);
+  const luzArvore = new THREE.PointLight(0xffa64a, 4.5, 6, 1.5); luzArvore.position.set(2.2, 1.6, -1.6); root.add(luzArvore);
 
   // ---------------- arbustos redondos, cogumelos e um poste com lampião (tudo liso) ----------------
   const suaves = new THREE.Group();
@@ -140,12 +146,10 @@ export function construir(THREE, kit) {
     });
     suaves.add(alinhar(g, x, z, r() * 3));
   }
-  for (const [x, z, s, c] of [[-1.9, 1.4, 1, 0xf2b8a0], [-2.1, 1.65, 0.7, 0xf6d5c4], [2.2, 0.9, 0.85, 0xc9b8f2], [-3.1, -0.4, 0.8, 0xf2b8a0], [0.9, -2.4, 0.9, 0xc9b8f2]]) {
-    const g = new THREE.Group();
-    const caule = new THREE.Mesh(new THREE.CylinderGeometry(0.035 * s, 0.045 * s, 0.18 * s, 12), new THREE.MeshStandardMaterial({ color: 0xf4ecdc })); caule.position.y = 0.09 * s;
-    const chapeu = new THREE.Mesh(new THREE.SphereGeometry(0.12 * s, 20, 12, 0, 6.283, 0, 1.6), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.25, roughness: 0.6 }));
-    chapeu.position.y = 0.18 * s; g.add(caule, chapeu);
-    suaves.add(alinhar(g, x, z));
+  const matLuzinha = new THREE.MeshStandardMaterial({ color: 0xffe08a, emissive: 0xffc04a, emissiveIntensity: 2.4 });
+  for (const [x, z] of [[-1.9, 1.7], [1.0, 2.6], [-3.3, -1.0], [3.7, 0.5], [0.4, -2.6]]) {
+    const c = kit.box(0.14, 0.14, 0.14, 0, { material: matLuzinha, radius: 0.05 });
+    suaves.add(alinhar(c, x, z)); c.translateY(0.07);
   }
   root.add(suaves);
 
@@ -174,8 +178,9 @@ export function construir(THREE, kit) {
   vidroL.position.y = -0.42; lant.add(fioL, vidroL); portal.add(lant);
   const veu = new THREE.Mesh(new THREE.CircleGeometry(ARCO_R - 0.12, 40), new THREE.MeshBasicMaterial({ color: 0x9fb8ff, transparent: true, opacity: 0.18, depthWrite: false, side: THREE.DoubleSide }));
   veu.position.y = ARCO_H - 0.3; veu.scale.y = 1.35; portal.add(veu);
-  alinhar(portal, 2.6, -2.1, -0.45);
-  portal.quaternion.slerp(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), -0.45), 0.6);
+  alinhar(portal, -2.5, -1.8, 0.45);
+  portal.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.45); // em pé (sem inclinar com a curva)
+  portal.position.y -= 0.12; // pilares bem apoiados no chão
   root.add(portal);
 
   // ---------------- BAÚ (como o do Miguel, mas liso e arredondado) ----------------
@@ -190,7 +195,7 @@ export function construir(THREE, kit) {
   for (const m of bau.children) m.castShadow = true;
   alinhar(bau, 1.75, -0.75, -0.35);
   root.add(bau);
-  const luzPortal = new THREE.PointLight(0xffc27a, 2.6, 5, 1.6); luzPortal.position.set(2.4, 2.2, -1.7); root.add(luzPortal);
+  const luzPortal = new THREE.PointLight(0xffa64a, 3.2, 6, 1.5); luzPortal.position.set(-2.3, 2.0, -1.3); root.add(luzPortal);
 
   // florzinhas lisas (poucas, delicadas)
   const flores = new THREE.Group();
@@ -227,10 +232,12 @@ export function construir(THREE, kit) {
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
           c = mix(c, roxo, smoothstep(0.45, 0.85, nuv) * 0.6);
-          // núcleo da galáxia: brilho suave e quente atrás do Elam
-          vec3 nucleo = normalize(vec3(0.05, 0.38, -1.0));
-          float g = max(dot(d, nucleo), 0.0);
-          c += vec3(1.0, 0.85, 0.7) * pow(g, 90.0) * 0.8 + vec3(0.45, 0.28, 0.65) * pow(g, 22.0) * 0.25;
+          // faixa da via-láctea inclinada (como no céu do Miguel)
+          vec3 eixo = normalize(vec3(0.55, 0.35, 0.75));
+          float faixa = exp(-pow(dot(d, eixo) / 0.22, 2.0));
+          vec3 roxoV = vec3(0.45, 0.18, 0.75), azulV = vec3(0.2, 0.3, 0.95);
+          c += faixa * (mix(azulV, roxoV, nuv) * (0.45 * nuv + 0.3 * nuv2));
+          c += faixa * smoothstep(0.62, 0.9, nuv2) * vec3(0.5,0.4,0.9) * 0.35;
           c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
           gl_FragColor = vec4(c, 1.0);
         }`,
@@ -270,7 +277,7 @@ export function construir(THREE, kit) {
   const planetas = [];
   const planeta = (raio, cor1, cor2, x, y, z, anel) => {
     const g = new THREE.Group(); g.position.set(x, y, z);
-    const pg = new THREE.IcosahedronGeometry(raio, 1).toNonIndexed(); // planeta facetado
+    const pg = new THREE.SphereGeometry(raio, 40, 28); // planeta liso
     const pc = [];
     for (let i = 0; i < pg.attributes.position.count; i++) {
       p.fromBufferAttribute(pg.attributes.position, i);
@@ -278,7 +285,7 @@ export function construir(THREE, kit) {
       const c = new THREE.Color(cor1).lerp(new THREE.Color(cor2), k); pc.push(c.r, c.g, c.b);
     }
     pg.setAttribute("color", new THREE.Float32BufferAttribute(pc, 3));
-    const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, flatShading: true, fog: false, emissive: cor1, emissiveIntensity: 0.32 }));
+    const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, fog: false, emissive: cor1, emissiveIntensity: 0.3 }));
     g.add(m);
     if (anel) {
       const a = new THREE.Mesh(new THREE.RingGeometry(raio * 1.4, raio * 2.1, 64), new THREE.MeshStandardMaterial({ color: 0xd8c6a0, emissive: 0x8a7a5a, emissiveIntensity: 0.4, side: THREE.DoubleSide, transparent: true, opacity: 0.75, fog: false }));
@@ -287,10 +294,13 @@ export function construir(THREE, kit) {
     root.add(g); planetas.push(m); return g;
   };
   const pls = [
-    planeta(1.0, 0x5aa86a, 0x3f8a55, 4.2, 6.2, -12, false),   // verde, perto
-    planeta(0.7, 0x8a4a7a, 0x6a3a6a, 6.0, 7.6, -14, false),   // vinho
-    planeta(0.5, 0xe0a26a, 0xb87a4a, -3.5, 9.5, -18, false),  // pequeno alaranjado
+    planeta(0.9, 0xe0a26a, 0xc27a4a, 7.5, 9.5, -22, false),  // planetinha alaranjado
   ];
+
+  // lua crescente lisa
+  const luaM = new THREE.Mesh(new THREE.SphereGeometry(1.6, 40, 28), new THREE.MeshStandardMaterial({ color: 0xf4f0e2, emissive: 0xd8d2c0, emissiveIntensity: 0.55, fog: false }));
+  const luaS = new THREE.Mesh(new THREE.SphereGeometry(1.62, 40, 28), new THREE.MeshBasicMaterial({ color: 0x0c0a22, fog: false }));
+  luaM.position.set(18, 20, -48); luaS.position.set(18.9, 20.5, -47.2); root.add(luaM, luaS);
 
   // ---------------- a TERRA, bem lá no fundo: oceanos azuis, continentes verdes, gelo nos polos e atmosfera ----------------
   const terraG = new THREE.SphereGeometry(4, 64, 48);
@@ -346,7 +356,7 @@ export function construir(THREE, kit) {
     grama.instanceMatrix.needsUpdate = true;
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
     luzinhas.forEach((l, i) => { l.material.emissiveIntensity = 1.8 + 0.6 * Math.sin(t * 2 + i * 1.4); l.position.x += Math.sin(t * 1.2 + i) * 0.0008; });
-    vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
+    vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lanternaA.rotation.z = Math.sin(t * 0.8) * 0.05; luzArvore.intensity = 4.5 + Math.sin(t * 7.1) * 0.25; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
     veu.material.opacity = 0.14 + 0.06 * Math.sin(t * 1.3);
     Qv.identity();
     for (let i = 0; i < NV; i++) {
