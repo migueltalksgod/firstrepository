@@ -18,9 +18,9 @@ export function construir(THREE, kit) {
   const C = new THREE.Vector3(0, -R, 0);
 
   // ---------------- o mundinho: esfera verde lisa com variação suave de tom ----------------
-  const geo = new THREE.SphereGeometry(R, 128, 96);
+  const geo = new THREE.IcosahedronGeometry(R, 7).toNonIndexed(); // low-poly facetado (pedido do usuário, 12/dez)
   const cores = [], p = new THREE.Vector3();
-  const verdes = [new THREE.Color(0x4fae3e), new THREE.Color(0x62c04a), new THREE.Color(0x3f9a38), new THREE.Color(0x74c95a)];
+  const verdes = [new THREE.Color(0x4f9e4a), new THREE.Color(0x63b35a), new THREE.Color(0x3f8a44), new THREE.Color(0x74c26a)];
   for (let i = 0; i < geo.attributes.position.count; i++) {
     p.fromBufferAttribute(geo.attributes.position, i);
     const n = 0.5 + 0.25 * Math.sin(p.x * 0.9 + p.z * 0.7) + 0.25 * Math.cos(p.y * 1.1 - p.x * 0.5);
@@ -31,7 +31,7 @@ export function construir(THREE, kit) {
     cores.push(c.r, c.g, c.b);
   }
   geo.setAttribute("color", new THREE.Float32BufferAttribute(cores, 3));
-  const mundo = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.92 }));
+  const mundo = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, flatShading: true }));
   mundo.position.copy(C);
   mundo.receiveShadow = true;
   root.add(mundo);
@@ -53,7 +53,7 @@ export function construir(THREE, kit) {
   };
 
   // ---------------- a pedra onde o Elam senta (lisa, arredondada) ----------------
-  const pedraGeo = new THREE.IcosahedronGeometry(1, 6);
+  const pedraGeo = new THREE.IcosahedronGeometry(1, 1); // pedra facetada, tipo bloco
   const pp = pedraGeo.attributes.position;
   for (let i = 0; i < pp.count; i++) {
     p.fromBufferAttribute(pp, i);
@@ -61,10 +61,10 @@ export function construir(THREE, kit) {
     pp.setXYZ(i, p.x * k, p.y * k, p.z * k);
   }
   pedraGeo.computeVertexNormals();
-  const matPedra = new THREE.MeshStandardMaterial({ color: 0x8c8597, roughness: 0.85 });
+  const matPedra = new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.9, flatShading: true });
   const pedra = new THREE.Mesh(pedraGeo, matPedra);
-  pedra.scale.set(0.95, 0.42, 0.7);
-  pedra.position.set(0, 0.2, -0.45); // topo ≈ 0.62
+  pedra.scale.set(1.0, 0.5, 0.78);
+  pedra.position.set(0, 0.16, -0.45); // topo ≈ 0.62
   pedra.castShadow = pedra.receiveShadow = true;
   root.add(pedra);
   // pedrinhas lisas espalhadas
@@ -77,13 +77,13 @@ export function construir(THREE, kit) {
   }
 
   // ---------------- grama que balança (tufos finos instanciados) ----------------
-  const laminaGeo = new THREE.ConeGeometry(0.035, 0.32, 3, 1);
-  laminaGeo.translate(0, 0.16, 0); // base no chão
-  const NG = 1600;
-  const grama = new THREE.InstancedMesh(laminaGeo, new THREE.MeshStandardMaterial({ roughness: 0.8 }), NG);
+  const laminaGeo = new THREE.ConeGeometry(0.06, 0.5, 4, 1);
+  laminaGeo.translate(0, 0.25, 0); // base no chão
+  const NG = 420; // tufos grossos e esparsos
+  const grama = new THREE.InstancedMesh(laminaGeo, new THREE.MeshStandardMaterial({ roughness: 0.85, flatShading: true }), NG);
   grama.castShadow = false;
   const laminas = [];
-  const tonsG = [0x5cbf45, 0x6fd15a, 0x4aa83c, 0x86d96a, 0x3f9a38];
+  const tonsG = [0x4f9e4a, 0x63b35a, 0x3f8a44, 0x7cc46e, 0x56a85a];
   const cor = new THREE.Color();
   for (let i = 0; i < NG; i++) {
     let x, z;
@@ -91,7 +91,7 @@ export function construir(THREE, kit) {
     while (Math.abs(x) < 1.0 && z > -1.0 && z < 0.2); // não nascer embaixo da pedra/do Elam
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
-    const esc = 0.6 + r() * 0.9;
+    const esc = 0.5 + r() * 0.8;
     laminas.push({ pos, q, nrm, esc, giro: r() * 6.28, fase: r() * 6.28 + x * 0.6 + z * 0.4 });
     grama.setColorAt(i, cor.setHex(tonsG[Math.floor(r() * tonsG.length)]));
   }
@@ -127,12 +127,12 @@ export function construir(THREE, kit) {
         float fbm(vec3 p){ float a=.5, s=0.; for(int i=0;i<5;i++){ s+=a*n3(p); p*=2.03; a*=.5; } return s; }
         void main(){
           vec3 d = normalize(vDir); float y = d.y;
-          vec3 preto = vec3(0.003,0.003,0.012), azul = vec3(0.012,0.022,0.07), roxo = vec3(0.07,0.02,0.13);
-          vec3 c = mix(azul, preto, smoothstep(-0.2, 0.8, y));
+          vec3 baixo = vec3(0.16,0.10,0.34), meio = vec3(0.22,0.12,0.42), alto = vec3(0.10,0.07,0.26), roxo = vec3(0.34,0.16,0.52);
+          vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
-          c = mix(c, roxo, smoothstep(0.45, 0.85, nuv) * 0.85);
-          c += vec3(0.05,0.02,0.10) * smoothstep(0.6, 0.95, nuv2) * 0.6;
+          c = mix(c, roxo, smoothstep(0.45, 0.85, nuv) * 0.6);
+          c += vec3(0.12,0.08,0.20) * smoothstep(0.6, 0.95, nuv2) * 0.5;
           gl_FragColor = vec4(c, 1.0);
         }`,
     })
@@ -171,7 +171,7 @@ export function construir(THREE, kit) {
   const planetas = [];
   const planeta = (raio, cor1, cor2, x, y, z, anel) => {
     const g = new THREE.Group(); g.position.set(x, y, z);
-    const pg = new THREE.SphereGeometry(raio, 48, 32);
+    const pg = new THREE.IcosahedronGeometry(raio, 1).toNonIndexed(); // planeta facetado
     const pc = [];
     for (let i = 0; i < pg.attributes.position.count; i++) {
       p.fromBufferAttribute(pg.attributes.position, i);
@@ -179,7 +179,7 @@ export function construir(THREE, kit) {
       const c = new THREE.Color(cor1).lerp(new THREE.Color(cor2), k); pc.push(c.r, c.g, c.b);
     }
     pg.setAttribute("color", new THREE.Float32BufferAttribute(pc, 3));
-    const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, fog: false, emissive: cor1, emissiveIntensity: 0.35 }));
+    const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, flatShading: true, fog: false, emissive: cor1, emissiveIntensity: 0.32 }));
     g.add(m);
     if (anel) {
       const a = new THREE.Mesh(new THREE.RingGeometry(raio * 1.4, raio * 2.1, 64), new THREE.MeshStandardMaterial({ color: 0xd8c6a0, emissive: 0x8a7a5a, emissiveIntensity: 0.4, side: THREE.DoubleSide, transparent: true, opacity: 0.75, fog: false }));
@@ -187,9 +187,12 @@ export function construir(THREE, kit) {
     }
     root.add(g); planetas.push(m); return g;
   };
-  planeta(9, 0x6a4cc8, 0x3a2a8a, -70, 38, -150, true);   // roxo com anel
-  planeta(5, 0x3a6fd0, 0x2a4a9a, 80, 52, -170, false);    // azul
-  planeta(3, 0xd98a5a, 0xa85a3a, 30, 70, -190, false);    // pequeno alaranjado
+  const pls = [
+    planeta(1.0, 0x5aa86a, 0x3f8a55, 4.2, 6.2, -12, false),   // verde, perto
+    planeta(0.7, 0x8a4a7a, 0x6a3a6a, 6.0, 7.6, -14, false),   // vinho
+    planeta(1.7, 0x6a5ac8, 0x4a3a9a, -8, 8.5, -22, true),     // roxo com anel
+    planeta(0.5, 0xe0a26a, 0xb87a4a, -3.5, 9.5, -18, false),  // pequeno alaranjado
+  ];
 
   // ---------------- partículas amarelas flutuando (as MESMAS da ilha antiga) ----------------
   const NV = 34;
@@ -212,6 +215,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { escalaPontos = 1 } = {}) {
     matE.uniforms.uT.value = t; matE.uniforms.uEsc.value = escalaPontos;
     planetas.forEach((m, i) => (m.rotation.y = t * (0.03 + i * 0.01)));
+    pls.forEach((g, i) => (g.position.y += Math.sin(t * 0.5 + i * 1.7) * 0.004));
     mundo.rotation.y = 0; // o mundinho fica parado; quem se mexe é a grama
     // grama balançando: vento suave que passa em ondas
     for (let i = 0; i < NG; i++) {
