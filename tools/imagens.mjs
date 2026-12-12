@@ -119,6 +119,14 @@ window.TOMADAS = {
     olhar(V(Math.sin(a) * d, 1.7, -0.42 + Math.cos(a) * d), V(0, 1.25, -0.42), 40, 800, 1100); compor(estudio, 800, 1100, 1.0).render();
   };
 });
+// reações do ELAM (perfil novo): SO=reacao node tools/imagens.mjs
+const REACOES = ["el_fofura", "el_testa", "el_vitoria", "el_seila", "el_pedindo", "el_queixo", "el_aconchego", "el_atento", "el_oi", "el_desanimo", "el_cabeca", "el_eu", "el_piscadinha", "el_coracao", "el_preguica"];
+REACOES.forEach((n, i) => {
+  window.TOMADAS["reacao-" + String(i + 1).padStart(2, "0") + "-" + n.slice(3)] = () => {
+    mE.atualizar(1, { e: expressao(n), g: gesto(n), olhar: { yaw: 0, pitch: 0 } });
+    olhar(V(0.35, 2.0, 4.6), V(0, 1.55, -0.42), 40, 700, 900); compor(estudio, 700, 900, 1.0).render();
+  };
+});
 // expressões
 const EXPR = ["neutro", "sorriso", "alegria", "risada", "surpresa", "espanto", "tristeza", "preocupacao", "medo", "curioso", "pensativo", "esperto", "confuso", "vergonha", "lembrando", "paz"];
 EXPR.forEach((e, i) => {

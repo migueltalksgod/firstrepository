@@ -50,6 +50,22 @@ export const EXPRESSOES = {
   timido: { smile: 0.5, blush: 0.75, eye: 0.82, bLr: 0.15, bRr: 0.15, mx: -0.015, nod: 0.05 },
   indignado: { bLr: -0.3, bRr: -0.3, bLy: 0.03, bRy: 0.03, wide: 0.35, open: 0.28, mouthW: 0.8, smile: -0.45 },
   assustado: { bLr: 0.35, bRr: 0.35, bLy: 0.1, bRy: 0.1, wide: 1, open: 0.3, smile: -0.4, mouthW: 0.75, nod: -0.04 },
+  // ---- ELAM (perfil novo, 12/dez/2026): rostos das 15 reações próprias dele ----
+  el_fofura: { smile: 0.9, happy: 0.6, shine: 0.9, wide: 0.2, bLy: 0.05, bRy: 0.05 },
+  el_testa: { smile: 0.35, eye: 0.15, bLr: 0.15, bRr: 0.15, mx: 0.02, nod: 0.08 },
+  el_vitoria: { smile: 1, happy: 1, open: 0.55, bLy: 0.08, bRy: 0.08, nod: -0.12 },
+  el_seila: { bLy: 0.12, bRy: 0.06, smile: -0.1, mx: 0.035, mouthW: 0.6, tilt: -0.12 },
+  el_pedindo: { bLr: 0.3, bRr: 0.3, bLy: 0.06, bRy: 0.06, wide: 0.35, smile: 0.1, shine: 0.6, nod: -0.08 },
+  el_queixo: { bLy: 0.1, bRy: 0.0, bRr: -0.1, eye: 0.8, smile: -0.05, mouthW: 0.7, turn: -0.15, nod: -0.12 },
+  el_aconchego: { happy: 1, smile: 0.7, bLy: 0.02, bRy: 0.02, tilt: 0.1, nod: 0.06 },
+  el_atento: { wide: 0.7, bLy: 0.1, bRy: 0.1, smile: 0.25, mouthW: 0.6, nod: 0.02, tilt: -0.1 },
+  el_oi: { smile: 0.95, happy: 0.4, bLy: 0.06, bRy: 0.06, open: 0.25, tilt: 0.08 },
+  el_desanimo: { bLr: 0.32, bRr: 0.32, smile: -0.5, eye: 0.7, mouthW: 0.7, nod: 0.1 },
+  el_cabeca: { wide: 0.9, bLr: 0.3, bRr: 0.3, bLy: 0.1, bRy: 0.1, open: 0.45, mouthW: 0.8, smile: -0.4 },
+  el_eu: { bLy: 0.13, bRy: 0.13, wide: 0.45, smile: 0.05, mouthW: 0.55, open: 0.15, tilt: -0.06 },
+  el_piscadinha: { smile: 0.85, mx: -0.03, eyeL: 1.0, eyeR: 0.05, bLy: 0.07, bRy: -0.02, tilt: 0.08 },
+  el_coracao: { smile: 0.6, shine: 1, bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, nod: 0.04 },
+  el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
 const ALIAS = {
@@ -95,6 +111,22 @@ export const GESTOS = {
   abrir: { lx: -0.45, lz: 0.8, le: 0, rx: -0.45, rz: -0.8, re: 0, lean: -0.03, shrug: 0.04 },
   apontar: { ...RETO, rx: -3.0, rz: -0.18 },
   protesto: { lx: -0.95, lz: 0.08, le: 0, rx: -0.95, rz: -0.08, re: 0, lean: 0.06 },
+  // ---- ELAM: gestos com cotovelo dobrado (só dele; o Miguel continua com braços retos) ----
+  el_fofura: { lx: -1.0, lz: -0.32, le: 2.2, ly: -0.3, rx: -1.0, rz: 0.32, re: 2.2, ry: 0.3, lean: 0.02 },
+  el_testa: { ...RETO, rx: -2.2, rz: 0.25, re: 1.9, lean: 0.06 },
+  el_vitoria: { lx: -2.9, lz: 0.35, le: 0.2, rx: -2.9, rz: -0.35, re: 0.2, lean: -0.08, shrug: 0.03 },
+  el_seila: { lx: -0.35, lz: 0.75, le: 1.2, ly: 0.9, rx: -0.35, rz: -0.75, re: 1.2, ry: -0.9, shrug: 0.08 },
+  el_pedindo: { lx: -0.75, lz: -0.15, le: 2.0, ly: -0.85, rx: -0.75, rz: 0.15, re: 2.0, ry: 0.85, lean: 0.05 },
+  el_queixo: { lx: -0.6, lz: -0.05, le: 1.4, ly: -1.3, rx: -0.55, rz: 0.3, re: 2.3, lean: 0.06 },
+  el_aconchego: { lx: -0.62, lz: -0.04, le: 1.9, ly: -1.45, rx: -0.85, rz: 0.04, re: 1.85, ry: 1.45, shrug: 0.05 },
+  el_atento: { lx: -0.55, lz: -0.12, le: 0.35, rx: -0.55, rz: 0.12, re: 0.35, lean: 0.22 },
+  el_oi: { ...RETO, rx: -2.5, rz: -0.55, re: 0.7 },
+  el_desanimo: { lx: 0.05, lz: 0.05, le: 0, rx: 0.05, rz: -0.05, re: 0, lean: 0.18, shrug: -0.04 },
+  el_cabeca: { lx: -2.5, lz: 0.2, le: 1.9, rx: -2.5, rz: -0.2, re: 1.9, lean: -0.03 },
+  el_eu: { ...RETO, rx: -0.75, rz: 0.15, re: 1.9, ry: 1.2 },
+  el_piscadinha: { ...RETO, rx: -1.2, rz: -0.2, re: 0.9, lean: 0.04 },
+  el_coracao: { lx: -0.5, lz: -0.15, le: 1.7, ly: -0.9, rx: -0.5, rz: 0.15, re: 1.7, ry: 0.9, lean: 0.05 },
+  el_preguica: { lx: -3.0, lz: 0.15, le: 0.15, rx: -3.0, rz: -0.15, re: 0.15, lean: -0.1, shrug: 0.06 },
 };
 // expressão -> gesto padrão (o roteiro pode sobrescrever)
 export const GESTO_DA_EXPRESSAO = {

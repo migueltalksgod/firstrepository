@@ -21,6 +21,7 @@
 > **Boneco do Elam = variante "c"** em `characters/miguel.js` (padrão agora): estrutura GRANDE e quadrada (cabeça grande, cantos
 > levemente arredondados, corpo largo e proporcional, SEM pescoço aparecendo), cabelo loiro-mel com franja reta, moletom LILÁS,
 > calça azul-marinho, tênis brancos. O visual original do Miguel só com `window.ELAM_BONECO = "miguel"`.
+> **Reações do Elam (15, só dele, cotovelo pode dobrar)**: `el_fofura, el_testa, el_vitoria, el_seila, el_pedindo, el_queixo, el_aconchego, el_atento, el_oi, el_desanimo, el_cabeca, el_eu, el_piscadinha, el_coracao, el_preguica` (EXPRESSOES + GESTOS em `engine/lib/acting.js`; prévia: `SO=reacao node tools/imagens.mjs`; folha em `entregas/elam-reacoes/`). A cabeça grande impede mão na boca (fica atrás do rosto).
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
 > **ilha no espaço**, com tons novos no fundo e na ilha. Estilo gráfico novo em teste (low-poly / massinha / voxel com nova paleta).
 
