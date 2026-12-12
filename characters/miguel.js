@@ -432,7 +432,7 @@ export function construir(THREE, kit) {
         m.onBeforeCompile = (sh) => {
           sh.fragmentShader = sh.fragmentShader.replace("#include <dithering_fragment>",
             "float rimF = 1.0 - abs(dot(normalize(normal), normalize(vViewPosition)));\n" +
-            "gl_FragColor.rgb += vec3(0.85, 0.78, 1.0) * pow(rimF, 5.0) * 1.1;\n#include <dithering_fragment>");
+            "gl_FragColor.rgb += vec3(0.85, 0.78, 1.0) * pow(rimF, 6.0) * 0.55;\n#include <dithering_fragment>");
         };
         m.customProgramCacheKey = () => "halo-elam";
         halo.set(o.material, m);

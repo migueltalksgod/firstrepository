@@ -361,7 +361,7 @@ export function construir(THREE, kit) {
         float fbm(vec3 p){ float a=.5, s=0.; for(int i=0;i<5;i++){ s+=a*n3(p); p*=2.03; a*=.5; } return s; }
         void main(){
           vec3 d = normalize(vDir); float y = d.y;
-          vec3 baixo = vec3(0.20,0.14,0.42), meio = vec3(0.26,0.16,0.52), alto = vec3(0.12,0.11,0.34), roxo = vec3(0.38,0.20,0.58); // céu mais claro (12/dez)
+          vec3 baixo = vec3(0.15,0.10,0.34), meio = vec3(0.20,0.12,0.43), alto = vec3(0.08,0.08,0.26), roxo = vec3(0.31,0.15,0.50); // céu mais claro (12/dez)
           vec3 c = mix(baixo, meio, smoothstep(-0.3, 0.2, y)); c = mix(c, alto, smoothstep(0.3, 0.95, y));
           // nuvens roxas bem suaves (nebulosa discreta)
           float nuv = fbm(d * 3.2 + 5.0), nuv2 = fbm(d * 8.0 - 2.0);
