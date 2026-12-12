@@ -98,7 +98,7 @@ export function construir(THREE, kit) {
   for (let i = 0; i < NG; i++) {
     let x, z;
     if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
-      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx + 2.6, tz + 1.9) < 1.1); }
+      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx + 2.6, tz + 1.9) < 1.1 || Math.hypot(tx - 2.6, tz + 2.1) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6); }
     x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
@@ -147,13 +147,50 @@ export function construir(THREE, kit) {
     chapeu.position.y = 0.18 * s; g.add(caule, chapeu);
     suaves.add(alinhar(g, x, z));
   }
-  const poste = new THREE.Group();
-  const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.05, 1.5, 12), new THREE.MeshStandardMaterial({ color: 0x5a4a5e, roughness: 0.6 })); haste.position.y = 0.75;
-  const lampiao = new THREE.Mesh(new THREE.SphereGeometry(0.16, 24, 16), new THREE.MeshStandardMaterial({ color: 0xffe2b0, emissive: 0xffb860, emissiveIntensity: 2.4 }));
-  lampiao.position.y = 1.62; poste.add(haste, lampiao);
-  suaves.add(alinhar(poste, 2.4, -2.3));
   root.add(suaves);
-  const luzPoste = new THREE.PointLight(0xffc27a, 2.4, 5, 1.6); luzPoste.position.set(2.3, 1.6, -2.1); root.add(luzPoste);
+
+  // ---------------- PORTAL (como o arco do Miguel, mas liso): pilares de pedras redondas, arco, trepadeira,
+  //                  lanterna pendurada e um véu de luz suave por dentro ----------------
+  const portal = new THREE.Group();
+  const matArco = new THREE.MeshStandardMaterial({ color: 0xa49cbc, roughness: 0.8 });
+  const ARCO_R = 0.95, ARCO_H = 1.55;
+  for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) {
+    const b = kit.box(0.42, 0.4, 0.42, 0, { material: matArco, radius: 0.13 });
+    b.position.set(sx * ARCO_R, 0.2 + k * 0.39, 0); b.rotation.y = (r() - 0.5) * 0.3; b.castShadow = true; portal.add(b);
+  }
+  const topo = new THREE.Mesh(new THREE.TorusGeometry(ARCO_R, 0.21, 16, 40, Math.PI), matArco);
+  topo.position.y = ARCO_H; topo.castShadow = true; portal.add(topo);
+  const matFolha = new THREE.MeshStandardMaterial({ color: 0x5f9f73, roughness: 0.85 });
+  for (let k = 0; k < 22; k++) { // trepadeira de bolinhas descendo pelo arco e por um pilar
+    const a2 = (k / 22) * Math.PI;
+    const f = new THREE.Mesh(new THREE.SphereGeometry(0.07 + r() * 0.05, 12, 10), matFolha);
+    if (k < 15) f.position.set(Math.cos(a2) * ARCO_R, ARCO_H + Math.sin(a2) * ARCO_R + 0.18, 0.18);
+    else f.position.set(-ARCO_R + 0.2, ARCO_H - (k - 14) * 0.2, 0.22);
+    portal.add(f);
+  }
+  const lant = new THREE.Group(); lant.position.set(0, ARCO_H + ARCO_R - 0.25, 0);
+  const fioL = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.3, 6), new THREE.MeshStandardMaterial({ color: 0x3b2b22 })); fioL.position.y = -0.15;
+  const vidroL = kit.box(0.2, 0.24, 0.2, 0, { material: new THREE.MeshStandardMaterial({ color: 0xffe2b0, emissive: 0xffb860, emissiveIntensity: 2.4 }), radius: 0.06 });
+  vidroL.position.y = -0.42; lant.add(fioL, vidroL); portal.add(lant);
+  const veu = new THREE.Mesh(new THREE.CircleGeometry(ARCO_R - 0.12, 40), new THREE.MeshBasicMaterial({ color: 0x9fb8ff, transparent: true, opacity: 0.18, depthWrite: false, side: THREE.DoubleSide }));
+  veu.position.y = ARCO_H - 0.3; veu.scale.y = 1.35; portal.add(veu);
+  alinhar(portal, 2.6, -2.1, -0.45);
+  portal.quaternion.slerp(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), -0.45), 0.6);
+  root.add(portal);
+
+  // ---------------- BAÚ (como o do Miguel, mas liso e arredondado) ----------------
+  const bau = new THREE.Group();
+  const matMad = new THREE.MeshStandardMaterial({ color: 0x9a6a46, roughness: 0.8 });
+  const matMad2 = new THREE.MeshStandardMaterial({ color: 0x7e5436, roughness: 0.8 });
+  const corpo = kit.box(0.82, 0.46, 0.54, 0, { material: matMad, radius: 0.08 }); corpo.position.y = 0.25;
+  const tampa = kit.box(0.84, 0.2, 0.56, 0, { material: matMad2, radius: 0.09 }); tampa.position.y = 0.57;
+  const fecho = kit.box(0.12, 0.14, 0.05, 0, { material: new THREE.MeshStandardMaterial({ color: 0xe0c070, roughness: 0.35, metalness: 0.4 }), radius: 0.03 }); fecho.position.set(0, 0.47, 0.29);
+  for (const yy of [0.14, 0.38]) { const fx = kit.box(0.85, 0.04, 0.57, 0, { material: matMad2, radius: 0.02 }); fx.position.y = yy; bau.add(fx); }
+  bau.add(corpo, tampa, fecho);
+  for (const m of bau.children) m.castShadow = true;
+  alinhar(bau, 1.75, -0.75, -0.35);
+  root.add(bau);
+  const luzPortal = new THREE.PointLight(0xffc27a, 2.6, 5, 1.6); luzPortal.position.set(2.4, 2.2, -1.7); root.add(luzPortal);
 
   // florzinhas lisas (poucas, delicadas)
   const flores = new THREE.Group();
@@ -252,9 +289,27 @@ export function construir(THREE, kit) {
   const pls = [
     planeta(1.0, 0x5aa86a, 0x3f8a55, 4.2, 6.2, -12, false),   // verde, perto
     planeta(0.7, 0x8a4a7a, 0x6a3a6a, 6.0, 7.6, -14, false),   // vinho
-    planeta(1.7, 0x6a5ac8, 0x4a3a9a, -8, 8.5, -22, true),     // roxo com anel
     planeta(0.5, 0xe0a26a, 0xb87a4a, -3.5, 9.5, -18, false),  // pequeno alaranjado
   ];
+
+  // ---------------- a TERRA, bem lá no fundo: oceanos azuis, continentes verdes, gelo nos polos e atmosfera ----------------
+  const terraG = new THREE.SphereGeometry(4, 64, 48);
+  const tc = [];
+  for (let i = 0; i < terraG.attributes.position.count; i++) {
+    p.fromBufferAttribute(terraG.attributes.position, i);
+    const q = p.clone().normalize();
+    const n = Math.sin(q.x * 4.1 + Math.sin(q.y * 3.3) * 1.6) + Math.cos(q.z * 3.7 - q.x * 2.1) + 0.6 * Math.sin(q.y * 7.3 + q.z * 5.1);
+    let c;
+    if (Math.abs(q.y) > 0.86) c = new THREE.Color(0xeef4ff);              // gelo
+    else if (n > 0.3) c = new THREE.Color(n > 1.2 ? 0x8a9a5a : 0x4f9a4a); // continentes
+    else c = new THREE.Color(0x2a62c8).lerp(new THREE.Color(0x3f86e0), 0.5 + 0.5 * Math.sin(q.x * 9));
+    tc.push(c.r, c.g, c.b);
+  }
+  terraG.setAttribute("color", new THREE.Float32BufferAttribute(tc, 3));
+  const terraM = new THREE.Mesh(terraG, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.7, fog: false, emissive: 0x16306a, emissiveIntensity: 0.35 }));
+  const atmos = new THREE.Mesh(new THREE.SphereGeometry(4.35, 48, 32), new THREE.MeshBasicMaterial({ color: 0x7fb8ff, transparent: true, opacity: 0.16, side: THREE.BackSide, depthWrite: false, fog: false }));
+  const terra = new THREE.Group(); terra.add(terraM, atmos); terra.position.set(-24, 20, -80); terra.rotation.z = 0.4;
+  root.add(terra); planetas.push(terraM);
 
   // ---------------- partículas amarelas flutuando (as MESMAS da ilha antiga) ----------------
   const NV = 34;
@@ -291,7 +346,8 @@ export function construir(THREE, kit) {
     grama.instanceMatrix.needsUpdate = true;
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
     luzinhas.forEach((l, i) => { l.material.emissiveIntensity = 1.8 + 0.6 * Math.sin(t * 2 + i * 1.4); l.position.x += Math.sin(t * 1.2 + i) * 0.0008; });
-    arvore.rotation.z = 0; lampiao.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15;
+    vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
+    veu.material.opacity = 0.14 + 0.06 * Math.sin(t * 1.3);
     Qv.identity();
     for (let i = 0; i < NV; i++) {
       const [a, hh, d, s1, s2] = sv[i];
