@@ -23,9 +23,14 @@ export function construir(THREE, kit) {
     misto: { baixo: "vec3(0.20,0.10,0.40)", meio: "vec3(0.15,0.13,0.46)", alto: "vec3(0.04,0.09,0.30)", neb: "vec3(0.28,0.16,0.52)", v1: "vec3(0.48,0.20,0.80)", v2: "vec3(0.25,0.5,1.0)", brilho: "vec3(0.6,0.6,1.0)", hemi: 0x8494ff },
     misto2: { baixo: "vec3(0.17,0.10,0.37)", meio: "vec3(0.21,0.12,0.45)", alto: "vec3(0.09,0.08,0.28)", neb: "vec3(0.30,0.15,0.50)", v1: "vec3(0.48,0.20,0.80)", v2: "vec3(0.25,0.5,1.0)", brilho: "vec3(0.6,0.6,1.0)", hemi: 0x8494ff,
       b2: "vec3(0.06,0.15,0.40)", m2: "vec3(0.08,0.19,0.50)", a2: "vec3(0.03,0.07,0.26)", eixo2: "vec3(-0.75,0.45,-0.2)" },
+    // (12/dez) pedido: mais azul-escuro, preto e um pouco de roxo, com estrelas
+    noite: { baixo: "vec3(0.07,0.07,0.20)", meio: "vec3(0.04,0.06,0.17)", alto: "vec3(0.01,0.015,0.06)", neb: "vec3(0.20,0.09,0.34)", v1: "vec3(0.42,0.16,0.70)", v2: "vec3(0.15,0.30,0.80)", brilho: "vec3(0.6,0.55,1.0)", hemi: 0x6f7fe0, mult: "0.55" },
+    noite2: { baixo: "vec3(0.04,0.06,0.18)", meio: "vec3(0.03,0.05,0.15)", alto: "vec3(0.005,0.01,0.045)", neb: "vec3(0.14,0.08,0.28)", v1: "vec3(0.40,0.15,0.68)", v2: "vec3(0.12,0.25,0.75)", brilho: "vec3(0.6,0.55,1.0)", hemi: 0x6f7fe0,
+      b2: "vec3(0.13,0.06,0.26)", m2: "vec3(0.09,0.05,0.20)", a2: "vec3(0.03,0.02,0.09)", eixo2: "vec3(-0.75,0.45,-0.2)", mult: "0.32", estrelas: 6000 }, // ✅ escolhido (12/dez): mais escuro e com mais estrelas
+    noite3: { baixo: "vec3(0.05,0.06,0.18)", meio: "vec3(0.02,0.03,0.10)", alto: "vec3(0.0,0.0,0.02)", neb: "vec3(0.22,0.08,0.36)", v1: "vec3(0.55,0.2,0.85)", v2: "vec3(0.15,0.3,0.85)", brilho: "vec3(0.7,0.6,1.0)", hemi: 0x6f7fe0, mult: "0.45" },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
-  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "roxo"] || CEUS.roxo; // (12/dez) céu azul NÃO aprovado: fica o roxo
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "noite2"] || CEUS.noite2; // (12/dez) céu azul NÃO aprovado: fica o roxo
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
@@ -387,6 +392,7 @@ export function construir(THREE, kit) {
           c += faixa * (mix(azulV, roxoV, nuv) * (0.65 * nuv + 0.45 * nuv2));
           c += faixa * smoothstep(0.62, 0.9, nuv2) * ${CEU.brilho} * 0.35;
           c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
+          c *= ${CEU.mult || "1.0"}; // escurece o céu inteiro (paletas "noite")
           gl_FragColor = vec4(c, 1.0);
         }`,
     })
@@ -395,7 +401,7 @@ export function construir(THREE, kit) {
   root.add(ceu);
 
   // estrelas (as mesmas da ilha antiga: pontinhos cintilantes)
-  const NE = 2400; // mais estrelas (12/dez)
+  const NE = CEU.estrelas || (CEU.mult ? 3600 : 2400); // mais estrelas (12/dez)
   const pos = new Float32Array(NE * 3), tam = new Float32Array(NE), fase = new Float32Array(NE), corE = new Float32Array(NE * 3);
   const paleta = [[1, 1, 1], [0.85, 0.85, 1], [0.95, 0.9, 1], [0.85, 0.75, 1]];
   for (let i = 0; i < NE; i++) {
