@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[curious] Pai… posso te perguntar uma coisa? [short pause] Hoje eu achei um passarinho caído no chão… e ele não conseguia voar. [hesitant] Eu fiquei com ele um tempão. [a little sad] Será que o Senhor viu ele também?",
+    "voice_id": "DGqQmo441r9TwJq0migX",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam/fala01.mp3",
+    "assinatura": "{\"texto\":\"[curious] Pai… posso te perguntar uma coisa? [short pause] Hoje eu achei um passarinho caído no chão… e ele não conseguia voar. [hesitant] Eu fiquei com ele um tempão. [a little sad] Será que o Senhor viu ele também?\",\"voice_id\":\"DGqQmo441r9TwJq0migX\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "deus",
+    "texto": "[tenderly] [like a gentle, affectionate father talking to his son] [warmly] Eu vi, Elam. [short pause] Eu vi o passarinho… e vi você ajoelhado do lado dele, com as mãozinhas tremendo. [gently] Nenhum deles cai sem que Eu saiba. [tenderly] [calmly] E nenhuma lágrima sua cai… sem que Eu guarde.",
+    "voice_id": "wyWA56cQNU2KqUW4eCsI",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.75,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam/fala02.mp3",
+    "assinatura": "{\"texto\":\"[tenderly] [like a gentle, affectionate father talking to his son] [warmly] Eu vi, Elam. [short pause] Eu vi o passarinho… e vi você ajoelhado do lado dele, com as mãozinhas tremendo. [gently] Nenhum deles cai sem que Eu saiba. [tenderly] [calmly] E nenhuma lágrima sua cai… sem que Eu guarde.\",\"voice_id\":\"wyWA56cQNU2KqUW4eCsI\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.75,\"similaridade\":0.85}"
+  }
+]

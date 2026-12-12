@@ -242,7 +242,16 @@ export async function iniciar(ep, canvas, base) {
       }
       // na cena de ação o personagem é a "lembrança": não fala, só age
       const fala = m.tipo === "acao" ? 0 : falaDe(id, t);
-      ator.atualizar(t, { e, g, fala, piscada: piscar(t, id.length), olhar, risada, pose: pz?.pose || null });
+      // pulso de "inchar": quanto tempo faz que a expressão ou o gesto mudou (oscilação amortecida)
+      let pulso = 0;
+      if (!m.trilhaAcao) {
+        let ult = -99;
+        for (const k of td.te) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
+        for (const k of td.tg) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
+        const dt = t - ult;
+        if (dt >= 0 && dt < 0.9) pulso = Math.sin((dt / 0.3) * Math.PI) * Math.exp(-dt * 4.5);
+      }
+      ator.atualizar(t, { e, g, fala, piscada: piscar(t, id.length), olhar, risada, pose: pz?.pose || null, pulso });
     }
 
     // câmera
@@ -251,6 +260,8 @@ export async function iniciar(ep, canvas, base) {
     const u = kit.clamp01((t - p.inicio) / Math.max(0.01, p.fim - p.inicio));
     const uu = kit.ease.inOut(u) * 0.6 + u * 0.4;
     const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu);
+    // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)
+    if (!p.fn && window.ELAM_CAM && m.tipo !== "acao") c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(window.ELAM_CAM));
     const tre = tremor(t, m.tipo === "acao" ? 1.6 : 1);
     camera.position.copy(c.pos).add(new THREE.Vector3(tre.x, tre.y, 0));
     camera.fov = c.fov;

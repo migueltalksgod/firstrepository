@@ -163,6 +163,10 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     // fala longa: mais ângulos. Miguel continua em foco (close/close2/perfil), Deus segue o ciclo dele.
     const cicloLongo = f.presenca ? CICLO_DEUS : [...CICLO_MIGUEL, "perfil"];
     cortes.forEach((c) => add(proximo(cicloLongo, chave), c));
+    // pedido do usuário (Elam, 12/dez/2026): TODA fala que termina troca o ângulo. Se houver silêncio
+    // depois dela (reação/pausa), o corte vem logo no fim da fala, num plano de reação.
+    const prox = falas[i + 1];
+    if (prox && prox.inicio - 0.25 - (f.fim + 0.1) >= 1.0) add(proximo(CICLO_DEUS, "deus"), f.fim + 0.1);
   });
 
   // última fala do episódio: depois dela, a câmera se afasta até o fim

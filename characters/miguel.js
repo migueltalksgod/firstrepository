@@ -62,6 +62,14 @@ const COR = {
 
 // Sentado com as pernas ESTICADAS para frente (levemente inclinadas para baixo).
 // coxa: inclinação da perna; joelho = -90° deixa a canela alinhada com a coxa.
+// piscada do Elam: mais frequente que a do Miguel e às vezes dupla (pisca-pisca)
+function piscarElam(t) {
+  const per = 2.6, n = Math.floor(t / per);
+  const h = (k) => { const x = Math.sin(k * 91.7 + 3.1) * 43758.5; return x - Math.floor(x); };
+  const off = h(n) * 1.2, local = t - n * per - off;
+  const um = (l) => (l < 0 || l > 0.14 ? 0 : Math.sin((l / 0.14) * Math.PI));
+  return Math.max(um(local), h(n + 0.5) > 0.6 ? um(local - 0.24) : 0);
+}
 const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };
 
 // 12/dez/2026 — VARIANTES do ELAM (perfil novo): um menino um pouco mais ARREDONDADO que o Miguel.
@@ -111,7 +119,7 @@ export function construir(THREE, kit) {
     const sola = box(0.44, 0.07, 0.58, C.sola, { radius: 0.03 });
     sola.position.set(0, -0.73, 0.07);
     joelho.add(sola);
-    pernas.push({ coxa, joelho, lado });
+    pernas.push({ coxa, joelho, lado, c, canela, tenis, sola });
   }
 
   // ---------------- tronco (moletom) ----------------
@@ -314,7 +322,24 @@ export function construir(THREE, kit) {
   // ---------------- atualização por quadro ----------------
   // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
   const MAO_BOCA = { rx: -1.52, rz: 0.42, re: 0.55, ry: 0 };
-  function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null }) {
+  function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null, pulso = 0 }) {
+    if (VAR) {
+      // ---- jeito próprio do ELAM (12/dez/2026): pisca mais (às vezes duas vezes), fica curioso, "incha" nas reações ----
+      piscada = Math.max(piscada, piscarElam(t));
+      const ouvindo = fala < 0.05 ? 1 : 0;
+      const curioso = ouvindo * (Math.sin(t * 0.45) * 0.5 + 0.5) ** 3; // de tempos em tempos inclina a cabeça, curioso
+      e = { ...e,
+        wide: (e.wide || 0) + 0.12 + curioso * 0.15,                  // olhos sempre um pouco mais abertos
+        bLy: (e.bLy || 0) * 1.4 + curioso * 0.05,                      // sobrancelhas mais móveis; uma sobe quando está curioso
+        bRy: (e.bRy || 0) * 1.4,
+        tilt: (e.tilt || 0) * 2.2 + curioso * 0.32,                    // inclina a cabeça de lado (o Miguel quase não inclina)
+        mouthW: (e.mouthW ?? 1) * 0.85,                                // boquinha menor, de bonequinho
+      };
+      g = { ...g, lean: (g.lean || 0) + curioso * 0.05 };
+      // inchar (squash & stretch) quando muda de expressão/gesto: infla, passa do ponto e volta
+      const inf = pulso * 0.075;
+      quadril.scale.set(1 + inf * 0.7, 1 + inf, 1 + inf * 0.7);
+    }
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
     if (pose?.bracos) g = { ...g, ...pose.bracos };
     if (pose?.lean !== undefined) g = { ...g, lean: pose.lean };
@@ -331,7 +356,7 @@ export function construir(THREE, kit) {
       // pedido do usuário: o pescoço NUNCA gira 360° (trava em ±65°)
       Math.max(-1.13, Math.min(1.13, e.turn + olhar.yaw)) + Math.sin(t * 0.7) * 0.02,
       // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
-      e.tilt * 0.3 + Math.sin(t * 0.53 + 1) * 0.005
+      e.tilt * (VAR ? 0.6 : 0.3) + Math.sin(t * 0.53 + 1) * 0.005
     );
 
     // braços (cada lado com fase diferente — nunca em uníssono)
@@ -397,6 +422,7 @@ export function construir(THREE, kit) {
   }
 
   if (VAR) {
+    if (typeof window !== "undefined") window.ELAM_CAM = 1.3; // câmeras da conversa recuam 30% (o Elam é maior)
     // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
     root.scale.setScalar(VAR.escala || 1);
     const TS = [1.14, 1.12, 1.08];
@@ -405,6 +431,15 @@ export function construir(THREE, kit) {
     pescoco.visible = false;
     pescocoPivo.position.y = 0.86;
     for (const { coxa } of pernas) coxa.scale.set(1.03, 1.06, 1.02);
+    // pernas mais curtas (pedido do usuário: estavam esticadas/compridas demais)
+    const KC = 0.68, KCa = 0.62;
+    for (const p of pernas) {
+      p.c.scale.z = 0.66 * KC; p.c.position.z = 0.3 * KC;
+      p.joelho.position.z = 0.6 * KC;
+      p.canela.scale.y = 0.5 * KCa; p.canela.position.y = -0.26 * KCa;
+      const sobe = 0.5 * (1 - KCa);
+      p.tenis.position.y = -0.6 + sobe; p.sola.position.y = -0.73 + sobe;
+    }
   }
   return { root, atualizar, ancoras, cabeca };
 }

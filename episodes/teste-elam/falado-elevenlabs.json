@@ -1,0 +1,7 @@
+{
+  "_padrao": { "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DGqQmo441r9TwJq0migX" },
+    "deus": { "estabilidade": 0.75, "similaridade": 0.85, "voice_id": "wyWA56cQNU2KqUW4eCsI" } },
+  "fala01": "[curious] Pai… posso te perguntar uma coisa? [short pause] Hoje eu achei um passarinho caído no chão… e ele não conseguia voar. [hesitant] Eu fiquei com ele um tempão. [a little sad] Será que o Senhor viu ele também?",
+  "fala02": "[tenderly] [like a gentle, affectionate father talking to his son] [warmly] Eu vi, Elam. [short pause] Eu vi o passarinho… e vi você ajoelhado do lado dele, com as mãozinhas tremendo. [gently] Nenhum deles cai sem que Eu saiba. [tenderly] [calmly] E nenhuma lágrima sua cai… sem que Eu guarde."
+}

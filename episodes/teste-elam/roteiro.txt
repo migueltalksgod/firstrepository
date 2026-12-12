@@ -1,0 +1,12 @@
+titulo: Teste Elam
+idioma: pt
+cenario: ilha-elam
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Será que Ele *viu*?
+marca: ELAM & DEUS
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 3
+
+Elam (curioso): Pai… posso te perguntar uma coisa? Hoje eu achei um passarinho caído no chão… e ele não conseguia voar. Eu fiquei com ele um tempão. Será que o Senhor viu ele também?
+Deus: Eu vi, Elam. Eu vi o passarinho… e vi você ajoelhado do lado dele, com as mãozinhas tremendo. Nenhum deles cai sem que Eu saiba. {Elam: brilho} E nenhuma lágrima sua cai… sem que Eu guarde.
