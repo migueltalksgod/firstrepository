@@ -8,6 +8,9 @@
 > "Miguel" virou meme ruim nos EUA ("Miguel Phonk"). Selo **ELAM & GOD**, etiqueta **ELAM**, e Deus o chama de "Elam".
 > Nos roteiros novos use `Elam (emoção): …`. O id interno na engine continua `miguel`. Onde este arquivo diz "Miguel",
 > leia "Elam". O perfil novo terá personagem, gráficos, cenário, música e vozes NOVOS (em definição).
+> **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO, verde e LISO (sem quadradinhos), grama que
+> balança, SEM árvore, Elam sentado numa pedra lisa pequena; céu bem escuro (azul-escuro/preto/roxo), as mesmas partículas amarelas
+> e planetas bem no fundo. O boneco do Elam será um pouco mais ARREDONDADO que o do Miguel (em criação).
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
 > **ilha no espaço**, com tons novos no fundo e na ilha. Estilo gráfico novo em teste (low-poly / massinha / voxel com nova paleta).
 
