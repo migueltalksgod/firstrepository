@@ -264,24 +264,71 @@ export function construir(THREE, kit) {
     orbita.add(m);
   }
 
-  // ---------------- lado esquerdo (equilibra a árvore): conjunto de CRISTAIS lisos com brilho azul-lilás ----------------
-  const cristais = new THREE.Group();
-  const corCr = [0x8fd8ff, 0xb9a6ff, 0x7fc4ff, 0xd0b8ff];
-  for (const [x, z, h, rr, inc] of [[0, 0, 1.5, 0.22, 0], [0.32, 0.1, 1.05, 0.17, -0.35], [-0.3, 0.12, 0.95, 0.16, 0.38], [0.12, -0.28, 0.75, 0.13, 0.25], [-0.15, 0.36, 0.55, 0.11, -0.2], [0.45, -0.2, 0.5, 0.1, -0.5]]) {
-    const geoC = new THREE.CylinderGeometry(rr * 0.15, rr, h, 6, 1); geoC.translate(0, h / 2, 0);
-    const c = corCr[Math.floor(r() * 4)];
-    const m = new THREE.Mesh(geoC, new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.55, roughness: 0.2, metalness: 0.1, transparent: true, opacity: 0.92 }));
-    m.position.set(x, 0, z); m.rotation.z = inc; m.rotation.x = inc * 0.4; m.castShadow = true;
-    cristais.add(m);
+  // ---------------- lado esquerdo (equilibra a árvore): opções em teste (12/dez) ----------------
+  // LADO = "cristais" | "poco" | "fogueira" | "balao"  (escolhido pelo usuário; em teste via window.ELAM_LADO)
+  const LADO = (typeof window !== "undefined" && window.ELAM_LADO) || "cristais";
+  const lado = new THREE.Group();
+  const animLado = [];
+  let luzLado = null;
+  const madeira = new THREE.MeshStandardMaterial({ color: 0x8a5a3a, roughness: 0.8 });
+  const madeira2 = new THREE.MeshStandardMaterial({ color: 0x6e4428, roughness: 0.8 });
+  if (LADO === "cristais") {
+    const corCr = [0x8fd8ff, 0xb9a6ff, 0x7fc4ff, 0xd0b8ff];
+    for (const [x, z, h, rr, inc] of [[0, 0, 1.5, 0.22, 0], [0.32, 0.1, 1.05, 0.17, -0.35], [-0.3, 0.12, 0.95, 0.16, 0.38], [0.12, -0.28, 0.75, 0.13, 0.25], [-0.15, 0.36, 0.55, 0.11, -0.2], [0.45, -0.2, 0.5, 0.1, -0.5]]) {
+      const geoC = new THREE.CylinderGeometry(rr * 0.15, rr, h, 6, 1); geoC.translate(0, h / 2, 0);
+      const c = corCr[Math.floor(r() * 4)];
+      const m = new THREE.Mesh(geoC, new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.55, roughness: 0.2, transparent: true, opacity: 0.92 }));
+      m.position.set(x, 0, z); m.rotation.z = inc; m.rotation.x = inc * 0.4; m.castShadow = true; lado.add(m);
+      animLado.push((t, k) => (m.material.emissiveIntensity = 0.45 + 0.2 * Math.sin(t * 1.6 + k)));
+    }
+    lado.scale.setScalar(1.7);
+    luzLado = new THREE.PointLight(0x9fb8ff, 3.2, 6, 1.6);
+  } else if (LADO === "poco") {
+    const matP = new THREE.MeshStandardMaterial({ color: 0xa49cbc, roughness: 0.85 });
+    const anelP = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.66, 0.6, 32, 1, true), matP); anelP.position.y = 0.3; anelP.material.side = THREE.DoubleSide;
+    const borda = new THREE.Mesh(new THREE.TorusGeometry(0.64, 0.09, 12, 40), matP); borda.rotation.x = Math.PI / 2; borda.position.y = 0.6;
+    const aguaP = new THREE.Mesh(new THREE.CircleGeometry(0.58, 32), new THREE.MeshStandardMaterial({ color: 0x4fa8e8, emissive: 0x1a5aa0, emissiveIntensity: 0.6, roughness: 0.1 }));
+    aguaP.rotation.x = -Math.PI / 2; aguaP.position.y = 0.42;
+    lado.add(anelP, borda, aguaP);
+    for (const sx of [-1, 1]) { const poste = kit.box(0.1, 1.3, 0.1, 0, { material: madeira, radius: 0.03 }); poste.position.set(sx * 0.62, 1.0, 0); lado.add(poste); }
+    const eixo = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.3, 10), madeira2); eixo.rotation.z = Math.PI / 2; eixo.position.y = 1.35; lado.add(eixo);
+    const telhado = new THREE.Group();
+    for (const sx of [-1, 1]) { const t1 = kit.box(0.9, 0.06, 1.0, 0, { material: new THREE.MeshStandardMaterial({ color: 0xb85a4a, roughness: 0.7 }), radius: 0.03 }); t1.position.set(sx * 0.36, 1.82, 0); t1.rotation.z = -sx * 0.55; telhado.add(t1); }
+    lado.add(telhado);
+    const corda = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.5, 6), madeira2); corda.position.y = 1.1; lado.add(corda);
+    const balde = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.09, 0.18, 16), madeira); balde.position.y = 0.8; lado.add(balde);
+    animLado.push((t) => { aguaP.material.emissiveIntensity = 0.5 + 0.15 * Math.sin(t * 1.4); balde.position.y = 0.8 + Math.sin(t * 0.9) * 0.02; });
+    luzLado = new THREE.PointLight(0x8fc8ff, 1.6, 4, 1.6);
+  } else if (LADO === "fogueira") {
+    const matP = new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.85 });
+    for (let k = 0; k < 9; k++) { const a2 = k / 9 * Math.PI * 2; const p2 = new THREE.Mesh(pedraGeo, matP); p2.scale.set(0.14, 0.1, 0.12); p2.position.set(Math.cos(a2) * 0.42, 0.06, Math.sin(a2) * 0.42); lado.add(p2); }
+    for (const [ry, y] of [[0.3, 0.1], [-0.6, 0.14], [1.4, 0.12]]) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.6, 12), madeira2); l.rotation.set(Math.PI / 2, 0, ry); l.position.y = y; lado.add(l); }
+    const chamas = [];
+    [[0, 0.28, 0, 0.2, 0xff8a3a], [0.05, 0.42, 0.03, 0.15, 0xffb347], [-0.04, 0.55, -0.02, 0.1, 0xfff0a8]].forEach(([x, y, z, rr, c], k) => {
+      const f = new THREE.Mesh(new THREE.SphereGeometry(rr, 16, 12), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 2.6, transparent: true, opacity: 0.95 }));
+      f.position.set(x, y, z); f.scale.y = 1.6; lado.add(f); chamas.push([f, y, k]);
+    });
+    for (const [x, z, ry] of [[0.95, 0.1, 0.3], [-0.3, 0.9, 1.6]]) { const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.75, 20), madeira); tr.rotation.set(Math.PI / 2, 0, ry); tr.position.set(x, 0.17, z); lado.add(tr); }
+    animLado.push((t) => chamas.forEach(([f, y, k]) => { const s2 = 1 + 0.15 * Math.sin(t * (8 + k * 3) + k); f.scale.set(s2, 1.6 * (0.9 + 0.2 * Math.abs(Math.sin(t * (6 + k * 2) + k))), s2); f.position.y = y + Math.sin(t * 5 + k) * 0.02; }));
+    luzLado = new THREE.PointLight(0xff9a4a, 4.5, 6, 1.4);
+  } else if (LADO === "balao") {
+    const balao = new THREE.Group(); balao.position.y = 3.2;
+    const bolsa = new THREE.Mesh(new THREE.SphereGeometry(0.9, 32, 24), new THREE.MeshStandardMaterial({ color: 0xf2a65a, roughness: 0.6 }));
+    bolsa.scale.y = 1.15;
+    const faixa = new THREE.Mesh(new THREE.SphereGeometry(0.905, 32, 24, 0, 6.283, 1.2, 0.6), new THREE.MeshStandardMaterial({ color: 0xf2e6cf, roughness: 0.6 })); faixa.scale.y = 1.15;
+    const cesto = kit.box(0.42, 0.32, 0.42, 0, { material: madeira, radius: 0.06 }); cesto.position.y = -1.45;
+    for (const [x, z] of [[-0.18, -0.18], [0.18, -0.18], [-0.18, 0.18], [0.18, 0.18]]) { const c2 = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.55, 4), madeira2); c2.position.set(x * 1.6, -1.05, z * 1.6); balao.add(c2); }
+    const chama = new THREE.Mesh(new THREE.SphereGeometry(0.07, 12, 8), new THREE.MeshStandardMaterial({ color: 0xffd36b, emissive: 0xffa040, emissiveIntensity: 2.6 })); chama.position.y = -1.15;
+    balao.add(bolsa, faixa, cesto, chama); lado.add(balao);
+    const cordaB = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 1.75, 6), madeira2); cordaB.position.y = 0.88; lado.add(cordaB);
+    const estaca = kit.box(0.1, 0.3, 0.1, 0, { material: madeira2, radius: 0.03 }); estaca.position.y = 0.12; lado.add(estaca);
+    animLado.push((t) => { balao.position.y = 3.2 + Math.sin(t * 0.8) * 0.12; balao.rotation.z = Math.sin(t * 0.6) * 0.05; chama.material.emissiveIntensity = 2.2 + 0.5 * Math.sin(t * 7); });
+    luzLado = new THREE.PointLight(0xffb070, 1.8, 4, 1.6);
   }
-  const baseCr = new THREE.Mesh(pedraGeo, new THREE.MeshStandardMaterial({ color: 0x8e86a8, roughness: 0.85 }));
-  baseCr.scale.set(0.6, 0.18, 0.5); cristais.add(baseCr);
-  alinhar(cristais, -2.7, -1.8, 0.3);
-  cristais.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.3);
-  cristais.scale.setScalar(1.7);
-  root.add(cristais);
-  const luzCristais = new THREE.PointLight(0x9fb8ff, 3.2, 6, 1.6); luzCristais.position.set(-2.5, 1.2, -1.4); root.add(luzCristais);
-  // pedrinhas e um tufo de flores aos pés dos cristais
+  alinhar(lado, -2.7, -1.8, 0.3);
+  { const sc = lado.scale.x; lado.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.3); lado.scale.setScalar(sc); }
+  root.add(lado);
+  if (luzLado) { luzLado.position.set(-2.5, LADO === "balao" ? 2.4 : 1.2, -1.4); root.add(luzLado); }
   for (const [x, z, sx] of [[-2.0, -1.5, 0.22], [-3.2, -1.3, 0.18]]) { const m = new THREE.Mesh(pedraGeo, matPedra); m.scale.set(sx * 1.2, sx * 0.7, sx); alinhar(m, x, z); root.add(m); }
 
   // florzinhas lisas (poucas, delicadas)
@@ -460,8 +507,7 @@ export function construir(THREE, kit) {
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
     estrelaD.rotation.y = t * 0.8; estrelaD.position.y = naSuperficie(2.5, -0.1).pos.y + 1.05 + Math.sin(t * 1.3) * 0.05;
     orbita.rotation.y = t * 0.06;
-    cristais.children.forEach((m, i) => { if (m.material.emissiveIntensity !== undefined && i < 6) m.material.emissiveIntensity = 0.45 + 0.2 * Math.sin(t * 1.6 + i); });
-    luzCristais.intensity = 3.0 + 0.4 * Math.sin(t * 1.6);
+    animLado.forEach((f, k) => f(t, k));
     cadentes.forEach(({ g, rastro, cabeca, ini, dur, per, off }) => {
       const u = ((t + off) % per) / dur; const vis = u < 1 ? Math.sin(u * Math.PI) : 0;
       g.position.set(ini.x + u * 7, ini.y - u * 3.5, ini.z); g.rotation.z = Math.atan2(-3.5, 7) + Math.PI;
