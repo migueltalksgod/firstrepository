@@ -27,8 +27,8 @@
 > e TODAS as estratégias de vídeo do Miguel (modelo campeão, abertura, cenas encenadas, legenda, ganchos, câmera) valem para o Elam.
 > O "jeito próprio" abaixo foi DESLIGADO (só volta com `window.ELAM_JEITO = true`). Continuam: boneco variante "c", pernas curtas,
 > câmera recuada 30% (`ELAM_CAM`, por ele ser maior), troca de ângulo a cada fala, cenário `ilha-elam` (liso), selo ELAM & GOD.
-> Pendente de escolha do usuário: voz do Elam (jovem: Lip/Arthur/Luke) e Deus (Clyde no jeito da Will via voice changer, ou Clyde
-> dirigido "pai que explica" — arquivos em `entregas/elam-vozes-pt/`), música nova. Vídeo-teste: `entregas/teste-elam-jeito.mp4`.
+> **Voz de Deus no Elam = WILL** (`CstacWqMhJQlnfLPxRG4`, a mesma dos vídeos do Miguel, estilo D, `ritmo: 1.1`) — decidido 12/dez; Clyde descartada.
+> Pendente: voz do Elam (jovem: Lip `DGqQmo441r9TwJq0migX` / Arthur `3LPKEa2TICTsITcoxL7H` / Luke `XwoZPZxbynR76suxXMHd`, áudios em `entregas/elam-vozes-pt/`) — o usuário decide depois; música nova. Vídeo-teste: `entregas/teste-elam-jeito.mp4`.
 > **Jeito do Elam (12/dez/2026, em `characters/miguel.js` quando VAR)**: pisca mais (2,6 s, às vezes pisca-pisca duplo), fica CURIOSO enquanto ouve (inclina a cabeça, uma sobrancelha sobe, olhos mais abertos), boquinha menor, INCHA (squash) a cada troca de expressão/gesto (`pulso` vindo de `engine/runtime.js`), pernas mais CURTAS (coxa 68%, canela 62%). Câmeras da conversa recuam 30% para ele (`window.ELAM_CAM`). Diretor: TODA fala que termina troca o ângulo (com silêncio depois → corte no fim da fala, plano de reação).
 > **VOZ do Elam (12/dez/2026)**: o usuário quer voz de JOVEM MASCULINO, parecida com a do Miguel (Liam) — não voz de criança. Em teste: Lip `DGqQmo441r9TwJq0migX`, Arthur `3LPKEa2TICTsITcoxL7H`, Luke `XwoZPZxbynR76suxXMHd` (rejeitadas as infantis Teddy/Piku/Leo/Bholu). Deus: Clyde `wyWA56cQNU2KqUW4eCsI` SÓ se tiver a personalidade da Will — testes: Clyde via voice changer sobre a fala da Will, e Clyde TTS suave (estab. 0.75, `[tenderly]`). Flow: `w8PqfVO0AHVYuv2wFXCo`.
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
