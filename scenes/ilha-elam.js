@@ -62,13 +62,19 @@ export function construir(THREE, kit) {
   }
   pedraGeo.computeVertexNormals();
   const matPedra = new THREE.MeshStandardMaterial({ color: 0x9a93b2, roughness: 0.9 });
-  const matBloco = new THREE.MeshStandardMaterial({ color: 0x9d97b5, roughness: 0.9 });
-  const pedra = kit.box(1.75, 0.66, 1.1, 0, { material: matBloco, radius: 0.16 }); // bloco liso e arredondado
-  pedra.position.set(0, 0.29, -0.5); // topo ≈ 0.62
-  pedra.castShadow = pedra.receiveShadow = true;
-  root.add(pedra);
-  const degrau = kit.box(0.6, 0.3, 0.55, 0, { material: matBloco, radius: 0.1 });
-  degrau.position.set(0.95, 0.12, 0.05); degrau.rotation.y = -0.25; degrau.castShadow = true; root.add(degrau);
+  // pedra-seixo: lisa e oval, como pedra de rio (topo achatado onde ele senta), com duas pedrinhas encostadas
+  const matSeixo = new THREE.MeshStandardMaterial({ color: 0xa79fbf, roughness: 0.75 });
+  const seixoGeo = new THREE.SphereGeometry(1, 48, 32);
+  const sp = seixoGeo.attributes.position;
+  for (let i = 0; i < sp.count; i++) { p.fromBufferAttribute(sp, i); if (p.y > 0.55) sp.setY(i, 0.55 + (p.y - 0.55) * 0.35); } // achata o topo
+  seixoGeo.computeVertexNormals();
+  const pedra = new THREE.Mesh(seixoGeo, matSeixo);
+  pedra.scale.set(1.05, 0.5, 0.8); pedra.position.set(0, 0.28, -0.48); pedra.rotation.y = 0.12; // topo ≈ 0.62
+  pedra.castShadow = pedra.receiveShadow = true; root.add(pedra);
+  for (const [x, y, z, sx, sy, sz, c] of [[1.15, 0.12, -0.15, 0.38, 0.22, 0.32, 0x9a93b2], [-1.12, 0.09, -0.75, 0.28, 0.16, 0.24, 0xb3abc9]]) {
+    const m = new THREE.Mesh(seixoGeo, new THREE.MeshStandardMaterial({ color: c, roughness: 0.75 }));
+    m.scale.set(sx, sy, sz); m.position.set(x, y, z); m.castShadow = true; root.add(m);
+  }
   // pedrinhas lisas espalhadas
   for (const [x, z, s] of [[-2.4, 0.9, 0.28], [2.6, -0.6, 0.22], [1.6, 1.9, 0.16], [-1.5, -2.2, 0.24], [3.2, 1.4, 0.18], [-3.3, -0.8, 0.2]]) {
     const m = new THREE.Mesh(pedraGeo, matPedra);
@@ -92,7 +98,7 @@ export function construir(THREE, kit) {
   for (let i = 0; i < NG; i++) {
     let x, z;
     if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
-      while (Math.abs(tx) < 1.4 && tz > -1.3 && tz < 0.6); }
+      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx + 2.6, tz + 1.9) < 1.1); }
     x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
@@ -101,6 +107,53 @@ export function construir(THREE, kit) {
     grama.setColorAt(i, cor.setHex(tonsG[Math.floor(r() * tonsG.length)]));
   }
   root.add(grama);
+
+  // ---------------- árvore suave: tronco curvo e copa redonda de bolhas, com luzinhas penduradas ----------------
+  const arvore = new THREE.Group();
+  const matTronco = new THREE.MeshStandardMaterial({ color: 0x7a5a48, roughness: 0.85 });
+  const t1 = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.24, 2.5, 16), matTronco); t1.position.y = 1.25;
+  arvore.add(t1);
+  const tonsCopa = [0x5f9f73, 0x6aab7c, 0x78b886, 0x568f68];
+  for (const [x, y, z, rr] of [[0, 2.9, 0, 1.0], [0.75, 2.6, 0.2, 0.72], [-0.7, 2.65, -0.1, 0.75], [0.15, 3.45, -0.15, 0.7], [-0.2, 2.5, 0.6, 0.6]]) {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(rr, 32, 24), new THREE.MeshStandardMaterial({ color: tonsCopa[Math.floor(r() * 4)], roughness: 0.85 }));
+    b.position.set(x, y, z); b.castShadow = true; arvore.add(b);
+  }
+  const luzinhas = [];
+  for (const [x, y, z] of [[0.6, 2.05, 0.55], [-0.5, 2.1, 0.5], [0.05, 1.95, 0.85], [-0.9, 2.2, 0.0], [0.95, 2.15, -0.1]]) {
+    const fio = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.25, 4), matTronco); fio.position.set(x, y + 0.14, z);
+    const l = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), new THREE.MeshStandardMaterial({ color: 0xffd9a0, emissive: 0xffb860, emissiveIntensity: 2.2 }));
+    l.position.set(x, y, z); arvore.add(fio, l); luzinhas.push(l);
+  }
+  alinhar(arvore, -2.6, -1.9, 0.4);
+  arvore.quaternion.slerp(new THREE.Quaternion(), 0.65); // quase reta (o planetinha é pequeno e a curva inclinava demais)
+  arvore.position.y -= 0.05;
+  root.add(arvore);
+  const luzArvore = new THREE.PointLight(0xffc27a, 2.5, 5, 1.6); luzArvore.position.set(-2.4, 2.0, -1.2); root.add(luzArvore);
+
+  // ---------------- arbustos redondos, cogumelos e um poste com lampião (tudo liso) ----------------
+  const suaves = new THREE.Group();
+  for (const [x, z, s] of [[2.9, -1.3, 0.9], [-3.6, 0.8, 0.75], [1.4, 2.6, 0.6], [3.6, 1.6, 0.7]]) {
+    const g = new THREE.Group();
+    [[0, 0.22, 0, 0.32], [0.28, 0.16, 0.08, 0.24], [-0.24, 0.15, 0.05, 0.22]].forEach(([x2, y2, z2, rr]) => {
+      const b = new THREE.Mesh(new THREE.SphereGeometry(rr * s, 24, 16), new THREE.MeshStandardMaterial({ color: tonsCopa[Math.floor(r() * 4)], roughness: 0.9 }));
+      b.position.set(x2 * s, y2 * s, z2 * s); b.castShadow = true; g.add(b);
+    });
+    suaves.add(alinhar(g, x, z, r() * 3));
+  }
+  for (const [x, z, s, c] of [[-1.9, 1.4, 1, 0xf2b8a0], [-2.1, 1.65, 0.7, 0xf6d5c4], [2.2, 0.9, 0.85, 0xc9b8f2], [-3.1, -0.4, 0.8, 0xf2b8a0], [0.9, -2.4, 0.9, 0xc9b8f2]]) {
+    const g = new THREE.Group();
+    const caule = new THREE.Mesh(new THREE.CylinderGeometry(0.035 * s, 0.045 * s, 0.18 * s, 12), new THREE.MeshStandardMaterial({ color: 0xf4ecdc })); caule.position.y = 0.09 * s;
+    const chapeu = new THREE.Mesh(new THREE.SphereGeometry(0.12 * s, 20, 12, 0, 6.283, 0, 1.6), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.25, roughness: 0.6 }));
+    chapeu.position.y = 0.18 * s; g.add(caule, chapeu);
+    suaves.add(alinhar(g, x, z));
+  }
+  const poste = new THREE.Group();
+  const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.05, 1.5, 12), new THREE.MeshStandardMaterial({ color: 0x5a4a5e, roughness: 0.6 })); haste.position.y = 0.75;
+  const lampiao = new THREE.Mesh(new THREE.SphereGeometry(0.16, 24, 16), new THREE.MeshStandardMaterial({ color: 0xffe2b0, emissive: 0xffb860, emissiveIntensity: 2.4 }));
+  lampiao.position.y = 1.62; poste.add(haste, lampiao);
+  suaves.add(alinhar(poste, 2.4, -2.3));
+  root.add(suaves);
+  const luzPoste = new THREE.PointLight(0xffc27a, 2.4, 5, 1.6); luzPoste.position.set(2.3, 1.6, -2.1); root.add(luzPoste);
 
   // florzinhas lisas (poucas, delicadas)
   const flores = new THREE.Group();
@@ -237,6 +290,8 @@ export function construir(THREE, kit) {
     }
     grama.instanceMatrix.needsUpdate = true;
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
+    luzinhas.forEach((l, i) => { l.material.emissiveIntensity = 1.8 + 0.6 * Math.sin(t * 2 + i * 1.4); l.position.x += Math.sin(t * 1.2 + i) * 0.0008; });
+    arvore.rotation.z = 0; lampiao.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15;
     Qv.identity();
     for (let i = 0; i < NV; i++) {
       const [a, hh, d, s1, s2] = sv[i];
