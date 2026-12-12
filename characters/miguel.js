@@ -67,12 +67,12 @@ const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };
 // 12/dez/2026 — VARIANTES do ELAM (perfil novo): um menino um pouco mais ARREDONDADO que o Miguel.
 // Em teste: window.ELAM_BONECO = "a" | "b" | "c" (sem variante = o Miguel original).
 const VARIANTES = {
-  a: { arred: 4.2, cabelo: "fofo", cores: { moletom: 0x3fb7a8, moletomEscuro: 0x2f9a8c, calca: 0xe6d3b0, tenis: 0xf4f0ea, sola: 0xd94a4a,
-       cabelo: [0x2a1a14, 0x3a241a, 0x221410, 0x33201a], sobrancelha: 0x2a1a14, pele: 0xf0b58a, peleSombra: 0xdf9d6f } },
-  b: { arred: 4.2, cabelo: "curto", cores: { moletom: 0x7a8f3a, moletomEscuro: 0x637530, calca: 0x3f5fa8, tenis: 0xf4f0ea, sola: 0xe0b040,
-       cabelo: [0x111014, 0x1c1a20, 0x0c0b0e], sobrancelha: 0x15131a, pele: 0xd9a07a, peleSombra: 0xc68a64 } },
-  c: { arred: 4.2, cabelo: "ondulado", cores: { moletom: 0x6fa8e8, moletomEscuro: 0x5590d6, calca: 0x4a4a58, tenis: 0xf4f0ea, sola: 0x6fa8e8,
-       cabelo: [0xb8642e, 0xc8743a, 0xa65428, 0xd08448], sobrancelha: 0x9a4e22, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
+  a: { arred: 1.4, escala: 1.18, cabelo: "lado", cores: { moletom: 0x2f4f8f, moletomEscuro: 0x263f74, calca: 0xc9b48a, tenis: 0xf4f0ea, sola: 0x2f4f8f, cordao: 0xf7f2ea,
+       cabelo: [0x3a2416, 0x3f2818, 0x352012], sobrancelha: 0x3a2416, pele: 0xf0b58a, peleSombra: 0xdf9d6f } },
+  b: { arred: 1.4, escala: 1.18, cabelo: "espetado", cores: { moletom: 0x3f8f5a, moletomEscuro: 0x33764a, calca: 0x4a4a58, tenis: 0xf4f0ea, sola: 0xe0b040,
+       cabelo: [0x141216, 0x18161b, 0x100e12], sobrancelha: 0x141216, pele: 0xc68a5e, peleSombra: 0xb0764c } },
+  c: { arred: 1.4, escala: 1.18, cabelo: "franja", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0x8a6ad0,
+       cabelo: [0xc8944a, 0xd0a058, 0xbf8a42], sobrancelha: 0xa8743a, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
 };
 let C = COR;
 
@@ -191,6 +191,7 @@ export function construir(THREE, kit) {
   const v = 0.17;
   const topo = HH;
   const cor = () => C.cabelo[Math.floor(r() * C.cabelo.length)];
+  if (!VAR) {
   // topo: várias camadas irregulares
   for (let x = -HW / 2 - 0.04; x <= HW / 2 + 0.05; x += v * 0.82)
     for (let z = -HD / 2 - 0.06; z <= HD / 2 + 0.02; z += v * 0.82) {
@@ -223,8 +224,22 @@ export function construir(THREE, kit) {
       cabelo.cube(x + (r() - 0.5) * 0.05, HH * 0.94 - k * v * 0.75 - borda - r() * 0.05, HD / 2 + 0.03 + r() * 0.05, s, cor());
     }
   }
-  if (ESTILO === "curto") { // topete: três tufinhos levantados no alto
-    for (const [x, z, h] of [[0.0, 0.18, 0.2], [-0.12, 0.08, 0.15], [0.12, 0.1, 0.13]]) cabelo.add(x, topo + 0.12 + h / 2, z, 0.16, h, 0.16, cor());
+  } else {
+    // ELAM: cabelo CURTO e simples, em poucos blocos grandes (estrutura da referência, penteados nossos)
+    const W2 = HW + 0.08, D2 = HD + 0.08;
+    cabelo.add(0, topo + 0.07, -0.01, W2, 0.16, D2, cor());                    // calota
+    cabelo.add(0, HH * 0.72, -HD / 2 - 0.05, W2, HH * 0.5, 0.12, cor());       // nuca
+    for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.04) * lado, HH * 0.84, -0.12, 0.1, HH * 0.3, HD * 0.62, cor()); // laterais
+    if (ESTILO === "lado") { // repartido de lado, franja caindo em diagonal
+      for (const [x, y, w, h] of [[-0.3, 0.93, 0.42, 0.2], [0.0, 0.95, 0.3, 0.16], [0.22, 0.97, 0.2, 0.12]]) cabelo.add(x, HH * y, HD / 2 + 0.04, w, h, 0.1, cor());
+      cabelo.add(-0.1, topo + 0.17, 0.12, 0.6, 0.08, 0.5, cor());
+    } else if (ESTILO === "espetado") { // pontinhas pra cima
+      for (const [x, z, h, rz] of [[-0.28, 0.1, 0.18, 0.25], [-0.08, 0.2, 0.22, -0.1], [0.12, 0.12, 0.2, 0.15], [0.3, 0.0, 0.16, -0.3], [0.0, -0.18, 0.17, 0.05]]) cabelo.add(x, topo + 0.15 + h / 2, z, 0.17, h, 0.17, cor());
+      cabelo.add(0, HH * 0.95, HD / 2 + 0.04, W2 * 0.85, 0.12, 0.1, cor());
+    } else if (ESTILO === "franja") { // franja reta, estilo tigelinha
+      cabelo.add(0, HH * 0.9, HD / 2 + 0.04, W2, 0.2, 0.12, cor());
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.04) * lado, HH * 0.74, 0.2, 0.1, HH * 0.22, 0.3, cor());
+    }
   }
   const cabeloMesh = cabelo.build();
   cabeca.add(cabeloMesh);
@@ -380,5 +395,6 @@ export function construir(THREE, kit) {
     }
   }
 
+  if (VAR) { root.scale.setScalar(VAR.escala || 1); tronco.scale.set(1.12, 1.0, 1.1); cabeca.scale.set(1.06, 1.05, 1.05); }
   return { root, atualizar, ancoras, cabeca };
 }
