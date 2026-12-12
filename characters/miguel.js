@@ -271,6 +271,28 @@ export function construir(THREE, kit) {
         cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
         cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
       }
+    } else if (ESTILO.startsWith("cheio")) { // CHEIOS e simétricos (sem falhas): base contínua + franja dentada colada + textura no topo
+      const VC = {
+        cheio1: { base: 0.12, faixa: 0.12, dentes: [0.06, 0.09, 0.07, 0.09, 0.06], tex: 0.0 },               // curto liso
+        cheio2: { base: 0.12, faixa: 0.12, dentes: [0.08, 0.12, 0.1, 0.12, 0.08], tex: 0.06 },               // curto texturizado
+        cheio3: { base: 0.16, faixa: 0.14, dentes: [0.16, 0.24, 0.2, 0.24, 0.16], tex: 0.09 },               // médio, franja dentada
+        cheio4: { base: 0.16, faixa: 0.14, dentes: [0.26, 0.22, 0.18, 0.13, 0.08], tex: 0.09 },              // médio, franja caindo de lado
+        cheio5: { base: 0.2, faixa: 0.16, dentes: [0.14, 0.2, 0.17, 0.2, 0.14], tex: 0.14 },                 // mais volume, arredondado
+        cheio6: { base: 0.12, faixa: 0.1, dentes: [0.1, 0.14, 0.12, 0.14, 0.1], tex: 0.1, pontas: true },    // curto com pontinhas
+        cheio7: { base: 0.14, faixa: 0.18, dentes: [0.05, 0.05, 0.05, 0.05, 0.05], tex: 0.08 },              // franja reta curta + topo texturizado
+        cheio8: { base: 0.08, faixa: 0.08, dentes: [0.04, 0.07, 0.05, 0.07, 0.04], tex: 0.03 },              // bem curtinho
+      }[ESTILO] || {};
+      const B = VC.base || 0.14, F = VC.faixa || 0.12;
+      cabelo.add(0, topo + B / 2 - 0.02, -0.01, W2 + 0.02, B, D2 + 0.02, cor());                     // calota cheia
+      cabelo.add(0, topo - F / 2 + 0.02, HD / 2 + 0.04, W2 + 0.02, F, 0.12, cor());                  // faixa contínua na testa
+      const nD = VC.dentes.length, wD = (W2 + 0.02) / nD;
+      VC.dentes.forEach((h, i) => cabelo.add(-(W2 + 0.02) / 2 + wD * (i + 0.5), topo - F + 0.04 - h / 2, HD / 2 + 0.045, wD + 0.002, h + 0.04, 0.11, cor()));
+      if (VC.tex) for (let i = -2; i <= 2; i++) for (let k = -2; k <= 2; k++) {                       // textura simétrica no topo
+        const h = VC.tex * (0.7 + 0.3 * ((Math.abs(i) + Math.abs(k)) % 2)) * (VC.pontas ? 1.4 : 1);
+        const w = VC.pontas ? 0.15 : 0.23;
+        cabelo.add(i * 0.21, topo + B - 0.02 + h / 2, k * 0.2, w, h, w, cor());
+      }
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.05) * lado, HH * 0.8, -0.02, 0.12, HH * 0.32, D2 * 0.9, cor()); // laterais cheias
     } else if (ESTILO.startsWith("bag")) { // variações do BAGUNÇADO (escolhido): topo, franja e direção diferentes
       const VB = {
         bag1: { topo: [[-0.3, 0.2, 0.12], [-0.05, 0.28, 0.16], [0.22, 0.18, 0.13], [0.3, -0.12, 0.1], [-0.2, -0.15, 0.14], [0.06, -0.05, 0.18]],

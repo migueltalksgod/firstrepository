@@ -39,7 +39,7 @@
 >   expressões), `corpoFixo` (mais próximo mostrando ele e o corpo/braços) e `queixo` (câmera perto, de baixo, do queixo pra cima, com
 >   ELE OLHANDO PRA CIMA — sem o rosto encher a tela). Abertura `gancho` (zoom) e `closeUau` (😯) continuam.
 > - Cabelos do Elam em teste (`window.ELAM_CABELO`, `CABELO=<estilo> SO=cabelo node tools/imagens.mjs`): franja (atual), lado,
->   espetado, topete, baguncado, ondulado, cortina, raspado — folha em `entregas/elam-cabelos.png`. ESCOLHIDO: nº 5 "baguncado" (padrão da variante c); variações em teste: bag1..bag8 + cor (`window.ELAM_CABELO_COR`/`CABCOR=` claro/escuro/ruivo) — `entregas/elam-cabelos-bagunçado.png`. Corpo comprido aprovado ("excelente").
+>   espetado, topete, baguncado, ondulado, cortina, raspado — folha em `entregas/elam-cabelos.png`. ESCOLHIDO: nº 5 "baguncado" (padrão da variante c); variações em teste: bag1..bag8 + cor (`window.ELAM_CABELO_COR`/`CABCOR=` claro/escuro/ruivo) — `entregas/elam-cabelos-bagunçado.png`. O usuário achou o bagunçado com FALHAS e pouca simetria → novos CHEIOS e simétricos `cheio1..cheio8` (base contínua + franja dentada colada, inclui curtos): `entregas/elam-cabelos-cheios.png`. Corpo comprido aprovado ("excelente").
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.
