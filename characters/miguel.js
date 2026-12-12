@@ -71,13 +71,14 @@ const VARIANTES = {
        cabelo: [0x3a2416, 0x3f2818, 0x352012], sobrancelha: 0x3a2416, pele: 0xf0b58a, peleSombra: 0xdf9d6f } },
   b: { arred: 1.4, escala: 1.18, cabelo: "espetado", cores: { moletom: 0x3f8f5a, moletomEscuro: 0x33764a, calca: 0x4a4a58, tenis: 0xf4f0ea, sola: 0xe0b040,
        cabelo: [0x141216, 0x18161b, 0x100e12], sobrancelha: 0x141216, pele: 0xc68a5e, peleSombra: 0xb0764c } },
-  c: { arred: 1.4, escala: 1.18, cabelo: "franja", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0x8a6ad0,
+  c: { arred: 1.4, escala: 1.18, cabelo: "franja", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0xcfc6d8,
        cabelo: [0xc8944a, 0xd0a058, 0xbf8a42], sobrancelha: 0xa8743a, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
 };
 let C = COR;
 
 export function construir(THREE, kit) {
-  const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || ""] || null;
+  // 12/dez/2026: o usuário escolheu a variante C para o ELAM (perfil novo) → padrão. "miguel" = visual original.
+  const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || "c"] || null;
   C = VAR ? { ...COR, ...VAR.cores } : COR;
   const ARRED = VAR ? VAR.arred : 1;
   const ESTILO = VAR ? VAR.cabelo : "cacheado";
@@ -395,6 +396,15 @@ export function construir(THREE, kit) {
     }
   }
 
-  if (VAR) { root.scale.setScalar(VAR.escala || 1); tronco.scale.set(1.12, 1.0, 1.1); cabeca.scale.set(1.06, 1.05, 1.05); }
+  if (VAR) {
+    // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
+    root.scale.setScalar(VAR.escala || 1);
+    const TS = [1.3, 1.2, 1.25];
+    tronco.scale.set(...TS);
+    cabeca.scale.set(1.06 / TS[0], 1.05 / TS[1], 1.05 / TS[2]); // cabeça mantém o tamanho, só o corpo cresce
+    pescoco.visible = false;
+    pescocoPivo.position.y = 0.86;
+    for (const { coxa } of pernas) coxa.scale.set(1.25, 1.2, 1.12);
+  }
   return { root, atualizar, ancoras, cabeca };
 }

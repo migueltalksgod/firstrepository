@@ -18,6 +18,9 @@
 > (lilás, turquesa, rosado, vermelhinho, alaranjado, azul-escuro + Terra e lua) e estrelas cadentes. Para não parecer o canal Nilo: SEM planetas facetados verde/vinho,
 > SEM cogumelos, SEM brilho de galáxia no centro (no lugar: Terra, lua crescente e planetinha alaranjado, lisos).
 > Referência de clima enviada pelo usuário (outro canal): copiar só a atmosfera, nunca objetos/personagens. O boneco do Elam será um pouco mais ARREDONDADO que o do Miguel (em criação).
+> **Boneco do Elam = variante "c"** em `characters/miguel.js` (padrão agora): estrutura GRANDE e quadrada (cabeça grande, cantos
+> levemente arredondados, corpo largo e proporcional, SEM pescoço aparecendo), cabelo loiro-mel com franja reta, moletom LILÁS,
+> calça azul-marinho, tênis brancos. O visual original do Miguel só com `window.ELAM_BONECO = "miguel"`.
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
 > **ilha no espaço**, com tons novos no fundo e na ilha. Estilo gráfico novo em teste (low-poly / massinha / voxel com nova paleta).
 
