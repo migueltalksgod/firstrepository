@@ -40,6 +40,9 @@
 >   ELE OLHANDO PRA CIMA — sem o rosto encher a tela). Abertura `gancho` (zoom) e `closeUau` (😯) continuam.
 > - Cabelos do Elam em teste (`window.ELAM_CABELO`, `CABELO=<estilo> SO=cabelo node tools/imagens.mjs`): franja (atual), lado,
 >   espetado, topete, baguncado, ondulado, cortina, raspado — folha em `entregas/elam-cabelos.png`. O usuário escolhe ANTES do próximo vídeo.
+> **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
+> gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
+> Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.
 > **Voz de Deus no Elam = WILL** (`CstacWqMhJQlnfLPxRG4`, a mesma dos vídeos do Miguel, estilo D, `ritmo: 1.1`) — decidido 12/dez; Clyde descartada.
 > Pendente: voz do Elam (jovem: Lip `DGqQmo441r9TwJq0migX` / Arthur `3LPKEa2TICTsITcoxL7H` / Luke `XwoZPZxbynR76suxXMHd`, áudios em `entregas/elam-vozes-pt/`) — o usuário decide depois; música nova. Vídeo-teste: `entregas/teste-elam-jeito.mp4`.
 > **Jeito do Elam (12/dez/2026, em `characters/miguel.js` quando VAR)**: pisca mais (2,6 s, às vezes pisca-pisca duplo), fica CURIOSO enquanto ouve (inclina a cabeça, uma sobrancelha sobe, olhos mais abertos), boquinha menor, INCHA (squash) a cada troca de expressão/gesto (`pulso` vindo de `engine/runtime.js`), pernas mais CURTAS (coxa 68%, canela 62%). Câmeras da conversa recuam 30% para ele (`window.ELAM_CAM`). Diretor: TODA fala que termina troca o ângulo (com silêncio depois → corte no fim da fala, plano de reação).

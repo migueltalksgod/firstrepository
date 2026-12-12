@@ -130,6 +130,12 @@ REACOES.forEach((n, i) => {
 // cabelo do Elam (CABELO=<estilo> SO=cabelo node tools/imagens.mjs): frente e 3/4
 window.TOMADAS["cabelo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(0.0, 2.5, 4.9), V(0, 2.0, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+for (const gn of ["explicar", "surpresa", "esperto", "abrir"]) window.TOMADAS["bracos-" + gn] = () => { mE.atualizar(1, { e: expressao("atento"), g: gesto(gn), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
+  olhar(V(-0.8, 2.3, 6.6), V(0, 1.6, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+window.TOMADAS["corpo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
+  olhar(V(0, 2.2, 7.0), V(0, 1.5, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+window.TOMADAS["corpo-lado"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
+  olhar(V(-6.2, 2.2, 2.6), V(0, 1.5, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["cabelo-34"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(-3.0, 2.8, 4.0), V(0, 2.05, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 // expressões

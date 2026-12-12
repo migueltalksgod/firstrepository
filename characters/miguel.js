@@ -269,6 +269,34 @@ export function construir(THREE, kit) {
         cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
         cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
       }
+    } else if (ESTILO === "cachinhos") { // cachinhos pequenos por todo o topo
+      for (let i = -2; i <= 2; i++) for (let k = -2; k <= 2; k++) cabelo.add(i * 0.2, topo + 0.12 + ((i * 7 + k * 3 + 10) % 3) * 0.035, k * 0.19, 0.2, 0.2, 0.2, cor());
+      for (let i = -2; i <= 2; i++) cabelo.add(i * 0.2, HH * 0.92, HD / 2 + 0.04, 0.18, 0.18, 0.12, cor());
+    } else if (ESTILO === "franjao") { // franja comprida caindo de lado sobre a testa
+      cabelo.add(0, topo + 0.12, 0, W2, 0.1, D2 * 0.9, cor());
+      cabelo.add(-0.12, HH * 0.86, HD / 2 + 0.05, 0.8, 0.3, 0.12, cor());
+      cabelo.add(0.32, HH * 0.8, HD / 2 + 0.06, 0.22, 0.3, 0.1, cor());
+    } else if (ESTILO === "crista") { // crista macia no meio, laterais curtas
+      for (const [z, h] of [[0.3, 0.26], [0.1, 0.3], [-0.12, 0.26], [-0.32, 0.2]]) cabelo.add(0, topo + 0.12 + h / 2, z, 0.32, h, 0.22, cor());
+    } else if (ESTILO === "arrepiado") { // pontas grandes estilo desenho
+      for (const [x, z, h] of [[-0.32, 0.15, 0.3], [-0.1, 0.25, 0.36], [0.14, 0.2, 0.34], [0.34, 0.05, 0.28], [-0.2, -0.2, 0.3], [0.12, -0.18, 0.32]])
+        cabelo.add(x, topo + 0.1 + h / 2, z, 0.2, h, 0.2, cor());
+      cabelo.add(0, HH * 0.95, HD / 2 + 0.04, W2 * 0.9, 0.12, 0.1, cor());
+    } else if (ESTILO === "cachos") { // cachos grandes e volumosos
+      for (let i = -1; i <= 1; i++) for (let k = -1; k <= 1; k++) cabelo.add(i * 0.36, topo + 0.2 + ((i + k + 2) % 2) * 0.08, k * 0.34, 0.42, 0.36, 0.42, cor());
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.1) * lado, HH * 0.8, -0.05, 0.24, 0.42, 0.62, cor());
+      cabelo.add(0, HH * 0.9, HD / 2 + 0.08, W2 * 0.9, 0.22, 0.16, cor());
+    } else if (ESTILO === "tigela") { // tigela arredondada com volume (capacete macio)
+      cabelo.add(0, topo + 0.12, 0, W2 + 0.1, 0.26, D2 + 0.1, cor());
+      cabelo.add(0, HH * 0.88, HD / 2 + 0.07, W2 + 0.1, 0.24, 0.14, cor());
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.09) * lado, HH * 0.78, 0, 0.16, HH * 0.36, D2, cor());
+    } else if (ESTILO === "penteado") { // penteado pra trás (topo mais comprido, laterais curtas)
+      cabelo.add(0, topo + 0.18, 0.05, W2 * 0.82, 0.22, D2 * 0.95, cor());
+      cabelo.add(0, topo + 0.24, 0.36, W2 * 0.78, 0.2, 0.2, cor());
+    } else if (ESTILO === "lateral") { // onda grande jogada pro lado
+      cabelo.add(-0.05, topo + 0.16, 0.05, W2, 0.2, D2 * 0.9, cor());
+      cabelo.add(-0.3, topo + 0.2, 0.3, 0.5, 0.24, 0.36, cor());
+      cabelo.add(0.3, HH * 0.93, HD / 2 + 0.05, 0.36, 0.2, 0.12, cor());
     } else if (ESTILO === "raspado") { // bem curtinho, rente
       cabelo.add(0, HH * 0.97, HD / 2 + 0.02, W2 * 0.92, 0.07, 0.05, cor());
     }
@@ -365,6 +393,15 @@ export function construir(THREE, kit) {
     }
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
     if (pose?.bracos) g = { ...g, ...pose.bracos };
+    if (VAR && !pose && window.ELAM_MOV) {
+      // ELAM (12/dez/2026): gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha de leve,
+      // espelhado (45%) e um pouco mais baixo, como uma pessoa faz; mão na cabeça / apontar não espelha
+      const dL = Math.abs(g.lx + 0.15) + Math.abs(g.lz - 0.12) + Math.abs(g.le || 0);
+      const dR = Math.abs(g.rx + 0.15) + Math.abs(g.rz + 0.12) + Math.abs(g.re || 0);
+      const k = 0.45;
+      if (dR > 0.3 && dL < 0.15 && g.rx > -1.9) g = { ...g, lx: -0.15 + (g.rx + 0.15) * k, lz: 0.12 + (-g.rz - 0.12) * k, le: (g.re || 0) * k, ly: -(g.ry || 0) * k };
+      else if (dL > 0.3 && dR < 0.15 && g.lx > -1.9) g = { ...g, rx: -0.15 + (g.lx + 0.15) * k, rz: -0.12 + (-g.lz + 0.12) * k, re: (g.le || 0) * k, ry: -(g.ly || 0) * k };
+    }
     if (pose?.lean !== undefined) g = { ...g, lean: pose.lean };
     const resp = Math.sin((t / 3.6) * Math.PI * 2);
     const rindo = risada * Math.max(0, Math.sin(t * 22));
@@ -491,6 +528,10 @@ export function construir(THREE, kit) {
     cabeca.scale.set(1.06 / TS[0], 1.05 / TS[1], 1.05 / TS[2]); // cabeça mantém o tamanho, só o corpo cresce
     pescoco.visible = false;
     pescocoPivo.position.y = 0.86;
+    // barriga/tronco mais COMPRIDO (não mais gordo): estica o moletom na vertical e sobe ombros, capuz e cabeça
+    const KT = 1.25;
+    for (const ch of tronco.children) ch.position.y *= KT;
+    corpo.scale.y *= KT;
     for (const { coxa } of pernas) coxa.scale.set(1.03, 1.06, 1.02);
     // pernas mais curtas (pedido do usuário: estavam esticadas/compridas demais)
     const KC = 0.68, KCa = 0.62;
