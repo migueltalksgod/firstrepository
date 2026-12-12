@@ -66,6 +66,20 @@ if (falado) {
     process.exit(1);
   }
 }
+// REGRA do usuário (12/dez/2026): pronúncia americana de "Elam" = /ˈiː.ləm/ ("EE-lum", rima com o fim de "freedom").
+// Só no texto enviado ao ElevenLabs (legenda, títulos e etiquetas continuam "Elam"). Vale para vídeos em inglês.
+//  - modelos com tag de fonema (eleven_flash_v2 / eleven_turbo_v2): <phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>
+//  - demais (eleven_v4, eleven_v3, eleven_multilingual_v2…): grafia fonética "Eelum"
+//  - Deus chamando o Elam no COMEÇO da fala: reticências logo após o nome ("Eelum… ") para fechar o "m" com uma pausa curta.
+const pronunciaElam = (texto, modelo) => {
+  if (IDIOMA !== "en" || !/\bElam\b/.test(texto)) return texto;
+  const fonema = /^eleven_(flash|turbo)_v2$/.test(modelo || "");
+  const nome = fonema ? '<phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>' : "Eelum";
+  // nome no começo da fala (depois das [direções]): troca vírgula/espaço por reticências
+  const MARCA = "\u0000NOME\u0000"; // evita trocar o "Elam" de dentro da própria tag de fonema
+  let t = texto.replace(/^((?:\s*\[[^\]]*\])*\s*)Elam\b\s*[,…]*(?:\.\.\.)?\s*/, (_, tags) => `${tags}${MARCA}… `);
+  return t.replace(/\bElam\b/g, MARCA).split(MARCA).join(nome);
+};
 const dividirFrases = (t) => t.split(/(?<=[.?!…])\s+/).map((s) => s.trim()).filter(Boolean);
 fs.mkdirSync(path.join(OUT, "assets", "audio"), { recursive: true });
 const cacheArq = path.join(OUT, ".cache-vozes.json");
@@ -90,7 +104,7 @@ falas.forEach((f, i) => {
   if (voz.provedor === "elevenlabs") {
     // ElevenLabs: o áudio é gerado fora (conector do ElevenLabs) e salvo em
     // vozes-elevenlabs/<episodio>/<fala>.mp3 com um .txt ao lado (texto + voz + ajustes).
-    const textoEL = falado?.[f.id] || (f.acao === "risos" ? risadaEL(voz.modelo) + " " : "") + f.texto;
+    const textoEL = pronunciaElam(falado?.[f.id] || (f.acao === "risos" ? risadaEL(voz.modelo) + " " : "") + f.texto, voz.modelo);
     const ajustes = { estabilidade: voz.estabilidade, similaridade: voz.similaridade, estilo: voz.estilo, velocidade: voz.velocidade };
     const assinatura = JSON.stringify({ texto: textoEL, voice_id: voz.voice_id, modelo: voz.modelo, ...ajustes });
     const base = path.join(RAIZ, "vozes-elevenlabs", epId, f.id);
