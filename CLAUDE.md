@@ -49,6 +49,9 @@
 > canto (`ladoSorriso`: irônico, esperto, "levei vantagem"; negativo em dúvida/desconfiado) e boca ondulada (`onda`: vergonha, confuso,
 > preocupação, tristeza); novas `el_vantagem` ("levei vantagem", com BRAÇOS CRUZADOS) e `el_vergonha` (corado, olhos pra baixo, boca ondulada).
 > Braços cruzados também em `desconfiado`/`emburrado`. Folhas: `entregas/elam-expressoes-rostos.png`, `entregas/elam-expressoes-fortes.png`.
+> 🔴 **Expressões REMOVIDAS do Elam (12/dez/2026, pedido do usuário)**: dúvida, desconfiado, "levei vantagem", irônico, esperto e surpresa.
+> Não usar nos roteiros do Elam; se aparecerem, a engine troca (`ELAM_REMOVIDAS` em `engine/lib/acting.js`): dúvida/desconfiado → pensativo,
+> vantagem/irônico/esperto → sorriso, surpresa → `el_uau` (😯).
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.

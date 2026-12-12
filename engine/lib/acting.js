@@ -82,12 +82,14 @@ const ALIAS = {
   sapeca: "esperto", chorando: "choro", "emoção": "comovido", emocionado: "comovido", malandro: "esperto", envergonhado: "vergonha", calmo: "paz", neutralidade: "neutro",
   "irônico": "ironico", sarcastico: "ironico", "sarcástico": "ironico", "dúvida": "duvida", bicudo: "emburrado", "tímido": "timido", desconfianca: "desconfiado",
 };
+// ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
+const ELAM_REMOVIDAS = { duvida: "pensativo", desconfiado: "pensativo", el_vantagem: "sorriso", ironico: "sorriso", esperto: "sorriso", surpresa: "el_uau" };
 export function nomeExpressao(n) {
   if (!n) return null;
-  const k = n.toLowerCase().trim();
-  if (EXPRESSOES[k]) return k;
-  if (ALIAS[k]) return ALIAS[k];
-  return null;
+  const k0 = n.toLowerCase().trim();
+  const k = EXPRESSOES[k0] ? k0 : ALIAS[k0] || null;
+  if (k && typeof window !== "undefined" && (window.ELAM_BONECO || "c") !== "miguel" && ELAM_REMOVIDAS[k]) return ELAM_REMOVIDAS[k];
+  return k;
 }
 export function expressao(nome) {
   return { ...BASE, ...(EXPRESSOES[nome] || {}) };
