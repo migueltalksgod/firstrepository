@@ -28,6 +28,13 @@ export function construir(THREE, kit) {
     noite2: { baixo: "vec3(0.04,0.06,0.18)", meio: "vec3(0.03,0.05,0.15)", alto: "vec3(0.005,0.01,0.045)", neb: "vec3(0.14,0.08,0.28)", v1: "vec3(0.40,0.15,0.68)", v2: "vec3(0.12,0.25,0.75)", brilho: "vec3(0.6,0.55,1.0)", hemi: 0x6f7fe0,
       b2: "vec3(0.13,0.06,0.26)", m2: "vec3(0.09,0.05,0.20)", a2: "vec3(0.03,0.02,0.09)", eixo2: "vec3(-0.75,0.45,-0.2)", mult: "0.32", estrelas: 6000 }, // ✅ escolhido (12/dez): mais escuro e com mais estrelas
     noite3: { baixo: "vec3(0.05,0.06,0.18)", meio: "vec3(0.02,0.03,0.10)", alto: "vec3(0.0,0.0,0.02)", neb: "vec3(0.22,0.08,0.36)", v1: "vec3(0.55,0.2,0.85)", v2: "vec3(0.15,0.3,0.85)", brilho: "vec3(0.7,0.6,1.0)", hemi: 0x6f7fe0, mult: "0.45" },
+    // (12/dez) 5 opções novas, bem diferentes entre si
+    aurora: { baixo: "vec3(0.04,0.10,0.14)", meio: "vec3(0.02,0.06,0.12)", alto: "vec3(0.0,0.01,0.04)", neb: "vec3(0.05,0.35,0.25)", v1: "vec3(0.15,0.95,0.55)", v2: "vec3(0.2,0.7,0.95)", brilho: "vec3(0.5,1.0,0.8)", hemi: 0x7fd8c0,
+      b2: "vec3(0.06,0.30,0.20)", m2: "vec3(0.05,0.22,0.18)", a2: "vec3(0.02,0.05,0.10)", eixo2: "vec3(-0.6,0.6,-0.5)", mult: "0.6", estrelas: 5000 },
+    crepusculo: { baixo: "vec3(0.70,0.30,0.25)", meio: "vec3(0.40,0.13,0.38)", alto: "vec3(0.06,0.03,0.18)", neb: "vec3(0.50,0.18,0.40)", v1: "vec3(1.0,0.45,0.6)", v2: "vec3(1.0,0.65,0.35)", brilho: "vec3(1.0,0.75,0.6)", hemi: 0xffb39a, mult: "0.6", estrelas: 4000 },
+    rosa: { baixo: "vec3(0.30,0.05,0.22)", meio: "vec3(0.36,0.07,0.32)", alto: "vec3(0.08,0.02,0.12)", neb: "vec3(0.65,0.15,0.48)", v1: "vec3(0.95,0.3,0.65)", v2: "vec3(0.55,0.3,0.95)", brilho: "vec3(1.0,0.6,0.9)", hemi: 0xff8fd0, mult: "0.5", estrelas: 5000 },
+    oceano: { baixo: "vec3(0.03,0.30,0.34)", meio: "vec3(0.02,0.17,0.24)", alto: "vec3(0.0,0.03,0.08)", neb: "vec3(0.05,0.40,0.45)", v1: "vec3(0.2,0.85,0.85)", v2: "vec3(0.3,0.55,1.0)", brilho: "vec3(0.6,1.0,1.0)", hemi: 0x7fe0e0, mult: "0.55", estrelas: 5000 },
+    ambar: { baixo: "vec3(0.45,0.24,0.06)", meio: "vec3(0.22,0.10,0.08)", alto: "vec3(0.04,0.03,0.06)", neb: "vec3(0.55,0.32,0.10)", v1: "vec3(1.0,0.72,0.3)", v2: "vec3(0.95,0.5,0.3)", brilho: "vec3(1.0,0.85,0.5)", hemi: 0xffc98a, mult: "0.5", estrelas: 5000 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
   const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "noite2"] || CEUS.noite2; // (12/dez) céu azul NÃO aprovado: fica o roxo
