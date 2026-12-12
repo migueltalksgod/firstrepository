@@ -75,7 +75,7 @@ if (falado) {
 const pronunciaElam = (texto, modelo) => {
   if (IDIOMA !== "en" || !/\bElam\b/.test(texto)) return texto;
   const fonema = /^eleven_(flash|turbo)_v2$/.test(modelo || "");
-  const nome = fonema ? '<phoneme alphabet="cmu-arpabet" ph="IY1 L AH0 M">Elam</phoneme>' : "Eelaam";
+  const nome = fonema ? '<phoneme alphabet="cmu-arpabet" ph="IY1 L AA0 M">Elam</phoneme>' : "Eelaam";
   // nome no começo da fala (depois das [direções]): troca vírgula/espaço por reticências
   const MARCA = "\u0000NOME\u0000"; // evita trocar o "Elam" de dentro da própria tag de fonema
   let t = texto.replace(/^((?:\s*\[[^\]]*\])*\s*)Elam\b\s*[,…]*(?:\.\.\.)?\s*/, (_, tags) => `${tags}${MARCA}… `);
