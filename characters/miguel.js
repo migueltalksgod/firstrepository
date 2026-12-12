@@ -450,7 +450,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null, pulso = 0 }) {
     if (VAR) {
       // ELAM (12/dez/2026): expressões com mais FORÇA (sobrancelhas, sorriso, olhos e boca mais marcados)
-      const K = 1.6;
+      const K = 1.25; // (12/dez) expressões do Miguel, só um pouco mais marcadas
       e = { ...e, bLy: (e.bLy || 0) * K, bRy: (e.bRy || 0) * K, bLr: (e.bLr || 0) * 1.4, bRr: (e.bRr || 0) * 1.4,
             smile: Math.max(-1, Math.min(1, (e.smile || 0) * 1.25)), wide: (e.wide || 0) * 1.3, mx: (e.mx || 0) * 1.3,
             ladoSorriso: (e.ladoSorriso || 0) * 1.2, tilt: (e.tilt || 0) * 1.3 };
@@ -474,7 +474,7 @@ export function construir(THREE, kit) {
     }
     if (VAR && !window.ELAM_JEITO) {
       // (12/dez) inchada RÁPIDA quando ele começa a falar / troca de expressão (como fez com o Miguel)
-      const inf = pulso * 0.06;
+      const inf = 0; // (12/dez) SEM o efeito de inchar (pedido do usuário)
       quadril.scale.set(1 + inf * 0.7, 1 + inf, 1 + inf * 0.7);
     }
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)

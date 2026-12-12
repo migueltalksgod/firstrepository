@@ -555,6 +555,7 @@ export function construir(THREE, kit) {
     lugares: { principal: { pos: [0, 0.62, -0.42], rotY: -0.38 } }, // Elam virado para a esquerda (lado contrário à árvore)
     nevoa: { cor: 0x05060f, densidade: 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
-    estilo: { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
+    // (12/dez) cores menos fortes, mais suaves e confortáveis de assistir
+    estilo: { ao: { raio: 0.55, forca: 0.6 }, grade: { contraste: 1.0, saturacao: 0.86, vinheta: 0.2 }, quente: 0.03 },
   };
 }

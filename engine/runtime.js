@@ -270,12 +270,14 @@ export async function iniciar(ep, canvas, base) {
           // inclina a cabeça de lado e sobe um pouco o queixo ("movimento de pergunta")
           const amp = falaDe(id, t);
           // (v7, pedido do usuário) cabeça QUASE parada: quem se move é a câmera; ele olha um pouco mais pra cima
-          const fala2 = { yaw: Math.sin(t * 0.4) * 0.02, pitch: -0.16 + Math.sin(t * 0.6 + 1) * 0.01 - amp * 0.01, tilt: 0 };
+          // (12/dez) olha pro LADO e pra CIMA, para Deus (deixa claro que fala com Deus); cabeça estável
+          const ladoD = Math.sign(m.yawLuz || -1);
+          const fala2 = { yaw: ladoD * 0.38 + Math.sin(t * 0.4) * 0.02, pitch: -0.3 + Math.sin(t * 0.6 + 1) * 0.01 - amp * 0.01, tilt: 0 };
           let perg = 0;
           for (const f of falas) if (f.personagem === id && /\?\s*$/.test(f.texto || ""))
             perg = Math.max(perg, sm(f.fim - 1.3, f.fim - 0.5, t) * (1 - sm(f.fim + 0.6, f.fim + 1.4, t)));
           fala2.tilt += perg * 0.05; fala2.pitch -= perg * 0.03; // (v7) inclinação de pergunta bem sutil
-          const ouve = { yaw: 0.0, pitch: -0.14, tilt: 0 };
+          const ouve = { yaw: ladoD * 0.34, pitch: -0.27, tilt: 0 };
           // ouvindo: em falas longas de Deus, ele olha pro lado por um momento, tentando entender, e volta
           for (const f of falas) if (f.personagem !== id && f.fim - f.inicio > 4) {
             const a0 = f.inicio + (f.fim - f.inicio) * 0.42, a1 = a0 + 1.6;

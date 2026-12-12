@@ -87,7 +87,8 @@ const ALIAS = {
   "irônico": "ironico", sarcastico: "ironico", "sarcástico": "ironico", "dúvida": "duvida", bicudo: "emburrado", "tímido": "timido", desconfianca: "desconfiado",
 };
 // ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
-const ELAM_REMOVIDAS = { tristeza: "el_triste", choro: "el_triste", duvida: "pensativo", desconfiado: "pensativo", el_vantagem: "sorriso", ironico: "sorriso", esperto: "sorriso", surpresa: "el_uau" };
+// (12/dez, último pedido) o Elam usa TODAS as expressões do Miguel — nada é trocado; el_triste/el_baixo só quando o roteiro pedir pelo nome
+const ELAM_REMOVIDAS = {};
 export function nomeExpressao(n) {
   if (!n) return null;
   const k0 = n.toLowerCase().trim();

@@ -56,13 +56,13 @@ export const PLANOS = {
   },
   // ELAM: close parado (só um respiro mínimo), foco nas expressões
   closeFixo: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.25 + u * 0.45, 0.2 - u * 0.08, 5.5 - u * 0.6)), // (v5) desliza de lado e aproxima um pouco
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
+    pos: a.rosto.clone().add(v(THREE, -0.95 + u * 0.3, 0.25 - u * 0.04, 2.6 - u * 0.25)), // (12/dez) da barriga pra cima
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
   closeFixo2: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.05 - u * 0.5, 0.32, 5.5 - u * 0.5)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.42, 0)),
+    pos: a.rosto.clone().add(v(THREE, -0.05 - u * 0.35, 0.25, 2.6 - u * 0.25)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
   // ELAM: de baixo, do queixo pra cima (ele olhando pra cima) — perto, mas sem o rosto encher a tela
@@ -85,8 +85,8 @@ export const PLANOS = {
   }),
   // ELAM: close BEM perto do rosto (zoom lento e curto até o corte)
   closePerto: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.7 + u * 0.15, 0.05, 3.7 - u * 0.35)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.18, 0)),
+    pos: a.rosto.clone().add(v(THREE, -0.55 + u * 0.12, 0.25, 2.95 - u * 0.2)), // (12/dez) bem perto: só da barriga pra cima
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.22, 0)),
     fov: 40,
   }),
   // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
