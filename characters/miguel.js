@@ -472,6 +472,11 @@ export function construir(THREE, kit) {
       const inf = pulso * 0.075;
       quadril.scale.set(1 + inf * 0.7, 1 + inf, 1 + inf * 0.7);
     }
+    if (VAR && !window.ELAM_JEITO) {
+      // (12/dez) inchada RÁPIDA quando ele começa a falar / troca de expressão (como fez com o Miguel)
+      const inf = pulso * 0.06;
+      quadril.scale.set(1 + inf * 0.7, 1 + inf, 1 + inf * 0.7);
+    }
     // pose: sobrescreve pernas/braços/tronco (usado por cenas de ação: pedalar, cair, sentar no chão)
     if (pose?.bracos) g = { ...g, ...pose.bracos };
     if (VAR && !pose && window.ELAM_MOV && !(g.soUm > 0.5)) {
@@ -524,7 +529,7 @@ export function construir(THREE, kit) {
       if (olhar.elamMov && !pp) {
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
-        p.coxa.rotation.x += Math.sin(t * 0.55) * p.lado * 0.018;
+        p.coxa.rotation.x += Math.sin(t * 1.5) * p.lado * 0.03; // (12/dez) um sobe e o outro desce, mais rápido
       }
     });
 

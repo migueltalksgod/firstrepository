@@ -69,6 +69,10 @@ export const EXPRESSOES = {
   el_vantagem: { bLy: 0.11, bRy: -0.03, bRr: -0.16, eye: 0.68, smile: 0.5, mx: -0.03, ladoSorriso: 1, tilt: 0.07, nod: -0.09 },
   // vergonha (bochechas coradas, olhos pra baixo, boquinha ondulada)
   el_vergonha: { bLr: 0.26, bRr: 0.26, bLy: 0.02, bRy: 0.02, blush: 1, eye: 0.8, smile: 0.1, onda: 1, mouthW: 0.7, olhoY: -0.035, nod: 0.12 },
+  // pose em "V" (braços pra frente, mãos juntas no colo) olhando pra baixo — referência enviada pelo usuário
+  el_baixo: { nod: 0.28, eye: 0.82, bLr: 0.08, bRr: 0.08, smile: -0.05, mouthW: 0.75, olhoY: -0.03 },
+  // triste do Elam: olhos lacrimejados, cabeça baixa (os braços em V e ombros pra frente vêm do gesto)
+  el_triste: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, tear: 0.45, shine: 0.5, nod: 0.24, onda: 0.4, olhoY: -0.02 },
   // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
@@ -83,7 +87,7 @@ const ALIAS = {
   "irônico": "ironico", sarcastico: "ironico", "sarcástico": "ironico", "dúvida": "duvida", bicudo: "emburrado", "tímido": "timido", desconfianca: "desconfiado",
 };
 // ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
-const ELAM_REMOVIDAS = { duvida: "pensativo", desconfiado: "pensativo", el_vantagem: "sorriso", ironico: "sorriso", esperto: "sorriso", surpresa: "el_uau" };
+const ELAM_REMOVIDAS = { tristeza: "el_triste", choro: "el_triste", duvida: "pensativo", desconfiado: "pensativo", el_vantagem: "sorriso", ironico: "sorriso", esperto: "sorriso", surpresa: "el_uau" };
 export function nomeExpressao(n) {
   if (!n) return null;
   const k0 = n.toLowerCase().trim();
@@ -120,6 +124,10 @@ export const GESTOS = {
   apontar: { ...RETO, rx: -3.0, rz: -0.18 },
   protesto: { lx: -0.95, lz: 0.08, le: 0, rx: -0.95, rz: -0.08, re: 0, lean: 0.06 },
   // ---- ELAM: gestos com cotovelo dobrado (só dele; o Miguel continua com braços retos) ----
+  // braços pra frente formando um "V" (mãos se encontrando à frente, no colo)
+  el_v: { lx: -0.72, lz: -0.3, le: 0.6, ly: -0.78, rx: -0.72, rz: 0.3, re: 0.6, ry: 0.78, lean: 0.08, soUm: 1 },
+  // triste: o mesmo V, ombros e tronco mais pra frente, encolhido
+  el_v_triste: { lx: -0.62, lz: -0.28, le: 0.55, ly: -0.78, rx: -0.62, rz: 0.28, re: 0.55, ry: 0.78, lean: 0.2, shrug: -0.02, soUm: 1 },
   // 1ª pergunta do Elam: levanta UM braço (mão aberta à frente, cotovelo levemente dobrado); soUm = o outro não espelha
   el_pergunta: { ...RETO, rx: -1.45, rz: -0.32, re: 0.4, soUm: 1 },
   el_fofura: { lx: -1.0, lz: -0.32, le: 2.2, ly: -0.3, rx: -1.0, rz: 0.32, re: 2.2, ry: 0.3, lean: 0.02 },
@@ -143,7 +151,7 @@ export const GESTO_DA_EXPRESSAO = {
   curioso: "explicar", surpresa: "surpresa", espanto: "surpresa", esperto: "esperto",
   pensativo: "queixo", lembrando: "queixo", risada: "rir", medo: "medo", assustado: "medo",
   confuso: "encolher", vergonha: "peito",
-  emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
+  emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", el_baixo: "el_v", el_triste: "el_v_triste", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
 export function gesto(nome) {
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };

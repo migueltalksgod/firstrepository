@@ -247,7 +247,7 @@ export function construir(THREE, kit) {
   // borboletas de luz (duas asinhas que batem) voando pela ilha
   const borboletas = [];
   const matAsa = new THREE.MeshBasicMaterial({ color: 0xbfe6ff, transparent: true, opacity: 0.9, side: THREE.DoubleSide });
-  for (let k = 0; k < 6; k++) {
+  for (let k = 0; k < 0; k++) { // (12/dez) SEM borboletas — só as luzinhas flutuando
     const b = new THREE.Group();
     const asaGeo = new THREE.CircleGeometry(0.07, 12); asaGeo.translate(0.07, 0, 0);
     const a1 = new THREE.Mesh(asaGeo, matAsa), a2 = new THREE.Mesh(asaGeo, matAsa); a2.rotation.y = Math.PI;

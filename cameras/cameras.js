@@ -77,6 +77,18 @@ export const PLANOS = {
     alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)),
     fov: 42,
   }),
+  // ELAM: câmera vindo pelo LADO dele (perfil 3/4 do lado esquerdo, para onde ele está virado)
+  ladoElam: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -4.6 + u * 0.9, 0.05 + u * 0.1, 2.4 - u * 0.4)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
+    fov: 40,
+  }),
+  // ELAM: close BEM perto do rosto (zoom lento e curto até o corte)
+  closePerto: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -0.7 + u * 0.15, 0.05, 3.7 - u * 0.35)),
+    alvo: a.rosto.clone().add(v(THREE, 0, -0.18, 0)),
+    fov: 40,
+  }),
   // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
   closeUau: (THREE, a, u) => ({
     pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.1, 5.4 - u * 0.4)),
@@ -172,8 +184,9 @@ function cortesDaFala(f, s, e) {
 
 export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral = null } = {}) {
   // (v4, 12/dez) closes parados, plano de baixo (queixo, ele olhando pra cima) e plano próximo com o corpo — sem zoom
-  CICLO_MIGUEL = ELAM() ? ["closeFixo", "corpoFixo", "queixo"] : CICLO_MIGUEL_PADRAO;
-  CICLO_DEUS = ELAM() ? ["queixo", "closeFixo", "corpoFixo", "closeFixo2"] : CICLO_DEUS_PADRAO;
+  // (12/dez) frente → lado → de baixo pra cima (rosto + céu) → close bem perto → corpo
+  CICLO_MIGUEL = ELAM() ? ["closePerto", "ladoElam", "queixo", "corpoFixo", "closeFixo2"] : CICLO_MIGUEL_PADRAO;
+  CICLO_DEUS = ELAM() ? ["queixo", "closePerto", "ladoElam", "corpoFixo", "closeFixo"] : CICLO_DEUS_PADRAO;
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };
@@ -197,7 +210,9 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     // o plano começa um pouco antes da fala (o corte antecipa a voz)
     const ini = i === 0 ? inicio : Math.max(inicio, f.inicio - 0.25);
     const ultima = f.id === ultimaGeral;
-    const cortes = cortesDaFala(f, f.inicio, f.fim);
+    let cortes = cortesDaFala(f, f.inicio, f.fim);
+    // ELAM: quando ele conclui uma FRASE, a câmera troca de ângulo na hora (mesmo no meio da fala)
+    if (ELAM()) { const cs = []; let ult = f.inicio; for (const c of f.cortes || []) if (c - ult >= 1.2 && f.fim - c >= 1.0) { cs.push(c); ult = c; } if (cs.length) cortes = cs; }
 
     if (f.camera) { add(f.camera, ini); return; }
     // abertura: o zoom cobre só a 1ª fala. Pedido do usuário (todos os vídeos): quando Deus dá a
@@ -214,7 +229,7 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     }
     add(proximo(ciclo, chave), ini);
     // fala longa: mais ângulos. Miguel continua em foco (close/close2/perfil), Deus segue o ciclo dele.
-    const cicloLongo = f.presenca ? CICLO_DEUS : [...CICLO_MIGUEL, "perfil"];
+    const cicloLongo = f.presenca || ELAM() ? (f.presenca ? CICLO_DEUS : CICLO_MIGUEL) : [...CICLO_MIGUEL, "perfil"];
     cortes.forEach((c) => add(proximo(cicloLongo, chave), c));
     // pedido do usuário (Elam, 12/dez/2026): TODA fala que termina troca o ângulo. Se houver silêncio
     // depois dela (reação/pausa), o corte vem logo no fim da fala, num plano de reação.

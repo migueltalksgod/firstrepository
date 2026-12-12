@@ -56,6 +56,15 @@
 > move é a CÂMERA, que chega no foco do rosto; ele olha um pouco mais PRA CIMA (pitch −0,14/−0,16); inclinação de pergunta bem sutil;
 > olhar pro lado ouvindo DESLIGADO (`window.ELAM_OLHA_LADO`). Elam sentado VIRADO PARA A ESQUERDA, lado contrário à árvore (`rotY: −0.38`
 > em `ilha-elam`). Braço erguido na 1ª pergunta continua. **Voz de Deus em velocidade NORMAL (`ritmo: 1.0`)** — o 1,1 foi desfeito.
+> 🔴 **Elam v8 (12/dez/2026, referência de MOVIMENTOS enviada pelo usuário — só observar, nunca copiar)**:
+> - SEM borboletas na ilha (só as luzinhas flutuando).
+> - Pose em "V": braços pra frente, mãos juntas no colo, olhando pra baixo (`el_baixo` + gesto `el_v`). TRISTE do Elam = `el_triste`
+>   (olhos lacrimejados, cabeça baixa, braços em V e ombros/tronco pra frente, gesto `el_v_triste`); `tristeza`/`choro` viram `el_triste`.
+> - Câmera MAIS RÁPIDA e suave: cada plano sai depressa e vai desacelerando (exponencial, τ≈0,9 s), sem parar de vez até o corte (gancho igual).
+> - Troca de ângulo a cada FRASE concluída (inclusive no meio da fala): frente → LADO (`ladoElam`) → de baixo pra cima com rosto e céu
+>   (`queixo`) → close BEM perto (`closePerto`, zoom curto e lento) → corpo.
+> - Na fala: fecha os olhos rápido no começo + INCHADA rápida do corpo (como no Miguel); UMA 2ª expressão na troca de frase (`VARIA`),
+>   nunca mudanças constantes. Pés: um sobe e o outro desce, mais rápido. Prévia das poses: `entregas/elam-pose-v-e-triste.png`.
 > **Elam: corpo e braços (12/dez/2026)**: tronco/barriga mais COMPRIDO (não mais gordo, `KT = 1.25` no bloco VAR de `characters/miguel.js`);
 > gestos com os DOIS braços — quando só um braço se mexe, o outro acompanha espelhado a 45% (mão na cabeça/apontar não espelham), sempre natural.
 > Mais 8 cabelos (cachinhos, franjao, crista, arrepiado, cachos, tigela, penteado, lateral): `entregas/elam-cabelos-2.png`. Prévia corpo/braços: `entregas/elam-corpo-bracos.png`.

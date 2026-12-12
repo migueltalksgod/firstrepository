@@ -142,6 +142,9 @@ for (const [n, x, z] of [["frente", 0, 5.3], ["esquerda", 5.3, -0.42], ["direita
 for (const xn of ["duvida", "desconfiado", "el_vantagem", "el_vergonha", "ironico", "esperto", "confuso", "tristeza", "preocupacao", "surpresa", "alegria", "el_uau"])
   window.TOMADAS["xp-" + xn] = () => { mE.atualizar(1, { e: expressao(xn), g: gesto(GESTO_DA_EXPRESSAO[xn] || "repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
     olhar(V(-0.6, 2.6, 5.6), V(0, 2.0, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+for (const [xn, gn] of [["el_baixo", "el_v"], ["el_triste", "el_v_triste"]])
+  window.TOMADAS["pose-" + xn] = () => { mE.atualizar(1, { e: expressao(xn), g: gesto(gn), olhar: { yaw: 0, pitch: -0.14, elamMov: 1 } });
+    olhar(V(-1.2, 2.3, 6.0), V(0, 1.7, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["cabelo-34"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(-3.2, 3.2, 4.3), V(0, 2.45, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 // expressões

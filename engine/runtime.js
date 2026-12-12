@@ -57,15 +57,13 @@ export async function iniciar(ep, canvas, base) {
         if (e) te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e), transicao: elam ? 0.6 : undefined });
         // ELAM (12/dez/2026): troca de expressão DURANTE a fala (nas pausas entre frases, ou a cada ~2,6 s),
         // variando em torno da emoção da fala e voltando a ela
-        if (window.ELAM_VARIA && f.fim - f.inicio > 3.2) { // DESLIGADO (12/dez): o usuário achou antinatural
-          const VARIA = { curioso: ["duvida", "pensativo", "curioso"], preocupacao: ["tristeza", "duvida", "preocupacao"],
-            confuso: ["duvida", "pensativo", "confuso"], tristeza: ["preocupacao", "pensativo", "tristeza"],
-            alegria: ["sorriso", "alegria"], sorriso: ["alegria", "sorriso"], surpresa: ["curioso", "surpresa"],
-            pensativo: ["duvida", "pensativo"], duvida: ["pensativo", "curioso", "duvida"] };
+        if (elam && f.fim - f.inicio > 3.2) { // (12/dez) UMA segunda expressão, na troca de frase // DESLIGADO (12/dez): o usuário achou antinatural
+          const VARIA = { curioso: ["pensativo"], preocupacao: ["el_baixo"], confuso: ["pensativo"], el_triste: ["el_baixo"],
+            alegria: ["sorriso"], sorriso: ["alegria"], pensativo: ["curioso"], el_uau: ["curioso"], comovido: ["sorriso"] };
           const lista = VARIA[e] || ["pensativo", e];
           let marcas = (f.cortes || []).filter((c) => c > f.inicio + 1.2 && c < f.fim - 0.8);
-          if (!marcas.length) for (let c = f.inicio + 2.6; c < f.fim - 1.0; c += 2.6) marcas.push(c);
-          marcas.forEach((c, k) => te.push({ t: c, v: expressao(lista[k % lista.length]), transicao: 0.55 }));
+          if (!marcas.length) marcas.push(f.inicio + (f.fim - f.inicio) * 0.5);
+          marcas.slice(0, 1).forEach((c) => te.push({ t: c, v: expressao(nomeExpressao(lista[0]) || lista[0]), transicao: 0.35 }));
         }
         const primeira = elam && falas.findIndex((x) => x.personagem === id) === i;
         if (primeira && !f.gesto) {
@@ -300,16 +298,22 @@ export async function iniciar(ep, canvas, base) {
         for (const k of td.te) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
         for (const k of td.tg) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
         const dt = t - ult;
-        if (dt >= 0 && dt < 0.9) pulso = Math.sin((dt / 0.3) * Math.PI) * Math.exp(-dt * 4.5);
+        if (dt >= 0 && dt < 0.6) pulso = Math.sin((dt / 0.18) * Math.PI) * Math.exp(-dt * 8); // inchada bem rápida
       }
-      ator.atualizar(t, { e, g, fala, piscada: piscar(t, id.length), olhar, risada, pose: pz?.pose || null, pulso });
+      let pisc = piscar(t, id.length);
+      if (window.ELAM_MOV) for (const f of falas) if (f.personagem === id) { // fecha os olhos bem rápido quando começa a falar
+        const d = t - (f.inicio + 0.05); if (d >= 0 && d < 0.16) pisc = Math.max(pisc, Math.sin((d / 0.16) * Math.PI));
+      }
+      ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || null, pulso });
     }
 
     // câmera
     let p = tr.planos[0];
     for (const q of tr.planos) if (t >= q.inicio) p = q;
     const u = kit.clamp01((t - p.inicio) / Math.max(0.01, p.fim - p.inicio));
-    const uu = kit.ease.inOut(u) * 0.6 + u * 0.4;
+    let uu = kit.ease.inOut(u) * 0.6 + u * 0.4;
+    // ELAM: movimento de câmera mais RÁPIDO e suave — sai depressa e vai desacelerando, sem nunca parar de vez até o corte
+    if (window.ELAM_MOV && !p.fn && p.tipo !== "gancho" && p.tipo !== "afastar") uu = 1 - Math.exp(-(t - p.inicio) / 0.9);
     const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu);
     // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)
     if (!p.fn && window.ELAM_CAM && m.tipo !== "acao") c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(window.ELAM_CAM));
