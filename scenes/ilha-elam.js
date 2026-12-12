@@ -266,7 +266,7 @@ export function construir(THREE, kit) {
 
   // ---------------- lado esquerdo (equilibra a árvore): opções em teste (12/dez) ----------------
   // LADO = "cristais" | "poco" | "fogueira" | "balao"  (escolhido pelo usuário; em teste via window.ELAM_LADO)
-  const LADO = (typeof window !== "undefined" && window.ELAM_LADO) || "cristais";
+  const LADO = (typeof window !== "undefined" && window.ELAM_LADO) || "fogueira"; // escolhido pelo usuário (12/dez): fogueira
   const lado = new THREE.Group();
   const animLado = [];
   let luzLado = null;

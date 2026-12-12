@@ -24,7 +24,7 @@ fs.writeFileSync(path.join(OUT, "index.html"), `<!doctype html><html><head><meta
 <script type="importmap">{ "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }</script>
 <style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
 <canvas id="c"></canvas>
-<script>window.ELAM_LADO = ${JSON.stringify(process.env.LADO || "")};</script>
+<script>window.ELAM_LADO = ${JSON.stringify(process.env.LADO || "")}; window.ELAM_BONECO = ${JSON.stringify(process.env.BONECO || "")};</script>
 <script type="module">
 import * as THREE from "three";
 import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";

@@ -64,8 +64,26 @@ const COR = {
 // coxa: inclinação da perna; joelho = -90° deixa a canela alinhada com a coxa.
 const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };
 
+// 12/dez/2026 — VARIANTES do ELAM (perfil novo): um menino um pouco mais ARREDONDADO que o Miguel.
+// Em teste: window.ELAM_BONECO = "a" | "b" | "c" (sem variante = o Miguel original).
+const VARIANTES = {
+  a: { arred: 4.2, cabelo: "fofo", cores: { moletom: 0x3fb7a8, moletomEscuro: 0x2f9a8c, calca: 0xe6d3b0, tenis: 0xf4f0ea, sola: 0xd94a4a,
+       cabelo: [0x2a1a14, 0x3a241a, 0x221410, 0x33201a], sobrancelha: 0x2a1a14, pele: 0xf0b58a, peleSombra: 0xdf9d6f } },
+  b: { arred: 4.2, cabelo: "curto", cores: { moletom: 0x7a8f3a, moletomEscuro: 0x637530, calca: 0x3f5fa8, tenis: 0xf4f0ea, sola: 0xe0b040,
+       cabelo: [0x111014, 0x1c1a20, 0x0c0b0e], sobrancelha: 0x15131a, pele: 0xd9a07a, peleSombra: 0xc68a64 } },
+  c: { arred: 4.2, cabelo: "ondulado", cores: { moletom: 0x6fa8e8, moletomEscuro: 0x5590d6, calca: 0x4a4a58, tenis: 0xf4f0ea, sola: 0x6fa8e8,
+       cabelo: [0xb8642e, 0xc8743a, 0xa65428, 0xd08448], sobrancelha: 0x9a4e22, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
+};
+let C = COR;
+
 export function construir(THREE, kit) {
-  const { box, Batch, rng, jitter, mat } = kit;
+  const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || ""] || null;
+  C = VAR ? { ...COR, ...VAR.cores } : COR;
+  const ARRED = VAR ? VAR.arred : 1;
+  const ESTILO = VAR ? VAR.cabelo : "cacheado";
+  // o raio do roundedBox é relativo ao cubo unitário (antes de escalar): até ~0.4 fica bem redondinho
+  const box = (sx, sy, sz, c, o = {}) => kit.box(sx, sy, sz, c, { ...o, radius: VAR ? Math.min(0.4, (o.radius ?? 0.04) * ARRED) : o.radius });
+  const { Batch, rng, jitter, mat } = kit;
   const root = new THREE.Group();
   root.name = "miguel";
 
@@ -77,19 +95,19 @@ export function construir(THREE, kit) {
     const coxa = new THREE.Group();
     coxa.position.set(0.22 * lado, 0.17, 0.02);
     quadril.add(coxa);
-    const c = box(0.38, 0.33, 0.66, COR.calca, { radius: 0.06 });
+    const c = box(0.38, 0.33, 0.66, C.calca, { radius: 0.06 });
     c.position.set(0, 0, 0.3);
     coxa.add(c);
     const joelho = new THREE.Group();
     joelho.position.set(0, -0.02, 0.6);
     coxa.add(joelho);
-    const canela = box(0.36, 0.5, 0.36, COR.calca, { radius: 0.06 });
+    const canela = box(0.36, 0.5, 0.36, C.calca, { radius: 0.06 });
     canela.position.set(0, -0.26, 0);
     joelho.add(canela);
-    const tenis = box(0.42, 0.24, 0.56, COR.tenis, { radius: 0.07 });
+    const tenis = box(0.42, 0.24, 0.56, C.tenis, { radius: 0.07 });
     tenis.position.set(0, -0.6, 0.07);
     joelho.add(tenis);
-    const sola = box(0.44, 0.07, 0.58, COR.sola, { radius: 0.03 });
+    const sola = box(0.44, 0.07, 0.58, C.sola, { radius: 0.03 });
     sola.position.set(0, -0.73, 0.07);
     joelho.add(sola);
     pernas.push({ coxa, joelho, lado });
@@ -99,29 +117,29 @@ export function construir(THREE, kit) {
   const tronco = new THREE.Group();
   tronco.position.set(0, 0.05, -0.05);
   quadril.add(tronco);
-  const corpo = box(0.92, 0.84, 0.52, COR.moletom, { radius: 0.08 });
+  const corpo = box(0.92, 0.84, 0.52, C.moletom, { radius: 0.08 });
   corpo.position.set(0, 0.42, 0);
   tronco.add(corpo);
-  const barra = box(0.94, 0.1, 0.54, COR.moletomEscuro, { radius: 0.04 });
+  const barra = box(0.94, 0.1, 0.54, C.moletomEscuro, { radius: 0.04 });
   barra.position.set(0, 0.05, 0);
   tronco.add(barra);
-  const bolso = box(0.52, 0.2, 0.04, COR.moletomEscuro, { radius: 0.03 });
+  const bolso = box(0.52, 0.2, 0.04, C.moletomEscuro, { radius: 0.03 });
   bolso.position.set(0, 0.26, 0.26);
   tronco.add(bolso);
   // capuz (atrás do pescoço) e gola em V
-  const capuz = box(0.74, 0.26, 0.3, COR.moletom, { radius: 0.08 });
+  const capuz = box(0.74, 0.26, 0.3, C.moletom, { radius: 0.08 });
   capuz.position.set(0, 0.84, -0.17);
   tronco.add(capuz);
   for (const lado of [1, -1]) {
-    const gola = box(0.2, 0.12, 0.2, COR.moletom, { radius: 0.05 });
+    const gola = box(0.2, 0.12, 0.2, C.moletom, { radius: 0.05 });
     gola.position.set(0.22 * lado, 0.86, 0.08);
     gola.rotation.z = 0.25 * lado;
     tronco.add(gola);
-    const cordao = box(0.05, 0.3, 0.04, COR.cordao, { radius: 0.015 });
+    const cordao = box(0.05, 0.3, 0.04, C.cordao, { radius: 0.015 });
     cordao.position.set(0.1 * lado, 0.64, 0.27);
     tronco.add(cordao);
   }
-  const pescoco = box(0.3, 0.14, 0.26, COR.peleSombra, { radius: 0.04 });
+  const pescoco = box(0.3, 0.14, 0.26, C.peleSombra, { radius: 0.04 });
   pescoco.position.set(0, 0.88, 0);
   tronco.add(pescoco);
 
@@ -131,19 +149,19 @@ export function construir(THREE, kit) {
     const ombro = new THREE.Group();
     ombro.position.set(0.56 * lado, 0.74, 0);
     tronco.add(ombro);
-    const manga = box(0.3, 0.46, 0.32, COR.moletom, { radius: 0.07 });
+    const manga = box(0.3, 0.46, 0.32, C.moletom, { radius: 0.07 });
     manga.position.set(0, -0.17, 0);
     ombro.add(manga);
     const cotovelo = new THREE.Group();
     cotovelo.position.set(0, -0.38, 0);
     ombro.add(cotovelo);
-    const ante = box(0.29, 0.3, 0.31, COR.moletom, { radius: 0.07 });
+    const ante = box(0.29, 0.3, 0.31, C.moletom, { radius: 0.07 });
     ante.position.set(0, -0.12, 0);
     cotovelo.add(ante);
-    const punho = box(0.31, 0.08, 0.33, COR.moletomEscuro, { radius: 0.03 });
+    const punho = box(0.31, 0.08, 0.33, C.moletomEscuro, { radius: 0.03 });
     punho.position.set(0, -0.27, 0);
     cotovelo.add(punho);
-    const mao = box(0.27, 0.24, 0.27, COR.pele, { radius: 0.06 });
+    const mao = box(0.27, 0.24, 0.27, C.pele, { radius: 0.06 });
     mao.position.set(0, -0.42, 0);
     cotovelo.add(mao);
     bracos.push({ ombro, cotovelo, lado });
@@ -158,27 +176,27 @@ export function construir(THREE, kit) {
   cabeca.rotation.order = "YXZ";
   pescocoPivo.add(cabeca);
   const HW = 1.0, HH = 1.04, HD = 0.96;
-  const cranio = box(HW, HH, HD, COR.pele, { radius: 0.07 });
+  const cranio = box(HW, HH, HD, C.pele, { radius: 0.07 });
   cranio.position.set(0, HH / 2, 0);
   cabeca.add(cranio);
   for (const lado of [1, -1]) {
-    const orelha = box(0.07, 0.18, 0.14, COR.peleSombra, { radius: 0.02 });
+    const orelha = box(0.07, 0.18, 0.14, C.peleSombra, { radius: 0.02 });
     orelha.position.set((HW / 2 + 0.02) * lado, HH * 0.47, -0.02);
     cabeca.add(orelha);
   }
 
   // cabelo cacheado em voxels (determinístico)
   const r = rng(20261201);
-  const cabelo = new Batch({ radius: 0.035, roughness: 0.9 });
+  const cabelo = new Batch({ radius: ESTILO === "fofo" ? 0.075 : ESTILO === "cacheado" ? 0.035 : 0.06, roughness: 0.9 });
   const v = 0.17;
   const topo = HH;
-  const cor = () => COR.cabelo[Math.floor(r() * COR.cabelo.length)];
+  const cor = () => C.cabelo[Math.floor(r() * C.cabelo.length)];
   // topo: várias camadas irregulares
   for (let x = -HW / 2 - 0.04; x <= HW / 2 + 0.05; x += v * 0.82)
     for (let z = -HD / 2 - 0.06; z <= HD / 2 + 0.02; z += v * 0.82) {
-      const alt = 1 + Math.floor(r() * 2.4) + (Math.abs(x) < 0.3 && z < 0.2 ? 1 : 0);
+      const alt = ESTILO === "curto" ? 1 : ESTILO === "ondulado" ? 1 + Math.floor(r() * 1.6) : 1 + Math.floor(r() * 2.4) + (Math.abs(x) < 0.3 && z < 0.2 ? 1 : 0);
       for (let k = 0; k < alt; k++) {
-        const s = v * (0.95 + r() * 0.45);
+        const s = v * (ESTILO === "fofo" ? 1.25 + r() * 0.35 : 0.95 + r() * 0.45);
         cabelo.cube(x + (r() - 0.5) * 0.05, topo + 0.02 + k * v * 0.7 + (r() - 0.5) * 0.05, z + (r() - 0.5) * 0.05, s, cor());
       }
     }
@@ -205,6 +223,9 @@ export function construir(THREE, kit) {
       cabelo.cube(x + (r() - 0.5) * 0.05, HH * 0.94 - k * v * 0.75 - borda - r() * 0.05, HD / 2 + 0.03 + r() * 0.05, s, cor());
     }
   }
+  if (ESTILO === "curto") { // topete: três tufinhos levantados no alto
+    for (const [x, z, h] of [[0.0, 0.18, 0.2], [-0.12, 0.08, 0.15], [0.12, 0.1, 0.13]]) cabelo.add(x, topo + 0.12 + h / 2, z, 0.16, h, 0.16, cor());
+  }
   const cabeloMesh = cabelo.build();
   cabeca.add(cabeloMesh);
 
@@ -218,18 +239,18 @@ export function construir(THREE, kit) {
     const g = new THREE.Group();
     g.position.set(0.2 * lado, 0, 0);
     rosto.add(g);
-    const olho = box(0.17, 0.22, 0.03, COR.olho, { material: matOlho, radius: 0.012, castShadow: false });
+    const olho = box(0.17, 0.22, 0.03, C.olho, { material: matOlho, radius: 0.012, castShadow: false });
     g.add(olho);
-    const brilho = box(0.06, 0.06, 0.02, COR.brilho, { radius: 0.01, castShadow: false, emissive: 0x777777 });
+    const brilho = box(0.06, 0.06, 0.02, C.brilho, { radius: 0.01, castShadow: false, emissive: 0x777777 });
     brilho.position.set(0.035, 0.05, 0.02);
     g.add(brilho);
     // olhos brilhando (e.shine): brilho grande + segundo brilho pequeno embaixo
-    const brilho2 = box(0.035, 0.035, 0.02, COR.brilho, { radius: 0.008, castShadow: false, emissive: 0x999999 });
+    const brilho2 = box(0.035, 0.035, 0.02, C.brilho, { radius: 0.008, castShadow: false, emissive: 0x999999 });
     brilho2.position.set(-0.04, -0.055, 0.02);
     g.add(brilho2);
     // olhos felizes "^": duas barrinhas
     const arco = new THREE.Group();
-    const a1 = box(0.11, 0.04, 0.03, COR.olho, { material: matOlho, radius: 0.01, castShadow: false });
+    const a1 = box(0.11, 0.04, 0.03, C.olho, { material: matOlho, radius: 0.01, castShadow: false });
     a1.position.set(-0.045, 0, 0);
     a1.rotation.z = 0.55;
     const a2 = a1.clone();
@@ -237,12 +258,12 @@ export function construir(THREE, kit) {
     a2.rotation.z = -0.55;
     arco.add(a1, a2);
     g.add(arco);
-    const sob = box(0.25, 0.065, 0.045, COR.sobrancelha, { radius: 0.015, castShadow: false });
+    const sob = box(0.25, 0.065, 0.045, C.sobrancelha, { radius: 0.015, castShadow: false });
     sob.position.set(0.21 * lado, 0.2, 0.012);
     rosto.add(sob);
     const rub = new THREE.Mesh(
       new THREE.PlaneGeometry(0.17, 0.07),
-      new THREE.MeshBasicMaterial({ color: COR.rubor, transparent: true, opacity: 0, depthWrite: false })
+      new THREE.MeshBasicMaterial({ color: C.rubor, transparent: true, opacity: 0, depthWrite: false })
     );
     rub.position.set(0.27 * lado, -0.15, 0.012);
     rosto.add(rub);
@@ -255,9 +276,9 @@ export function construir(THREE, kit) {
   const boca = new THREE.Group();
   boca.position.set(0, -0.25, 0.01);
   rosto.add(boca);
-  const bocaMeio = box(0.1, 0.035, 0.03, COR.boca, { radius: 0.008, castShadow: false });
-  const bocaDentro = box(0.08, 0.02, 0.031, COR.bocaDentro, { radius: 0.006, castShadow: false });
-  const cantoE = box(0.04, 0.035, 0.03, COR.boca, { radius: 0.008, castShadow: false });
+  const bocaMeio = box(0.1, 0.035, 0.03, C.boca, { radius: 0.008, castShadow: false });
+  const bocaDentro = box(0.08, 0.02, 0.031, C.bocaDentro, { radius: 0.006, castShadow: false });
+  const cantoE = box(0.04, 0.035, 0.03, C.boca, { radius: 0.008, castShadow: false });
   const cantoD = cantoE.clone();
   boca.add(bocaMeio, bocaDentro, cantoE, cantoD);
 
