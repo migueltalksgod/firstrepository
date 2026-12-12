@@ -1,0 +1,11 @@
+{
+ "_padrao": {
+  "modelo": "eleven_v4",
+  "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+  "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "CstacWqMhJQlnfLPxRG4" }
+ },
+ "fala01": "[curious] [slowly] Pai… o Senhor ouve mesmo quando eu oro baixinho?",
+ "fala02": "[patiently] [like a loving father explaining] [warmly] Eu ouvi você ontem à noite, Ílam… [short pause] debaixo do cobertor.",
+ "fala03": "[sheepishly] Mas eu nem terminei a oração… [short pause] eu dormi no meio.",
+ "fala04": "[chuckles softly] [warmly] Eu sei. [short pause] [gently] E sabe o que eu fiz? [calmly] [with quiet authority] Eu terminei por você."
+}

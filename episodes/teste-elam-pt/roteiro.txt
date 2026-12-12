@@ -1,0 +1,18 @@
+titulo: Teste Elam PT - vozes novas
+idioma: pt
+cenario: ilha-elam
+musica: assets/musica/musica-elam-b.mp3
+gancho: Deus *ouviu* aquela noite?
+marca: ELAM & DEUS
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 2
+
+Elam (curioso): Pai… o Senhor ouve mesmo quando eu oro baixinho?
+
+[camera: closeUau]
+Deus: Eu ouvi você ontem à noite, Elam. Debaixo do cobertor. {Elam: el_uau}
+
+Elam (preocupacao): Mas eu nem terminei a oração… eu dormi no meio.
+
+Deus: Eu sei. E sabe o que eu fiz? Eu terminei por você. {Elam: comovido}

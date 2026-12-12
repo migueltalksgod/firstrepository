@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[curious] [slowly] Pai… o Senhor ouve mesmo quando eu oro baixinho?",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam-pt/fala01.mp3",
+    "assinatura": "{\"texto\":\"[curious] [slowly] Pai… o Senhor ouve mesmo quando eu oro baixinho?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "deus",
+    "texto": "[patiently] [like a loving father explaining] [warmly] Eu ouvi você ontem à noite, Ílam… [short pause] debaixo do cobertor.",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.55,
+    "similaridade": 0.9,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam-pt/fala02.mp3",
+    "assinatura": "{\"texto\":\"[patiently] [like a loving father explaining] [warmly] Eu ouvi você ontem à noite, Ílam… [short pause] debaixo do cobertor.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+  },
+  {
+    "id": "fala03",
+    "personagem": "miguel",
+    "texto": "[sheepishly] Mas eu nem terminei a oração… [short pause] eu dormi no meio.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam-pt/fala03.mp3",
+    "assinatura": "{\"texto\":\"[sheepishly] Mas eu nem terminei a oração… [short pause] eu dormi no meio.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala04",
+    "personagem": "deus",
+    "texto": "[chuckles softly] [warmly] Eu sei. [short pause] [gently] E sabe o que eu fiz? [calmly] [with quiet authority] Eu terminei por você.",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.55,
+    "similaridade": 0.9,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/teste-elam-pt/fala04.mp3",
+    "assinatura": "{\"texto\":\"[chuckles softly] [warmly] Eu sei. [short pause] [gently] E sabe o que eu fiz? [calmly] [with quiet authority] Eu terminei por você.\",\"voice_id\":\"CstacWqMhJQlnfLPxRG4\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+  }
+]

@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [warmly] Eu sei. [short pause] [gently] E sabe o que eu fiz? [calmly] [with quiet authority] Eu terminei por você.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
