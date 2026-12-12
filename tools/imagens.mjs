@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Gera imagens de aprovação (cenário e personagem) com a própria engine.
 //   node tools/imagens.mjs            -> out/imagens/*.png
+//   ILHA=ilha-elam SEM_PERSONAGEM=1 SO=0 node tools/imagens.mjs  -> só o cenário novo, sem o personagem
 // O que for aprovado aqui é exatamente o que aparece no vídeo.
 import fs from "node:fs";
 import path from "node:path";
@@ -31,7 +32,7 @@ import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js"
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import * as kit from "./assets/engine/lib/kit.js";
 import { expressao, gesto, GESTO_DA_EXPRESSAO } from "./assets/engine/lib/acting.js";
-import * as Ilha from "./assets/scenes/ilha-flutuante.js";
+import * as Ilha from "./assets/scenes/${process.env.ILHA || "ilha-flutuante"}.js";
 import * as Rua from "./assets/scenes/rua-bicicleta.js";
 import * as Miguel from "./assets/characters/miguel.js";
 import { criar } from "./assets/engine/lib/elenco.js";
@@ -59,7 +60,7 @@ function mundo(mod) {
   const lugar = cena.lugares.principal;
   m.root.position.fromArray(lugar.pos);
   m.root.rotation.y = lugar.rotY || 0;
-  scene.add(m.root);
+  if (!${process.env.SEM_PERSONAGEM ? "true" : "false"}) scene.add(m.root); // SEM_PERSONAGEM=1: só o cenário
   return { scene, cena, m };
 }
 const ilha = mundo(Ilha);
