@@ -9,8 +9,11 @@
 
 export const perfil = {
   id: "miguel",
-  nome: "Miguel",
-  nomes: { pt: "Miguel", en: "Miguel" },
+  // 12/dez/2026: o personagem passou a se chamar ELAM (perfil novo do zero; "Miguel" virou meme ruim nos EUA).
+  // O id interno continua "miguel" (engine); "Miguel" fica como apelido para os roteiros antigos ainda funcionarem.
+  nome: "Elam",
+  nomes: { pt: "Elam", en: "Elam" },
+  aliases: ["Miguel"],
   corLegenda: "#FFC93C",
   // Etiqueta do nome na legenda (aprovado pelo usuário): fundo azul + texto branco.
   etiqueta: { fundo: "#2F7BEB", texto: "#FFFFFF" },

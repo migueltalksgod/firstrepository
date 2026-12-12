@@ -393,7 +393,7 @@ const ganchoFim = Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ??
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";
-const marca = meta.marca || (IDIOMA === "pt" ? "MIGUEL & DEUS" : "MIGUEL & GOD");
+const marca = meta.marca || (IDIOMA === "pt" ? "ELAM & DEUS" : "ELAM & GOD");
 const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
 
 // versículos (KJV) abaixo da marca, SÓ a citação (ex.: "Genesis 37:3 (KJV)", pedido do usuário): entram na fala marcada e saem quando a cena muda (ou no próximo versículo)
