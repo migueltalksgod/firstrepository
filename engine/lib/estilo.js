@@ -5,6 +5,19 @@
 // - quente: puxa a cor para o dourado do fim de tarde.
 import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
 import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
+import { GTAOPass } from "three/addons/postprocessing/GTAOPass.js";
+
+// acabamento de cor (Elam, 12/dez/2026): contraste, saturação e vinheta suave
+const GRADE = {
+  uniforms: { tDiffuse: { value: null }, contraste: { value: 1.08 }, saturacao: { value: 1.06 }, vinheta: { value: 0.35 } },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float contraste; uniform float saturacao; uniform float vinheta; varying vec2 vUv;
+    void main(){ vec4 o = texture2D(tDiffuse, vUv); vec3 c = o.rgb;
+      float l = dot(c, vec3(0.299,0.587,0.114)); c = mix(vec3(l), c, saturacao);
+      c = (c - 0.5) * contraste + 0.5;
+      vec2 d = (vUv - 0.5) * vec2(0.8, 1.0); c *= 1.0 - vinheta * smoothstep(0.25, 0.75, length(d));
+      gl_FragColor = vec4(max(c, 0.0), o.a); }`,
+};
 
 const PINTURA = {
   uniforms: { tDiffuse: { value: null }, res: { value: null }, forca: { value: 1 }, quente: { value: 0 }, tempo: { value: 0 } },
@@ -55,6 +68,13 @@ const PINTURA = {
 // Acrescenta os passes de estilo ao composer (antes do OutputPass).
 export function passesEstilo(THREE, composer, scene, cam, W, H, estilo = {}) {
   const out = { bokeh: null };
+  if (estilo.ao) {
+    // sombreamento de contato (oclusão ambiente): cantos, dobras e encostos ficam mais escuros, dá volume
+    const ao = new GTAOPass(scene, cam, W, H);
+    ao.updateGtaoMaterial({ radius: estilo.ao.raio ?? 0.5, distanceExponent: 1, thickness: 1, scale: 1, samples: 16 });
+    ao.blendIntensity = estilo.ao.forca ?? 0.9;
+    composer.addPass(ao);
+  }
   if (estilo.dof) {
     const d = estilo.dof;
     out.bokeh = new BokehPass(scene, cam, { focus: d.foco ?? 5, aperture: d.abertura ?? 0.0025, maxblur: d.max ?? 0.008 });
@@ -66,6 +86,11 @@ export function passesEstilo(THREE, composer, scene, cam, W, H, estilo = {}) {
     p.uniforms.forca.value = estilo.pintura ?? 0;
     p.uniforms.quente.value = estilo.quente ?? 0;
     composer.addPass(p);
+  }
+  if (estilo.grade) {
+    const g = new ShaderPass(GRADE);
+    for (const k of ["contraste", "saturacao", "vinheta"]) if (estilo.grade[k] !== undefined) g.uniforms[k].value = estilo.grade[k];
+    composer.addPass(g);
   }
   return out;
 }

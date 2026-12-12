@@ -336,7 +336,7 @@ for (const n of new Set(sons.map((s) => s.som))) copiar(`assets/sfx/${n}.wav`, `
 const T = "node_modules/three";
 fs.mkdirSync(path.join(OUT, "assets/lib/three/addons"), { recursive: true });
 copiar(`${T}/build/three.module.js`, "assets/lib/three/three.module.js");
-for (const d of ["postprocessing", "shaders", "geometries", "objects"]) copiar(`${T}/examples/jsm/${d}`, `assets/lib/three/addons/${d}`);
+for (const d of ["postprocessing", "shaders", "geometries", "objects", "math"]) copiar(`${T}/examples/jsm/${d}`, `assets/lib/three/addons/${d}`);
 copiar("node_modules/gsap/dist/gsap.min.js", "assets/lib/gsap.min.js");
 
 // ---------- 8. index.html (composição HyperFrames) ----------

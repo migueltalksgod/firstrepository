@@ -20,7 +20,7 @@ export function construir(THREE, kit) {
   // ---------------- o mundinho: esfera verde lisa com variação suave de tom ----------------
   const geo = new THREE.IcosahedronGeometry(R, 12).toNonIndexed(); // liso, com facetas bem sutis
   const cores = [], p = new THREE.Vector3();
-  const verdes = [new THREE.Color(0x5aa83a), new THREE.Color(0x6cbf3f), new THREE.Color(0x4f9a33), new THREE.Color(0x7ccc45)];
+  const verdes = [new THREE.Color(0x3c7a26), new THREE.Color(0x4a8c2e), new THREE.Color(0x2f6420), new THREE.Color(0x58993a)]; // grama mais escura (12/dez)
   for (let i = 0; i < geo.attributes.position.count; i++) {
     p.fromBufferAttribute(geo.attributes.position, i);
     const n = 0.5 + 0.25 * Math.sin(p.x * 0.9 + p.z * 0.7) + 0.25 * Math.cos(p.y * 1.1 - p.x * 0.5);
@@ -479,13 +479,14 @@ export function construir(THREE, kit) {
   const Mx = new THREE.Matrix4(), Pv = new THREE.Vector3(), Qv = new THREE.Quaternion(), Sv = new THREE.Vector3();
 
   // ---------------- luzes ----------------
-  root.add(new THREE.HemisphereLight(0x8f86ff, 0x1a1428, 0.7));
-  const lua = new THREE.DirectionalLight(0xa9b8ff, 1.0); lua.position.set(6, 9, -6); root.add(lua);
-  const chave = new THREE.DirectionalLight(0xffd6a6, 1.1);
-  chave.position.set(-5, 8, 7); chave.castShadow = true; chave.shadow.mapSize.set(1024, 1024);
-  Object.assign(chave.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6 });
-  chave.shadow.bias = -0.0008; chave.shadow.normalBias = 0.02; root.add(chave);
-  const preench = new THREE.DirectionalLight(0xc7b6ff, 0.35); preench.position.set(4, 2, 8); root.add(preench);
+  // iluminação (12/dez): luz-chave quente bem definida + contraluz lilás que recorta a silhueta + ambiente baixo (sombras com volume)
+  root.add(new THREE.HemisphereLight(0x8a80ff, 0x120e20, 0.42));
+  const lua = new THREE.DirectionalLight(0x9fb4ff, 1.5); lua.position.set(3, 6, -8); root.add(lua); // contraluz (rim)
+  const chave = new THREE.DirectionalLight(0xffe2c4, 1.8);
+  chave.position.set(-5, 8, 6); chave.castShadow = true; chave.shadow.mapSize.set(2048, 2048);
+  Object.assign(chave.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: 1, far: 30 });
+  chave.shadow.bias = -0.0005; chave.shadow.normalBias = 0.025; root.add(chave);
+  const preench = new THREE.DirectionalLight(0xb9a8ff, 0.22); preench.position.set(5, 2, 8); root.add(preench);
   const brilhoQuente = new THREE.PointLight(0xffc27a, 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
 
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
@@ -548,5 +549,7 @@ export function construir(THREE, kit) {
     },
     lugares: { principal: { pos: [0, 0.62, -0.42], rotY: 0 } },
     nevoa: { cor: 0x05060f, densidade: 0.01 },
+    // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
+    estilo: { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }
