@@ -281,6 +281,14 @@ export function construir(THREE, kit) {
         cheio6: { base: 0.12, faixa: 0.1, dentes: [0.1, 0.14, 0.12, 0.14, 0.1], tex: 0.1, pontas: true },    // curto com pontinhas
         cheio7: { base: 0.14, faixa: 0.18, dentes: [0.05, 0.05, 0.05, 0.05, 0.05], tex: 0.08 },              // franja reta curta + topo texturizado
         cheio8: { base: 0.08, faixa: 0.08, dentes: [0.04, 0.07, 0.05, 0.07, 0.04], tex: 0.03 },              // bem curtinho
+        cheio9: { base: 0.16, faixa: 0.14, dentes: [0.12, 0.16, 0.12, 0.16, 0.12, 0.16], tex: 0,              // cachinhos cheios
+          extra: (b, c, o) => { for (let i = -2; i <= 2; i++) for (let k = -2; k <= 2; k++) b.add(i * 0.2, o.topo + o.B + 0.04 + ((i + k + 4) % 2) * 0.04, k * 0.19, 0.22, 0.2, 0.22, c()); } },
+        cheio10: { base: 0.16, faixa: 0.1, dentes: [0.05, 0.06, 0.05, 0.06, 0.05], tex: 0.05,                // topete cheio
+          extra: (b, c, o) => { b.add(0, o.topo + o.B + 0.1, 0.22, o.W2 * 0.85, 0.24, 0.46, c()); b.add(0, o.topo + o.B + 0.22, 0.32, o.W2 * 0.65, 0.14, 0.3, c()); } },
+        cheio11: { base: 0.14, faixa: 0.14, dentes: [0.3, 0.26, 0.2, 0.14, 0.08, 0.05], tex: 0.05,           // repartido de lado, cheio
+          extra: (b, c, o) => { b.add(-0.2, o.topo + o.B + 0.06, 0.05, o.W2 * 0.6, 0.12, o.D2 * 0.9, c()); } },
+        cheio12: { base: 0.2, faixa: 0.2, dentes: [0.08, 0.08, 0.08, 0.08, 0.08], tex: 0.0,                  // tigelinha moderna, arredondada
+          extra: (b, c, o) => { b.add(0, o.topo + o.B + 0.03, 0, o.W2 * 0.92, 0.08, o.D2 * 0.92, c()); } },
       }[ESTILO] || {};
       const B = VC.base || 0.14, F = VC.faixa || 0.12;
       cabelo.add(0, topo + B / 2 - 0.02, -0.01, W2 + 0.02, B, D2 + 0.02, cor());                     // calota cheia
@@ -292,7 +300,11 @@ export function construir(THREE, kit) {
         const w = VC.pontas ? 0.15 : 0.23;
         cabelo.add(i * 0.21, topo + B - 0.02 + h / 2, k * 0.2, w, h, w, cor());
       }
-      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.05) * lado, HH * 0.8, -0.02, 0.12, HH * 0.32, D2 * 0.9, cor()); // laterais cheias
+      // casco fechado: laterais e nuca cobrindo do topo até a altura da orelha, SEM aberturas (não aparece a cabeça)
+      const yBaixo = HH * 0.56, yAlto = topo + B * 0.6, hL = yAlto - yBaixo;
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.05) * lado, yBaixo + hL / 2, -0.02, 0.13, hL, D2 + 0.02, cor());
+      cabelo.add(0, HH * 0.5 + (yAlto - HH * 0.5) / 2, -HD / 2 - 0.05, W2 + 0.02, yAlto - HH * 0.5, 0.13, cor());
+      if (VC.extra) VC.extra(cabelo, cor, { W2, D2, B, F, topo });
     } else if (ESTILO.startsWith("bag")) { // variações do BAGUNÇADO (escolhido): topo, franja e direção diferentes
       const VB = {
         bag1: { topo: [[-0.3, 0.2, 0.12], [-0.05, 0.28, 0.16], [0.22, 0.18, 0.13], [0.3, -0.12, 0.1], [-0.2, -0.15, 0.14], [0.06, -0.05, 0.18]],
