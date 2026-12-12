@@ -98,7 +98,7 @@ export function construir(THREE, kit) {
   for (let i = 0; i < NG; i++) {
     let x, z;
     if (i % 3 === 0) { do { const a = r() * 6.283, d = 1.4 + Math.sqrt(r()) * 4.4; tx = Math.cos(a) * d; tz = Math.sin(a) * d; }
-      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx - 2.9, tz + 2.0) < 1.1 || Math.hypot(tx + 2.5, tz + 1.8) < 1.3 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6 || Math.hypot(tx + 1.05, tz - 0.25) < 0.5 || Math.hypot(tx - 2.5, tz + 0.1) < 0.4 || Math.hypot(tx - 1.1, tz + 2.2) < 0.4); }
+      while ((Math.abs(tx) < 1.5 && tz > -1.4 && tz < 0.6) || Math.hypot(tx - 2.9, tz + 2.0) < 1.1 || Math.hypot(tx + 2.7, tz + 1.8) < 1.0 || Math.hypot(tx - 1.75, tz + 0.75) < 0.6 || Math.hypot(tx + 1.05, tz - 0.25) < 0.5 || Math.hypot(tx - 2.5, tz + 0.1) < 0.4 || Math.hypot(tx - 1.1, tz + 2.2) < 0.4); }
     x = tx + (r() - 0.5) * 0.08; z = tz + (r() - 0.5) * 0.08;
     const { pos, nrm } = naSuperficie(x, z);
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
@@ -264,6 +264,26 @@ export function construir(THREE, kit) {
     orbita.add(m);
   }
 
+  // ---------------- lado esquerdo (equilibra a árvore): conjunto de CRISTAIS lisos com brilho azul-lilás ----------------
+  const cristais = new THREE.Group();
+  const corCr = [0x8fd8ff, 0xb9a6ff, 0x7fc4ff, 0xd0b8ff];
+  for (const [x, z, h, rr, inc] of [[0, 0, 1.5, 0.22, 0], [0.32, 0.1, 1.05, 0.17, -0.35], [-0.3, 0.12, 0.95, 0.16, 0.38], [0.12, -0.28, 0.75, 0.13, 0.25], [-0.15, 0.36, 0.55, 0.11, -0.2], [0.45, -0.2, 0.5, 0.1, -0.5]]) {
+    const geoC = new THREE.CylinderGeometry(rr * 0.15, rr, h, 6, 1); geoC.translate(0, h / 2, 0);
+    const c = corCr[Math.floor(r() * 4)];
+    const m = new THREE.Mesh(geoC, new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.55, roughness: 0.2, metalness: 0.1, transparent: true, opacity: 0.92 }));
+    m.position.set(x, 0, z); m.rotation.z = inc; m.rotation.x = inc * 0.4; m.castShadow = true;
+    cristais.add(m);
+  }
+  const baseCr = new THREE.Mesh(pedraGeo, new THREE.MeshStandardMaterial({ color: 0x8e86a8, roughness: 0.85 }));
+  baseCr.scale.set(0.6, 0.18, 0.5); cristais.add(baseCr);
+  alinhar(cristais, -2.7, -1.8, 0.3);
+  cristais.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.3);
+  cristais.scale.setScalar(1.7);
+  root.add(cristais);
+  const luzCristais = new THREE.PointLight(0x9fb8ff, 3.2, 6, 1.6); luzCristais.position.set(-2.5, 1.2, -1.4); root.add(luzCristais);
+  // pedrinhas e um tufo de flores aos pés dos cristais
+  for (const [x, z, sx] of [[-2.0, -1.5, 0.22], [-3.2, -1.3, 0.18]]) { const m = new THREE.Mesh(pedraGeo, matPedra); m.scale.set(sx * 1.2, sx * 0.7, sx); alinhar(m, x, z); root.add(m); }
+
   // florzinhas lisas (poucas, delicadas)
   const flores = new THREE.Group();
   const matCaule = new THREE.MeshStandardMaterial({ color: 0x3f8f35 });
@@ -361,7 +381,12 @@ export function construir(THREE, kit) {
     root.add(g); planetas.push(m); return g;
   };
   const pls = [
-    planeta(0.9, 0xe0a26a, 0xc27a4a, 7.5, 9.5, -22, false),  // planetinha alaranjado
+    planeta(0.9, 0xe0a26a, 0xc27a4a, 4, 7.5, -22, false),  // planetinha alaranjado
+    planeta(2.2, 0x9a6ad8, 0x6a4ab0, -16, 5, -30, false),  // gigante lilás (sem anel)
+    planeta(0.6, 0x5fd0c8, 0x3a9a98, -2, 13, -26, false), // azul-turquesa pequenino
+    planeta(1.3, 0xf2a0c0, 0xc86a9a, 15, 6, -30, false),   // rosado
+    planeta(0.4, 0xd8584a, 0xa83a30, 8, 15, -28, false),  // vermelhinho
+    planeta(3.2, 0x4a5ab8, 0x2a3a88, 30, 24, -70, false),   // azul-escuro bem lá no fundo
   ];
 
   // lua crescente lisa
@@ -387,6 +412,17 @@ export function construir(THREE, kit) {
   const atmos = new THREE.Mesh(new THREE.SphereGeometry(4.35, 48, 32), new THREE.MeshBasicMaterial({ color: 0x7fb8ff, transparent: true, opacity: 0.16, side: THREE.BackSide, depthWrite: false, fog: false }));
   const terra = new THREE.Group(); terra.add(terraM, atmos); terra.position.set(-24, 20, -80); terra.rotation.z = 0.4;
   root.add(terra); planetas.push(terraM);
+
+  // ---------------- estrelas cadentes ----------------
+  const cadentes = [];
+  for (let k = 0; k < 3; k++) {
+    const g = new THREE.Group();
+    const rastro = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 0.05), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, depthWrite: false, fog: false, blending: THREE.AdditiveBlending }));
+    rastro.position.x = 1.3; g.add(rastro);
+    const cabeca = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 8), new THREE.MeshBasicMaterial({ color: 0xfff4d0, transparent: true, opacity: 0, fog: false }));
+    g.add(cabeca); root.add(g);
+    cadentes.push({ g, rastro, cabeca, ini: new THREE.Vector3(-8 + k * 9, 14 + k * 2.5, -26 - k * 4), dur: 1.4, per: 5.5 + k * 1.7, off: k * 2.1 });
+  }
 
   // ---------------- partículas amarelas flutuando (as MESMAS da ilha antiga) ----------------
   const NV = 34;
@@ -424,6 +460,13 @@ export function construir(THREE, kit) {
     flores.children.forEach((g, i) => (g.children[1].position.x = Math.sin(t * 1.8 + i) * 0.015));
     estrelaD.rotation.y = t * 0.8; estrelaD.position.y = naSuperficie(2.5, -0.1).pos.y + 1.05 + Math.sin(t * 1.3) * 0.05;
     orbita.rotation.y = t * 0.06;
+    cristais.children.forEach((m, i) => { if (m.material.emissiveIntensity !== undefined && i < 6) m.material.emissiveIntensity = 0.45 + 0.2 * Math.sin(t * 1.6 + i); });
+    luzCristais.intensity = 3.0 + 0.4 * Math.sin(t * 1.6);
+    cadentes.forEach(({ g, rastro, cabeca, ini, dur, per, off }) => {
+      const u = ((t + off) % per) / dur; const vis = u < 1 ? Math.sin(u * Math.PI) : 0;
+      g.position.set(ini.x + u * 7, ini.y - u * 3.5, ini.z); g.rotation.z = Math.atan2(-3.5, 7) + Math.PI;
+      rastro.material.opacity = 0.7 * vis; cabeca.material.opacity = vis;
+    });
     borboletas.forEach(({ b, a1, a2, f, rr, h, v }, i) => {
       const ang = f + t * v;
       b.position.set(Math.cos(ang) * rr, h + Math.sin(t * 1.7 + i) * 0.25, Math.sin(ang) * rr * 0.8 - 0.4);

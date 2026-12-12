@@ -13,7 +13,9 @@
 > arbustos redondos e BAÚ liso (herdado do Miguel); SEM portal e SEM livros (removidos a pedido); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
 > Layout como a ilha do Miguel (aprovado): ÁRVORE com lanterna quente à direita-atrás, BAÚ ao lado da
 > pedra, luzinhas no chão, verdes vivos, céu com VIA-LÁCTEA,
-> estrela dourada no pedestal, luneta, canteiros de flores, borboletas de luz e pedrinhas orbitando. Para não parecer o canal Nilo: SEM planetas facetados verde/vinho,
+> estrela dourada no pedestal, luneta, canteiros de flores, borboletas de luz e pedrinhas orbitando.
+> Lado ESQUERDO (oposto à árvore): conjunto de CRISTAIS lisos com brilho azul-lilás. Céu com vários planetas SEM anel
+> (lilás, turquesa, rosado, vermelhinho, alaranjado, azul-escuro + Terra e lua) e estrelas cadentes. Para não parecer o canal Nilo: SEM planetas facetados verde/vinho,
 > SEM cogumelos, SEM brilho de galáxia no centro (no lugar: Terra, lua crescente e planetinha alaranjado, lisos).
 > Referência de clima enviada pelo usuário (outro canal): copiar só a atmosfera, nunca objetos/personagens. O boneco do Elam será um pouco mais ARREDONDADO que o do Miguel (em criação).
 > **Elam é um MENINO (criança) e fala como um bonequinho** (12/dez/2026, substitui o 'jovem adulto'). Cenário: continua uma
