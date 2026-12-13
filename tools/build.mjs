@@ -479,7 +479,8 @@ function estiloLegenda() {
   return "";
 }
 // (13/dez) GANCHO mais legível no céu escuro do Elam: `gancho_estilo:` no roteiro ou GANCHO= (contorno | caixa | tarja)
-const GAN = (meta.gancho_estilo || process.env.GANCHO || "").toLowerCase();
+// ✅ (13/dez) padrão do ELAM = "contorno" (estilo A aprovado); vídeos do Miguel ficam como eram
+const GAN = (meta.gancho_estilo || process.env.GANCHO || (/ELAM/i.test(meta.marca || "") ? "contorno" : "")).toLowerCase();
 function estiloGancho() {
   const base = `#gancho { top: 235px; padding: 0 70px; }
     #gancho .t { display: inline-block; font-size: 84px; line-height: 1.06; letter-spacing: 0.005em; }`;
