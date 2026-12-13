@@ -76,6 +76,12 @@
 
 > 🔴 **ELAM (perfil novo, 13/dez/2026): o Elam SEMPRE chama Deus de "Dad"** (nunca "Father") — regra fixa, não muda.
 
+> 🔴 **ELAM — ABERTURA EM DUAS PERGUNTAS CONECTADAS (dono do canal, 13/dez/2026)**: a 1ª fala é uma pergunta INTELIGENTE e ÓBVIA, que todo mundo
+> já pensou, entendida em poucos segundos (ex.: "Dad, if You know everything, why do You create people who'll never believe in You?"). O GANCHO
+> na tela é OUTRA pergunta, um pouco mais ÁCIDA, ligada à falada (ex.: "If God is love, why does hell exist?"). Formato do campeão: a pergunta é
+> universal (Deus explica para todos); o Elam cita alguém que conhece só como EXEMPLO de como aquilo acontece (não é história dele nem da família);
+> o detalhe plantado nesse exemplo é colhido na frase final que arrepia.
+
 ## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
 
 Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
