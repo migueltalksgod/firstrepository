@@ -39,7 +39,7 @@ export function construir(THREE, kit) {
     suave: { baixo: "vec3(0.20,0.25,0.62)", meio: "vec3(0.16,0.20,0.55)", alto: "vec3(0.08,0.10,0.34)", neb: "vec3(0.24,0.26,0.62)", v1: "vec3(0.40,0.38,0.85)", v2: "vec3(0.30,0.45,0.95)", brilho: "vec3(0.7,0.7,1.0)", hemi: 0xb8b8ff, mult: "0.55", estrelas: 4000 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
-  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "noite2"] || CEUS.noite2; // (12/dez) céu azul NÃO aprovado: fica o roxo
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "suave"] || CEUS.suave; // ✅ padrão (13/dez): azul médio suave // (12/dez) céu azul NÃO aprovado: fica o roxo
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
@@ -511,7 +511,7 @@ export function construir(THREE, kit) {
   // iluminação (12/dez): luz-chave quente bem definida + contraluz lilás que recorta a silhueta + ambiente baixo (sombras com volume)
   // (12/dez) ELAM_LUZ = "suave": luz difusa e macia (pedido do usuário com foto de referência): ambiente alto, sem contraluz forte,
   // sombras macias e fundo desfocado (foco no personagem)
-  const SUAVE = typeof window !== "undefined" && window.ELAM_LUZ === "suave";
+  const SUAVE = !(typeof window !== "undefined" && window.ELAM_LUZ === "forte"); // ✅ padrão (13/dez): luz suave; "forte" = a antiga
   root.add(new THREE.HemisphereLight(SUAVE ? 0xc0c4ff : CEU.hemi, SUAVE ? 0x3a3858 : 0x0e1220, SUAVE ? 1.0 : 0.42));
   // contraluz (rim) mais forte, vindo de trás pelos dois lados: contorna cabeça, cabelo, ombros e braços
   const lua = new THREE.DirectionalLight(0xa8bcff, SUAVE ? 0.5 : 2.0); lua.position.set(4, 5, -7); root.add(lua);
@@ -588,7 +588,7 @@ export function construir(THREE, kit) {
     nevoa: { cor: 0x05060f, densidade: 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
-    estilo: (typeof window !== "undefined" && window.ELAM_LUZ === "suave")
+    estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
       ? { dof: { abertura: 0.006, max: 0.014 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
       : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
