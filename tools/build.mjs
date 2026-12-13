@@ -463,11 +463,50 @@ const finalHtml = finalTxt
   ? `<div id="fim" class="clip" data-start="${fimIni}" data-duration="${(duracao - fimIni).toFixed(2)}" data-track-index="4"><span class="t">${esc(finalTxt)}</span></div>`
   : "";
 
+// (13/dez) LEGENDA mais legível no céu escuro do Elam: `legenda:` no roteiro ou LEGENDA= (contorno | caixa | vermelho)
+const LEG = (meta.legenda || process.env.LEGENDA || "").toLowerCase();
+function estiloLegenda() {
+  const grande = `.legenda { top: 1260px; padding: 0 60px; }
+    .legenda .quem { font-size: 36px; padding: 7px 18px 6px; border-radius: 7px; }
+    .legenda .t { white-space: normal; max-width: 960px; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 100px; line-height: 1.06; letter-spacing: 0.005em; }`;
+  if (LEG === "contorno" || LEG === "vermelho") return grande + `
+    .legenda .t { color: #fff; -webkit-text-stroke: 18px #000; paint-order: stroke fill;
+      text-shadow: 0 7px 0 #000, 0 0 34px rgba(0,0,0,0.9), 0 0 70px rgba(0,0,0,0.6); }
+    .legenda .w.on { color: #ff3b30; }`;
+  if (LEG === "caixa") return grande + `
+    .legenda .t { color: #fff; -webkit-text-stroke: 0; padding: 14px 30px 18px; border-radius: 22px;
+      background: rgba(8,6,22,0.74); box-shadow: 0 10px 40px rgba(0,0,0,0.55); text-shadow: 0 3px 0 rgba(0,0,0,0.5); }`;
+  return "";
+}
+// (13/dez) GANCHO mais legível no céu escuro do Elam: `gancho_estilo:` no roteiro ou GANCHO= (contorno | caixa | tarja)
+const GAN = (meta.gancho_estilo || process.env.GANCHO || "").toLowerCase();
+function estiloGancho() {
+  const base = `#gancho { top: 235px; padding: 0 70px; }
+    #gancho .t { display: inline-block; font-size: 84px; line-height: 1.06; letter-spacing: 0.005em; }`;
+  if (GAN === "contorno") return base + `
+    #gancho .t { color: #fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill;
+      text-shadow: 0 7px 0 #000, 0 0 30px rgba(0,0,0,0.95), 0 0 70px rgba(0,0,0,0.7); }
+    #gancho em { color: #ff2d24; }`;
+  if (GAN === "caixa") return base + `
+    #gancho .t { color: #fff; padding: 22px 34px 26px; border-radius: 26px; background: rgba(6,5,18,0.78);
+      box-shadow: 0 12px 44px rgba(0,0,0,0.6); text-shadow: 0 3px 0 rgba(0,0,0,0.6); }
+    #gancho em { color: #ff3b30; }`;
+  if (GAN === "tarja") return base + `
+    #gancho .t { color: #fff; -webkit-text-stroke: 12px #000; paint-order: stroke fill;
+      text-shadow: 0 6px 0 #000, 0 0 30px rgba(0,0,0,0.9); }
+    #gancho em { color: #fff; -webkit-text-stroke: 0; text-shadow: none; background: #e8241b; padding: 0 16px 4px;
+      border-radius: 12px; box-shadow: 0 8px 0 #7a0e0a, 0 10px 30px rgba(0,0,0,0.6); display: inline-block; margin: 6px 4px; }`;
+  return "";
+}
 const tweens = [];
 legendas.forEach((g, i) => {
   tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:10},{opacity:1,y:0,duration:0.1,ease:"power2.out"},${g.inicio.toFixed(3)});`);
   // pedido do usuário: a palavra só APARECE quando é falada (antes fica invisível), com um pequeno "pulo"
   g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.85},{opacity:1,scale:1,duration:0.07,ease:"power2.out"},${Math.max(w.inicio - 0.03, g.inicio).toFixed(3)});`));
+  if (LEG === "vermelho") g.palavras.forEach((w, k) => {
+    const ini = Math.max(w.inicio - 0.03, g.inicio), prox = g.palavras[k + 1] ? Math.max(g.palavras[k + 1].inicio - 0.03, g.inicio) : g.fim;
+    tweens.push(`tl.set("#l${i}w${k}",{color:"#ff3b30"},${ini.toFixed(3)});`, `tl.set("#l${i}w${k}",{color:"#ffffff"},${prox.toFixed(3)});`);
+  });
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.08,ease:"power2.in"},${(g.fim - 0.09).toFixed(3)});`);
 });
 if (gancho) {
@@ -512,6 +551,7 @@ const html = `<!doctype html>
       -webkit-text-stroke: 9px #0d0a14; paint-order: stroke fill;
       text-shadow: 0 5px 0 rgba(0,0,0,0.55), 0 8px 26px rgba(0,0,0,0.6); }
     .legenda .w { display: inline-block; }
+    ${estiloLegenda()}
     #marca { position: absolute; left: 0; top: 165px; width: ${W}px; text-align: center; z-index: 6; }
     #marca span { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.42em; color: #e9c77a;
       text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
@@ -533,6 +573,7 @@ const html = `<!doctype html>
     #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.08; color: #fff; text-transform: uppercase;
       text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }
     #gancho em { font-style: normal; color: #ff3b30; }
+    ${estiloGancho()}
     .flash { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; z-index: 8; pointer-events: none; }
     .flash .luz { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; background: #fff; opacity: 0; }
     #fim { position: absolute; left: 0; top: 1300px; width: ${W}px; text-align: center; z-index: 6; }
