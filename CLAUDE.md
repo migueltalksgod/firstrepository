@@ -16,6 +16,7 @@
 >   `miguel-coracao`, `ilha-flutuante`, as cenas bíblicas dos vídeos antigos etc. Toda cena encenada do Elam é criada do zero conforme as
 >   histórias chegam (arquivo novo em `scenes/`, de preferência com prefixo `elam-`). A única base compartilhada é a ENGINE (código).
 > - A conversa acontece sempre na ilha do Elam (`ilha-elam`). O take de teste `teste-elam-campeao` (com a Emma) foi só TESTE técnico, não é conteúdo.
+> 🔴🔴 **O ELAM SEMPRE CHAMA DEUS DE "DAD" (regra fixa do usuário, 13/dez/2026 — NÃO MUDA)**: em inglês, toda vez que o Elam se dirige a Deus é "Dad" (ex.: "Dad… is my mom sick because…?"). Substitui o "Father" dos roteiros do Miguel para o Elam. Na discussão em português = "Pai". Cuidado: o pai humano do Elam, quando aparecer, NUNCA é "Dad" (usar "my father"/"my dad" só com possessivo e evitar ambiguidade; de preferência outro parente).
 > **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde LISO (facetas bem sutis), estilo
 > 'liso, simples, não agressivo': POUCOS tufinhos de grama pequenos e macios (nada pontudo/enorme), árvore suave de copa redonda com luzinhas,
 > arbustos redondos e BAÚ liso (herdado do Miguel); SEM portal e SEM livros (removidos a pedido); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).

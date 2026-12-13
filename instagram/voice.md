@@ -74,6 +74,8 @@
 - **Pace:** ~160 words per minute (medido nos 3 vídeos: 166, 157, 158). Slow and
   natural, with pauses. Videos run about 2 to 2.5 minutes. Use `beats.py --wpm 160`.
 
+> 🔴 **ELAM (perfil novo, 13/dez/2026): o Elam SEMPRE chama Deus de "Dad"** (nunca "Father") — regra fixa, não muda.
+
 ## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
 
 Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
