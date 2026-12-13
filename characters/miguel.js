@@ -67,7 +67,7 @@ function piscarElam(t) {
   const per = 2.6, n = Math.floor(t / per);
   const h = (k) => { const x = Math.sin(k * 91.7 + 3.1) * 43758.5; return x - Math.floor(x); };
   const off = h(n) * 1.2, local = t - n * per - off;
-  const um = (l) => (l < 0 || l > 0.14 ? 0 : Math.sin((l / 0.14) * Math.PI));
+  const um = (l) => (l < 0 || l > 0.1 ? 0 : Math.sin((l / 0.1) * Math.PI));
   return Math.max(um(local), h(n + 0.5) > 0.6 ? um(local - 0.24) : 0);
 }
 const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };

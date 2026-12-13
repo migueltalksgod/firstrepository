@@ -95,6 +95,18 @@ export async function iniciar(ep, canvas, base) {
       if (!te[i + 1] || te[i + 1].t > fimEmo) te.splice(i + 1, 0, { t: fimEmo, v: expressao("sorriso"), transicao: 0.8 });
     }
     tg.sort((a, b) => a.t - b.t);
+    // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
+    // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
+    // window.ELAM_RAPIDO = false volta ao ritmo antigo.
+    if ((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_RAPIDO !== false) {
+      const h = (k) => { const x = Math.sin(k * 127.1 + 7.7) * 43758.5; return x - Math.floor(x); };
+      const acelera = (lista, base, min, max) => lista.forEach((k, i) => {
+        const calmo = h(i + base) < 0.25; // ~1 em 4 mudanças é um pouco mais calma
+        k.transicao = calmo ? 0.35 + h(i + base + 0.5) * 0.1 : Math.min(max, Math.max(min, (k.transicao ?? 0.35) * 0.32));
+      });
+      acelera(te, 1, 0.14, 0.28);
+      acelera(tg, 50, 0.18, 0.3);
+    }
     trilhasDialogo[id] = { te, tg, risos, to: trilhaOlhar(falas, id) };
   }
 
@@ -234,7 +246,7 @@ export async function iniciar(ep, canvas, base) {
       const td = trilhasDialogo[id];
       const pz = poses[id];
       // ELAM: transições suaves numa velocidade boa (nem rápida nem lenta)
-      const vel = window.ELAM_MOV ? 1.7 : 1;
+      const vel = window.ELAM_MOV ? (window.ELAM_RAPIDO === false ? 1.7 : 0.5) : 1;
       let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35 * vel);
       const g = amostrar(td.tg, t, 0.45 * vel);
       const risada = !m.trilhaAcao && td.risos.some(([a, b]) => t >= a && t <= b) ? 1 : 0;
