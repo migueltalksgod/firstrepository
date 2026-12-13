@@ -37,6 +37,8 @@ export function construir(THREE, kit) {
     ambar: { baixo: "vec3(0.45,0.24,0.06)", meio: "vec3(0.22,0.10,0.08)", alto: "vec3(0.04,0.03,0.06)", neb: "vec3(0.55,0.32,0.10)", v1: "vec3(1.0,0.72,0.3)", v2: "vec3(0.95,0.5,0.3)", brilho: "vec3(1.0,0.85,0.5)", hemi: 0xffc98a, mult: "0.5", estrelas: 5000 },
     // (12/dez) "suave": azul-índigo médio (não preto), estilo céu de estúdio; vai desfocado atrás do personagem (ELAM_LUZ = "suave")
     suave: { baixo: "vec3(0.20,0.25,0.62)", meio: "vec3(0.16,0.20,0.55)", alto: "vec3(0.08,0.10,0.34)", neb: "vec3(0.24,0.26,0.62)", v1: "vec3(0.40,0.38,0.85)", v2: "vec3(0.30,0.45,0.95)", brilho: "vec3(0.7,0.7,1.0)", hemi: 0xb8b8ff, mult: "0.55", estrelas: 4000 },
+    // (13/dez) "classico": o MESMO degradê do céu do Miguel (ilha-flutuante) — violeta-índigo médio + névoa da mesma cor
+    classico: { baixo: "vec3(0.05,0.04,0.16)", meio: "vec3(0.12,0.08,0.36)", alto: "vec3(0.06,0.07,0.28)", neb: "vec3(0.14,0.09,0.38)", v1: "vec3(0.45,0.18,0.75)", v2: "vec3(0.2,0.3,0.95)", brilho: "vec3(0.5,0.4,0.9)", hemi: 0x8f86ff, nevoa: 0x1c1446, estrelas: 1800 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
   const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "suave"] || CEUS.suave; // ✅ padrão (13/dez): azul médio suave
@@ -585,7 +587,7 @@ export function construir(THREE, kit) {
       lanterna: V(-1.2, 2.2, 1.6),
     },
     lugares: { principal: { pos: [0, 0.62, -0.42], rotY: -0.38 } }, // Elam virado para a esquerda (lado contrário à árvore)
-    nevoa: { cor: 0x05060f, densidade: 0.01 },
+    nevoa: { cor: CEU.nevoa ?? 0x05060f, densidade: CEU.nevoa ? 0.012 : 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
     estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
