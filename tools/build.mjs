@@ -495,7 +495,7 @@ const html = `<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=${W}, height=${H}" />
   <title>${esc(episodio.titulo)}</title>
-  <script>window.ELAM_CEU = ${JSON.stringify(meta.ceu || process.env.CEU || "")}; window.ELAM_LUZ = ${JSON.stringify(meta.luz || process.env.LUZ || "")};</script>
+  <script>window.ELAM_CEU = ${JSON.stringify(meta.ceu || process.env.CEU || "")}; window.ELAM_LUZ = ${JSON.stringify(meta.luz || process.env.LUZ || "")}; window.ELAM_MOLETOM = ${JSON.stringify(meta.moletom || process.env.MOLETOM || "")};</script>
   <script src="assets/lib/gsap.min.js"></script>
   <script type="importmap">
     { "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }

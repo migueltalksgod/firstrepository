@@ -89,6 +89,10 @@ export function construir(THREE, kit) {
   const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || "c"] || null;
   C = VAR ? { ...COR, ...VAR.cores } : COR;
   const COR_CAB = { mel: [0xc8944a, 0xd0a058, 0xbf8a42], claro: [0xe0b868, 0xe8c478, 0xd6ad5c], escuro: [0xa8743a, 0xb07c40, 0x9a6a34], ruivo: [0xc0703a, 0xc87a42, 0xb46434] };
+  // (13/dez) cor do moletom do Elam em teste: window.ELAM_MOLETOM (o céu roxo "clássico" pede uma cor que contraste com violeta)
+  const COR_MOL = { lilas: [0x8a6ad0, 0x7356b8], verdeagua: [0x3fb8a8, 0x2f9a8c], laranja: [0xf08a3c, 0xd8742a], vermelho: [0xd8553f, 0xbc4532],
+    verde: [0x5fae5a, 0x4c9448], celeste: [0x5aa8e8, 0x468ccc], creme: [0xf2ead8, 0xd9cfba], mostarda: [0xd9a62e, 0xbf8f22] };
+  if (VAR && typeof window !== "undefined" && window.ELAM_MOLETOM && COR_MOL[window.ELAM_MOLETOM]) C = { ...C, moletom: COR_MOL[window.ELAM_MOLETOM][0], moletomEscuro: COR_MOL[window.ELAM_MOLETOM][1] };
   if (VAR && typeof window !== "undefined" && window.ELAM_CABELO_COR && COR_CAB[window.ELAM_CABELO_COR]) C = { ...C, cabelo: COR_CAB[window.ELAM_CABELO_COR] };
   const ARRED = VAR ? VAR.arred : 1;
   const ESTILO = VAR ? ((typeof window !== "undefined" && window.ELAM_CABELO) || VAR.cabelo) : "cacheado";

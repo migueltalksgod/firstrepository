@@ -41,7 +41,7 @@ export function construir(THREE, kit) {
     classico: { baixo: "vec3(0.05,0.04,0.16)", meio: "vec3(0.12,0.08,0.36)", alto: "vec3(0.06,0.07,0.28)", neb: "vec3(0.14,0.09,0.38)", v1: "vec3(0.45,0.18,0.75)", v2: "vec3(0.2,0.3,0.95)", brilho: "vec3(0.5,0.4,0.9)", hemi: 0x8f86ff, nevoa: 0x1c1446, estrelas: 1800 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
-  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "suave"] || CEUS.suave; // ✅ padrão (13/dez): azul médio suave
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "classico"] || CEUS.classico; // ✅ padrão (13/dez): o céu roxo do Miguel ("classico")
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
