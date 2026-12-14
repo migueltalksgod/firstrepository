@@ -328,6 +328,8 @@ export function respeitarCortes(trilha, cortes, { antes = 0.3, padrao = 0.45 } =
   for (let i = 1; i < trilha.length; i++) {
     const k = trilha[i];
     const d = k.transicao ?? padrao;
+    // troca marcada para o corte (k.corte): acontece EXATAMENTE no corte, escondida pela troca de ângulo
+    if (k.corte) { const c = cortes.find((c) => Math.abs(c - k.t) < 0.35); if (c !== undefined) k.t = c + 0.01; continue; }
     // corte logo antes do começo ou no meio da transição -> a transição começa depois do corte
     for (const c of cortes) if (c > k.t - antes && c < k.t + d) k.t = c + antes;
   }
