@@ -629,7 +629,7 @@ export function construir(THREE, kit) {
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
     estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
-      ? { dof: { abertura: 0.003, max: 0.008 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
+      ? { dof: { abertura: 0.005, max: 0.012 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
       : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }
