@@ -163,6 +163,30 @@ export function construir(THREE, kit) {
   arvore.position.y -= 0.05;
   root.add(arvore);
   const luzArvore = new THREE.PointLight(0xffa64a, 4.5, 6, 1.5); luzArvore.position.set(2.2, 1.6, -1.6); root.add(luzArvore);
+  // (14/dez) 2ª árvore no lado ESQUERDO (o lado estava vazio): copa redonda menor, com uma lanterna pendurada num galho virado pro Elam
+  const arvore2 = new THREE.Group();
+  const t2 = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.21, 2.2, 16), matTronco); t2.position.y = 1.1; t2.rotation.z = -0.06; arvore2.add(t2);
+  for (const [x, y, z, rr] of [[0, 2.55, 0, 0.88], [-0.65, 2.3, 0.1, 0.62], [0.6, 2.35, -0.1, 0.66], [-0.1, 3.05, -0.1, 0.6], [0.25, 2.2, 0.55, 0.5]]) {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(rr, 32, 24), new THREE.MeshStandardMaterial({ color: tonsCopa[Math.floor(r() * 4)], roughness: 0.85 }));
+    b.position.set(x, y, z); b.castShadow = true; arvore2.add(b);
+  }
+  for (const [x, y, z] of [[-0.55, 1.8, 0.45], [0.4, 1.85, 0.5], [0.0, 1.7, 0.75], [0.8, 1.95, 0.05]]) {
+    const fio = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.006, 0.25, 4), matTronco); fio.position.set(x, y + 0.14, z);
+    const l = new THREE.Mesh(new THREE.SphereGeometry(0.055, 16, 12), new THREE.MeshStandardMaterial({ color: 0xffd9a0, emissive: 0xffb860, emissiveIntensity: 2.2 }));
+    l.position.set(x, y, z); arvore2.add(fio, l); luzinhas.push(l);
+  }
+  const galho2 = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.075, 0.85, 10), matTronco);
+  galho2.position.set(0.45, 1.85, 0.12); galho2.rotation.z = -1.2; arvore2.add(galho2);
+  const lanternaB = new THREE.Group(); lanternaB.position.set(0.82, 1.75, 0.15);
+  const fioB = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.25, 6), matTronco); fioB.position.y = -0.12;
+  const vidroB = kit.box(0.2, 0.24, 0.2, 0, { material: new THREE.MeshStandardMaterial({ color: 0xffd36b, emissive: 0xffae3a, emissiveIntensity: 2.6 }), radius: 0.06 });
+  vidroB.position.y = -0.36; lanternaB.add(fioB, vidroB); arvore2.add(lanternaB);
+  const POS2 = ((typeof window !== "undefined" && window.ELAM_ARV2) || "-2.0,-3.4").split(",").map(Number);
+  alinhar(arvore2, POS2[0], POS2[1], 0);
+  arvore2.quaternion.setFromAxisAngle(new THREE.Vector3(0, 1, 0), 0.55);
+  arvore2.position.y -= 0.05;
+  root.add(arvore2);
+  const luzArvore2 = new THREE.PointLight(0xffa64a, 3.2, 5, 1.5); luzArvore2.position.set(POS2[0] + 0.7, 1.4, POS2[1] + 0.5); root.add(luzArvore2);
 
   // ---------------- arbustos redondos, cogumelos e um poste com lampião (tudo liso) ----------------
   const suaves = new THREE.Group();
@@ -529,7 +553,7 @@ export function construir(THREE, kit) {
   const brilhoQuente = new THREE.PointLight(0xffc27a, SUAVE ? 1.0 : 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
 
   // (14/dez) LUZ DE LUA no Elam: branca, leve, fria e macia, como luar ("lua" = suave; "lua2" = luar mais marcado de cima/lado)
-  const LUA = typeof window !== "undefined" && window.ELAM_LUZ !== "forte" && window.ELAM_LUZ !== "suave"; // ✅ (14/dez) padrão do Elam = luar A bem leve
+  const LUA = typeof window !== "undefined" && /^lua/.test(window.ELAM_LUZ || ""); // (14/dez) o usuário voltou para a luz QUENTE suave; luar só com luz: lua / lua2
   if (LUA) {
     // (14/dez) padrão = A BEM MAIS LEVE (pedido do usuário): só um toque de luar — branco e frio, sem exagero
     const forte = window.ELAM_LUZ === "lua2";
@@ -574,7 +598,7 @@ export function construir(THREE, kit) {
       const bate = 0.3 + 0.9 * Math.abs(Math.sin(t * 9 + i)); a1.rotation.y = -bate; a2.rotation.y = Math.PI + bate;
     });
     luzinhas.forEach((l, i) => { l.material.emissiveIntensity = 1.8 + 0.6 * Math.sin(t * 2 + i * 1.4); l.position.x += Math.sin(t * 1.2 + i) * 0.0008; });
-    vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lanternaA.rotation.z = Math.sin(t * 0.8) * 0.05; luzArvore.intensity = 4.5 + Math.sin(t * 7.1) * 0.25; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
+    vidroL.material.emissiveIntensity = 2.3 + Math.sin(t * 3.1) * 0.15; lanternaA.rotation.z = Math.sin(t * 0.8) * 0.05; lanternaB.rotation.z = Math.sin(t * 0.85 + 1) * 0.05; luzArvore.intensity = 4.5 + Math.sin(t * 7.1) * 0.25; lant.rotation.z = Math.sin(t * 0.9) * 0.04;
     veu.material.opacity = 0.14 + 0.06 * Math.sin(t * 1.3);
     Qv.identity();
     for (let i = 0; i < NV; i++) {
@@ -605,7 +629,7 @@ export function construir(THREE, kit) {
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
     estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
-      ? { dof: { abertura: 0.014, max: 0.03 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
+      ? { dof: { abertura: 0.003, max: 0.008 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
       : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }
