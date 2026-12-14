@@ -7,6 +7,9 @@
 
 const v = (THREE, x, y, z) => new THREE.Vector3(x, y, z);
 
+// (14/dez) Elam: todos os planos da conversa são DE FRENTE para ele (ele está virado −0,38 rad), só aproximando
+const FR = (THREE, a, D, up, alvoY) => ({ pos: a.rosto.clone().add(new THREE.Vector3(-0.37 * D, up, 0.93 * D)), alvo: a.rosto.clone().add(new THREE.Vector3(0, alvoY, 0)) });
+
 export const PLANOS = {
   // Abertura/gancho: rosto em destaque desde o quadro 0, aproximação lenta.
   // Abertura: começa LONGE (a ilha inteira no espaço) e vem num zoom lento
@@ -60,11 +63,7 @@ export const PLANOS = {
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
-  closeFixo2: (THREE, a, u) => ({ // (14/dez) sem deslizar de lado: só aproxima
-    pos: a.rosto.clone().add(v(THREE, -0.3, 0.25, 2.75 - u * 0.45)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
-    fov: 40,
-  }),
+  closeFixo2: (THREE, a, u) => ({ ...FR(THREE, a, 2.8 - u * 0.45, 0.05, -0.45), fov: 40 }),
   // ELAM: de baixo, do queixo pra cima (ele olhando pra cima) — perto, mas sem o rosto encher a tela
   queixo: (THREE, a, u) => ({
     pos: a.rosto.clone().add(v(THREE, -1.5 + u * 0.55, -1.25 + u * 0.1, 4.9 - u * 0.3)), // gira um pouco em volta
@@ -72,11 +71,7 @@ export const PLANOS = {
     fov: 42,
   }),
   // ELAM: mais próximo mostrando ele e o corpo (braços), parado — foco nas expressões e nos braços
-  corpoFixo: (THREE, a, u) => ({ // (14/dez) sem deslizar de lado: só aproxima
-    pos: a.rosto.clone().add(v(THREE, -1.5, 0.0, 7.1 - u * 1.2)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)),
-    fov: 42,
-  }),
+  corpoFixo: (THREE, a, u) => ({ ...FR(THREE, a, 6.6 - u * 1.1, 0.0, -0.95), fov: 42 }),
   // ELAM: câmera vindo pelo LADO dele (perfil 3/4 do lado esquerdo, para onde ele está virado)
   ladoElam: (THREE, a, u) => ({ // (14/dez) 3/4 fixo, só aproximando (sem girar de lado)
     pos: a.rosto.clone().add(v(THREE, -3.9, 0.1, 2.2).multiplyScalar(1 - u * 0.15)),
@@ -84,17 +79,9 @@ export const PLANOS = {
     fov: 40,
   }),
   // ELAM: close BEM perto do rosto (zoom lento e curto até o corte)
-  closePerto: (THREE, a, u) => ({ // (14/dez) de frente, só aproximando
-    pos: a.rosto.clone().add(v(THREE, -0.5, 0.25, 3.05 - u * 0.45)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.22, 0)),
-    fov: 40,
-  }),
+  closePerto: (THREE, a, u) => ({ ...FR(THREE, a, 3.05 - u * 0.45, 0.25, -0.22), fov: 40 }),
   // ELAM: close de reação (😯) — de frente, um pouco abaixo, encostando devagar
-  closeUau: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.45 + u * 0.1, -0.1, 5.4 - u * 0.4)),
-    alvo: a.rosto.clone().add(v(THREE, 0, -0.3, 0)),
-    fov: 40,
-  }),
+  closeUau: (THREE, a, u) => ({ ...FR(THREE, a, 5.4 - u * 0.4, -0.1, -0.3), fov: 40 }),
   // ELAM: a mesma aproximação, de um ângulo um pouco mais baixo e mais de lado
   aproxima2: (THREE, a, u) => {
     const k = u * u * (3 - 2 * u) * 0.7 + u * 0.3;
@@ -106,20 +93,13 @@ export const PLANOS = {
   },
   // ---- (14/dez) ÂNGULOS NOVOS DO ELAM (valem para todos os vídeos dele) ----
   // Abertura: começa um POUCO mais longe e vem num zoom DEVAGAR até chegar bem perto (da barriga pra cima)
-  ganchoElam: (THREE, a, u) => {
+  ganchoElam: (THREE, a, u) => { // abertura: de FRENTE, um pouco mais longe, zoom devagar até bem perto
     const k = u * u * (3 - 2 * u) * 0.65 + u * 0.35;
-    return {
-      pos: a.rosto.clone().add(v(THREE, -1.4, 0.35, 8.0).lerp(v(THREE, -0.75, 0.2, 3.0), k)),
-      alvo: a.rosto.clone().add(v(THREE, 0.05, -0.55, 0).lerp(v(THREE, 0, -0.3, 0), k)),
-      fov: 42 - k * 2,
-    };
+    const c = FR(THREE, a, 8.0 + (3.0 - 8.0) * k, 0.35 + (0.2 - 0.35) * k, -0.55 + 0.25 * k);
+    return { ...c, fov: 42 - k * 2 };
   },
   // de BAIXO pra CIMA: ele e o céu atrás (câmera baixa, à frente dele)
-  baixoCeu: (THREE, a, u) => ({ // (14/dez) de baixo pra cima, só aproximando
-    pos: a.rosto.clone().add(v(THREE, -1.05, -1.45, 3.9).multiplyScalar(1 - u * 0.15)),
-    alvo: a.rosto.clone().add(v(THREE, -0.05, -0.2, 0)), // rosto no terço de cima (longe da legenda), céu atrás
-    fov: 44,
-  }),
+  baixoCeu: (THREE, a, u) => ({ ...FR(THREE, a, 4.0 - u * 0.55, -1.45, -0.2), fov: 44 }), // de baixo pra cima, de frente
   // de CIMA pra BAIXO, bem perto: ele olhando pra Deus (cabeça virada pro lado e pra cima) e o chão atrás.
   // p.lado (+1/−1) alterna o lado da cabeça e da câmera a cada vez que o plano aparece
   altoDeus: (THREE, a, u, p) => { // (14/dez) de cima, mas focado no ROSTO e no CORPO (pouco chão)
@@ -131,10 +111,7 @@ export const PLANOS = {
     };
   },
   // FRONTAL: começa com o Elam no CANTO da tela e a câmera vai chegando pro lado dele (velocidade média, ver runtime)
-  deslizaFrente: (THREE, a, u) => { // (14/dez) virou aproximação FRONTAL (o deslize de lado foi reprovado)
-    const f = v(THREE, -0.37, 0, 0.93);
-    return { pos: a.rosto.clone().add(f.multiplyScalar(4.0 - u * 0.8)).add(v(THREE, 0, 0.1, 0)), alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)), fov: 40 };
-  },
+  deslizaFrente: (THREE, a, u) => ({ ...FR(THREE, a, 4.2 - u * 0.8, 0.1, -0.45), fov: 40 }),
   // Plano de Deus: câmera atrás do Miguel, olhando para a luz no céu.
   deus: (THREE, a, u) => {
     const alvo = a.cabeca.clone().lerp(a.fonte, 0.42 + u * 0.04);
@@ -218,8 +195,9 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
   // (12/dez) frente → lado → de baixo pra cima (rosto + céu) → close bem perto → corpo
   // (14/dez) 7 ângulos do Elam: close de frente, frontal deslizando, de baixo (céu), de cima (olhando Deus, chão),
   // corpo, lado 3/4 e close 2 — alternando para nunca repetir em seguida
-  CICLO_MIGUEL = ELAM() ? ["closePerto", "deslizaFrente", "baixoCeu", "altoDeus", "corpoFixo", "ladoElam", "closeFixo2"] : CICLO_MIGUEL_PADRAO;
-  CICLO_DEUS = ELAM() ? ["baixoCeu", "altoDeus", "deslizaFrente", "closePerto", "ladoElam", "corpoFixo", "closeFixo2"] : CICLO_DEUS_PADRAO;
+  // (14/dez, PREVALECE) só ângulos DE FRENTE na conversa (sem lado, sem de cima) — o resto do vídeo é flashback/outros cenários
+  CICLO_MIGUEL = ELAM() ? ["closePerto", "deslizaFrente", "baixoCeu", "corpoFixo", "closeFixo2"] : CICLO_MIGUEL_PADRAO;
+  CICLO_DEUS = ELAM() ? ["baixoCeu", "closePerto", "corpoFixo", "deslizaFrente", "closeFixo2"] : CICLO_DEUS_PADRAO;
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };

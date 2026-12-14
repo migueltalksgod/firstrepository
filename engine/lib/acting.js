@@ -129,7 +129,8 @@ const ALIAS = {
 // ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
 // (12/dez, último pedido) o Elam usa TODAS as expressões do Miguel — nada é trocado; el_triste/el_baixo só quando o roteiro pedir pelo nome
 // (14/dez) o Elam não usa mais o rosto "atento" de boca reta horizontal: volta sempre ao rosto NORMAL dele (sorrisinho)
-const ELAM_REMOVIDAS = { atento: "el_normal", neutro: "el_normal" };
+// (14/dez) também REMOVIDOS: o 😯 (el_uau) e os rostos de surpresa/espanto — viram o rosto normal
+const ELAM_REMOVIDAS = { atento: "el_normal", neutro: "el_normal", el_uau: "el_normal", surpresa: "el_normal", espanto: "el_normal", admirado: "el_normal", assustado: "el_normal" };
 export function nomeExpressao(n) {
   if (!n) return null;
   const k0 = n.toLowerCase().trim();

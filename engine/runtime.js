@@ -51,7 +51,6 @@ export async function iniciar(ep, canvas, base) {
     if (/^\s*\(risos\)/.test(tx) || /haha|chuckle/.test(tx)) out.push({ t: f.inicio + 0.3, e: "sorriso" });
     else out.push({ t: f.inicio + 0.3, e: "el_normal" });
     if ((t = em(/\b(di(e|ed|es)|death|dead|cr(y|ied)|alone|hurt|pain|sick|lost|afraid|scared|tears?|morr|chor|sozinh|d[oó]i|doen|medo|l[aá]grima)/)) !== null) out.push({ t, e: "preocupacao" });
-    else if ((t = em(/!/)) !== null && t < f.fim - 0.6) out.push({ t: t - 0.3, e: "el_uau" });
     else if ((t = em(/\?/)) !== null) out.push({ t: Math.max(f.inicio + 0.6, t - 0.8), e: "pensativo" });
     else if (dur > 4) out.push({ t: f.inicio + dur * 0.5, e: "pensativo" });
     const bom = tx.search(/\b(love[sd]?|proud|forg[ia]ve|always|never leave|with you|amo|amor|orgulho|perdo|sempre|com voc)/);
@@ -396,7 +395,7 @@ export async function iniciar(ep, canvas, base) {
         if (dt >= 0 && dt < 0.6) pulso = Math.sin((dt / 0.18) * Math.PI) * Math.exp(-dt * 8); // inchada bem rápida
       }
       let pisc = piscar(t, id.length);
-      if (window.ELAM_MOV) for (const f of falas) if (f.personagem === id) { // fecha os olhos bem rápido quando começa a falar
+      if (window.ELAM_MOV && window.ELAM_FECHA_OLHOS) for (const f of falas) if (f.personagem === id) { // (14/dez) DESLIGADO: fechar os olhos no começo da fala
         const d = t - (f.inicio + 0.05); if (d >= 0 && d < 0.16) pisc = Math.max(pisc, Math.sin((d / 0.16) * Math.PI));
       }
       ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || null, pulso });
