@@ -45,7 +45,7 @@ export function construir(THREE, kit) {
     azulescuro: { baixo: "vec3(0.03,0.06,0.17)", meio: "vec3(0.04,0.08,0.24)", alto: "vec3(0.01,0.025,0.10)", neb: "vec3(0.06,0.13,0.32)", v1: "vec3(0.22,0.42,0.90)", v2: "vec3(0.35,0.65,1.0)", brilho: "vec3(0.55,0.75,1.0)", hemi: 0x7d9cff, nevoa: 0x0b1634, estrelas: 3500 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
   };
-  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "classico"] || CEUS.classico; // ✅ padrão (13/dez): o céu roxo do Miguel ("classico")
+  const CEU = CEUS[(typeof window !== "undefined" && window.ELAM_CEU) || "real"] || CEUS.classico; // ✅ padrão (13/dez): o céu roxo do Miguel ("classico")
   const R = 7.5; // raio do mundinho; o topo fica em y = 0
   const C = new THREE.Vector3(0, -R, 0);
 
@@ -650,12 +650,12 @@ export function construir(THREE, kit) {
       estrela: V(2.2, 1.4, -1.0),
       lanterna: V(-1.2, 2.2, 1.6),
     },
-    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: -0.38 } }, // Elam virado para a esquerda (lado contrário à árvore)
+    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: (typeof window !== "undefined" && window.ELAM_COMO_MIGUEL === false) ? -0.38 : 0 } }, // (14/dez) mesma posição do Miguel // Elam virado para a esquerda (lado contrário à árvore)
     nevoa: { cor: CEU.nevoa ?? 0x05060f, densidade: CEU.nevoa ? 0.012 : 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
     estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
-      ? { dof: (typeof window !== "undefined" && window.ELAM_DOF) ? { abertura: +window.ELAM_DOF.split(",")[0], max: +window.ELAM_DOF.split(",")[1] } : { abertura: 0.005, max: 0.012 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
+      ? { dof: (typeof window !== "undefined" && window.ELAM_DOF) ? { abertura: +window.ELAM_DOF.split(",")[0], max: +window.ELAM_DOF.split(",")[1] } : { abertura: 0.002, max: 0.005 } /* ✅ (14/dez) céu real quase nítido */, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
       : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }

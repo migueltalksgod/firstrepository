@@ -135,7 +135,7 @@ export function nomeExpressao(n) {
   if (!n) return null;
   const k0 = n.toLowerCase().trim();
   const k = EXPRESSOES[k0] ? k0 : ALIAS[k0] || null;
-  if (k && typeof window !== "undefined" && (window.ELAM_BONECO || "c") !== "miguel" && ELAM_REMOVIDAS[k]) return ELAM_REMOVIDAS[k];
+  if (k && typeof window !== "undefined" && (window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_COMO_MIGUEL === false && ELAM_REMOVIDAS[k]) return ELAM_REMOVIDAS[k];
   return k;
 }
 export function expressao(nome) {

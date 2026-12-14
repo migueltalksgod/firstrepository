@@ -456,7 +456,7 @@ export function construir(THREE, kit) {
   // e = expressão interpolada, g = gesto interpolado, fala = 0..1 (amplitude da voz)
   const MAO_BOCA = { rx: -1.52, rz: 0.42, re: 0.55, ry: 0 };
   function atualizar(t, { e, g, fala = 0, piscada = 0, olhar = { yaw: 0, pitch: 0 }, risada = 0, pose = null, pulso = 0 }) {
-    if (VAR) {
+    if (VAR && window.ELAM_COMO_MIGUEL === false) {
       // ELAM (12/dez/2026): expressões com mais FORÇA (sobrancelhas, sorriso, olhos e boca mais marcados)
       const K = 1.25; // (12/dez) expressões do Miguel, só um pouco mais marcadas
       e = { ...e, bLy: (e.bLy || 0) * K, bRy: (e.bRy || 0) * K, bLr: (e.bLr || 0) * 1.4, bRr: (e.bRr || 0) * 1.4,
@@ -645,7 +645,9 @@ export function construir(THREE, kit) {
       o.material = halo.get(o.material);
     });
     if (typeof window !== "undefined") window.ELAM_CAM = 1.3;
-    if (typeof window !== "undefined") window.ELAM_MOV = true; // movimentos do Elam (cabeça ao falar / parado ouvindo, pés e corpo) // câmeras da conversa recuam 30% (o Elam é maior)
+    // (14/dez, PREVALECE) o Elam atua EXATAMENTE como o Miguel (corpo, rosto, olhos, boca, sobrancelhas, braços e câmeras).
+    // O jeito próprio dele (ELAM_MOV etc.) só volta com window.ELAM_COMO_MIGUEL = false.
+    if (typeof window !== "undefined" && window.ELAM_COMO_MIGUEL === false) window.ELAM_MOV = true; // movimentos do Elam (cabeça ao falar / parado ouvindo, pés e corpo) // câmeras da conversa recuam 30% (o Elam é maior)
     // corpo bem maior e proporcional à cabeça; SEM pescoço aparecendo (cabeça apoiada direto no moletom)
     root.scale.setScalar(VAR.escala || 1);
     const TS = [1.14, 1.12, 1.08];

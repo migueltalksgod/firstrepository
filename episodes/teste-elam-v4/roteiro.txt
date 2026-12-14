@@ -10,8 +10,7 @@ cauda: 1.5
 
 Elam (curioso): Pai… o Senhor dorme?
 
-[camera: closeUau]
-Deus: (risos) Não, Elam. Eu nunca durmo. {Elam: el_uau}
+Deus: (risos) Não, Elam. Eu nunca durmo. {Elam: surpresa}
 
 [gesto: abrir]
 Elam (alegria): Sério? Nem um cochilo?

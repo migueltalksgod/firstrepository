@@ -67,14 +67,14 @@ export async function iniciar(ep, canvas, base) {
     const te = [{ t: 0, v: expressao(nomeExpressao(ep.expressaoInicial || "atento")) }];
     const tg = [{ t: 0, v: gesto("repouso") }];
     const risos = [];
-    const ELAMB = (window.ELAM_BONECO || "c") !== "miguel";
+    const ELAMB = ((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_COMO_MIGUEL === false); // (14/dez) jeito próprio do Elam DESLIGADO: ele atua exatamente como o Miguel
     // (14/dez) Elam: nunca os dois braços lá em cima — espanto/uau = um braço + corpo pra trás
     const gestoE = (nomeG, expr) => gesto(ELAMB ? ELAM_GESTO_EXPR[expr] || ELAM_GESTO[nomeG] || nomeG : nomeG);
     let nPerg = 0;
     falas.forEach((f, i) => {
       const prox = falas[i + 1];
       if (f.personagem === id) {
-        const elam = (window.ELAM_BONECO || "c") !== "miguel";
+        const elam = ((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_COMO_MIGUEL === false);
         let e = nomeExpressao(f.emocao) || (elam ? null : "neutro");
         // (14/dez) PERGUNTA do Elam: olha pra frente "pensando" (brilho no canto esquerdo de cima, boca retângulo em pé,
         // sobrancelhas / \). Pergunta séria/preocupada: traço reto e sobrancelhas retas (el_serio).
@@ -147,7 +147,7 @@ export async function iniciar(ep, canvas, base) {
     // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
     // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
     // window.ELAM_RAPIDO = false volta ao ritmo antigo.
-    if ((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_RAPIDO !== false) {
+    if (((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_COMO_MIGUEL === false) && window.ELAM_RAPIDO !== false) {
       const h = (k) => { const x = Math.sin(k * 127.1 + 7.7) * 43758.5; return x - Math.floor(x); };
       const acelera = (lista, base, min, max) => lista.forEach((k, i) => {
         if (k.corte) return; // troca no corte de câmera: rápida (ninguém vê a transição)
