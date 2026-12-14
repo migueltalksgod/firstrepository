@@ -112,6 +112,8 @@ export const EXPRESSOES = {
   el_p3v7: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.015, bocaVA: 1, eye: 0.95, smile: 0 },
   el_p3v8: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1.35, eye: 0.95, smile: 0 },
   el_p3v9: { bLr: 0, bRr: 0, bLy: 0.04, bRy: 0.04, brX: -0.08, brY: 0.015, olhoTam: 0.88, bocaVA: 1, eye: 0.95, smile: 0 },
+  // (14/dez) rosto NORMAL/padrão do Elam (sorrisinho tranquilo) — para onde ele volta depois de cada reação
+  el_normal: { smile: 0.5, bLy: 0.02, bRy: 0.02 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
@@ -126,7 +128,8 @@ const ALIAS = {
 };
 // ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
 // (12/dez, último pedido) o Elam usa TODAS as expressões do Miguel — nada é trocado; el_triste/el_baixo só quando o roteiro pedir pelo nome
-const ELAM_REMOVIDAS = {};
+// (14/dez) o Elam não usa mais o rosto "atento" de boca reta horizontal: volta sempre ao rosto NORMAL dele (sorrisinho)
+const ELAM_REMOVIDAS = { atento: "el_normal", neutro: "el_normal" };
 export function nomeExpressao(n) {
   if (!n) return null;
   const k0 = n.toLowerCase().trim();

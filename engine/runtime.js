@@ -49,7 +49,7 @@ export async function iniciar(ep, canvas, base) {
     const em = (re) => { const m = tx.match(re); return m ? f.inicio + 0.2 + (m.index / Math.max(1, tx.length)) * dur * 0.95 : null; };
     let t;
     if (/^\s*\(risos\)/.test(tx) || /haha|chuckle/.test(tx)) out.push({ t: f.inicio + 0.3, e: "sorriso" });
-    else out.push({ t: f.inicio + 0.3, e: "atento" });
+    else out.push({ t: f.inicio + 0.3, e: "el_normal" });
     if ((t = em(/\b(di(e|ed|es)|death|dead|cr(y|ied)|alone|hurt|pain|sick|lost|afraid|scared|tears?|morr|chor|sozinh|d[oó]i|doen|medo|l[aá]grima)/)) !== null) out.push({ t, e: "preocupacao" });
     else if ((t = em(/!/)) !== null && t < f.fim - 0.6) out.push({ t: t - 0.3, e: "el_uau" });
     else if ((t = em(/\?/)) !== null) out.push({ t: Math.max(f.inicio + 0.6, t - 0.8), e: "pensativo" });
@@ -65,7 +65,7 @@ export async function iniciar(ep, canvas, base) {
   // ---------- trilhas de atuação vindas das falas (cenas de diálogo) ----------
   const trilhasDialogo = {};
   for (const id of corpos) {
-    const te = [{ t: 0, v: expressao(nomeExpressao(ep.expressaoInicial) || "atento") }];
+    const te = [{ t: 0, v: expressao(nomeExpressao(ep.expressaoInicial || "atento")) }];
     const tg = [{ t: 0, v: gesto("repouso") }];
     const risos = [];
     const ELAMB = (window.ELAM_BONECO || "c") !== "miguel";
@@ -87,7 +87,7 @@ export async function iniciar(ep, canvas, base) {
           // ele volta ao rosto normal na hora do corte
           if (prox && prox.personagem !== id) {
             const silencio = prox.inicio - 0.25 - (f.fim + 0.1) >= 1.0; // com silêncio, o diretor corta logo no fim da fala
-            te.push({ t: silencio ? f.fim + 0.1 : Math.max(f.fim + 0.05, prox.inicio - 0.25), v: expressao("atento"), transicao: 0.12, corte: true });
+            te.push({ t: silencio ? f.fim + 0.1 : Math.max(f.fim + 0.05, prox.inicio - 0.25), v: expressao("el_normal"), transicao: 0.12, corte: true });
           }
         }
         if (e) te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e), transicao: elam ? 0.6 : undefined });
