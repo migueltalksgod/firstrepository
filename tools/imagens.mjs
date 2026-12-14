@@ -127,6 +127,11 @@ REACOES.forEach((n, i) => {
     olhar(V(0.35, 2.0, 4.6), V(0, 1.55, -0.42), 40, 700, 900); compor(estudio, 700, 900, 1.0).render();
   };
 });
+// (14/dez) opções do rosto "tentando entender": SO=entende node tools/imagens.mjs
+for (let i = 1; i <= 5; i++) window.TOMADAS["entende-" + i] = () => {
+  mE.atualizar(1, { e: expressao("el_entende" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
+  olhar(V(0.0, 2.55, 4.2), V(0, 2.1, -0.42), 34, 700, 800); compor(estudio, 700, 800, 1.0).render();
+};
 // cabelo do Elam (CABELO=<estilo> SO=cabelo node tools/imagens.mjs): frente e 3/4
 window.TOMADAS["cabelo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(0.0, 2.9, 5.3), V(0, 2.4, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };

@@ -601,7 +601,7 @@ export function construir(THREE, kit) {
     bocaPerg.scale.set(0.062 * bv + 0.0001, 0.105 * bv + 0.0001, 0.03);
     bocaPerg.position.y = 0.005;
     if (bv > 0) {
-      for (const m of [bocaMeio, bocaDentro, cantoE, cantoD]) m.scale.multiplyScalar(Math.max(0.0001, 1 - bv));
+      for (const m of [bocaMeio, bocaDentro, cantoE, cantoD]) m.scale.multiplyScalar(bv > 0.3 ? 0.0001 : 1 - bv);
       boca.position.x *= 1 - bv;
     }
     // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz

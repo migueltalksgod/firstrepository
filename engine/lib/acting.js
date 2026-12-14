@@ -81,6 +81,12 @@ export const EXPRESSOES = {
   el_pensa: { brX: -0.08, brY: 0.015, bocaV: 1, bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, eye: 0.95, smile: 0 },
   // (14/dez) pergunta SÉRIA: brilho no lado esquerdo, no meio do olho; boca = traço reto horizontal; sobrancelhas retas
   el_serio: { brX: -0.08, brY: -0.05, bLr: 0, bRr: 0, bLy: 0.0, bRy: 0.0, eye: 0.92, smile: 0, mouthW: 1.25 },
+  // (14/dez) 5 opções de rosto "tô tentando entender isso" (olhos BEM abertos, boca bloquinho em pé) — o usuário escolhe uma
+  el_entende1: { wide: 0.75, bLy: 0.045, bRy: 0.045, bLr: 0, bRr: 0, brX: -0.08, brY: 0.03, bocaV: 1 },
+  el_entende2: { wide: 0.75, bLy: 0.03, bRy: 0.085, bLr: 0, bRr: -0.1, brX: -0.08, brY: 0.03, bocaV: 1 },
+  el_entende3: { wide: 0.6, bLy: 0.035, bRy: 0.035, bLr: -0.16, bRr: -0.16, brX: -0.08, brY: 0.03, bocaV: 1 },
+  el_entende4: { wide: 1.05, bLy: 0.08, bRy: 0.08, bLr: 0, bRr: 0, brX: -0.08, brY: 0.035, bocaV: 0.85, olhoY: 0.01 },
+  el_entende5: { wide: 0.65, bLy: 0.045, bRy: 0.045, bLr: 0.04, bRr: -0.04, brX: -0.09, brY: -0.035, bocaV: 1 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
