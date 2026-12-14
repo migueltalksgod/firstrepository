@@ -434,6 +434,10 @@ export function construir(THREE, kit) {
   const cantoE = box(0.04, 0.035, 0.03, C.boca, { radius: 0.008, castShadow: false });
   const cantoD = cantoE.clone();
   boca.add(bocaMeio, bocaDentro, cantoE, cantoD);
+  // (14/dez) boca de PERGUNTA do Elam: um bloquinho SÓLIDO em pé, marrom-escuro, sem contorno nem "dentro"
+  const bocaPerg = box(0.062, 0.105, 0.03, 0x5a3020, { radius: 0.008, castShadow: false });
+  bocaPerg.scale.setScalar(0.0001);
+  boca.add(bocaPerg);
 
   root.traverse((o) => {
     if (o.isMesh && o !== cabeloMesh) o.castShadow = o.castShadow !== false;
@@ -592,14 +596,13 @@ export function construir(THREE, kit) {
     }
     bocaMeio.rotation.z = ls * 0.12 + ond * 0.16 * Math.sin(t * 0.0 + 1);
     bocaDentro.rotation.z = bocaMeio.rotation.z;
-    // (14/dez) boca de PERGUNTA do Elam: retângulo EM PÉ (mais alto que largo), sem os cantos
+    // (14/dez) boca de PERGUNTA do Elam: retângulo EM PÉ sólido (as outras peças da boca somem)
     const bv = e.bocaV || 0;
+    bocaPerg.scale.set(0.062 * bv + 0.0001, 0.105 * bv + 0.0001, 0.03);
+    bocaPerg.position.y = 0.005;
     if (bv > 0) {
-      bocaMeio.scale.set(w + (0.055 - w) * bv, bocaMeio.scale.y + (0.1 - bocaMeio.scale.y) * bv, 0.03);
-      bocaMeio.position.y *= 1 - bv; bocaMeio.rotation.z *= 1 - bv;
-      bocaDentro.scale.set(bocaDentro.scale.x + (0.03 - bocaDentro.scale.x) * bv, bocaDentro.scale.y + (0.07 - bocaDentro.scale.y) * bv, 0.031);
-      bocaDentro.position.y = bocaMeio.position.y; bocaDentro.rotation.z = bocaMeio.rotation.z;
-      for (const c of [cantoE, cantoD]) c.scale.set(0.04 * (1 - bv) + 0.0001, 0.035 * (1 - bv) + 0.0001, 0.03);
+      for (const m of [bocaMeio, bocaDentro, cantoE, cantoD]) m.scale.multiplyScalar(Math.max(0.0001, 1 - bv));
+      boca.position.x *= 1 - bv;
     }
     // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz
     const q = e.bocaQuad || 0;

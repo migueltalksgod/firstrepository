@@ -27,7 +27,7 @@
 > - Pernas: uma sobe e a outra desce, alternando, MAIS rápido e mais visível (`characters/miguel.js`, `sin(t·3.4)·0.07`).
 > - Cabeça SEMPRE DE FRENTE (sem cabeça de lado, sem virar na pergunta). O "pensar" está nos OLHOS.
 >   Exceção: no plano `altoDeus` ele olha pra Deus, cabeça virada pra esquerda/direita (alterna) e bem pra cima. (`window.ELAM_FRENTE=false` desliga.)
-> - PERGUNTA do Elam = `el_pensa` (automático em toda fala com "?"): brilho branco no canto ESQUERDO SUPERIOR dos olhos, boca RETÂNGULO EM PÉ,
+> - PERGUNTA do Elam = `el_pensa` (automático em toda fala com "?"): brilho branco no canto ESQUERDO SUPERIOR dos olhos, boca = bloquinho SÓLIDO marrom-escuro EM PÉ (sem contorno, `bocaPerg`),
 >   sobrancelhas "/ \". Pergunta SÉRIA (emoção preocupacao/tristeza/medo ou `(serio)`) = `el_serio`: brilho no lado esquerdo no meio do olho,
 >   boca = traço reto horizontal, sobrancelhas retas.
 > - Espanto/uau: NUNCA os dois braços lá em cima — UM braço sobe (até o peito) e o corpo vai pra TRÁS (`el_espanto`; `ELAM_GESTO`/`ELAM_GESTO_EXPR` em `acting.js`).
