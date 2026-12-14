@@ -13,7 +13,8 @@ const BASE = {
   smile: 0, open: 0, mouthW: 1,
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
-  eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, ladoSorriso: 0, onda: 0, // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
+  eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, ladoSorriso: 0, onda: 0,
+  brX: 0, brY: 0, bocaV: 0, // (14/dez, Elam) brilho branco do olho deslocado (olhar pensando) e boca retângulo EM PÉ // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -75,6 +76,11 @@ export const EXPRESSOES = {
   el_triste: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, tear: 0.45, shine: 0.5, nod: 0.24, onda: 0.4, olhoY: -0.02 },
   // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
+  // (14/dez) PERGUNTA do Elam: olha pra frente com o brilho branco no canto ESQUERDO SUPERIOR dos olhos (pensando),
+  // boca = retângulo EM PÉ e sobrancelhas em "/ \" (pontas de dentro mais altas)
+  el_pensa: { brX: -0.08, brY: 0.015, bocaV: 1, bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, eye: 0.95, smile: 0 },
+  // (14/dez) pergunta SÉRIA: brilho no lado esquerdo, no meio do olho; boca = traço reto horizontal; sobrancelhas retas
+  el_serio: { brX: -0.08, brY: -0.05, bLr: 0, bRr: 0, bLy: 0.0, bRy: 0.0, eye: 0.92, smile: 0, mouthW: 1.25 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
@@ -85,6 +91,7 @@ const ALIAS = {
   surpreso: "surpresa", medroso: "medo", lembrar: "lembrando", "lembrança": "lembrando",
   sapeca: "esperto", chorando: "choro", "emoção": "comovido", emocionado: "comovido", malandro: "esperto", envergonhado: "vergonha", calmo: "paz", neutralidade: "neutro",
   "irônico": "ironico", sarcastico: "ironico", "sarcástico": "ironico", "dúvida": "duvida", bicudo: "emburrado", "tímido": "timido", desconfianca: "desconfiado",
+  pergunta: "el_pensa", pensando2: "el_pensa", serio: "el_serio", "sério": "el_serio", seria: "el_serio",
 };
 // ELAM (12/dez/2026): o usuário REMOVEU estas expressões do Elam — viram uma parecida que ele aprovou
 // (12/dez, último pedido) o Elam usa TODAS as expressões do Miguel — nada é trocado; el_triste/el_baixo só quando o roteiro pedir pelo nome
@@ -145,6 +152,9 @@ export const GESTOS = {
   el_eu: { ...RETO, rx: -0.75, rz: 0.15, re: 1.9, ry: 1.2 },
   el_piscadinha: { ...RETO, rx: -1.2, rz: -0.2, re: 0.9, lean: 0.04 },
   el_coracao: { lx: -0.5, lz: -0.15, le: 1.7, ly: -0.9, rx: -0.5, rz: 0.15, re: 1.7, ry: 0.9, lean: 0.05 },
+  // (14/dez) ESPANTO/UAU do Elam: só UM braço sobe (até a altura do peito) e o corpo vai pra TRÁS
+  el_espanto: { ...RETO, rx: -1.25, rz: -0.38, re: 0.5, lean: -0.2, shrug: 0.05, soUm: 1 },
+  el_vitoria1: { ...RETO, rx: -2.6, rz: -0.4, re: 0.3, lean: -0.06, soUm: 1 },
   el_preguica: { lx: -3.0, lz: 0.15, le: 0.15, rx: -3.0, rz: -0.15, re: 0.15, lean: -0.1, shrug: 0.06 },
 };
 // expressão -> gesto padrão (o roteiro pode sobrescrever)
@@ -154,6 +164,9 @@ export const GESTO_DA_EXPRESSAO = {
   confuso: "encolher", vergonha: "peito",
   emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", el_baixo: "el_v", el_triste: "el_v_triste", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
+// (14/dez) o Elam nunca levanta os DOIS braços lá em cima: espanto/uau = um braço + corpo pra trás
+export const ELAM_GESTO = { surpresa: "el_espanto", medo: "el_espanto", el_vitoria: "el_vitoria1", el_cabeca: "el_espanto", el_preguica: "repouso", abrir: "el_espanto" };
+export const ELAM_GESTO_EXPR = { el_uau: "el_espanto", espanto: "el_espanto", surpresa: "el_espanto", admirado: "el_espanto", assustado: "el_espanto", el_eu: "el_espanto" };
 export function gesto(nome) {
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };
 }

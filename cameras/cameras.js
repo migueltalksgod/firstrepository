@@ -104,6 +104,39 @@ export const PLANOS = {
       fov: 40,
     };
   },
+  // ---- (14/dez) ÂNGULOS NOVOS DO ELAM (valem para todos os vídeos dele) ----
+  // Abertura: começa um POUCO mais longe e vem num zoom DEVAGAR até chegar bem perto (da barriga pra cima)
+  ganchoElam: (THREE, a, u) => {
+    const k = u * u * (3 - 2 * u) * 0.65 + u * 0.35;
+    return {
+      pos: a.rosto.clone().add(v(THREE, -1.4, 0.35, 8.0).lerp(v(THREE, -0.75, 0.2, 3.0), k)),
+      alvo: a.rosto.clone().add(v(THREE, 0.05, -0.55, 0).lerp(v(THREE, 0, -0.3, 0), k)),
+      fov: 42 - k * 2,
+    };
+  },
+  // de BAIXO pra CIMA: ele e o céu atrás (câmera baixa, à frente dele)
+  baixoCeu: (THREE, a, u) => ({
+    pos: a.rosto.clone().add(v(THREE, -1.2 + u * 0.3, -1.45 + u * 0.1, 3.9 - u * 0.3)),
+    alvo: a.rosto.clone().add(v(THREE, -0.05, -0.2, 0)), // rosto no terço de cima (longe da legenda), céu atrás
+    fov: 44,
+  }),
+  // de CIMA pra BAIXO, bem perto: ele olhando pra Deus (cabeça virada pro lado e pra cima) e o chão atrás.
+  // p.lado (+1/−1) alterna o lado da cabeça e da câmera a cada vez que o plano aparece
+  altoDeus: (THREE, a, u, p) => {
+    const l = (p && p.lado) || 1;
+    return {
+      pos: a.rosto.clone().add(v(THREE, -0.75 - l * 0.35 + u * 0.15, 2.0 - u * 0.15, 2.3 - u * 0.2)),
+      alvo: a.rosto.clone().add(v(THREE, 0, -0.55, 0)),
+      fov: 42,
+    };
+  },
+  // FRONTAL: começa com o Elam no CANTO da tela e a câmera vai chegando pro lado dele (velocidade média, ver runtime)
+  deslizaFrente: (THREE, a, u) => {
+    const f = v(THREE, -0.37, 0, 0.93), r = v(THREE, 0.93, 0, 0.37);
+    const lat = 0.85 * (1 - u), D = 3.7 - u * 0.5;
+    const base = a.rosto.clone().add(r.clone().multiplyScalar(lat));
+    return { pos: base.clone().add(f.multiplyScalar(D)).add(v(THREE, 0, 0.1, 0)), alvo: base.add(v(THREE, 0, -0.45, 0)), fov: 40 };
+  },
   // Plano de Deus: câmera atrás do Miguel, olhando para a luz no céu.
   deus: (THREE, a, u) => {
     const alvo = a.cabeca.clone().lerp(a.fonte, 0.42 + u * 0.04);
@@ -185,8 +218,10 @@ function cortesDaFala(f, s, e) {
 export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral = null } = {}) {
   // (v4, 12/dez) closes parados, plano de baixo (queixo, ele olhando pra cima) e plano próximo com o corpo — sem zoom
   // (12/dez) frente → lado → de baixo pra cima (rosto + céu) → close bem perto → corpo
-  CICLO_MIGUEL = ELAM() ? ["closePerto", "ladoElam", "queixo", "corpoFixo", "closeFixo2"] : CICLO_MIGUEL_PADRAO;
-  CICLO_DEUS = ELAM() ? ["queixo", "closePerto", "ladoElam", "corpoFixo", "closeFixo"] : CICLO_DEUS_PADRAO;
+  // (14/dez) 7 ângulos do Elam: close de frente, frontal deslizando, de baixo (céu), de cima (olhando Deus, chão),
+  // corpo, lado 3/4 e close 2 — alternando para nunca repetir em seguida
+  CICLO_MIGUEL = ELAM() ? ["closePerto", "deslizaFrente", "baixoCeu", "altoDeus", "corpoFixo", "ladoElam", "closeFixo2"] : CICLO_MIGUEL_PADRAO;
+  CICLO_DEUS = ELAM() ? ["baixoCeu", "altoDeus", "deslizaFrente", "closePerto", "ladoElam", "corpoFixo", "closeFixo2"] : CICLO_DEUS_PADRAO;
   if (!falas.length) return [{ tipo: "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };
@@ -217,7 +252,7 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     if (f.camera) { add(f.camera, ini); return; }
     // abertura: o zoom cobre só a 1ª fala. Pedido do usuário (todos os vídeos): quando Deus dá a
     // 1ª resposta a câmera SEMPRE troca de ângulo (não fica parada onde o zoom terminou).
-    if (abertura && i === 0) { add("gancho", ini); return; }
+    if (abertura && i === 0) { add(ELAM() ? "ganchoElam" : "gancho", ini); return; }
     if (ultima) {
       // última fala: troca de ângulo nos primeiros trechos e termina na aproximação lenta
       if (cortes.length) {
@@ -241,6 +276,7 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
   const ultima = falas.find((f) => f.id === ultimaGeral);
   if (ultima && ultima.fim + 0.3 < fim) out.push({ tipo: "afastar", inicio: ultima.fim + 0.3 });
   out.forEach((p, i) => (p.fim = i + 1 < out.length ? out[i + 1].inicio : fim));
+  let nAlto = 0; out.forEach((p) => { if (p.tipo === "altoDeus") p.lado = nAlto++ % 2 ? -1 : 1; });
   return out;
 }
 

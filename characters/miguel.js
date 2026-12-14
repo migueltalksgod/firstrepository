@@ -533,7 +533,7 @@ export function construir(THREE, kit) {
       if (olhar.elamMov && !pp) {
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
-        p.coxa.rotation.x += Math.sin(t * 1.5) * p.lado * 0.03; // (12/dez) um sobe e o outro desce, mais rápido
+        p.coxa.rotation.x += Math.sin(t * 3.4) * p.lado * 0.07; // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível
       }
     });
 
@@ -549,7 +549,7 @@ export function construir(THREE, kit) {
       const cint = 1 + 0.12 * Math.sin(t * 5.2 + o.lado * 1.3);
       const tb = 0.06 * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
       o.brilho.scale.set(tb, tb, 0.02);
-      o.brilho.position.set(0.035 - e.shine * 0.005, 0.05 + e.shine * 0.005, 0.02);
+      o.brilho.position.set(0.035 - e.shine * 0.005 + (e.brX || 0), 0.05 + e.shine * 0.005 + (e.brY || 0), 0.02); // brX/brY: olhar pensando (Elam)
       o.brilho2.visible = o.brilho.visible && e.shine > 0.15;
       const tb2 = 0.035 * Math.max(0.0001, e.shine) * (1 + 0.15 * Math.sin(t * 4.1 + o.lado));
       o.brilho2.scale.set(tb2, tb2, 0.02);
@@ -592,6 +592,15 @@ export function construir(THREE, kit) {
     }
     bocaMeio.rotation.z = ls * 0.12 + ond * 0.16 * Math.sin(t * 0.0 + 1);
     bocaDentro.rotation.z = bocaMeio.rotation.z;
+    // (14/dez) boca de PERGUNTA do Elam: retângulo EM PÉ (mais alto que largo), sem os cantos
+    const bv = e.bocaV || 0;
+    if (bv > 0) {
+      bocaMeio.scale.set(w + (0.055 - w) * bv, bocaMeio.scale.y + (0.1 - bocaMeio.scale.y) * bv, 0.03);
+      bocaMeio.position.y *= 1 - bv; bocaMeio.rotation.z *= 1 - bv;
+      bocaDentro.scale.set(bocaDentro.scale.x + (0.03 - bocaDentro.scale.x) * bv, bocaDentro.scale.y + (0.07 - bocaDentro.scale.y) * bv, 0.031);
+      bocaDentro.position.y = bocaMeio.position.y; bocaDentro.rotation.z = bocaMeio.rotation.z;
+      for (const c of [cantoE, cantoD]) c.scale.set(0.04 * (1 - bv) + 0.0001, 0.035 * (1 - bv) + 0.0001, 0.03);
+    }
     // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz
     const q = e.bocaQuad || 0;
     if (q > 0) {

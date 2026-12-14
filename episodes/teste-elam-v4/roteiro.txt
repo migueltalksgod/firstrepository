@@ -1,0 +1,26 @@
+titulo: Teste Elam v4
+idioma: pt
+cenario: ilha-elam
+musica: assets/musica/musica-elam-b.mp3
+gancho: Deus *dorme*?
+marca: ELAM & DEUS
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 1.5
+
+Elam (curioso): Pai… o Senhor dorme?
+
+[camera: closeUau]
+Deus: (risos) Não, Elam. Eu nunca durmo. {Elam: el_uau}
+
+[gesto: abrir]
+Elam (alegria): Sério? Nem um cochilo?
+
+Deus: Nem um. Eu fico acordado cuidando de você… a noite inteira. {Elam: comovido}
+
+[gesto: cocar]
+Elam (pensativo): Então quando eu tenho pesadelo…
+
+Elam (sorriso): o Senhor já tá lá.
+
+Deus: Sempre. {Elam: alegria}
