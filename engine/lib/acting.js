@@ -78,7 +78,7 @@ export const EXPRESSOES = {
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
   // (14/dez) PERGUNTA do Elam: olha pra frente com o brilho branco no canto ESQUERDO SUPERIOR dos olhos (pensando),
   // boca = retângulo EM PÉ e sobrancelhas em "/ \" (pontas de dentro mais altas)
-  el_pensa: { brX: -0.08, brY: 0.015, bocaV: 1, bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, eye: 0.95, smile: 0 },
+  el_pensa: { bLr: -0.07, bRr: -0.07, bLy: 0.045, bRy: 0.045, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 }, // ✅ escolhido (14/dez): variação 4 da nº 3
   // (14/dez) pergunta SÉRIA: brilho no lado esquerdo, no meio do olho; boca = traço reto horizontal; sobrancelhas retas
   el_serio: { brX: -0.08, brY: -0.05, bLr: 0, bRr: 0, bLy: 0.0, bRy: 0.0, eye: 0.92, smile: 0, mouthW: 1.25 },
   // (14/dez) 5 opções de rosto "tô tentando entender isso" (olhos BEM abertos, boca bloquinho em pé) — o usuário escolhe uma
