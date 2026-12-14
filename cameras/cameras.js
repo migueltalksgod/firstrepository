@@ -60,8 +60,8 @@ export const PLANOS = {
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
-  closeFixo2: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.05 - u * 0.35, 0.25, 2.6 - u * 0.25)),
+  closeFixo2: (THREE, a, u) => ({ // (14/dez) sem deslizar de lado: só aproxima
+    pos: a.rosto.clone().add(v(THREE, -0.3, 0.25, 2.75 - u * 0.45)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
@@ -72,20 +72,20 @@ export const PLANOS = {
     fov: 42,
   }),
   // ELAM: mais próximo mostrando ele e o corpo (braços), parado — foco nas expressões e nos braços
-  corpoFixo: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.9 + u * 0.5, -0.1 + u * 0.1, 7.1 - u * 0.8)),
+  corpoFixo: (THREE, a, u) => ({ // (14/dez) sem deslizar de lado: só aproxima
+    pos: a.rosto.clone().add(v(THREE, -1.5, 0.0, 7.1 - u * 1.2)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.95, 0)),
     fov: 42,
   }),
   // ELAM: câmera vindo pelo LADO dele (perfil 3/4 do lado esquerdo, para onde ele está virado)
-  ladoElam: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -4.6 + u * 0.9, 0.05 + u * 0.1, 2.4 - u * 0.4)),
+  ladoElam: (THREE, a, u) => ({ // (14/dez) 3/4 fixo, só aproximando (sem girar de lado)
+    pos: a.rosto.clone().add(v(THREE, -3.9, 0.1, 2.2).multiplyScalar(1 - u * 0.15)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)),
     fov: 40,
   }),
   // ELAM: close BEM perto do rosto (zoom lento e curto até o corte)
-  closePerto: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -0.55 + u * 0.12, 0.25, 2.95 - u * 0.2)), // (12/dez) bem perto: só da barriga pra cima
+  closePerto: (THREE, a, u) => ({ // (14/dez) de frente, só aproximando
+    pos: a.rosto.clone().add(v(THREE, -0.5, 0.25, 3.05 - u * 0.45)),
     alvo: a.rosto.clone().add(v(THREE, 0, -0.22, 0)),
     fov: 40,
   }),
@@ -115,27 +115,25 @@ export const PLANOS = {
     };
   },
   // de BAIXO pra CIMA: ele e o céu atrás (câmera baixa, à frente dele)
-  baixoCeu: (THREE, a, u) => ({
-    pos: a.rosto.clone().add(v(THREE, -1.2 + u * 0.3, -1.45 + u * 0.1, 3.9 - u * 0.3)),
+  baixoCeu: (THREE, a, u) => ({ // (14/dez) de baixo pra cima, só aproximando
+    pos: a.rosto.clone().add(v(THREE, -1.05, -1.45, 3.9).multiplyScalar(1 - u * 0.15)),
     alvo: a.rosto.clone().add(v(THREE, -0.05, -0.2, 0)), // rosto no terço de cima (longe da legenda), céu atrás
     fov: 44,
   }),
   // de CIMA pra BAIXO, bem perto: ele olhando pra Deus (cabeça virada pro lado e pra cima) e o chão atrás.
   // p.lado (+1/−1) alterna o lado da cabeça e da câmera a cada vez que o plano aparece
-  altoDeus: (THREE, a, u, p) => {
+  altoDeus: (THREE, a, u, p) => { // (14/dez) de cima, mas focado no ROSTO e no CORPO (pouco chão)
     const l = (p && p.lado) || 1;
     return {
-      pos: a.rosto.clone().add(v(THREE, -0.75 - l * 0.35 + u * 0.15, 2.0 - u * 0.15, 2.3 - u * 0.2)),
-      alvo: a.rosto.clone().add(v(THREE, 0, -0.55, 0)),
-      fov: 42,
+      pos: a.rosto.clone().add(v(THREE, -0.75 - l * 0.3, 1.15, 2.6).multiplyScalar(1 - u * 0.15)),
+      alvo: a.rosto.clone().add(v(THREE, 0, -0.3, 0)),
+      fov: 40,
     };
   },
   // FRONTAL: começa com o Elam no CANTO da tela e a câmera vai chegando pro lado dele (velocidade média, ver runtime)
-  deslizaFrente: (THREE, a, u) => {
-    const f = v(THREE, -0.37, 0, 0.93), r = v(THREE, 0.93, 0, 0.37);
-    const lat = 0.85 * (1 - u), D = 3.7 - u * 0.5;
-    const base = a.rosto.clone().add(r.clone().multiplyScalar(lat));
-    return { pos: base.clone().add(f.multiplyScalar(D)).add(v(THREE, 0, 0.1, 0)), alvo: base.add(v(THREE, 0, -0.45, 0)), fov: 40 };
+  deslizaFrente: (THREE, a, u) => { // (14/dez) virou aproximação FRONTAL (o deslize de lado foi reprovado)
+    const f = v(THREE, -0.37, 0, 0.93);
+    return { pos: a.rosto.clone().add(f.multiplyScalar(4.0 - u * 0.8)).add(v(THREE, 0, 0.1, 0)), alvo: a.rosto.clone().add(v(THREE, 0, -0.45, 0)), fov: 40 };
   },
   // Plano de Deus: câmera atrás do Miguel, olhando para a luz no céu.
   deus: (THREE, a, u) => {

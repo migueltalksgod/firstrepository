@@ -102,11 +102,16 @@ export async function iniciar(ep, canvas, base) {
           marcas.slice(0, 1).forEach((c) => te.push({ t: c, v: expressao(nomeExpressao(lista[0]) || lista[0]), transicao: 0.35 }));
         }
         const primeira = elam && falas.findIndex((x) => x.personagem === id) === i;
-        if (primeira && !f.gesto) {
+        // (14/dez) como o Miguel: em TODA pergunta, um braço sobe reto, ele pergunta e abaixa o braço
+        if (elam && /\?/.test(f.texto || "") && !f.gesto) {
+          tg.push({ t: f.inicio + Math.min(0.6, (f.fim - f.inicio) * 0.2), v: gesto("el_pergunta"), transicao: 0.5 });
+          tg.push({ t: f.fim + 0.3, v: gesto("repouso"), transicao: 0.6 });
+        } else if (primeira && !f.gesto) {
           // ELAM: na 1ª pergunta ele SEMPRE levanta um braço (no meio da frase) e depois baixa
           tg.push({ t: f.inicio + Math.min(1.2, (f.fim - f.inicio) * 0.25), v: gesto("el_pergunta"), transicao: 0.8 });
           tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.9 });
         } else if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gestoE(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso", f.gesto ? null : e), transicao: 0.5 });
+        if (elam && f.gesto) tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.7 }); // gesto marcado: abaixa ao terminar
         if (e === "risada") risos.push([f.inicio, f.fim]);
         if (elam && !prox) te.push({ t: f.fim + 0.7, v: expressao(nomeExpressao(ep.expressaoFinal) || "pensativo"), transicao: 0.9 });
         const fimSegurar = f.fim + 0.7;
@@ -368,6 +373,12 @@ export async function iniciar(ep, canvas, base) {
           if (window.ELAM_FRENTE !== false) {
             const nod = Math.sin(t * 0.6 + 1) * 0.012 + amp * 0.012 * Math.sin(t * 5.1); // respiro + leve aceno falando
             olhar = { yaw: Math.sin(t * 0.4) * 0.015, pitch: -0.05 + nod, tilt: 0, ex: 0, ey: 0, mao: 0, elamMov: 1 };
+            // (14/dez) como o Miguel: na PERGUNTA os olhos vão pro lado (pensando) e voltam pra Deus
+            for (const f of falas) if (f.personagem === id && /\?/.test(f.texto || "")) {
+              const dur = f.fim - f.inicio, a0 = f.inicio + Math.min(0.5, dur * 0.2), a1 = Math.min(f.fim - 0.2, a0 + Math.max(0.7, dur * 0.45));
+              const k = sm(a0, a0 + 0.12, t) * (1 - sm(a1, a1 + 0.12, t));
+              if (k > 0) { olhar.ex = -0.035 * k; olhar.ey = 0.015 * k; olhar.yaw -= 0.07 * k; }
+            }
             if (pq.tipo === "altoDeus") olhar = { yaw: (pq.lado || 1) * 0.5, pitch: -0.5 + nod * 0.5, tilt: (pq.lado || 1) * 0.04, ex: 0, ey: 0, mao: 0, elamMov: 1 };
             else if (pq.tipo === "baixoCeu") olhar.pitch -= 0.1;
           }
@@ -399,7 +410,8 @@ export async function iniciar(ep, canvas, base) {
     // ELAM: movimento de câmera mais RÁPIDO e suave — sai depressa e vai desacelerando, sem nunca parar de vez até o corte
     if (window.ELAM_MOV && !p.fn && p.tipo !== "gancho" && p.tipo !== "afastar" && p.tipo !== "ganchoElam") uu = 1 - Math.exp(-(t - p.inicio) / 0.9);
     // (14/dez) deslizaFrente: a câmera vem de lado até o Elam numa velocidade "inteligente" (~2,6 s, nem rápida nem lenta)
-    if (p.tipo === "deslizaFrente") { const x = kit.clamp01((t - p.inicio) / Math.min(2.6, Math.max(1.4, (p.fim - p.inicio) * 0.85))); uu = x * x * (3 - 2 * x); }
+    // (14/dez) Elam: a câmera se move SEM PARAR até o corte (velocidade constante, suave só no começo) — nada de mexer e parar do nada
+    if (window.ELAM_MOV && !p.fn && !["ganchoElam", "gancho", "afastar"].includes(p.tipo)) { const x = u; uu = x < 0.15 ? (x * x) / 0.3 : x - 0.075; uu /= 0.925; }
     if (p.tipo === "ganchoElam") uu = u;
     const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu, p);
     // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)

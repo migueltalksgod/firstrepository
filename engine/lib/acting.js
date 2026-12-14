@@ -171,7 +171,8 @@ export const GESTOS = {
   // triste: o mesmo V, ombros e tronco mais pra frente, encolhido
   el_v_triste: { lx: -0.62, lz: -0.28, le: 0.55, ly: -0.78, rx: -0.62, rz: 0.28, re: 0.55, ry: 0.78, lean: 0.2, shrug: -0.02, soUm: 1 },
   // 1ª pergunta do Elam: levanta UM braço (mão aberta à frente, cotovelo levemente dobrado); soUm = o outro não espelha
-  el_pergunta: { ...RETO, rx: -1.45, rz: -0.32, re: 0.4, soUm: 1 },
+  // (14/dez) como o Miguel: na pergunta UM braço sobe RETO (cotovelo esticado) e depois abaixa
+  el_pergunta: { ...RETO, rx: -1.15, rz: -0.22, re: 0, soUm: 1 },
   el_fofura: { lx: -1.0, lz: -0.32, le: 2.2, ly: -0.3, rx: -1.0, rz: 0.32, re: 2.2, ry: 0.3, lean: 0.02 },
   el_testa: { ...RETO, rx: -2.2, rz: 0.25, re: 1.9, lean: 0.06 },
   el_vitoria: { lx: -2.9, lz: 0.35, le: 0.2, rx: -2.9, rz: -0.35, re: 0.2, lean: -0.08, shrug: 0.03 },
@@ -187,7 +188,7 @@ export const GESTOS = {
   el_piscadinha: { ...RETO, rx: -1.2, rz: -0.2, re: 0.9, lean: 0.04 },
   el_coracao: { lx: -0.5, lz: -0.15, le: 1.7, ly: -0.9, rx: -0.5, rz: 0.15, re: 1.7, ry: 0.9, lean: 0.05 },
   // (14/dez) ESPANTO/UAU do Elam: só UM braço sobe (até a altura do peito) e o corpo vai pra TRÁS
-  el_espanto: { ...RETO, rx: -1.25, rz: -0.38, re: 0.5, lean: -0.2, shrug: 0.05, soUm: 1 },
+  el_espanto: { ...RETO, rx: -1.1, rz: -0.3, re: 0, lean: -0.2, shrug: 0.05, soUm: 1 },
   el_vitoria1: { ...RETO, rx: -2.6, rz: -0.4, re: 0.3, lean: -0.06, soUm: 1 },
   el_preguica: { lx: -3.0, lz: 0.15, le: 0.15, rx: -3.0, rz: -0.15, re: 0.15, lean: -0.1, shrug: 0.06 },
 };
@@ -199,7 +200,7 @@ export const GESTO_DA_EXPRESSAO = {
   emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", el_baixo: "el_v", el_triste: "el_v_triste", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
 // (14/dez) o Elam nunca levanta os DOIS braços lá em cima: espanto/uau = um braço + corpo pra trás
-export const ELAM_GESTO = { surpresa: "el_espanto", medo: "el_espanto", el_vitoria: "el_vitoria1", el_cabeca: "el_espanto", el_preguica: "repouso", abrir: "el_espanto" };
+export const ELAM_GESTO = { surpresa: "el_espanto", medo: "el_espanto", el_vitoria: "el_vitoria1", el_cabeca: "el_espanto", el_preguica: "repouso", abrir: "el_espanto", cocar: "el_pergunta" }; // coçar a cabeça some atrás da cabeça grande
 export const ELAM_GESTO_EXPR = { el_uau: "el_espanto", espanto: "el_espanto", surpresa: "el_espanto", admirado: "el_espanto", assustado: "el_espanto", el_eu: "el_espanto" };
 export function gesto(nome) {
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };

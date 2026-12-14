@@ -480,10 +480,14 @@ function estiloLegenda() {
 }
 // (13/dez) GANCHO mais legível no céu escuro do Elam: `gancho_estilo:` no roteiro ou GANCHO= (contorno | caixa | tarja)
 // ✅ (13/dez) padrão do ELAM = "contorno" (estilo A aprovado); vídeos do Miguel ficam como eram
-const GAN = (meta.gancho_estilo || process.env.GANCHO || (/ELAM/i.test(meta.marca || "") ? "contorno" : "")).toLowerCase();
+const GAN = (meta.gancho_estilo || process.env.GANCHO || (/ELAM/i.test(meta.marca || "") ? "puro" : "")).toLowerCase();
 function estiloGancho() {
   const base = `#gancho { top: 235px; padding: 0 70px; }
     #gancho .t { display: inline-block; font-size: 84px; line-height: 1.06; letter-spacing: 0.005em; }`;
+  // (14/dez) padrão do ELAM = "puro": só a letra (branca, palavra-chave vermelha), SEM contorno e sem sombra
+  if (GAN === "puro") return base + `
+    #gancho .t { color: #fff; -webkit-text-stroke: 0; text-shadow: none; background: none; box-shadow: none; }
+    #gancho em { color: #ff2d24; -webkit-text-stroke: 0; text-shadow: none; }`;
   if (GAN === "contorno") return base + `
     #gancho .t { color: #fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill;
       text-shadow: 0 7px 0 #000, 0 0 30px rgba(0,0,0,0.95), 0 0 70px rgba(0,0,0,0.7); }

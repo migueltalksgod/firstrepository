@@ -31,6 +31,9 @@
 >   sobrancelhas RETAS levemente franzidas pra dentro (✅ escolhido 14/dez: folha `entregas/elam-rosto-pergunta-3-variacoes.jpg`, nº 4). É SÓ o rosto de ENTRADA da dúvida: quando Deus responde (corte com troca de ângulo) ele volta ao rosto normal na hora do corte. Rosto NORMAL do Elam = `el_normal` (sorrisinho); o "atento" de boca reta horizontal foi REMOVIDO (vira `el_normal`). Pergunta SÉRIA (emoção preocupacao/tristeza/medo ou `(serio)`) = `el_serio`: brilho no lado esquerdo no meio do olho,
 >   boca = traço reto horizontal, sobrancelhas retas.
 > - 🔴 ROSTO SEM TRANSIÇÃO (14/dez, PREVALECE): trocar de expressão é INSTANTÂNEO (1 quadro) — nada de boca abrindo aos poucos ou sobrancelha subindo devagar; o vídeo já começa com o rosto da 1ª fala. Só os braços/corpo têm movimento. (`window.ELAM_ROSTO_SUAVE = true` volta ao antigo.)
+> - 🔴 (14/dez, PREVALECE) BRAÇO DA PERGUNTA como o Miguel: em TODA pergunta um braço sobe RETO (cotovelo esticado), ele pergunta e ABAIXA ao terminar; todo gesto marcado abaixa no fim da fala; `cocar` vira o braço reto. OLHOS na pergunta: vão pro LADO (pensando) e voltam pra Deus.
+> - 🔴 (14/dez) CÂMERA do Elam: nada de deslizar de lado (esquerda↔direita reprovado) — todos os planos só APROXIMAM de frente, em movimento CONTÍNUO até o corte (sem mexer e parar do nada). `deslizaFrente` virou aproximação frontal. `altoDeus` mais baixo e focado no rosto/corpo (pouco chão).
+> - 🔴 (14/dez) GANCHO do Elam = estilo `puro`: só a letra (branca + palavra vermelha), SEM contorno preto e sem sombra.
 > - Espanto/uau: NUNCA os dois braços lá em cima — UM braço sobe (até o peito) e o corpo vai pra TRÁS (`el_espanto`; `ELAM_GESTO`/`ELAM_GESTO_EXPR` em `acting.js`).
 > - Abertura `ganchoElam`: começa um pouco mais longe e vem num zoom DEVAGAR até bem perto (da barriga pra cima).
 > - 7 ângulos (`cameras/cameras.js`): `closePerto`, `deslizaFrente` (frontal: começa com o Elam no CANTO da tela e a câmera chega nele em ~1,4–2,6 s),
