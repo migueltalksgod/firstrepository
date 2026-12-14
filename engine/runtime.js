@@ -371,12 +371,13 @@ export async function iniciar(ep, canvas, base) {
           // Exceção: no plano de cima (altoDeus) ele olha pra Deus, cabeça virada pra esquerda ou direita e bem pra cima.
           if (window.ELAM_FRENTE !== false) {
             const nod = Math.sin(t * 0.6 + 1) * 0.012 + amp * 0.012 * Math.sin(t * 5.1); // respiro + leve aceno falando
-            olhar = { yaw: Math.sin(t * 0.4) * 0.015, pitch: -0.05 + nod, tilt: 0, ex: 0, ey: 0, mao: 0, elamMov: 1 };
+            // (14/dez) não olha direto pra câmera: cabeça e olhos um pouco pro lado DIREITO da tela (onde Deus está)
+            olhar = { yaw: 0.3 + Math.sin(t * 0.4) * 0.015, pitch: -0.08 + nod, tilt: 0, ex: 0.03, ey: 0.01, mao: 0, elamMov: 1 };
             // (14/dez) como o Miguel: na PERGUNTA os olhos vão pro lado (pensando) e voltam pra Deus
             for (const f of falas) if (f.personagem === id && /\?/.test(f.texto || "")) {
               const dur = f.fim - f.inicio, a0 = f.inicio + Math.min(0.5, dur * 0.2), a1 = Math.min(f.fim - 0.2, a0 + Math.max(0.7, dur * 0.45));
               const k = sm(a0, a0 + 0.12, t) * (1 - sm(a1, a1 + 0.12, t));
-              if (k > 0) { olhar.ex = -0.035 * k; olhar.ey = 0.015 * k; olhar.yaw -= 0.07 * k; }
+              if (k > 0) { olhar.ex = 0.03 - 0.065 * k; olhar.ey = 0.01 + 0.005 * k; olhar.yaw -= 0.1 * k; }
             }
             if (pq.tipo === "altoDeus") olhar = { yaw: (pq.lado || 1) * 0.5, pitch: -0.5 + nod * 0.5, tilt: (pq.lado || 1) * 0.04, ex: 0, ey: 0, mao: 0, elamMov: 1 };
             else if (pq.tipo === "baixoCeu") olhar.pitch -= 0.1;
