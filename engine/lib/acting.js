@@ -108,7 +108,7 @@ export const EXPRESSOES = {
   el_p3v3: { bLr: 0, bRr: 0, bLy: 0.075, bRy: 0.075, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
   el_p3v4: { bLr: -0.07, bRr: -0.07, bLy: 0.045, bRy: 0.045, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
   el_p3v5: { bLr: 0.07, bRr: 0.07, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
-  el_p3v6: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.092, brY: 0.03, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v6: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.084, brY: 0.022, bocaVA: 1, eye: 0.95, smile: 0 },
   el_p3v7: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.015, bocaVA: 1, eye: 0.95, smile: 0 },
   el_p3v8: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1.35, eye: 0.95, smile: 0 },
   el_p3v9: { bLr: 0, bRr: 0, bLy: 0.04, bRy: 0.04, brX: -0.08, brY: 0.015, olhoTam: 0.88, bocaVA: 1, eye: 0.95, smile: 0 },
