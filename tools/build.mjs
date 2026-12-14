@@ -539,7 +539,7 @@ const html = `<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=${W}, height=${H}" />
   <title>${esc(episodio.titulo)}</title>
-  <script>window.ELAM_CEU = ${JSON.stringify(meta.ceu || process.env.CEU || "")}; window.ELAM_LUZ = ${JSON.stringify(meta.luz || process.env.LUZ || "")}; window.ELAM_MOLETOM = ${JSON.stringify(meta.moletom || process.env.MOLETOM || "")}; window.ELAM_ARV2 = ${JSON.stringify(process.env.ARV2 || "")};</script>
+  <script>window.ELAM_CEU = ${JSON.stringify(meta.ceu || process.env.CEU || "")}; window.ELAM_LUZ = ${JSON.stringify(meta.luz || process.env.LUZ || "")}; window.ELAM_MOLETOM = ${JSON.stringify(meta.moletom || process.env.MOLETOM || "")}; window.ELAM_ARV2 = ${JSON.stringify(process.env.ARV2 || "")}; window.ELAM_DOF = ${JSON.stringify(meta.desfoque || process.env.DOF || "")};</script>
   <script src="assets/lib/gsap.min.js"></script>
   <script type="importmap">
     { "imports": { "three": "./assets/lib/three/three.module.js", "three/addons/": "./assets/lib/three/addons/" } }
