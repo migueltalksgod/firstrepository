@@ -14,7 +14,7 @@ const BASE = {
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
   eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, ladoSorriso: 0, onda: 0,
-  brX: 0, brY: 0, bocaV: 0, olhoTam: 1, // (14/dez, Elam) brilho branco do olho deslocado (olhar pensando) e boca retângulo EM PÉ // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
+  brX: 0, brY: 0, bocaV: 0, olhoTam: 1, olhoTamX: 1, olhoTamY: 1, bocaVW: 0.085, bocaVH: 0.15, bocaVY: -0.01, // (14/dez, Elam) brilho branco do olho deslocado (olhar pensando) e boca retângulo EM PÉ // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -40,11 +40,11 @@ export const EXPRESSOES = {
   // comovido = revelação BOA: olhos brilhando, sem lágrimas (pedido do usuário)
   comovido: { bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, smile: 0.55, shine: 1, wide: 0.25 },
   brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
-  bravo: { bLr: -0.35, bRr: -0.35, bLy: -0.03, bRy: -0.03, smile: -0.45, mouthW: 0.85, eye: 0.9 },
+  bravo: { bLr: -0.35, bRr: -0.35, bLy: 0.0, bRy: 0.0, smile: -0.45, mouthW: 0.85, eye: 0.9 },
   // ---- novas (pedido do usuário: mais gestos de rosto) ----
   desconfiado: { bLy: 0.06, bRy: -0.03, bLr: 0.05, bRr: -0.25, eye: 0.62, eyeR: 0.8, mx: 0.03, smile: -0.12, mouthW: 0.7, ladoSorriso: -0.5 },
   ironico: { bLy: 0.09, bRy: -0.01, bRr: -0.12, smile: 0.5, mx: -0.035, eye: 0.78, mouthW: 0.85, tilt: 0.05, ladoSorriso: 0.9 },
-  emburrado: { bLr: -0.32, bRr: -0.32, bLy: -0.03, bRy: -0.03, smile: -0.55, mouthW: 0.55, eye: 0.88, blush: 0.25, nod: 0.03 },
+  emburrado: { bLr: -0.32, bRr: -0.32, bLy: 0.0, bRy: 0.0, smile: -0.55, mouthW: 0.55, eye: 0.88, blush: 0.25, nod: 0.03 },
   duvida: { bLy: 0.12, bRy: -0.02, bRr: -0.1, mx: 0.035, mouthW: 0.6, smile: -0.15, eyeL: 1.08, eyeR: 0.85, tilt: -0.06, ladoSorriso: -0.6 },
   admirado: { bLy: 0.1, bRy: 0.1, wide: 0.6, open: 0.45, mouthW: 0.5, shine: 0.55, smile: 0.2, nod: -0.05 },
   aliviado: { happy: 0.85, smile: 0.55, bLr: 0.18, bRr: 0.18, bLy: 0.02, bRy: 0.02, nod: 0.05 },
@@ -87,6 +87,11 @@ export const EXPRESSOES = {
   el_entende3: { olhoTam: 0.8, wide: 0.15, bLy: 0.035, bRy: 0.035, bLr: -0.16, bRr: -0.16, brX: -0.08, brY: 0.03, bocaV: 1 },
   el_entende4: { olhoTam: 0.8, wide: 0.35, bLy: 0.08, bRy: 0.08, bLr: 0, bRr: 0, brX: -0.08, brY: 0.035, bocaV: 1, olhoY: 0.01 },
   el_entende5: { olhoTam: 0.8, wide: 0.2, bLy: 0.045, bRy: 0.045, bLr: 0.04, bRr: -0.04, brX: -0.09, brY: -0.035, bocaV: 1 },
+  // (14/dez, v3) "tô tentando entender" como a referência: olhos ESTREITOS e altos, brilho no canto de cima à esquerda,
+  // sobrancelhas RETAS e BAIXAS (perto dos olhos — sobrancelha alta = espanto), boca bloquinho pequeno em pé
+  el_entende6: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: 0, bRr: 0, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.06, bocaVH: 0.1, bocaVY: 0.0 },
+  el_entende7: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: -0.07, bRr: -0.07, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.06, bocaVH: 0.1, bocaVY: 0.0 },
+  el_entende8: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: 0, bRr: 0, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.07, bocaVH: 0.12, bocaVY: 0.0 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro

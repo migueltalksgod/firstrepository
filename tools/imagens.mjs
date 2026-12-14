@@ -128,7 +128,7 @@ REACOES.forEach((n, i) => {
   };
 });
 // (14/dez) opções do rosto "tentando entender": SO=entende node tools/imagens.mjs
-for (let i = 1; i <= 5; i++) window.TOMADAS["entende-" + i] = () => {
+for (let i = 1; i <= 8; i++) window.TOMADAS["entende-" + i] = () => {
   mE.atualizar(1, { e: expressao("el_entende" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
   olhar(V(0.0, 2.55, 4.2), V(0, 2.1, -0.42), 34, 700, 800); compor(estudio, 700, 800, 1.0).render();
 };

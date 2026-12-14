@@ -548,13 +548,14 @@ export function construir(THREE, kit) {
       const feliz = e.happy;
       o.g.position.set(0.2 * o.lado + (olhar.ex || 0), (olhar.ey || 0) + (e.olhoY || 0), 0); // os olhos acompanham o olhar
       const tam = e.olhoTam || 1; // (14/dez) olhos menores no rosto de pergunta do Elam
-      o.olho.scale.set(0.17 * (1 + e.wide * 0.15) * tam, 0.22 * abre * (1 - feliz) * tam + 0.0001, 0.03);
+      const tx = (e.olhoTamX ?? 1) * tam, ty = (e.olhoTamY ?? 1) * tam; // olho estreito e alto (pergunta)
+      o.olho.scale.set(0.17 * (1 + e.wide * 0.15) * tx, 0.22 * abre * (1 - feliz) * ty + 0.0001, 0.03);
       o.brilho.visible = abre * (1 - feliz) > 0.5;
       // olhos brilhando: o brilho cresce e "cintila" de leve; aparece o segundo brilho
       const cint = 1 + 0.12 * Math.sin(t * 5.2 + o.lado * 1.3);
-      const tb = 0.06 * tam * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
+      const tb = 0.06 * Math.min(tx, ty) * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
       o.brilho.scale.set(tb, tb, 0.02);
-      o.brilho.position.set((0.035 - e.shine * 0.005 + (e.brX || 0)) * tam, (0.05 + e.shine * 0.005 + (e.brY || 0)) * tam, 0.02); // brX/brY: olhar pensando (Elam)
+      o.brilho.position.set((0.035 - e.shine * 0.005 + (e.brX || 0)) * tx, (0.05 + e.shine * 0.005 + (e.brY || 0)) * ty, 0.02); // brX/brY: olhar pensando (Elam)
       o.brilho2.visible = o.brilho.visible && e.shine > 0.15;
       const tb2 = 0.035 * Math.max(0.0001, e.shine) * (1 + 0.15 * Math.sin(t * 4.1 + o.lado));
       o.brilho2.scale.set(tb2, tb2, 0.02);
@@ -599,8 +600,9 @@ export function construir(THREE, kit) {
     bocaDentro.rotation.z = bocaMeio.rotation.z;
     // (14/dez) boca de PERGUNTA do Elam: retângulo EM PÉ sólido (as outras peças da boca somem)
     const bv = e.bocaV || 0;
-    bocaPerg.scale.set(0.085 * bv + 0.0001, 0.15 * bv + 0.0001, 0.03);
-    bocaPerg.position.y = -0.01;
+    const bw = e.bocaVW ?? 0.085, bh = e.bocaVH ?? 0.15;
+    bocaPerg.scale.set(bw * bv + 0.0001, bh * bv + 0.0001, 0.03);
+    bocaPerg.position.y = e.bocaVY ?? -0.01;
     if (bv > 0) {
       for (const m of [bocaMeio, bocaDentro, cantoE, cantoD]) m.scale.multiplyScalar(bv > 0.3 ? 0.0001 : 1 - bv);
       boca.position.x *= 1 - bv;
