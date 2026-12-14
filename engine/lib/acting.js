@@ -14,7 +14,7 @@ const BASE = {
   blush: 0, tear: 0, shine: 0,
   tilt: 0, nod: 0, turn: 0,
   eyeL: 1, eyeR: 1, mx: 0, olhoY: 0, bocaQuad: 0, ladoSorriso: 0, onda: 0,
-  brX: 0, brY: 0, bocaV: 0, olhoTam: 1, olhoTamX: 1, olhoTamY: 1, bocaVW: 0.085, bocaVH: 0.15, bocaVY: -0.01, // (14/dez, Elam) brilho branco do olho deslocado (olhar pensando) e boca retângulo EM PÉ // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
+  brX: 0, brY: 0, bocaV: 0, olhoTam: 1, olhoTamX: 1, olhoTamY: 1, bocaVW: 0.085, bocaVH: 0.15, bocaVY: -0.01, bocaVA: 0, // (14/dez, Elam) brilho branco do olho deslocado (olhar pensando) e boca retângulo EM PÉ // abertura de cada olho (assimetria) e boca de lado (sorriso de canto)
 };
 
 export const EXPRESSOES = {
@@ -92,6 +92,16 @@ export const EXPRESSOES = {
   el_entende6: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: 0, bRr: 0, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.06, bocaVH: 0.1, bocaVY: 0.0 },
   el_entende7: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: -0.07, bRr: -0.07, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.06, bocaVH: 0.1, bocaVY: 0.0 },
   el_entende8: { olhoTamX: 0.62, olhoTamY: 0.8, bLy: 0.0, bRy: 0.0, bLr: 0, bRr: 0, brX: -0.075, brY: 0.045, bocaV: 1, bocaVW: 0.07, bocaVH: 0.12, bocaVY: 0.0 },
+  // (14/dez, v4) variações do 1º rosto de pergunta (o mais próximo, segundo o usuário): muda sobrancelha e brilho
+  el_perg1: { bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg2: { bLr: 0.12, bRr: 0.12, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg3: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg4: { bLr: 0.22, bRr: 0.05, bLy: 0.03, bRy: 0.075, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg5: { bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.04, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg6: { bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, brX: -0.035, brY: 0.02, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg7: { bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, brX: 0, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg8: { bLr: 0.12, bRr: 0.12, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.04, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_perg9: { bLr: 0, bRr: 0, bLy: 0.03, bRy: 0.03, brX: -0.08, brY: -0.04, bocaVA: 1, eye: 0.95, smile: 0 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro

@@ -607,6 +607,14 @@ export function construir(THREE, kit) {
       for (const m of [bocaMeio, bocaDentro, cantoE, cantoD]) m.scale.multiplyScalar(bv > 0.3 ? 0.0001 : 1 - bv);
       boca.position.x *= 1 - bv;
     }
+    // (14/dez) boca em pé do 1º teste (contorno + "dentro"), a que o usuário achou mais próxima: e.bocaVA
+    const va = e.bocaVA || 0;
+    if (va > 0) {
+      bocaMeio.scale.set(0.055 * va + 0.0001, 0.1 * va + 0.0001, 0.03); bocaMeio.position.y = 0; bocaMeio.rotation.z = 0;
+      bocaDentro.scale.set(0.03 * va + 0.0001, 0.07 * va + 0.0001, 0.031); bocaDentro.position.y = 0; bocaDentro.rotation.z = 0;
+      for (const c of [cantoE, cantoD]) c.scale.set(0.0001, 0.0001, 0.03);
+      boca.position.x *= 1 - va;
+    }
     // boca 😯 (Elam): só um quadrado achatado, sem os cantos que formavam uma cruz
     const q = e.bocaQuad || 0;
     if (q > 0) {
