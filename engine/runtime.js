@@ -152,6 +152,14 @@ export async function iniciar(ep, canvas, base) {
       });
       // (14/dez, pedido do usuário: "muito rápido nas ações, seja mais devagar") — ritmo humano: rosto ~0,45–0,65 s, braços ~0,6–0,85 s
       acelera(te, 1, 0.45, 0.65);
+      // (14/dez, PREVALECE) o ROSTO do Elam não tem transição: a expressão nova aparece de uma vez (1 quadro),
+      // nada de boca "abrindo" ou sobrancelha subindo aos poucos. Os braços continuam com movimento.
+      if (window.ELAM_ROSTO_SUAVE !== true) {
+        te.forEach((k) => (k.transicao = 0.001));
+        // começa o vídeo JÁ com o rosto da 1ª fala dele (sem trocar no comecinho)
+        const i1 = te.findIndex((k, j) => j > 0);
+        if (i1 > 0 && te[i1].t < 0.8) { te[0] = { t: 0, v: te[i1].v }; te.splice(i1, 1); }
+      }
       acelera(tg, 50, 0.6, 0.85);
     }
     trilhasDialogo[id] = { te, tg, risos, to: trilhaOlhar(falas, id) };
