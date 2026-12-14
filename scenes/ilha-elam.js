@@ -514,7 +514,7 @@ export function construir(THREE, kit) {
   // (12/dez) ELAM_LUZ = "suave": luz difusa e macia (pedido do usuário com foto de referência): ambiente alto, sem contraluz forte,
   // sombras macias e fundo desfocado (foco no personagem)
   const SUAVE = !(typeof window !== "undefined" && window.ELAM_LUZ === "forte"); // ✅ padrão (13/dez): luz suave; "forte" = a antiga
-  root.add(new THREE.HemisphereLight(SUAVE ? 0xc0c4ff : CEU.hemi, SUAVE ? 0x3a3858 : 0x0e1220, SUAVE ? 1.0 : 0.42));
+  const hemiL = new THREE.HemisphereLight(SUAVE ? 0xc0c4ff : CEU.hemi, SUAVE ? 0x3a3858 : 0x0e1220, SUAVE ? 1.0 : 0.42); root.add(hemiL);
   // contraluz (rim) mais forte, vindo de trás pelos dois lados: contorna cabeça, cabelo, ombros e braços
   const lua = new THREE.DirectionalLight(0xa8bcff, SUAVE ? 0.5 : 2.0); lua.position.set(4, 5, -7); root.add(lua);
   const rim2 = new THREE.DirectionalLight(0xc6a8ff, SUAVE ? 0.3 : 1.3); rim2.position.set(-5, 4, -6); root.add(rim2);
@@ -527,6 +527,19 @@ export function construir(THREE, kit) {
   if (SUAVE) chave.shadow.radius = 8; chave.shadow.bias = -0.0005; chave.shadow.normalBias = 0.025; root.add(chave);
   const preench = new THREE.DirectionalLight(0xd8d0ff, SUAVE ? 0.7 : 0.22); preench.position.set(5, 2, 8); root.add(preench);
   const brilhoQuente = new THREE.PointLight(0xffc27a, SUAVE ? 1.0 : 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
+
+  // (14/dez) LUZ DE LUA no Elam: branca, leve, fria e macia, como luar ("lua" = suave; "lua2" = luar mais marcado de cima/lado)
+  const LUA = typeof window !== "undefined" && /^lua/.test(window.ELAM_LUZ || "");
+  if (LUA) {
+    const forte = window.ELAM_LUZ === "lua2";
+    chave.color.set(0xf2f5ff); chave.intensity = forte ? 2.8 : 2.1; chave.position.set(-3, 10, 3); chave.shadow.radius = forte ? 4 : 9;
+    foco.color.set(0xf6f8ff); foco.intensity = forte ? 3.0 : 4.0;
+    preench.color.set(0xe8eeff); preench.intensity = forte ? 0.2 : 0.5;
+    brilhoQuente.intensity = 0; // sem tom quente no rosto
+    lua.color.set(0xffffff); lua.intensity = forte ? 2.6 : 1.7; lua.position.set(3, 7, -6); // luar por trás: contorno branco no cabelo e ombros
+    rim2.color.set(0xe6ecff); rim2.intensity = forte ? 1.0 : 0.6;
+    hemiL.color.set(0xdfe5ff); hemiL.groundColor.set(0x2a2c48); hemiL.intensity = forte ? 0.75 : 1.05;
+  }
 
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
   function atualizar(t, { escalaPontos = 1 } = {}) {
