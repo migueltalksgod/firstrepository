@@ -20,6 +20,21 @@
 > ✅ **TÍTULO-GANCHO do Elam = estilo A "contorno" (13/dez/2026)**: 84 px, branco com contorno preto grosso + brilho escuro, palavra-chave em vermelho (`*palavra*`), para ler bem no céu escuro. Automático quando `marca:` tem "ELAM" (`estiloGancho` em `tools/build.mjs`; outros: `gancho_estilo: caixa|tarja`). A legenda das FALAS continua a de sempre (estilos `legenda:` contorno/caixa/vermelho existem só como opção, NÃO usar sem pedido).
 > ✅ **ELAM 14/dez/2026**: LUZ DE LUAR "A BEM LEVE" é o PADRÃO (a B foi achada estranha e descartada) — só um toque de luz branca/fria, pouco calor no rosto, contraluz de luar bem leve (`LUA` em `scenes/ilha-elam.js`; `luz: lua2` = a B marcada; `luz: forte`/`suave` = antigas). Fundo de estrelas BEM mais desfocado (DOF abertura 0.014, max 0.03 → estrelas viram bolinhas de bokeh, rosto nítido). ANIMAÇÃO RÁPIDA (`ELAM_RAPIDO`, runtime): expressões ~0,15–0,3 s, braços ~0,2–0,3 s, ~1 em 4 mudanças um pouco mais calma (nunca lento), piscadas curtas; pés no ritmo natural. Em TODA PERGUNTA do Elam ele vira a cabeça para o OUTRO lado (como quem tenta entender) e volta a olhar para Deus (giro rápido ~0,25 s).
 > ✅✅ **ELAM 14/dez/2026 (PREVALECE sobre o luar acima)**: o usuário VOLTOU para a LUZ QUENTE SUAVE (luar só com `luz: lua`/`lua2`); fundo POUCO desfocado (DOF abertura 0.005, max 0.012 — estrelas um pouco suaves, aprovado "perfeito" + "só mais um pouquinho"); 2ª ÁRVORE no lado ESQUERDO com luzinhas e LANTERNA pendurada num galho virado pro Elam (`arvore2` em `scenes/ilha-elam.js`, posição (-2.0, -3.4), `ARV2=x,z` para testar outra).
+> 🔴🔴 **ELAM v10 — ATUAÇÃO E CÂMERA (14/dez/2026, PREVALECE sobre tudo de cabeça/ritmo/ângulos acima; vale para TODOS os vídeos)**:
+> - Ritmo MAIS CALMO (o "rápido" foi achado rápido demais): rosto ~0,45–0,65 s, braços ~0,6–0,85 s (`acelera` em `engine/runtime.js`).
+> - REAÇÕES HUMANAS: enquanto Deus fala, se o roteiro não marca `{Elam: x}`, o rosto reage ao que é dito (`reacoesAuto`: atento/sorriso
+>   no começo; preocupação em palavras tristes; 😯 em "!"; pensativo em pergunta/falas longas; sorriso — ou comovido na última — em amor/perdão/sempre).
+> - Pernas: uma sobe e a outra desce, alternando, MAIS rápido e mais visível (`characters/miguel.js`, `sin(t·3.4)·0.07`).
+> - Cabeça SEMPRE DE FRENTE (sem cabeça de lado, sem virar na pergunta). O "pensar" está nos OLHOS.
+>   Exceção: no plano `altoDeus` ele olha pra Deus, cabeça virada pra esquerda/direita (alterna) e bem pra cima. (`window.ELAM_FRENTE=false` desliga.)
+> - PERGUNTA do Elam = `el_pensa` (automático em toda fala com "?"): brilho branco no canto ESQUERDO SUPERIOR dos olhos, boca RETÂNGULO EM PÉ,
+>   sobrancelhas "/ \". Pergunta SÉRIA (emoção preocupacao/tristeza/medo ou `(serio)`) = `el_serio`: brilho no lado esquerdo no meio do olho,
+>   boca = traço reto horizontal, sobrancelhas retas.
+> - Espanto/uau: NUNCA os dois braços lá em cima — UM braço sobe (até o peito) e o corpo vai pra TRÁS (`el_espanto`; `ELAM_GESTO`/`ELAM_GESTO_EXPR` em `acting.js`).
+> - Abertura `ganchoElam`: começa um pouco mais longe e vem num zoom DEVAGAR até bem perto (da barriga pra cima).
+> - 7 ângulos (`cameras/cameras.js`): `closePerto`, `deslizaFrente` (frontal: começa com o Elam no CANTO da tela e a câmera chega nele em ~1,4–2,6 s),
+>   `baixoCeu` (de baixo pra cima: ele + céu, rosto no terço de cima), `altoDeus` (de cima pra baixo, bem perto: ele olhando Deus + o chão),
+>   `corpoFixo`, `ladoElam`, `closeFixo2`. Teste: `entregas/teste-elam-v4.mp4`.
 > **Cenário do Elam = `scenes/ilha-elam.js`** (`cenario: ilha-elam`): mundinho REDONDO verde LISO (facetas bem sutis), estilo
 > 'liso, simples, não agressivo': POUCOS tufinhos de grama pequenos e macios (nada pontudo/enorme), árvore suave de copa redonda com luzinhas,
 > arbustos redondos e BAÚ liso (herdado do Miguel); SEM portal e SEM livros (removidos a pedido); a TERRA lá no fundo (sem planeta com anel); Elam senta numa PEDRA-SEIXO oval e lisa (diferente da referência); céu de galáxia roxo/azul profundo com brilho suave e estrelas desfocadas, as mesmas partículas amarelas e planetas facetados flutuando (verde, vinho, roxo com anel, alaranjado).
