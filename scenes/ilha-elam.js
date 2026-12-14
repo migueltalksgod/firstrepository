@@ -529,16 +529,17 @@ export function construir(THREE, kit) {
   const brilhoQuente = new THREE.PointLight(0xffc27a, SUAVE ? 1.0 : 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
 
   // (14/dez) LUZ DE LUA no Elam: branca, leve, fria e macia, como luar ("lua" = suave; "lua2" = luar mais marcado de cima/lado)
-  const LUA = typeof window !== "undefined" && window.ELAM_LUZ !== "forte" && window.ELAM_LUZ !== "suave"; // ✅ (14/dez) padrão do Elam = luar marcado (B)
+  const LUA = typeof window !== "undefined" && window.ELAM_LUZ !== "forte" && window.ELAM_LUZ !== "suave"; // ✅ (14/dez) padrão do Elam = luar A bem leve
   if (LUA) {
-    const forte = window.ELAM_LUZ !== "lua"; // "lua" = versão A (mais suave)
-    chave.color.set(0xf2f5ff); chave.intensity = forte ? 2.8 : 2.1; chave.position.set(-3, 10, 3); chave.shadow.radius = forte ? 4 : 9;
-    foco.color.set(0xf6f8ff); foco.intensity = forte ? 3.0 : 4.0;
-    preench.color.set(0xe8eeff); preench.intensity = forte ? 0.2 : 0.5;
-    brilhoQuente.intensity = 0; // sem tom quente no rosto
-    lua.color.set(0xffffff); lua.intensity = forte ? 2.6 : 1.7; lua.position.set(3, 7, -6); // luar por trás: contorno branco no cabelo e ombros
-    rim2.color.set(0xe6ecff); rim2.intensity = forte ? 1.0 : 0.6;
-    hemiL.color.set(0xdfe5ff); hemiL.groundColor.set(0x2a2c48); hemiL.intensity = forte ? 0.75 : 1.05;
+    // (14/dez) padrão = A BEM MAIS LEVE (pedido do usuário): só um toque de luar — branco e frio, sem exagero
+    const forte = window.ELAM_LUZ === "lua2";
+    chave.color.set(forte ? 0xf2f5ff : 0xf6f4fa); chave.intensity = forte ? 2.8 : 1.35; chave.position.set(-3, 10, 3); chave.shadow.radius = forte ? 4 : 9;
+    foco.color.set(0xf8f8ff); foco.intensity = forte ? 3.0 : 3.0;
+    preench.color.set(0xe6e8ff); preench.intensity = forte ? 0.2 : 0.65;
+    brilhoQuente.intensity = forte ? 0 : 0.35; // só um pouquinho de calor no rosto
+    lua.color.set(0xffffff); lua.intensity = forte ? 2.6 : 0.9; lua.position.set(3, 7, -6); // contorno de luar bem leve
+    rim2.color.set(0xe6ecff); rim2.intensity = forte ? 1.0 : 0.4;
+    hemiL.color.set(0xd4d8ff); hemiL.groundColor.set(0x33324f); hemiL.intensity = forte ? 0.75 : 1.0;
   }
 
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
