@@ -289,6 +289,13 @@ export async function iniciar(ep, canvas, base) {
           for (const f of falas) if (f.personagem === id && /\?\s*$/.test(f.texto || ""))
             perg = Math.max(perg, sm(f.fim - 1.3, f.fim - 0.5, t) * (1 - sm(f.fim + 0.6, f.fim + 1.4, t)));
           fala2.tilt += perg * 0.05; fala2.pitch -= perg * 0.03; // (v7) inclinação de pergunta bem sutil
+          // (14/dez, pedido do usuário) ao PERGUNTAR, ele vira a cabeça para o OUTRO lado, como quem tenta entender,
+          // e depois volta a olhar para onde Deus está (giro rápido, ~0,25 s para ir e para voltar)
+          for (const f of falas) if (f.personagem === id && /\?/.test(f.texto || "")) {
+            const dur = f.fim - f.inicio, a0 = f.inicio + Math.min(0.5, dur * 0.25), a1 = Math.min(f.fim - 0.25, a0 + Math.max(0.6, dur * 0.4));
+            const k = sm(a0, a0 + 0.25, t) * (1 - sm(a1, a1 + 0.28, t));
+            if (k > 0) { fala2.yaw += k * (-ladoD * 0.38 - fala2.yaw); fala2.pitch += k * 0.12; fala2.tilt += k * -ladoD * 0.09; }
+          }
           const ouve = { yaw: ladoD * 0.34, pitch: -0.27, tilt: 0 };
           // ouvindo: em falas longas de Deus, ele olha pro lado por um momento, tentando entender, e volta
           for (const f of falas) if (f.personagem !== id && f.fim - f.inicio > 4) {

@@ -529,9 +529,9 @@ export function construir(THREE, kit) {
   const brilhoQuente = new THREE.PointLight(0xffc27a, SUAVE ? 1.0 : 2.2, 6, 1.5); brilhoQuente.position.set(-1.2, 2.2, 1.6); root.add(brilhoQuente);
 
   // (14/dez) LUZ DE LUA no Elam: branca, leve, fria e macia, como luar ("lua" = suave; "lua2" = luar mais marcado de cima/lado)
-  const LUA = typeof window !== "undefined" && /^lua/.test(window.ELAM_LUZ || "");
+  const LUA = typeof window !== "undefined" && window.ELAM_LUZ !== "forte" && window.ELAM_LUZ !== "suave"; // ✅ (14/dez) padrão do Elam = luar marcado (B)
   if (LUA) {
-    const forte = window.ELAM_LUZ === "lua2";
+    const forte = window.ELAM_LUZ !== "lua"; // "lua" = versão A (mais suave)
     chave.color.set(0xf2f5ff); chave.intensity = forte ? 2.8 : 2.1; chave.position.set(-3, 10, 3); chave.shadow.radius = forte ? 4 : 9;
     foco.color.set(0xf6f8ff); foco.intensity = forte ? 3.0 : 4.0;
     preench.color.set(0xe8eeff); preench.intensity = forte ? 0.2 : 0.5;
@@ -604,7 +604,7 @@ export function construir(THREE, kit) {
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
     estilo: !(typeof window !== "undefined" && window.ELAM_LUZ === "forte")
-      ? { dof: { abertura: 0.006, max: 0.014 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
+      ? { dof: { abertura: 0.014, max: 0.03 }, ao: { raio: 0.6, forca: 0.5 }, grade: { contraste: 1.03, saturacao: 1.05, vinheta: 0.18 }, quente: 0.03 }
       : { ao: { raio: 0.6, forca: 0.9 }, grade: { contraste: 1.1, saturacao: 1.0, vinheta: 0.3 }, quente: 0.04 },
   };
 }
