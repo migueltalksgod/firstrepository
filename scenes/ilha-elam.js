@@ -39,6 +39,8 @@ export function construir(THREE, kit) {
     suave: { baixo: "vec3(0.20,0.25,0.62)", meio: "vec3(0.16,0.20,0.55)", alto: "vec3(0.08,0.10,0.34)", neb: "vec3(0.24,0.26,0.62)", v1: "vec3(0.40,0.38,0.85)", v2: "vec3(0.30,0.45,0.95)", brilho: "vec3(0.7,0.7,1.0)", hemi: 0xb8b8ff, mult: "0.55", estrelas: 4000 },
     // (13/dez) "classico": o MESMO degradê do céu do Miguel (ilha-flutuante) — violeta-índigo médio + névoa da mesma cor
     classico: { baixo: "vec3(0.05,0.04,0.16)", meio: "vec3(0.12,0.08,0.36)", alto: "vec3(0.06,0.07,0.28)", neb: "vec3(0.14,0.09,0.38)", v1: "vec3(0.45,0.18,0.75)", v2: "vec3(0.2,0.3,0.95)", brilho: "vec3(0.5,0.4,0.9)", hemi: 0x8f86ff, nevoa: 0x1c1446, estrelas: 1800 },
+    // (14/dez) céu REAL: azul-marinho quase preto, Via Láctea esbranquiçada com poeira escura e MUITAS estrelas brancas
+    real: { baixo: "vec3(0.025,0.045,0.11)", meio: "vec3(0.012,0.022,0.065)", alto: "vec3(0.002,0.006,0.025)", neb: "vec3(0.03,0.05,0.12)", v1: "vec3(0.50,0.52,0.62)", v2: "vec3(0.30,0.40,0.70)", brilho: "vec3(0.95,0.95,1.0)", hemi: 0x7d8fd0, nevoa: 0x060b1c, estrelas: 24000, real: true },
     // (14/dez) AZUL-ESCURO estrelado (teste pedido): azul-marinho profundo, névoa azul, muitas estrelas
     azulescuro: { baixo: "vec3(0.03,0.06,0.17)", meio: "vec3(0.04,0.08,0.24)", alto: "vec3(0.01,0.025,0.10)", neb: "vec3(0.06,0.13,0.32)", v1: "vec3(0.22,0.42,0.90)", v2: "vec3(0.35,0.65,1.0)", brilho: "vec3(0.55,0.75,1.0)", hemi: 0x7d9cff, nevoa: 0x0b1634, estrelas: 3500 },
     azulnoite: { baixo: "vec3(0.03,0.07,0.2)", meio: "vec3(0.04,0.1,0.28)", alto: "vec3(0.01,0.03,0.12)", neb: "vec3(0.05,0.16,0.34)", v1: "vec3(0.2,0.5,0.9)", v2: "vec3(0.3,0.85,0.95)", brilho: "vec3(0.5,0.9,1.0)", hemi: 0x6f98f0 },
@@ -430,6 +432,19 @@ export function construir(THREE, kit) {
           c += faixa * smoothstep(0.62, 0.9, nuv2) * ${CEU.brilho} * 0.35;
           c += vec3(0.08,0.05,0.14) * smoothstep(0.6, 0.95, nuv2) * 0.4;
           c *= ${CEU.mult || "1.0"}; // escurece o céu inteiro (paletas "noite")
+          ${CEU.real ? `
+          // Via Láctea "de verdade": nuvem esbranquiçada com faixas de poeira escura + poeira de estrelas no próprio céu
+          float pe = fbm(d * 14.0 + 3.0);
+          c *= 1.0 - faixa * smoothstep(0.5, 0.72, pe) * 0.55;
+          float fx2 = exp(-pow(dot(d, eixo) / 0.12, 2.0));
+          c += fx2 * vec3(0.10,0.10,0.13) * fbm(d * 22.0);
+          for (int k = 0; k < 3; k++) {
+            float S = k == 0 ? 180.0 : (k == 1 ? 360.0 : 700.0);
+            vec3 p = d * S; vec3 ci = floor(p); float hh = h(ci);
+            float lim = k == 0 ? 0.985 : (k == 1 ? 0.97 : 0.94) - faixa * 0.08;
+            if (hh > lim) { vec3 o = vec3(h(ci+1.3), h(ci+2.7), h(ci+4.1)) * 0.6 + 0.2; float r2 = dot(fract(p) - o, fract(p) - o);
+              c += vec3(0.9,0.93,1.0) * exp(-r2 * (k == 0 ? 90.0 : 140.0)) * (k == 0 ? 0.9 : (k == 1 ? 0.6 : 0.4)); }
+          }` : ""}
           gl_FragColor = vec4(c, 1.0);
         }`,
     })
@@ -441,11 +456,20 @@ export function construir(THREE, kit) {
   const NE = CEU.estrelas || (CEU.mult ? 3600 : 2400); // mais estrelas (12/dez)
   const pos = new Float32Array(NE * 3), tam = new Float32Array(NE), fase = new Float32Array(NE), corE = new Float32Array(NE * 3);
   const paleta = [[1, 1, 1], [0.85, 0.85, 1], [0.95, 0.9, 1], [0.85, 0.75, 1]];
+  const EIXO = new THREE.Vector3(0.55, 0.35, 0.75).normalize();
+  const paletaReal = [[1, 1, 1], [1, 1, 1], [0.88, 0.92, 1], [1, 0.96, 0.9]];
   for (let i = 0; i < NE; i++) {
-    const u = r() * 2 - 1, a = r() * 6.283, s = Math.sqrt(1 - u * u);
-    pos.set([Math.cos(a) * s * 250, u * 250, Math.sin(a) * s * 250], i * 3);
-    tam[i] = r() < 0.18 ? 14 + r() * 14 : 4 + r() * 5; fase[i] = r() * 50;
-    corE.set(paleta[Math.floor(r() * paleta.length)], i * 3);
+    let u, a, s, x, y, z;
+    for (let tent = 0; tent < 30; tent++) { // céu real: ~45% das estrelas concentradas na faixa da Via Láctea
+      u = r() * 2 - 1; a = r() * 6.283; s = Math.sqrt(1 - u * u); x = Math.cos(a) * s; y = u; z = Math.sin(a) * s;
+      if (!CEU.real || i > NE * 0.45) break;
+      const dd = x * EIXO.x + y * EIXO.y + z * EIXO.z; if (Math.exp(-Math.pow(dd / 0.2, 2)) > r()) break;
+    }
+    pos.set([x * 250, y * 250, z * 250], i * 3);
+    if (CEU.real) { const q = r(); tam[i] = q < 0.02 ? 9 + r() * 7 : q < 0.15 ? 3.5 + r() * 3 : 1.6 + r() * 1.8; }
+    else tam[i] = r() < 0.18 ? 14 + r() * 14 : 4 + r() * 5;
+    fase[i] = r() * 50;
+    corE.set((CEU.real ? paletaReal : paleta)[Math.floor(r() * 4)], i * 3);
   }
   const ge = new THREE.BufferGeometry();
   ge.setAttribute("position", new THREE.BufferAttribute(pos, 3));
@@ -456,7 +480,7 @@ export function construir(THREE, kit) {
     transparent: true, depthWrite: false, fog: false, blending: THREE.AdditiveBlending,
     uniforms: { uT: { value: 0 }, uEsc: { value: 1 } },
     vertexShader: `attribute float tam; attribute float fase; attribute vec3 cor; uniform float uT; uniform float uEsc; varying vec3 vC; varying float vA;
-      void main(){ vC = cor; vA = 0.55 + 0.45*sin(uT*1.7 + fase); gl_PointSize = tam * uEsc; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+      void main(){ vC = cor; vA = ${CEU.real ? "0.8 + 0.2*sin(uT*1.3 + fase)" : "0.55 + 0.45*sin(uT*1.7 + fase)"}; gl_PointSize = tam * uEsc; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
     fragmentShader: `varying vec3 vC; varying float vA;
       void main(){ vec2 q = gl_PointCoord - 0.5; float a = exp(-dot(q,q) * 22.0); gl_FragColor = vec4(vC * vA * a * 2.6, 1.0); }`,
   });
