@@ -127,6 +127,10 @@ REACOES.forEach((n, i) => {
     olhar(V(0.35, 2.0, 4.6), V(0, 1.55, -0.42), 40, 700, 900); compor(estudio, 700, 900, 1.0).render();
   };
 });
+for (let i = 1; i <= 9; i++) window.TOMADAS["p3v-" + i] = () => {
+  mE.atualizar(1, { e: expressao("el_p3v" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
+  olhar(V(0.0, 2.55, 4.2), V(0, 2.1, -0.42), 34, 700, 800); compor(estudio, 700, 800, 1.0).render();
+};
 for (let i = 1; i <= 9; i++) window.TOMADAS["perg-" + i] = () => {
   mE.atualizar(1, { e: expressao("el_perg" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
   olhar(V(0.0, 2.55, 4.2), V(0, 2.1, -0.42), 34, 700, 800); compor(estudio, 700, 800, 1.0).render();

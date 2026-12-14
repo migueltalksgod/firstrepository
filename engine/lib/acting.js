@@ -102,6 +102,16 @@ export const EXPRESSOES = {
   el_perg7: { bLr: 0.22, bRr: 0.22, bLy: 0.05, bRy: 0.05, brX: 0, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
   el_perg8: { bLr: 0.12, bRr: 0.12, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.04, bocaVA: 1, eye: 0.95, smile: 0 },
   el_perg9: { bLr: 0, bRr: 0, bLy: 0.03, bRy: 0.03, brX: -0.08, brY: -0.04, bocaVA: 1, eye: 0.95, smile: 0 },
+  // (14/dez, v5) variações da nº 3 (sobrancelhas retas) — escolhida pelo usuário
+  el_p3v1: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v2: { bLr: 0, bRr: 0, bLy: 0.03, bRy: 0.03, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v3: { bLr: 0, bRr: 0, bLy: 0.075, bRy: 0.075, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v4: { bLr: -0.07, bRr: -0.07, bLy: 0.045, bRy: 0.045, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v5: { bLr: 0.07, bRr: 0.07, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v6: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.092, brY: 0.03, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v7: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: -0.015, bocaVA: 1, eye: 0.95, smile: 0 },
+  el_p3v8: { bLr: 0, bRr: 0, bLy: 0.05, bRy: 0.05, brX: -0.08, brY: 0.015, bocaVA: 1.35, eye: 0.95, smile: 0 },
+  el_p3v9: { bLr: 0, bRr: 0, bLy: 0.04, bRy: 0.04, brX: -0.08, brY: 0.015, olhoTam: 0.88, bocaVA: 1, eye: 0.95, smile: 0 },
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
