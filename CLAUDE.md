@@ -28,7 +28,7 @@
 > - Cabeça SEMPRE DE FRENTE (sem cabeça de lado, sem virar na pergunta). O "pensar" está nos OLHOS.
 >   Exceção: no plano `altoDeus` ele olha pra Deus, cabeça virada pra esquerda/direita (alterna) e bem pra cima. (`window.ELAM_FRENTE=false` desliga.)
 > - PERGUNTA do Elam = `el_pensa` (automático em toda fala com "?"): brilho branco no canto ESQUERDO SUPERIOR dos olhos, boca = retângulo EM PÉ com contorno (`bocaVA`),
->   sobrancelhas RETAS levemente franzidas pra dentro (✅ escolhido 14/dez: folha `entregas/elam-rosto-pergunta-3-variacoes.jpg`, nº 4). Pergunta SÉRIA (emoção preocupacao/tristeza/medo ou `(serio)`) = `el_serio`: brilho no lado esquerdo no meio do olho,
+>   sobrancelhas RETAS levemente franzidas pra dentro (✅ escolhido 14/dez: folha `entregas/elam-rosto-pergunta-3-variacoes.jpg`, nº 4). É SÓ o rosto de ENTRADA da dúvida: quando Deus responde (corte com troca de ângulo) ele volta ao rosto normal na hora do corte. Pergunta SÉRIA (emoção preocupacao/tristeza/medo ou `(serio)`) = `el_serio`: brilho no lado esquerdo no meio do olho,
 >   boca = traço reto horizontal, sobrancelhas retas.
 > - Espanto/uau: NUNCA os dois braços lá em cima — UM braço sobe (até o peito) e o corpo vai pra TRÁS (`el_espanto`; `ELAM_GESTO`/`ELAM_GESTO_EXPR` em `acting.js`).
 > - Abertura `ganchoElam`: começa um pouco mais longe e vem num zoom DEVAGAR até bem perto (da barriga pra cima).

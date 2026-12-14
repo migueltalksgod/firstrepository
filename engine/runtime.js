@@ -83,6 +83,12 @@ export async function iniciar(ep, canvas, base) {
           if (!e || ["curioso", "pensativo", "neutro", "atento", "duvida", "confuso"].includes(e)) e = "el_pensa";
           else if (["preocupacao", "tristeza", "medo", "desconfiado", "determinacao"].includes(e)) e = "el_serio";
           nPerg++;
+          // (14/dez) o rosto de dúvida é só na ENTRADA da pergunta: quando Deus responde (corte com troca de ângulo),
+          // ele volta ao rosto normal na hora do corte
+          if (prox && prox.personagem !== id) {
+            const silencio = prox.inicio - 0.25 - (f.fim + 0.1) >= 1.0; // com silêncio, o diretor corta logo no fim da fala
+            te.push({ t: silencio ? f.fim + 0.1 : Math.max(f.fim + 0.05, prox.inicio - 0.25), v: expressao("atento"), transicao: 0.12, corte: true });
+          }
         }
         if (e) te.push({ t: Math.max(0.001, f.inicio - 0.18), v: expressao(e), transicao: elam ? 0.6 : undefined });
         // ELAM (12/dez/2026): troca de expressão DURANTE a fala (nas pausas entre frases, ou a cada ~2,6 s),
@@ -140,6 +146,7 @@ export async function iniciar(ep, canvas, base) {
     if ((window.ELAM_BONECO || "c") !== "miguel" && window.ELAM_RAPIDO !== false) {
       const h = (k) => { const x = Math.sin(k * 127.1 + 7.7) * 43758.5; return x - Math.floor(x); };
       const acelera = (lista, base, min, max) => lista.forEach((k, i) => {
+        if (k.corte) return; // troca no corte de câmera: rápida (ninguém vê a transição)
         const calmo = h(i + base) < 0.25; // ~1 em 4 mudanças é um pouco mais calma
         k.transicao = calmo ? max + 0.15 + h(i + base + 0.5) * 0.1 : Math.min(max, Math.max(min, (k.transicao ?? 0.5) * 0.9));
       });
