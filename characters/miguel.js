@@ -534,7 +534,7 @@ export function construir(THREE, kit) {
       const pp = pose?.pernas?.[i];
       p.coxa.rotation.x = pp ? pp.coxa : PERNA_ESTICADA.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
       p.joelho.rotation.x = pp ? pp.joelho : PERNA_ESTICADA.joelho;
-      if (olhar.elamMov && !pp) {
+      if ((olhar.elamMov || VAR) && !pp) { // (15/dez) o Elam mantém SÓ este movimento próprio: pés alternando
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
         p.coxa.rotation.x += Math.sin(t * 3.4) * p.lado * 0.07; // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível

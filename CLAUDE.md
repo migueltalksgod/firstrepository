@@ -25,6 +25,7 @@
 > boca, sobrancelhas, braços, olhar (`trilhaOlhar`), posição sentado (rotY 0), zooms, ângulos e diretor de câmera (`gancho`, `close`, `close2`,
 > `medio`, `contraplongee`, `perfil`, `alto`, `lento`, `afastar`). Todo o "jeito próprio" do Elam (ELAM_MOV, rosto de pergunta, reações
 > automáticas, ritmo, rosto sem transição, ângulos de frente, expressões removidas etc.) fica DESLIGADO — só volta com `window.ELAM_COMO_MIGUEL = false`.
+> EXCEÇÃO (15/dez): o único movimento próprio que fica é o dos PÉS (um sobe e o outro desce, alternando, mais rápido).
 > Continua do Elam só o VISUAL: boneco variante "c", cabelo, cores, cenário `ilha-elam`, câmera recuada 30% (`ELAM_CAM`, por ele ser maior), gancho `puro`.
 > Gráficos: céu **`real`** (azul-marinho quase preto, Via Láctea, ~24 mil estrelas brancas) QUASE NÍTIDO (DOF 0.002/0.005) = PADRÃO.
 > 🔴🔴 **ELAM v10 — ATUAÇÃO E CÂMERA (14/dez/2026, PREVALECE sobre tudo de cabeça/ritmo/ângulos acima; vale para TODOS os vídeos)**:
