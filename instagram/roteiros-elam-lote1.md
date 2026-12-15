@@ -1,4 +1,4 @@
-# ELAM & GOD — lote 1, v2 (5 roteiros com 4–5 lições profundas cada)
+# ELAM & GOD — lote 1, v3 (5 lições + frases filosóficas/parábolas em cada roteiro)
 
 Regras seguidas: modelo campeão (8 partes), 1ª fala = pergunta inteligente e simples, gancho na tela = outra
 pergunta curta (loop aberto), Elam chama Deus de "Dad", personagens 100% novos, detalhe plantado no começo e
@@ -23,6 +23,8 @@ personagens feitos com o mesmo boneco do Elam mudando só cabelo/roupa/cor) — 
 4. Orar pelos outros é amar em voz alta (a linha escondida do Theo).
 5. Oração não muda o que Deus sabe — muda quem você se torna.
 
+**Frase-parábola:** "Whoever talks to Me in the sunshine grows roots. Whoever only calls Me in the storm… has nothing to hold on to." (Quem fala comigo no sol cria raízes; quem só me chama na tempestade não tem onde se segurar.)
+
 ```
 Elam (curioso): Dad… if You already know everything I need… why do I have to pray?
 Deus: (risos) You're thinking about Theo's notebook.
@@ -33,6 +35,7 @@ Deus: Jesus used to climb a mountain and pray all night long.
 Deus: And He knew My plans better than anyone… because He is God.
 Elam (surpresa): Then why did He pray?
 Deus: Because prayer was never information, Elam. It's home. He just didn't want to spend a night away from home.
+Deus: Whoever talks to Me in the sunshine grows roots. Whoever only calls Me in the storm… has nothing to hold on to.
 [cena: elam-estrada-cego]
 Deus: One day, a blind man shouted for Jesus by the road. Everyone could see what he needed.
 Deus: And Jesus asked: "What do you want Me to do for you?"
@@ -69,12 +72,15 @@ Deus: Prayer doesn't change what I know, Elam… It changes who you become.
 4. Deus manda ajuda por pessoas: médico, remédio, amigos são mãos dEle (o anjo que fortaleceu Jesus).
 5. Fé não é sentir o sol, é regar no escuro — e quem está bem é enviado como resposta.
 
+**Frases-parábola:** "A candle that flickers is still a candle. And I never blow out what is weak… I cover it with My hands." (Isaías 42:3) · "Whoever has Me, holds on to Me. And I don't leave when the sadness comes. I stay."
+
 ```
 Elam (preocupacao): Dad… if You can heal anything… why do people who believe in You still get sick inside?
 Deus: You're asking about Mr. Harris.
 Elam (tristeza): He used to sing the loudest at church. Now his curtains are always closed.
 Elam (pensativo): Someone at church said it's because his faith got weak.
 Deus: That's not true, Elam. Sadness that heavy isn't a lack of faith. It's a wound.
+Deus: A candle that flickers is still a candle. And I never blow out what is weak… I cover it with My hands.
 [cena: elam-deserto-arvore]
 Deus: Once, one of My greatest prophets ran into the desert, sat under a tree… and said he didn't want to live anymore.
 Elam (medo): And You were angry at him?
@@ -84,6 +90,7 @@ Deus: My first answer to a tired heart wasn't a sermon. It was care. Taking care
 Deus: And the night before the cross, Jesus said: "My soul is exceeding sorrowful, even unto death."
 Elam (surpresa): Jesus felt like that?
 Deus: He did. So nobody who feels that way would ever be alone inside it.
+Deus: Whoever has Me, holds on to Me. And I don't leave when the sadness comes. I stay.
 Deus: And I sent an angel to strengthen Him. I still send help… doctors, medicine, friends. They're My hands.
 [cena: ilha-elam]
 Elam (pensativo): But how can I know if Mr. Harris still has faith?
@@ -113,6 +120,8 @@ Deus: …and the hand holding it is yours.
 4. A culpa é um alarme para voltar para casa — não uma casa para morar.
 5. Lembrar não é ser condenado: a lembrança vira gentileza, e quem foi perdoado vira cura para quem foi ferido.
 
+**Frase-parábola:** "A scar isn't a wound that's still open. It's proof that something healed." (Cicatriz não é ferida aberta; é a prova de que algo sarou.)
+
 ```
 Elam (tristeza): Dad… if You already forgave me… why do I still feel guilty?
 Deus: Because of the reading in class. With Ivy.
@@ -135,6 +144,7 @@ Elam (pensativo): But why does it still hurt?
 Deus: Guilt is like an alarm. It rang so you'd come home. You came home. Now turn it off.
 Elam (comovido): So I have to forget it?
 Deus: No. Remembering isn't the same as being condemned. Remember… and become gentle.
+Deus: A scar isn't a wound that's still open, Elam. It's proof that something healed.
 [cena: elam-sala-leitura]
 Deus: Tomorrow, Ivy will try to read out loud again. And she'll look for one face that won't laugh.
 [cena: ilha-elam]
@@ -157,6 +167,8 @@ Deus: I'm turning it into that face.
 4. O silêncio de Deus não é ausência: é o professor de natação que dá um passo atrás para você aprender a boiar, sem tirar os olhos.
 5. Deus responde por coisas pequenas e por pessoas — às vezes com um cobertor em vez de uma voz.
 
+**Frases-parábola:** "The night doesn't mean the sun is gone. It just means you're on the other side of it… for a while." · "A seed in the dark ground feels buried. But it isn't buried… it's planted."
+
 ```
 Elam (preocupacao): Dad… if You're everywhere… why do You feel so far away when someone's hurting?
 Deus: You're thinking about Leo.
@@ -167,6 +179,7 @@ Deus: Once, two friends walked home crying, because they thought Jesus was gone 
 Deus: And Jesus was walking right beside them. The whole way. They just didn't recognize Him.
 Elam (surpresa): He was right there?
 Deus: Closer than ever. Feeling far isn't the same as being far.
+Deus: The night doesn't mean the sun is gone. It just means you're on the other side of it… for a while.
 [cena: elam-cruz-longe]
 Deus: And on the cross, Jesus cried out: "My God, My God, why hast Thou forsaken Me?"
 Elam (choro): Jesus felt alone too?
@@ -176,6 +189,7 @@ Deus: And listen to what He said, even then: "MY God." An honest cry is still a 
 Elam (pensativo): Then why do You stay so quiet?
 Deus: When you learn to swim, the teacher steps back a little… so you learn to float.
 Deus: But he never takes his eyes off you. Not for one second. My silence is never My absence.
+Deus: A seed in the dark ground feels buried. But it isn't buried, Elam… it's planted.
 Elam (curioso): So… where were You last night?
 [cena: elam-hospital-noite]
 Deus: Leo said nothing happened. Only a nurse came in at three in the morning… with a warm blanket.
@@ -202,6 +216,8 @@ Deus: Sometimes… I answer with a blanket instead of a voice.
 4. Junto com um "não", Deus dá graça: "My grace is sufficient for thee" — a força dEle cabe nos lugares fracos.
 5. O seu "não" pode ser o "sim" de outra pessoa: os planos de Deus cuidam de todo mundo ao mesmo tempo.
 
+**Frase-parábola:** "A gardener who cuts a branch isn't hurting the tree. He's making room for fruit." (João 15:2 — o jardineiro que poda abre espaço para o fruto.)
+
 ```
 Elam (tristeza): Dad… if You love me… why do You say no to the things I pray for?
 Deus: You prayed for Max to stay.
@@ -216,6 +232,7 @@ Elam (pensativo): So a no can be… love?
 Deus: When a little boy asks for candy right before dinner, a good mother says no.
 Deus: Not because she doesn't love him. She can see dinner. He can only see the candy.
 Deus: (risos) I can see the whole table, Elam.
+Deus: A gardener who cuts a branch isn't hurting the tree. He's making room for fruit.
 [cena: ilha-elam]
 Elam (tristeza): But it still hurts.
 Deus: I know. And I never say no without holding you.
