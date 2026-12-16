@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [warmly] Não, Ílam. Eu nunca durmo.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

@@ -1,0 +1,14 @@
+{
+ "_padrao": {
+  "modelo": "eleven_v4",
+  "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+  "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "CstacWqMhJQlnfLPxRG4" }
+ },
+ "fala01": "[curious] Pai… o Senhor dorme?",
+ "fala02": "[chuckles softly] [warmly] Não, Ílam. Eu nunca durmo.",
+ "fala03": "[excited] Sério? Nem um cochilo?",
+ "fala04": "[warmly] Nem um. [short pause] [gently] Eu fico acordado cuidando de você… a noite inteira.",
+ "fala05": "[thoughtful] Então quando eu tenho pesadelo…",
+ "fala06": "[happy] o Senhor já tá lá.",
+ "fala07": "[calmly] [with quiet authority] Sempre."
+}

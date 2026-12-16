@@ -28,6 +28,7 @@
 > EXCEÇÃO (15/dez): o único movimento próprio que fica é o dos PÉS (um sobe e o outro desce, alternando, mais rápido).
 > Continua do Elam só o VISUAL: boneco variante "c", cabelo, cores, cenário `ilha-elam`, câmera recuada 30% (`ELAM_CAM`, por ele ser maior), gancho `puro`.
 > Cenário (16/dez): SEM ÁRVORES na ilha do Elam (as duas e as luzes das lanternas; `window.ELAM_ARVORES = true` traz de volta).
+> (16/dez) Corpo do Elam virado de FRENTE pra câmera (rotY −0,3 em todos os cenários). 3 cenários novos em teste (mesmo céu/luz/acabamento da ilha via `scenes/_elam-palco.js`): `elam-telhado` (telhado da casa à noite, vizinhança com janelas acesas), `elam-pier` (ponta do píer sobre lago com estrelas refletidas, lanterna e barquinho), `elam-colina` (colina com fardo de feno, flores e vaga-lumes ao entardecer) — `entregas/elam-3-cenarios.jpg`.
 > Gráficos: céu **`real`** (azul-marinho quase preto, Via Láctea, ~24 mil estrelas brancas) QUASE NÍTIDO (DOF 0.002/0.005) = PADRÃO.
 > 🔴🔴 **ELAM v10 — ATUAÇÃO E CÂMERA (14/dez/2026, PREVALECE sobre tudo de cabeça/ritmo/ângulos acima; vale para TODOS os vídeos)**:
 > - Ritmo MAIS CALMO (o "rápido" foi achado rápido demais): rosto ~0,45–0,65 s, braços ~0,6–0,85 s (`acelera` em `engine/runtime.js`).

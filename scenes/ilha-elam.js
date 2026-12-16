@@ -653,7 +653,7 @@ export function construir(THREE, kit) {
       estrela: V(2.2, 1.4, -1.0),
       lanterna: V(-1.2, 2.2, 1.6),
     },
-    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: (typeof window !== "undefined" && window.ELAM_COMO_MIGUEL === false) ? -0.38 : 0 } }, // (14/dez) mesma posição do Miguel // Elam virado para a esquerda (lado contrário à árvore)
+    lugares: { principal: { pos: [0, 0.62, -0.42], rotY: (typeof window !== "undefined" && window.ELAM_COMO_MIGUEL === false) ? -0.38 : -0.3 } }, // (16/dez) corpo virado de FRENTE pra câmera // Elam virado para a esquerda (lado contrário à árvore)
     nevoa: { cor: CEU.nevoa ?? 0x05060f, densidade: CEU.nevoa ? 0.012 : 0.01 },
     // acabamento de imagem: sombreamento de contato (AO), contraste, vinheta e um toque quente
     // (12/dez) o usuário preferiu as cores FORTES de antes (o teste suave foi desfeito)
