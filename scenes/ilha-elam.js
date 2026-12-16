@@ -191,6 +191,9 @@ export function construir(THREE, kit) {
   arvore2.position.y -= 0.05;
   root.add(arvore2);
   const luzArvore2 = new THREE.PointLight(0xffa64a, 3.2, 5, 1.5); luzArvore2.position.set(POS2[0] + 0.7, 1.4, POS2[1] + 0.5); root.add(luzArvore2);
+  // (16/dez, pedido do usuário) SEM ÁRVORES no cenário do Elam (as duas somem junto com as luzes das lanternas).
+  // window.ELAM_ARVORES = true traz de volta.
+  if (!(typeof window !== "undefined" && window.ELAM_ARVORES)) { arvore.visible = false; arvore2.visible = false; luzArvore.visible = false; luzArvore2.visible = false; }
 
   // ---------------- arbustos redondos, cogumelos e um poste com lampião (tudo liso) ----------------
   const suaves = new THREE.Group();
