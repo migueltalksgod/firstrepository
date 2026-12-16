@@ -512,6 +512,14 @@ export function construir(THREE, kit) {
       // pedido do usuário: o pescoço quase não dobra para o lado (inclinação reduzida a 30%)
       e.tilt * (VAR && window.ELAM_JEITO ? 0.6 : 0.3) + Math.sin(t * 0.53 + 1) * 0.005
     );
+    if (VAR && !olhar.elamMov) {
+      // (16/dez) o Elam NUNCA fica parado: mesmo segurando uma reação (ex.: depois de uma surpresa, esperando a próxima fala)
+      // o tronco balança de leve e a cabeça respira um pouquinho
+      tronco.rotation.z = Math.sin(t * 0.5) * 0.03;
+      tronco.rotation.y = Math.sin(t * 0.37 + 0.6) * 0.045;
+      cabeca.rotation.x += Math.sin(t * 0.9 + 0.4) * 0.025;
+      cabeca.rotation.y += Math.sin(t * 0.43 + 1.1) * 0.04;
+    }
     if (olhar.elamMov) {
       cabeca.rotation.z += olhar.tilt || 0;
       // corpo se mexendo sempre, bem suave (balanço leve do tronco)
@@ -644,7 +652,7 @@ export function construir(THREE, kit) {
       }
       o.material = halo.get(o.material);
     });
-    if (typeof window !== "undefined") window.ELAM_CAM = 1.3;
+    if (typeof window !== "undefined") { window.ELAM_CAM = 1.3; if (window.ELAM_CAM_PERTO === undefined) window.ELAM_CAM_PERTO = 0.85; } // (16/dez) closes bem mais perto
     // (14/dez, PREVALECE) o Elam atua EXATAMENTE como o Miguel (corpo, rosto, olhos, boca, sobrancelhas, braços e câmeras).
     // O jeito próprio dele (ELAM_MOV etc.) só volta com window.ELAM_COMO_MIGUEL = false.
     if (typeof window !== "undefined" && window.ELAM_COMO_MIGUEL === false) window.ELAM_MOV = true; // movimentos do Elam (cabeça ao falar / parado ouvindo, pés e corpo) // câmeras da conversa recuam 30% (o Elam é maior)

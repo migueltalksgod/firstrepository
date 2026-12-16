@@ -415,7 +415,12 @@ export async function iniciar(ep, canvas, base) {
     if (p.tipo === "ganchoElam") uu = u;
     const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu, p);
     // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)
-    if (!p.fn && window.ELAM_CAM && m.tipo !== "acao") c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(window.ELAM_CAM));
+    // (16/dez) Elam: a ABERTURA e o final ficam na mesma distância do Miguel (recuo 1,3 por ele ser maior); os outros planos
+    // da conversa vêm BEM MAIS PERTO dele (ELAM_CAM_PERTO), pedido do usuário
+    if (!p.fn && window.ELAM_CAM && m.tipo !== "acao") {
+      const k = ["gancho", "afastar", "aberto"].includes(p.tipo) ? window.ELAM_CAM : (window.ELAM_CAM_PERTO ?? window.ELAM_CAM);
+      c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(k));
+    }
     const tre = tremor(t, m.tipo === "acao" ? 1.6 : 1);
     camera.position.copy(c.pos).add(new THREE.Vector3(tre.x, tre.y, 0));
     camera.fov = c.fov;

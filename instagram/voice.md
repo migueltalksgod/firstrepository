@@ -82,6 +82,17 @@
 > universal (Deus explica para todos); o Elam cita alguém que conhece só como EXEMPLO de como aquilo acontece (não é história dele nem da família);
 > o detalhe plantado nesse exemplo é colhido na frase final que arrepia.
 
+## MISSÃO DO PERFIL ELAM (dono do canal, 16/dez/2026)
+
+O trabalho é EVANGELÍSTICO: aproximar as pessoas de Deus usando como veia de conteúdo os problemas que acontecem na vida,
+para que a pessoa veja Deus em todos eles. Os vídeos nascem de PERGUNTAS.
+- A 1ª pergunta do Elam é simples, muito fácil de entender e profunda — a dúvida "ácida" que o cristão sente na pele.
+  Ex. campeão: um amigo/familiar que não aceita Jesus → "Dad, if You know everything, why did You create people who will never believe in You?"
+- O GANCHO da tela é outra pergunta, ligada mas diferente, que mantém a pessoa lendo. Ex.: "If God is love, why does *hell* exist?"
+- O FINAL é como o do copo d'água para a mãe (vídeo que fez as pessoas chorarem): conecta com algo do início/meio que aconteceu
+  e termina com o DETALHE de Deus — a mão dEle estava ali o tempo todo.
+- O que mais toca: alívio de culpa e de medo por quem a pessoa ama.
+
 ## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
 
 Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
