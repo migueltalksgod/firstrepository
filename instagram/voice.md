@@ -93,6 +93,16 @@ para que a pessoa veja Deus em todos eles. Os vídeos nascem de PERGUNTAS.
   e termina com o DETALHE de Deus — a mão dEle estava ali o tempo todo.
 - O que mais toca: alívio de culpa e de medo por quem a pessoa ama.
 
+## FORMATO DA 1ª PERGUNTA (dono do canal, 17/dez/2026 — o que funcionou nos vídeos MAIS virais)
+
+A 1ª fala do Elam é SEMPRE de um destes dois jeitos:
+1. **Direto e reto:** "Dad, {pergunta}?" — ex.: "Dad, if You know everything, why did You create people who will never believe in You?"
+2. **Pedindo licença:** "Dad, can I ask You something? {pergunta}?"
+
+Nos dois casos Deus responde RÁPIDO: nada de pausa longa depois da pergunta. Quando o Elam termina, passa ~1 segundo e já
+se ouve a voz de Deus (não usar `[pausa]` entre a 1ª pergunta e a 1ª resposta; no texto falado de Deus, nada de `[long pause]`
+ou reticências no começo da 1ª resposta).
+
 ## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
 
 Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.

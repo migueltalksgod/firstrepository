@@ -152,6 +152,7 @@ if (jobs.length) {
 // ---------- 4. linha do tempo ----------
 // teaser: <cena> <segundos> -> abre com uma cena rápida da história antes da conversa (formato dos reels que mais passaram da média)
 const TEASER = meta.teaser ? { id: meta.teaser.split(/\s+/)[0], dur: parseFloat(meta.teaser.split(/\s+/)[1] || "2") } : null;
+// (17/dez, regra do usuário) GAP_TROCA curto: depois da pergunta do Elam, ~1 s e já entra a voz de Deus — não aumentar
 const INICIO = 0.35 + (TEASER ? TEASER.dur : 0), GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
 let t = INICIO;
 falas.forEach((f, i) => {
