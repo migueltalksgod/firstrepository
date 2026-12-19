@@ -262,3 +262,13 @@ parecida com a de lá, reescrever.
 16. **Efeitos sonoros no roteiro**: marcar toda ação que faz barulho. Exemplos: coçar a cabeça, tosse fraca de desconversa
     com a mão na boca e uma inchada no corpo ("Eu oro todo dia, quer dizer… *(tosse)* quase todo dia"), páginas de livro,
     gole de água, porta, passos, bola, chuva. O som acontece no instante da ação.
+
+
+## PÚBLICO: ADULTOS DE 18 A 35 ANOS (19/dez/2026 — regra do usuário)
+Não é uma historinha de criança. É uma conversa simples e pura de uma criança com Deus em que um ADULTO se reconhece e
+encontra a resposta que procurava.
+- Cada situação do Elam é a versão infantil de uma dor adulta (ex.: esconder os cacos da xícara = esconder um erro de Deus;
+  a cadeira vazia na apresentação = pai ausente/abandono; a bateria em 1% = esgotamento e vício em tela).
+- A resposta de Deus tem que funcionar para o adulto sem precisar da criança: frases que um adulto de 25 anos salvaria e mandaria
+  para alguém.
+- Teste antes de aprovar: "um adulto de 18 a 35 anos se reconhece aqui? A última frase muda algo na vida dele?" Se não, reescrever.
