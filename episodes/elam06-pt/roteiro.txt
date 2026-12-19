@@ -27,7 +27,7 @@ Deus: Me responde… Quando você conheceu a Ava na escola… já sabia que ela 
 
 # a Ava ajuda o Elam a juntar os livros que caíram; os dois riem
 [cena: elam-escola-2]
-Elam (alegria): Sabia! Mas eu gosto dela… ela é tão legal.
+Elam (sorriso): Sabia… Mas eu gosto dela… ela é tão legal.
 
 # Ava bebê no berço; uma bola de luz (Deus) gira em volta dela
 [cena: elam-berco]

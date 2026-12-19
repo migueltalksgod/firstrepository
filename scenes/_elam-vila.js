@@ -11,6 +11,7 @@ export function casinha(THREE, kit, { cor = 0xe8cfa4, porta = 0x8a5a36, janelaAc
   const pt = new THREE.Group(); pt.add(em(rb(1.0, 1.5, 0.12, porta, 0.06), 0, 0.75, 0)); pt.add(em(cil(0.5, 0.5, 0.12, porta), 0, 1.5, 0, Math.PI / 2));
   pt.position.set(0, 0, 1.52); g.add(pt);
   const jan = em(rb(0.6, 0.6, 0.1, janelaAcesa ? 0xffd890 : 0x5a4a3a, 0.2, janelaAcesa ? { emissive: 0xffb860, emissiveIntensity: 1.2 } : {}), 1.1, 1.7, 1.52); g.add(jan);
+  g.scale.setScalar(1.8); // (19/dez) os personagens adultos têm ~3,5 de altura: casa proporcional (porta ~3,6)
   return { g, porta: pt, janela: jan };
 }
 export function palmeira(THREE, kit, x, z, esc = 1) {
@@ -18,7 +19,7 @@ export function palmeira(THREE, kit, x, z, esc = 1) {
   for (let i = 0; i < 5; i++) g.add(em(capsula(0.18 * esc, 0.55 * esc, 0x9a7048), Math.sin(i * 0.5) * 0.15 * esc, (0.4 + i * 0.7) * esc, 0, 0, 0, 0.08));
   for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2; g.add(em(bola(0.95 * esc, 0.22 * esc, 0.4 * esc, i % 2 ? 0x5a9a40 : 0x6aaa48), Math.cos(a) * 0.8 * esc, 3.7 * esc, Math.sin(a) * 0.8 * esc, 0, -a, -0.35)); }
   g.add(em(bola(0.35 * esc, 0.3 * esc, 0.35 * esc, 0x5a9a40), 0, 3.85 * esc, 0));
-  g.position.set(x, 0, z); return g;
+  g.position.set(x, 0, z); g.scale.setScalar(1.6); return g;
 }
 export function vilaElam(THREE, kit, { noite = false } = {}) {
   const root = new THREE.Group(); const { bola, rb, em } = pecas(THREE, kit);
