@@ -1,12 +1,171 @@
-# voice.md — Miguel's Library (@migueltalksgod)
+# voice.md — ELAM & GOD (perfil atual)
 
 > Lido por todas as skills /ig-*. Elas procuram em `~/.claude/instagram/voice.md`;
 > este arquivo do projeto é a cópia que fica salva. Em sessão nova:
 > `mkdir -p ~/.claude/instagram && cp instagram/voice.md ~/.claude/instagram/`
 >
-> Escrito a partir dos vídeos em inglês 1, 2, 3, 5 e 13 (en01, en02, en03, en05, en13) e das respostas do dono do canal.
+> 🔴 Reorganizado em 19/dez/2026: a PARTE 1 é o que vale para os roteiros do ELAM. A PARTE 2 é histórico da época do
+> Miguel e NÃO deve ser seguida nos vídeos do Elam quando conflitar com a Parte 1 (ex.: 2 a 2,5 min, 2–3 exemplos,
+> estrutura longa de 8 partes, "Father"). Na dúvida, vale a Parte 1.
 
 ---
+
+# PARTE 1 — ELAM (VALE AGORA)
+
+## Quem é o perfil
+- **ELAM & GOD**: animações curtas verticais (3D, cenários lisos) em que o menino **Elam** conversa com **Deus** (só voz).
+- **Vídeos 100% em inglês** (falas, vozes, legendas, gancho). Roteiros podem ser discutidos em português.
+- **Duração:** 180 a 320 palavras (~1min20 a 1min50).
+- **Voz:** Elam = Christopher; Deus = Will. Música de fundo = a trilha dos vídeos do Miguel (`musica-tema-suave.mp3`).
+
+## PÚBLICO: ADULTOS DE 18 A 35 ANOS (19/dez/2026 — regra do usuário)
+Não é uma historinha de criança. É uma conversa simples e pura de uma criança com Deus em que um ADULTO se reconhece e
+encontra a resposta que procurava.
+- Cada situação do Elam é a versão infantil de uma dor adulta (ex.: esconder os cacos da xícara = esconder um erro de Deus;
+  a cadeira vazia na apresentação = pai ausente/abandono; a bateria em 1% = esgotamento e vício em tela).
+- A resposta de Deus tem que funcionar para o adulto sem precisar da criança: frases que um adulto de 25 anos salvaria e mandaria
+  para alguém.
+- Teste antes de aprovar: "um adulto de 18 a 35 anos se reconhece aqui? A última frase muda algo na vida dele?" Se não, reescrever.
+
+## MISSÃO DO PERFIL ELAM (dono do canal, 16/dez/2026)
+
+O trabalho é EVANGELÍSTICO: aproximar as pessoas de Deus usando como veia de conteúdo os problemas que acontecem na vida,
+para que a pessoa veja Deus em todos eles. Os vídeos nascem de PERGUNTAS.
+- A 1ª pergunta do Elam é simples, muito fácil de entender e profunda — a dúvida "ácida" que o cristão sente na pele.
+  Ex. campeão: um amigo/familiar que não aceita Jesus → "Dad, if You know everything, why did You create people who will never believe in You?"
+- O GANCHO da tela é outra pergunta, ligada mas diferente, que mantém a pessoa lendo. Ex.: "If God is love, why does *hell* exist?"
+- O FINAL é como o do copo d'água para a mãe (vídeo que fez as pessoas chorarem): conecta com algo do início/meio que aconteceu
+  e termina com o DETALHE de Deus — a mão dEle estava ali o tempo todo.
+- O que mais toca: alívio de culpa e de medo por quem a pessoa ama.
+
+## FORMATO DA 1ª PERGUNTA (dono do canal, 17/dez/2026 — o que funcionou nos vídeos MAIS virais)
+
+A 1ª fala do Elam é SEMPRE de um destes dois jeitos:
+1. **Direto e reto:** "Dad, {pergunta}?" — ex.: "Dad, if You know everything, why did You create people who will never believe in You?"
+2. **Pedindo licença:** "Dad, can I ask You something? {pergunta}?"
+
+Nos dois casos Deus responde RÁPIDO: nada de pausa longa depois da pergunta. Quando o Elam termina, passa ~1 segundo e já
+se ouve a voz de Deus (não usar `[pausa]` entre a 1ª pergunta e a 1ª resposta; no texto falado de Deus, nada de `[long pause]`
+ou reticências no começo da 1ª resposta).
+
+- O Elam SEMPRE chama Deus de **"Dad"** (em português, "Pai"). O pai humano do Elam nunca é "Dad" ("my father"/"Elam's father").
+
+> 🔴 **ELAM (perfil novo, 13/dez/2026): o Elam SEMPRE chama Deus de "Dad"** (nunca "Father") — regra fixa, não muda.
+
+> 🔴 **ELAM — ABERTURA EM DUAS PERGUNTAS CONECTADAS (dono do canal, 13/dez/2026)**: a 1ª fala é uma pergunta INTELIGENTE e ÓBVIA, que todo mundo
+> já pensou, entendida em poucos segundos (ex.: "Dad, if You know everything, why do You create people who'll never believe in You?"). O GANCHO
+> na tela é OUTRA pergunta, um pouco mais ÁCIDA, ligada à falada (ex.: "If God is love, why does hell exist?"). Formato do campeão: a pergunta é
+> universal (Deus explica para todos); o Elam cita alguém que conhece só como EXEMPLO de como aquilo acontece (não é história dele nem da família);
+> o detalhe plantado nesse exemplo é colhido na frase final que arrepia.
+
+## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
+
+Deus fala como **Pai misericordioso** e, ao mesmo tempo, como o **Deus forte e único que pode tudo** — mas **nunca autoritário**.
+O poder dEle não aparece como imposição: aparece como **segurança e cuidado**. Ele pode tudo **para beneficiar aqueles que Ele ama**.
+
+- Sente-se: calma, firmeza, acolhimento, confiança total. Quem ouve sente que está seguro.
+- Nunca: ordem seca, bronca, frieza, ironia, tom de juiz ou de chefe.
+- No texto: frases curtas e seguras; promessas ditas com certeza ("Eu cuido.", "Eu fico."); o poder sempre ligado ao amor
+  ("Eu posso tudo… e uso isso a seu favor").
+- Tags do ElevenLabs (eleven_v4):
+  - abertura das falas: `[warmly] [like a merciful, loving father]`
+  - frases de poder/promessa: `[with gentle, confident strength]` ou `[calmly] [reassuring]`
+  - carinho: `[tenderly]` · explicação: `[patiently]` · risinho: `[chuckles softly]`
+  - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
+- Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
+
+## GUIA DE ESSÊNCIA (19/dez/2026 — aprovado pelo usuário)
+Tirado da leitura de 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Daqui se absorve só a
+ESSÊNCIA: estrutura, ritmo e tipo de recurso. 🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou
+piadas desses vídeos. Todo roteiro do Elam tem contexto, imagem central e frases próprias. Se um rascunho tiver uma fala
+parecida com a de lá, reescrever.
+
+1. **Abertura (1ª fala do Elam, 10 a 15 palavras)**: a pergunta grande direto ("Pai, por que…?") OU um pedido/pergunta de
+   criança concreto e um pouco engraçado que esconde a dor de verdade. Nunca uma afirmação.
+2. **1ª resposta de Deus (rápida, ~1 s depois)**: prova que Ele já sabe com um DETALHE específico, espirituoso e visual do
+   contexto (o lugar, o objeto, a hora). É o momento mais forte do vídeo. Curta.
+3. **Contexto do mundo do Elam**: escola, recreio, prova, trabalho, irmã, mãe, amigos. A dor é real, mas entra por um
+   detalhe pequeno e concreto (um bilhete, um caderno, uma tarefa).
+4. **Ping-pong rápido**: 20 a 30 trocas; o Elam fala com 3 a 10 palavras, jeito de criança ("ué", "né", "peraí", "tá");
+   ele interrompe Deus no meio da frase, e isso vira humor ou curiosidade.
+5. **Humor em todo vídeo**: Deus ri de 2 a 4 vezes (`[chuckles softly]`); o Elam entende algo errado de um jeito
+   engraçado; Deus brinca com carinho, nunca humilha. Uma graça boa nos primeiros 10 s.
+6. **UMA imagem central visual** do mundo do Elam que explica a ideia, de preferência nascida do próprio contexto (a
+   tarefa, o objeto, a brincadeira). Vira cena na animação e volta no final.
+7. **Uma história bíblica** simples e visual (Jesus pelo nome; os outros personagens sem nome, como "um rapaz", "um
+   pescador", "um rei"). O Elam comenta no meio e depois aplica a si mesmo ("igual eu…").
+8. **Uma objeção do Elam** que mantém a tensão ("então é só…?"); Deus fecha a brecha com uma frase curta.
+9. **1 ou 2 frases de Deus que viram citação**: curtas, com contraste (X faz isso; o amor faz aquilo).
+10. **Final = callback com virada**: a última fala (quase sempre de Deus) volta a um detalhe do começo e revela a mão de
+    Deus na própria vida do Elam ou reafirma quem ele é (filho amado). Tem que arrepiar ou fazer sorrir.
+11. **Temas que sempre voltam**: identidade (filho), intimidade em vez de religião, Jesus e a cruz como resposta final,
+    objeções grandes (filosofia, ciência, sofrimento) respondidas com analogias de criança.
+12. **Tom de Deus**: Pai misericordioso, forte e único, brincalhão e espirituoso, firme na verdade, nunca autoritário;
+    sem sermão longo.
+13. **Duração**: 180 a 320 palavras (~1min20 a 1min50). Mais curto e mais rápido que os primeiros roteiros do Elam.
+14. **Gancho na tela**: nos vídeos de referência o gancho muitas vezes é a própria pergunta. A regra atual do canal (gancho
+    ≠ 1ª pergunta) continua até o usuário decidir.
+
+15. **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, hospital,
+    cozinha, telhado…) e esse lugar ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
+16. **Efeitos sonoros no roteiro**: marcar toda ação que faz barulho. Exemplos: coçar a cabeça, tosse fraca de desconversa
+    com a mão na boca e uma inchada no corpo ("Eu oro todo dia, quer dizer… *(tosse)* quase todo dia"), páginas de livro,
+    gole de água, porta, passos, bola, chuva. O som acontece no instante da ação.
+
+## Regras que continuam valendo (de antes)
+- **Personagens bíblicos sem nome**, exceto **Jesus**, sempre pelo nome ("um rapaz", "um pescador", "um rei").
+- **Deus nunca sussurra**: não usar `[softly]`/`[whispers]`.
+- **Sem diminutivos** (EN: "little root", "tiny bit"; PT: "pouquinho", "raizinha") e **sem papo de terapia** ("validate your
+  feelings", "self-care", "safe space"). Deus é Deus, não psicólogo.
+- **Elam humilde e respeitoso**: pode mostrar tristeza ou frustração com moderação, nunca grita nem é sarcástico com Deus.
+- **Nunca** ameaça com medo ("you'll burn"), jargão de denominação ou gíria que envelhece rápido.
+- **Nunca reaproveitar** frases, histórias, personagens ou objetos dos vídeos de referência (Nilo): só a essência.
+
+## My positions
+
+Things we believe that part of the audience does not (where the best episodes come from):
+
+1. God is not a last resort for the final second; He wants to be home every day (en01).
+2. Death and suffering were never God's desire; He doesn't take the good or keep the bad
+   because of how good they are (en02).
+3. God doesn't need our worship; praise is the applause of people who were saved (en03).
+4. Being close to Jesus doesn't take the good things out of life; it takes away what
+   was stealing them (en01).
+5. Seeing miracles doesn't make people believe; God is near even when we can't see Him: in His Word,
+   in the relief after crying, in strength we didn't know we had (en05).
+6. You don't need to be perfect to be loved; you have value even while you're still learning to
+   improve. Don't compare yourself; you were made in a special and admirable way (en13).
+
+## Off limits
+
+- **Topics we do not post about:** any topic is allowed, BUT never name politicians
+  (no current or past political figures, parties or candidates by name).
+- **Names we cannot say publicly:** characters are fictional (Vitor, John, Lily, Lucas).
+- **Claims we do not make:** no promises of healing, prosperity or specific outcomes;
+  no medical advice.
+
+## Proof I can use
+
+The skills never invent numbers. The Instagram account is brand new: no posts, no
+views, no followers yet. So: no social proof, no "thousands of people…", no fake
+testimonials. Lead with the question and the story, not with results.
+(Update this section once real numbers and viewer comments exist.)
+
+## The ask
+
+- **Keyword CTA:** defined per product (each video series gets its own keyword).
+  When drafting, ask which product/keyword applies; if none, use the default ask.
+- **What the keyword sends them:** the matching video series (product).
+- **Where the link goes:** the product page for that series (set per product).
+- **Default ask (sugestão):** "Follow for the next question Miguel asks God" or
+  "Comment the question you'd ask God".
+
+---
+
+# PARTE 2 — HISTÓRICO (época do Miguel) — NÃO seguir no Elam quando conflitar com a Parte 1
+
+> Mantido só como referência (escrito a partir dos vídeos en01, en02, en03, en05 e en13 do Miguel). Ex.: o "modelo campeão" de 8 partes e a estrutura longa geravam vídeos de 2 a 2,5 min, com
+> vários exemplos e mais explicação; o Elam segue o GUIA DE ESSÊNCIA (curto, humor, uma imagem, uma história, callback).
 
 ## Who I am
 
@@ -74,36 +233,7 @@
 - **Pace:** ~160 words per minute (medido nos 3 vídeos: 166, 157, 158). Slow and
   natural, with pauses. Videos run about 2 to 2.5 minutes. Use `beats.py --wpm 160`.
 
-> 🔴 **ELAM (perfil novo, 13/dez/2026): o Elam SEMPRE chama Deus de "Dad"** (nunca "Father") — regra fixa, não muda.
-
-> 🔴 **ELAM — ABERTURA EM DUAS PERGUNTAS CONECTADAS (dono do canal, 13/dez/2026)**: a 1ª fala é uma pergunta INTELIGENTE e ÓBVIA, que todo mundo
-> já pensou, entendida em poucos segundos (ex.: "Dad, if You know everything, why do You create people who'll never believe in You?"). O GANCHO
-> na tela é OUTRA pergunta, um pouco mais ÁCIDA, ligada à falada (ex.: "If God is love, why does hell exist?"). Formato do campeão: a pergunta é
-> universal (Deus explica para todos); o Elam cita alguém que conhece só como EXEMPLO de como aquilo acontece (não é história dele nem da família);
-> o detalhe plantado nesse exemplo é colhido na frase final que arrepia.
-
-## MISSÃO DO PERFIL ELAM (dono do canal, 16/dez/2026)
-
-O trabalho é EVANGELÍSTICO: aproximar as pessoas de Deus usando como veia de conteúdo os problemas que acontecem na vida,
-para que a pessoa veja Deus em todos eles. Os vídeos nascem de PERGUNTAS.
-- A 1ª pergunta do Elam é simples, muito fácil de entender e profunda — a dúvida "ácida" que o cristão sente na pele.
-  Ex. campeão: um amigo/familiar que não aceita Jesus → "Dad, if You know everything, why did You create people who will never believe in You?"
-- O GANCHO da tela é outra pergunta, ligada mas diferente, que mantém a pessoa lendo. Ex.: "If God is love, why does *hell* exist?"
-- O FINAL é como o do copo d'água para a mãe (vídeo que fez as pessoas chorarem): conecta com algo do início/meio que aconteceu
-  e termina com o DETALHE de Deus — a mão dEle estava ali o tempo todo.
-- O que mais toca: alívio de culpa e de medo por quem a pessoa ama.
-
-## FORMATO DA 1ª PERGUNTA (dono do canal, 17/dez/2026 — o que funcionou nos vídeos MAIS virais)
-
-A 1ª fala do Elam é SEMPRE de um destes dois jeitos:
-1. **Direto e reto:** "Dad, {pergunta}?" — ex.: "Dad, if You know everything, why did You create people who will never believe in You?"
-2. **Pedindo licença:** "Dad, can I ask You something? {pergunta}?"
-
-Nos dois casos Deus responde RÁPIDO: nada de pausa longa depois da pergunta. Quando o Elam termina, passa ~1 segundo e já
-se ouve a voz de Deus (não usar `[pausa]` entre a 1ª pergunta e a 1ª resposta; no texto falado de Deus, nada de `[long pause]`
-ou reticências no começo da 1ª resposta).
-
-## MODELO CAMPEÃO (definido pelo dono do canal, 9/dez/2026 — PREVALECE sobre a estrutura abaixo)
+## MODELO CAMPEÃO (HISTÓRICO — Miguel, 9/dez/2026; no Elam vale o GUIA DE ESSÊNCIA)
 
 Baseado no vídeo 6 (Emma), que funcionou. O MAIS IMPORTANTE É O CONTEXTO.
 
@@ -122,7 +252,7 @@ Fluxo de produção: gerar 10 contextos → o dono escolhe → escrever o texto 
 
 **Perguntas obrigatórias (dono do canal, 10/dez/2026):** além das 8 partes, todo vídeo precisa girar em torno de uma pergunta "ferida de fé", do tipo que a pessoa tem vergonha de fazer em voz alta: "Depressão é falta de fé?", "Por que eu finjo estar bem?", "Por que eu me escondo de Deus?", "Lembrar de Deus só na dor?", "Por que eu tenho medo de Deus?", "Deus parece estar longe de mim?". Contexto (parte 1) e final (parte 8) são as armas principais: o final colhe um detalhe plantado no contexto.
 
-## Structure of every episode (estrutura definida pelo dono do canal, 6/dez/2026 — seguir em TODO roteiro novo)
+## Structure of every episode (HISTÓRICO — Miguel, 6/dez/2026; no Elam vale o GUIA DE ESSÊNCIA)
 
 **God in this structure:** wise, and He loves Miguel. Never a psychologist. He *shows* that His way of seeing
 is the best of all, far beyond any human way of thinking, because He knows what is best for everyone, but He
@@ -167,108 +297,3 @@ never says that literally: He shows it through the examples.
   ("Is this about the push, or the laughing?"). Not a statement, not a long line.
 - **Examples must be easy for anyone to understand.** No details the viewer can't picture without context
   (e.g. "the long way around Jake's locker" made people ask "what locker?"). Say plainly what happened.
-
-## My positions
-
-Things we believe that part of the audience does not (where the best episodes come from):
-
-1. God is not a last resort for the final second; He wants to be home every day (en01).
-2. Death and suffering were never God's desire; He doesn't take the good or keep the bad
-   because of how good they are (en02).
-3. God doesn't need our worship; praise is the applause of people who were saved (en03).
-4. Being close to Jesus doesn't take the good things out of life; it takes away what
-   was stealing them (en01).
-5. Seeing miracles doesn't make people believe; God is near even when we can't see Him: in His Word,
-   in the relief after crying, in strength we didn't know we had (en05).
-6. You don't need to be perfect to be loved; you have value even while you're still learning to
-   improve. Don't compare yourself; you were made in a special and admirable way (en13).
-
-## Off limits
-
-- **Topics we do not post about:** any topic is allowed, BUT never name politicians
-  (no current or past political figures, parties or candidates by name).
-- **Names we cannot say publicly:** characters are fictional (Vitor, John, Lily, Lucas).
-- **Claims we do not make:** no promises of healing, prosperity or specific outcomes;
-  no medical advice.
-
-## Proof I can use
-
-The skills never invent numbers. The Instagram account is brand new: no posts, no
-views, no followers yet. So: no social proof, no "thousands of people…", no fake
-testimonials. Lead with the question and the story, not with results.
-(Update this section once real numbers and viewer comments exist.)
-
-## The ask
-
-- **Keyword CTA:** defined per product (each video series gets its own keyword).
-  When drafting, ask which product/keyword applies; if none, use the default ask.
-- **What the keyword sends them:** the matching video series (product).
-- **Where the link goes:** the product page for that series (set per product).
-- **Default ask (sugestão):** "Follow for the next question Miguel asks God" or
-  "Comment the question you'd ask God".
-
-
-## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
-
-Deus fala como **Pai misericordioso** e, ao mesmo tempo, como o **Deus forte e único que pode tudo** — mas **nunca autoritário**.
-O poder dEle não aparece como imposição: aparece como **segurança e cuidado**. Ele pode tudo **para beneficiar aqueles que Ele ama**.
-
-- Sente-se: calma, firmeza, acolhimento, confiança total. Quem ouve sente que está seguro.
-- Nunca: ordem seca, bronca, frieza, ironia, tom de juiz ou de chefe.
-- No texto: frases curtas e seguras; promessas ditas com certeza ("Eu cuido.", "Eu fico."); o poder sempre ligado ao amor
-  ("Eu posso tudo… e uso isso a seu favor").
-- Tags do ElevenLabs (eleven_v4):
-  - abertura das falas: `[warmly] [like a merciful, loving father]`
-  - frases de poder/promessa: `[with gentle, confident strength]` ou `[calmly] [reassuring]`
-  - carinho: `[tenderly]` · explicação: `[patiently]` · risinho: `[chuckles softly]`
-  - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
-- Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
-
-
-## GUIA DE ESSÊNCIA (19/dez/2026 — aprovado pelo usuário)
-Tirado da leitura de 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Daqui se absorve só a
-ESSÊNCIA: estrutura, ritmo e tipo de recurso. 🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou
-piadas desses vídeos. Todo roteiro do Elam tem contexto, imagem central e frases próprias. Se um rascunho tiver uma fala
-parecida com a de lá, reescrever.
-
-1. **Abertura (1ª fala do Elam, 10 a 15 palavras)**: a pergunta grande direto ("Pai, por que…?") OU um pedido/pergunta de
-   criança concreto e um pouco engraçado que esconde a dor de verdade. Nunca uma afirmação.
-2. **1ª resposta de Deus (rápida, ~1 s depois)**: prova que Ele já sabe com um DETALHE específico, espirituoso e visual do
-   contexto (o lugar, o objeto, a hora). É o momento mais forte do vídeo. Curta.
-3. **Contexto do mundo do Elam**: escola, recreio, prova, trabalho, irmã, mãe, amigos. A dor é real, mas entra por um
-   detalhe pequeno e concreto (um bilhete, um caderno, uma tarefa).
-4. **Ping-pong rápido**: 20 a 30 trocas; o Elam fala com 3 a 10 palavras, jeito de criança ("ué", "né", "peraí", "tá");
-   ele interrompe Deus no meio da frase, e isso vira humor ou curiosidade.
-5. **Humor em todo vídeo**: Deus ri de 2 a 4 vezes (`[chuckles softly]`); o Elam entende algo errado de um jeito
-   engraçado; Deus brinca com carinho, nunca humilha. Uma graça boa nos primeiros 10 s.
-6. **UMA imagem central visual** do mundo do Elam que explica a ideia, de preferência nascida do próprio contexto (a
-   tarefa, o objeto, a brincadeira). Vira cena na animação e volta no final.
-7. **Uma história bíblica** simples e visual (Jesus pelo nome; os outros personagens sem nome, como "um rapaz", "um
-   pescador", "um rei"). O Elam comenta no meio e depois aplica a si mesmo ("igual eu…").
-8. **Uma objeção do Elam** que mantém a tensão ("então é só…?"); Deus fecha a brecha com uma frase curta.
-9. **1 ou 2 frases de Deus que viram citação**: curtas, com contraste (X faz isso; o amor faz aquilo).
-10. **Final = callback com virada**: a última fala (quase sempre de Deus) volta a um detalhe do começo e revela a mão de
-    Deus na própria vida do Elam ou reafirma quem ele é (filho amado). Tem que arrepiar ou fazer sorrir.
-11. **Temas que sempre voltam**: identidade (filho), intimidade em vez de religião, Jesus e a cruz como resposta final,
-    objeções grandes (filosofia, ciência, sofrimento) respondidas com analogias de criança.
-12. **Tom de Deus**: Pai misericordioso, forte e único, brincalhão e espirituoso, firme na verdade, nunca autoritário;
-    sem sermão longo.
-13. **Duração**: 180 a 320 palavras (~1min20 a 1min50). Mais curto e mais rápido que os primeiros roteiros do Elam.
-14. **Gancho na tela**: nos vídeos de referência o gancho muitas vezes é a própria pergunta. A regra atual do canal (gancho
-    ≠ 1ª pergunta) continua até o usuário decidir.
-
-15. **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, hospital,
-    cozinha, telhado…) e esse lugar ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
-16. **Efeitos sonoros no roteiro**: marcar toda ação que faz barulho. Exemplos: coçar a cabeça, tosse fraca de desconversa
-    com a mão na boca e uma inchada no corpo ("Eu oro todo dia, quer dizer… *(tosse)* quase todo dia"), páginas de livro,
-    gole de água, porta, passos, bola, chuva. O som acontece no instante da ação.
-
-
-## PÚBLICO: ADULTOS DE 18 A 35 ANOS (19/dez/2026 — regra do usuário)
-Não é uma historinha de criança. É uma conversa simples e pura de uma criança com Deus em que um ADULTO se reconhece e
-encontra a resposta que procurava.
-- Cada situação do Elam é a versão infantil de uma dor adulta (ex.: esconder os cacos da xícara = esconder um erro de Deus;
-  a cadeira vazia na apresentação = pai ausente/abandono; a bateria em 1% = esgotamento e vício em tela).
-- A resposta de Deus tem que funcionar para o adulto sem precisar da criança: frases que um adulto de 25 anos salvaria e mandaria
-  para alguém.
-- Teste antes de aprovar: "um adulto de 18 a 35 anos se reconhece aqui? A última frase muda algo na vida dele?" Se não, reescrever.
