@@ -11,7 +11,7 @@ const plano = (T, p0, p1, a0, a1, fov) => plano0(T, afasta(p0, a0), afasta(p1, a
 
 export const perfil = { id: "elam-escola", nome: "Escola: Elam e Ava", tipo: "acao" };
 const fr = (c, f) => c.inicio + (c.fim - c.inicio) * f;
-export function sons() { return []; }
+export function sons(m, c) { const bola = []; for (let k = Math.ceil(c.inicio * 3.2 / Math.PI); k * Math.PI / 3.2 < c.fim; k++) bola.push({ som: "bola", t: k * Math.PI / 3.2, vol: 0.12, dur: 0.35 }); return [...[], ...bola]; }
 export function expressoes(m, c) {
   return [{ t: c.inicio, expr: "alegria" }, { t: fr(c, 0.42), expr: "surpresa", transicao: 0.3 }, { t: fr(c, 0.56), expr: "preocupacao", transicao: 0.4 }, { t: fr(c, 0.82), expr: "pensativo", transicao: 0.4 }];
 }

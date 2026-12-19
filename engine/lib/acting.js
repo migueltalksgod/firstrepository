@@ -162,6 +162,8 @@ export const GESTOS = {
   // braços cruzados (pergunta mais ácida para Deus) e coçar a cabeça.
   cruzados: { lx: -0.62, lz: -0.04, le: 1.6, ly: -1.45, rx: -0.92, rz: 0.04, re: 1.55, ry: 1.45, lean: -0.05, shrug: 0.03 },
   cocar: { ...RETO, rx: -2.55, rz: -0.3, re: 1.75, lean: 0.03 },
+  // (19/dez) Elam coçando a cabeça: mão do LADO da cabeça grande (visível), cotovelo aberto pra fora
+  el_cocar: { ...RETO, rx: -2.5, rz: -0.75, re: 1.6, ry: 0.6, lean: 0.02, soUm: 1 },
   // braços retos:
   abrir: { lx: -0.45, lz: 0.8, le: 0, rx: -0.45, rz: -0.8, re: 0, lean: -0.03, shrug: 0.04 },
   apontar: { ...RETO, rx: -3.0, rz: -0.18 },

@@ -145,6 +145,9 @@ window.TOMADAS["cabelo-frente"] = () => { mE.atualizar(1, { e: expressao("sorris
   olhar(V(0.0, 2.9, 5.3), V(0, 2.4, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 for (const gn of ["explicar", "surpresa", "esperto", "abrir"]) window.TOMADAS["bracos-" + gn] = () => { mE.atualizar(1, { e: expressao("atento"), g: gesto(gn), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
   olhar(V(-0.8, 2.3, 6.6), V(0, 1.6, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
+for (const [n, o, gn] of [["tosse", { yaw: 0, pitch: 0.12, mao: 1 }, "repouso"], ["cocar", { yaw: 0, pitch: 0 }, "el_cocar"]])
+  window.TOMADAS["acao-" + n] = () => { mE.atualizar(1, { e: expressao("el_normal"), g: gesto(gn), olhar: o, pulso: n === "tosse" ? 1 : 0 });
+    olhar(V(-0.6, 2.4, 6.4), V(0, 1.8, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["corpo-frente"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });
   olhar(V(0, 2.2, 7.0), V(0, 1.5, -0.42), 36, 600, 700); compor(estudio, 600, 700, 1.0).render(); };
 window.TOMADAS["corpo-lado"] = () => { mE.atualizar(1, { e: expressao("sorriso"), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0 } });

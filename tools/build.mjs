@@ -222,6 +222,27 @@ cenas.forEach((c, i) => {
   const mod = modsCena[c.id];
   if (mod.sons) for (const s of mod.sons(marcos, c)) if (s.t < c.fim + 2 && s.t > c.inicio - 1.5) sons.push({ ...s });
 });
+// (19/dez) efeitos sonoros marcados no roteiro: [som: tosse @quase; cocar @Mas; paginas +0.4]
+const nzS = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const VOL_SOM = { tosse: 0.9, cocar: 0.8, paginas: 0.75, gole: 0.85, passos: 0.6, porta: 0.7, bola: 0.7, risadinha: 0.7 };
+falas.forEach((f) => {
+  if (!f.som) return;
+  f.eventos = [];
+  for (const item of f.som.split(";").map((x) => x.trim()).filter(Boolean)) {
+    const m = item.match(/^([\w-]+)(?:\s+@(\S+))?(?:\s*\+\s*([\d.]+))?$/);
+    if (!m) { log(`⚠ som: não entendi "${item}" na ${f.id}`); continue; }
+    const [, nome, palavra, atraso] = m;
+    if (!durSons[nome]) { log(`⚠ som: assets/sfx/${nome}.wav não existe (${f.id})`); continue; }
+    let t = f.inicio;
+    if (palavra) {
+      const w = (f.palavrasTx || []).find((x) => nzS(x.texto) === nzS(palavra));
+      if (w) t = f.inicio + w.inicio - f.corte - 0.08; else log(`⚠ som: palavra "${palavra}" não encontrada na ${f.id}`);
+    }
+    t += parseFloat(atraso || "0");
+    sons.push({ som: nome, t, vol: VOL_SOM[nome] ?? 0.75 });
+    f.eventos.push({ som: nome, t: +t.toFixed(3) });
+  }
+});
 sons.forEach((s, i) => {
   const total = durSons[s.som];
   s.id = `som${String(i + 1).padStart(2, "0")}-${s.som}`;
@@ -331,12 +352,20 @@ execFileSync("ffmpeg", [
   "-filter_complex", `${filtrosVoz.join(";")};${mixVozes}amix=inputs=${falas.length}:normalize=0,apad,atrim=0:${duracao}[out]`,
   "-map", "[out]", "-ar", "48000", path.join(OUT, "assets/audio/vozes.wav"),
 ]);
+// (19/dez) faixa só de efeitos sonoros, para o mix-referencia (usado no render em fatias) ter os sons
+const sfxWav = path.join(OUT, "assets/audio/sfx.wav");
+if (sons.length) {
+  const ent = [], fil = [];
+  sons.forEach((s, i) => { ent.push("-i", path.join(RAIZ, "assets/sfx", s.som + ".wav")); const ms = Math.round(s.t * 1000);
+    fil.push(`[${i}:a]atrim=${s.mediaInicio}:${s.mediaInicio + s.dur},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,volume=${s.vol},adelay=${ms}|${ms}[s${i}]`); });
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...ent, "-filter_complex", `${fil.join(";")};${sons.map((_, i) => `[s${i}]`).join("")}amix=inputs=${sons.length}:normalize=0,apad,atrim=0:${duracao}[out]`, "-map", "[out]", "-ar", "48000", sfxWav]);
+} else execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `anullsrc=r=48000:cl=stereo`, "-t", String(duracao), sfxWav]);
 execFileSync("ffmpeg", [
-  "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"),
+  "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"), "-i", sfxWav,
   "-filter_complex",
   `[0:a]atrim=0:${duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=1.2,afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6[m];` +
     `[1:a]asplit=2[sc][vz];[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=80:release=900:makeup=1[md];` +
-    `[md]asplit=2[mo][mm];[mm][vz]amix=inputs=2:normalize=0[mix]`,
+    `[md]asplit=2[mo][mm];[mm][vz][2:a]amix=inputs=3:normalize=0[mix]`,
   "-map", "[mo]", path.join(OUT, "assets/audio/musica.wav"),
   "-map", "[mix]", path.join(OUT, "mix-referencia.wav"),
 ]);
@@ -370,7 +399,7 @@ const episodio = {
   personagens: usados.map((id) => ({ id, tipo: perfilDe[id].tipo })),
   falas: falas.map((f) => ({
     id: f.id, personagem: f.personagem, texto: f.texto, emocao: f.emocao, gesto: f.gesto, camera: f.camera, olhar: f.olhar,
-    reacao: f.reacao, reacaoT: tempoDaReacao(f), inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps,
+    reacao: f.reacao, reacaoT: tempoDaReacao(f), inicio: f.inicio, fim: f.fim, envelope: f.envelope, envFps: f.envFps, eventos: f.eventos || null,
     // pontos bons para trocar de ângulo dentro da fala (quando a legenda muda de frase)
     cortes: legendas.filter((g) => g.fala === f.id).slice(1).map((g) => g.palavras[0].inicio),
   })),

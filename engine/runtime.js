@@ -313,7 +313,7 @@ export async function iniciar(ep, canvas, base) {
       // ELAM: transições suaves numa velocidade boa (nem rápida nem lenta)
       const vel = window.ELAM_MOV ? (window.ELAM_RAPIDO === false ? 1.7 : 1.0) : 1;
       let e = m.trilhaAcao ? amostrar(m.trilhaAcao, t, 0.25) : amostrar(td.te, t, 0.35 * vel);
-      const g = amostrar(td.tg, t, 0.45 * vel);
+      let g = amostrar(td.tg, t, 0.45 * vel);
       const risada = !m.trilhaAcao && td.risos.some(([a, b]) => t >= a && t <= b) ? 1 : 0;
       // cena de ação pode esconder o personagem (ex.: flashback sem o Miguel): { visivel: false }
       ator.root.visible = !(pz && pz.visivel === false);
@@ -402,6 +402,19 @@ export async function iniciar(ep, canvas, base) {
         for (const k of td.tg) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
         const dt = t - ult;
         if (dt >= 0 && dt < 0.6) pulso = Math.sin((dt / 0.18) * Math.PI) * Math.exp(-dt * 8); // inchada bem rápida
+      }
+      // (19/dez) ações com som marcadas no roteiro ([som: tosse @x], [som: cocar @x])
+      for (const f of falas) if (f.personagem === id && f.eventos) for (const ev of f.eventos) {
+        const d = t - ev.t;
+        if (ev.som === "tosse") {
+          const k = Math.min(1, Math.max(0, (d + 0.35) / 0.2)) * Math.min(1, Math.max(0, (0.75 - d) / 0.25));
+          if (k > 0) olhar = { ...olhar, mao: Math.max(olhar.mao || 0, k), pitch: (olhar.pitch || 0) + 0.12 * k };
+          if (d >= 0 && d < 0.5) pulso = Math.max(pulso, Math.sin((d / 0.16) * Math.PI) * Math.exp(-d * 7) * 1.6); // INCHADA no instante da tosse
+        }
+        if (ev.som === "cocar") {
+          const k = Math.min(1, Math.max(0, (d + 0.3) / 0.25)) * Math.min(1, Math.max(0, (1.3 - d) / 0.3));
+          if (k > 0) { const c = gesto("el_cocar"); g = Object.fromEntries(Object.keys({ ...g, ...c }).map((q) => [q, typeof c[q] === "number" ? (g[q] ?? 0) + (c[q] - (g[q] ?? 0)) * k : g[q]])); g.re = (g.re || 0) + Math.sin(t * 22) * 0.14 * k; g.rx = (g.rx || 0) + Math.sin(t * 22 + 1) * 0.05 * k; } // mão coçando (vai e vem)
+        }
       }
       let pisc = piscar(t, id.length);
       // (19/dez, pedido do usuário) ELAM DE FRENTE: em momentos comoventes (reação comovido/paz/tristeza do Elam a uma fala

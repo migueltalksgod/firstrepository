@@ -84,6 +84,8 @@ export function lerRoteiro(texto, personagensConhecidos) {
         versiculo2: pendente.versiculo2 || null, // 2º versículo na mesma fala: [versiculo2: Ref | texto @Palavra]
         // [letreiro: Depression @depression] -> a palavra é "digitada" rápido no meio da tela e some (pedido do usuário, en22)
         letreiro: pendente.letreiro || null,
+        // (19/dez) [som: tosse @quase; cocar @Mas; paginas] -> efeito sonoro na palavra marcada (sem @ = começo da fala; +0.5 = atraso)
+        som: pendente.som || null,
       });
       pendente = {};
       continue;

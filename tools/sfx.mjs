@@ -40,5 +40,10 @@ export function garantirSons(dir) {
     if (fs.existsSync(arq)) continue;
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-filter_complex", fc, "-map", "[out]", "-t", String(dur), "-ac", "2", "-ar", String(SR), arq]);
   }
-  return Object.fromEntries(Object.entries(SONS).map(([n, [d]]) => [n, d]));
+  const dur = Object.fromEntries(Object.entries(SONS).map(([n, [d]]) => [n, d]));
+  for (const f of fs.readdirSync(dir)) if (f.endsWith(".wav") && !(f.slice(0, -4) in dur)) {
+    const o = execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path.join(dir, f)], { encoding: "utf8" });
+    dur[f.slice(0, -4)] = parseFloat(o) || 1;
+  }
+  return dur;
 }

@@ -12,7 +12,7 @@ const plano = (T, p0, p1, a0, a1, fov) => plano0(T, afasta(p0, a0), afasta(p1, a
 
 export const perfil = { id: "elam-escola-3", nome: "Escola: a luz passa do Elam para a Ava", tipo: "acao" };
 const fr = (c, f) => c.inicio + (c.fim - c.inicio) * f;
-export function sons(m, c) { return [{ som: "brilho", t: fr(c, 0.15), vol: 0.22 }, { som: "brilho", t: fr(c, 0.62), vol: 0.2 }]; }
+export function sons(m, c) { const bola = []; for (let k = Math.ceil(c.inicio * 3.2 / Math.PI); k * Math.PI / 3.2 < c.fim; k++) bola.push({ som: "bola", t: k * Math.PI / 3.2, vol: 0.12, dur: 0.35 }); return [...[{ som: "brilho", t: fr(c, 0.15), vol: 0.22 }, { som: "brilho", t: fr(c, 0.62), vol: 0.2 }], ...bola]; }
 export function expressoes(m, c) { return [{ t: c.inicio, expr: "comovido" }, { t: fr(c, 0.55), expr: "sorriso", transicao: 0.4 }]; }
 export function construir(THREE, kit) {
   const { smooth, clamp01, ease } = kit;

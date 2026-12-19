@@ -12,7 +12,7 @@ const plano = (T, p0, p1, a0, a1, fov) => plano0(T, afasta(p0, a0), afasta(p1, a
 
 export const perfil = { id: "elam-porta", nome: "Jesus bate à porta (Elam)", tipo: "acao" };
 const fr = (c, f) => c.inicio + (c.fim - c.inicio) * f;
-export function sons(m, c) { return [...[0.1, 0.15, 0.2].map((f) => ({ som: "queda", t: fr(c, f), vol: 0.12 })), { som: "brilho", t: fr(c, 0.6), vol: 0.18 }]; }
+export function sons(m, c) { return [{ som: "toctoc", t: fr(c, 0.08), vol: 0.75 }, { som: "brilho", t: fr(c, 0.6), vol: 0.18 }]; }
 export function expressoes() { return [{ t: 0, expr: "neutro" }]; }
 export function construir(THREE, kit) {
   const { smooth, clamp01, ease } = kit;
