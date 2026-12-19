@@ -1,0 +1,1 @@
+{"texto":"[patiently] [like a loving father explaining] [warmly] Nada mais consegue preencher. Nem mesmo nas pessoas que não acreditam em Mim.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

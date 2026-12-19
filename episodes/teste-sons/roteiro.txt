@@ -1,0 +1,83 @@
+titulo: Por que o Senhor criou quem não vai acreditar?
+idioma: pt
+cenario: ilha-elam
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Se Deus é amor, por que o *inferno existe*?
+marca: ELAM & DEUS
+sem_livros: sim
+frente: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+Elam (curioso): Pai… se o Senhor já sabe de tudo… por que criou gente que nunca vai acreditar no Senhor?
+
+Deus: Você está perguntando isso… por causa da Ava? {Elam: surpresa}
+
+# Elam tenta falar de Deus para a Ava; ela sorri, mas balança a cabeça
+[cena: elam-escola]
+Elam (preocupacao): Sim! Eu tento falar do Senhor pra ela, mas ela nunca acredita. O Senhor já sabia que ela seria assim?
+
+[cena: ilha-elam]
+Deus: Sim… Eu sabia. {Elam: tristeza}
+
+[som: cocar @Então]
+Elam (confuso): Então por que o Senhor criou ela?
+
+Deus: Me responde… Quando você conheceu a Ava na escola… já sabia que ela não acreditava em Mim? {Elam: pensativo}
+
+# a Ava ajuda o Elam a juntar os livros que caíram; os dois riem
+[cena: elam-escola-2]
+Elam (sorriso): Sabia… Mas eu gosto dela… ela é tão legal.
+
+# Ava bebê no berço; uma bola de luz (Deus) gira em volta dela
+[cena: elam-berco]
+Deus: Então você chegou na resposta. Eu criei a Ava porque amo ela… mesmo sabendo que ela não iria Me amar de volta. {Elam: comovido}
+
+[cena: ilha-elam]
+[som: tosse @ela]
+Elam (preocupacao): Pai… ela vai queimar no inferno?
+
+# a bola de luz entra no coração do Elam e o coração fica brilhando
+[cena: elam-coracao]
+Deus: Essa não é a Minha vontade, Elam. E esse aperto que você está sentindo… fui Eu mesmo que coloquei. É o mesmo que Eu sinto pela Ava. E a história dela ainda não acabou. {Elam: comovido}
+
+[cena: ilha-elam]
+Elam (curioso): Será que um dia ela vai sentir falta do Senhor?
+
+# Deus desenha um coração de luz com um espaço do tamanho dEle: nada mais encaixa
+[cena: elam-vazio]
+Deus: Ela já sente falta de Mim. Todo ser humano tem um espaço no coração do tamanho exato de Mim… um espaço que só Eu consigo preencher.
+
+[acao: nada]
+Deus: Nada mais consegue preencher. Nem mesmo nas pessoas que não acreditam em Mim.
+
+[cena: ilha-elam]
+Elam (duvida): Mas se o Senhor pode tudo… por que não faz elas acreditarem no Senhor, e leva todo mundo pro céu?
+
+# o jovem rico
+[cena: elam-jovem-rico]
+Deus: Uma vez, um jovem rico chegou perto de Jesus dizendo: “Eu quero a vida eterna.”
+
+[acao: recusa]
+Deus: Então Jesus pediu que ele deixasse tudo o que tinha… e seguisse só a Jesus. O jovem recusou… e foi embora.
+
+[cena: ilha-elam]
+Elam (preocupacao): Mas Jesus não podia ter obrigado ele a dizer sim?
+
+# Jesus bate à porta fechada, espera, deixa uma luzinha e recua — sem forçar
+[cena: elam-porta]
+Deus: Podia! Mas Eu deixei ele ir. Se Eu obrigasse todo mundo a entrar no céu… Eu partiria o coração de quem nunca Me quis. {Elam: pensativo}
+
+# quem confia em Deus: a vó lendo a Bíblia, a família orando; a luz visita todos
+[cena: elam-amor]
+Deus: O Meu desejo é que eles Me conheçam… e saibam que Eu cuido e amo quem confia em Mim… todos os dias, e por toda a eternidade. {Elam: atento}
+
+[cena: ilha-elam]
+Elam (preocupacao): Mas a Ava não vai mudar sem conhecer o Senhor… ela nunca viu o Senhor.
+
+# Elam com o coração brilhando; a luz passa dele para a Ava
+[cena: elam-escola-3]
+Deus: Então deixa ela Me ver… e Me conhecer… através de você.
+
+[cena: ilha-elam]

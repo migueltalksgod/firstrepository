@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fala07",
+    "personagem": "miguel",
+    "texto": "[warmly] [calmly] [gently smiling] Sabía… mas eu gosto dela… ela é tão legal.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "pt",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam06-pt/fala07.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [calmly] [gently smiling] Sabía… mas eu gosto dela… ela é tão legal.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  }
+]
