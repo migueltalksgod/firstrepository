@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano as plano0 } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 import { criarOrbe } from "./_luz.js";
-import { ESTILO_NOITE, vagalumes } from "./_elam-mundos.js";
+import { ESTILO_NOITE, vagalumes, matTex } from "./_elam-mundos.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
 const K_CAM = 1.6;
@@ -20,9 +20,16 @@ export function construir(THREE, kit) {
   const { rb, bola, cil, capsula, anel, em } = pecas(THREE, kit);
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   // quarto: chão de madeira clara, paredes lilás-claras de cantos redondos, tapete redondo
-  root.add(em(rb(9, 0.2, 9, 0xd8b48a, 0.08), 0, -0.1, 0));
-  root.add(em(rb(9, 5, 0.3, 0xe6d4ee, 0.12), 0, 2.5, -3.2));
-  root.add(em(rb(0.3, 5, 9, 0xddc8e8, 0.12), -3.6, 2.5, 0));
+  const piso = new THREE.Mesh(new THREE.BoxGeometry(24, 0.2, 24), matTex(THREE, "madeira", [8, 8], { corTex: "#c8955e" })); piso.position.y = -0.1; piso.receiveShadow = true; root.add(piso);
+  const pf = new THREE.Mesh(new THREE.BoxGeometry(14, 10, 0.3), matTex(THREE, "papel", [5, 3.5], { corTex: "#e4d2ee" })); pf.position.set(0, 5, -3.2); pf.receiveShadow = true; root.add(pf);
+  const pl = new THREE.Mesh(new THREE.BoxGeometry(0.3, 10, 14), matTex(THREE, "papel", [5, 3.5], { corTex: "#dccaea" })); pl.position.set(-3.6, 5, 0); pl.receiveShadow = true; root.add(pl);
+  root.add(em(rb(0.12, 0.3, 14, 0xffffff, 0.04), -3.42, 0.15, 0));
+  // cortinas na janela, prateleira com livrinhos e bichinhos, quadrinho e nuvem de luz na parede
+  for (const sx of [-1, 1]) { const ct = new THREE.Group(); for (let k = 0; k < 4; k++) ct.add(em(capsula(0.11, 2.2, k % 2 ? 0xf8e8f0 : 0xf0d8e6), k * 0.2, 0, 0)); ct.position.set(1.8 + sx * 1.25 - 0.3, 2.3, -2.95); root.add(ct); }
+  root.add(em(capsula(0.05, 3.4, 0xd8c0a0), 1.8, 3.55, -2.95, 0, 0, Math.PI / 2));
+  root.add(em(rb(1.8, 0.1, 0.4, 0xe8d0b0, 0.03), -1.6, 2.6, -2.95)); for (let k = 0; k < 5; k++) root.add(em(rb(0.12, 0.32, 0.26, [0xe85a5a, 0x5aa8e8, 0xf2c94a, 0x5fae5a, 0xb89ae0][k], 0.02), -2.3 + k * 0.16, 2.81, -2.95));
+  root.add(em(bola(0.16, 0.16, 0.14, 0xf2e6d0), -1.1, 2.82, -2.95)); root.add(em(bola(0.14, 0.12, 0.12, 0xa8d8f0), -0.85, 2.78, -2.95));
+  root.add(em(rb(0.9, 0.7, 0.06, 0xffffff, 0.04), -1.6, 1.6, -3.02)); root.add(em(rb(0.75, 0.55, 0.05, 0xa8d0e8, 0.03), -1.6, 1.6, -2.98));
   root.add(em(rb(9, 0.4, 0.34, 0xffffff, 0.1), 0, 0.2, -3.0));
   root.add(em(cil(1.9, 1.9, 0.04, 0xa8d8e8), 0, 0.02, 0.8)); root.add(em(cil(1.3, 1.3, 0.05, 0xf2e6a8), 0, 0.03, 0.8));
   // janela redonda com céu, lua e estrelas

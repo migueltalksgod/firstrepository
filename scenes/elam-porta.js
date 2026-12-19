@@ -2,7 +2,7 @@
 // nunca Me quis." — vila lisa à noite: Jesus bate na porta fechada de uma casinha, espera, a porta não abre; Ele deixa
 // uma lamparina acesa no degrau e dá um passo pra trás, sem forçar, com um sorriso paciente.
 import { criar, planosProporcionais, plano as plano0 } from "../engine/lib/cenario.js";
-import { vilaElam, casinha, palmeira, luzVila } from "./_elam-vila.js";
+import { vilaElam, casinha, palmeira, luzVila, adereçosVila } from "./_elam-vila.js";
 import { pecas } from "./_redondo.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
@@ -23,6 +23,7 @@ export function construir(THREE, kit) {
   for (const [x, z, ry] of [[-9, -7, 0.6], [9.5, -8, -0.5]]) { const k = casinha(THREE, kit, { cor: 0xd0b890, janelaAcesa: x > 0 }); k.g.position.set(x, 0, z); k.g.rotation.y = ry; root.add(k.g); }
   root.add(palmeira(THREE, kit, -5.0, -5.6, 1.05)); root.add(palmeira(THREE, kit, 5.4, -6.2, 0.95));
   const luzJan = new THREE.PointLight(0xffb860, 3, 6, 1.5); luzJan.position.set(2.0, 3.1, 0.2); root.add(luzJan);
+  adereçosVila(THREE, kit, root, [["jarros", -3.6, -0.6, 0.4], ["caixas", 3.8, -1.2, -0.5], ["mureta", -9, 2.5, 0.2]]);
   const jesus = criar(THREE, kit, "jesusElam"); root.add(jesus.root);
   // lamparina de barro com chama
   const lamp = new THREE.Group(); lamp.add(em(bola(0.22, 0.12, 0.16, 0xa8643a), 0, 0.12, 0)); lamp.add(em(cil(0.04, 0.06, 0.1, 0xa8643a), 0.2, 0.18, 0, 0, 0, -0.6));
@@ -62,5 +63,5 @@ export function construir(THREE, kit) {
       { de: 0.76, fn: plano(THREE, [0.2, 2.6, 7.4], [0.2, 2.8, 8.4], [0, 1.5, -0.8], [0, 1.6, -0.8], 44) },
     ], inicio, fim);
   }
-  return { root, atualizar, planos, estilo: V.estilo, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.15 };
+  return { root, atualizar, planos, estilo: V.estilo, nevoa: V.nevoa, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.15 };
 }

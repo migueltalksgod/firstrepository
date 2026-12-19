@@ -51,5 +51,5 @@ export function construir(THREE, kit) {
       { de: 0.5, fn: plano(THREE, [-1.0, 2.6, 6.6], [-0.8, 2.55, 5.9], [-0.2, 1.9, -0.5], [-0.2, 1.95, -0.5], 38) },
     ], inicio, fim);
   }
-  return { root, atualizar, planos, estilo: P.estilo, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: ELAM_POS, rotY: 0 } }, exposicao: 1.0 };
+  return { root, atualizar, planos, estilo: { ...P.estilo, ao: { raio: 0.6, forca: 0.55 } }, nevoa: P.nevoa, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: ELAM_POS, rotY: 0 } }, exposicao: 1.0 };
 }

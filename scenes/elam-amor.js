@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano as plano0 } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 import { criarOrbe } from "./_luz.js";
-import { biblia, ESTILO_NOITE, vagalumes } from "./_elam-mundos.js";
+import { biblia, ESTILO_NOITE, vagalumes, matTex } from "./_elam-mundos.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
 const K_CAM = 1.6;
@@ -19,9 +19,20 @@ export function construir(THREE, kit) {
   const { smooth, clamp01 } = kit;
   const { rb, bola, cil, capsula, em } = pecas(THREE, kit);
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  root.add(em(rb(34, 0.2, 34, 0xc89a6a, 0.08), 0, -0.1, 0));
-  root.add(em(rb(16, 12, 0.3, 0xf2dcc0, 0.12), 0, 6, -4.2));
-  root.add(em(rb(0.3, 12, 14, 0xead2b4, 0.12), -6, 6, 0));
+  const piso = new THREE.Mesh(new THREE.BoxGeometry(34, 0.2, 34), matTex(THREE, "madeira", [10, 10], { corTex: "#a8784a" })); piso.position.y = -0.1; piso.receiveShadow = true; root.add(piso);
+  const pf = new THREE.Mesh(new THREE.BoxGeometry(16, 12, 0.3), matTex(THREE, "reboco", [5, 4], { corTex: "#f0dcbc" })); pf.position.set(0, 6, -4.2); pf.receiveShadow = true; root.add(pf);
+  const pl = new THREE.Mesh(new THREE.BoxGeometry(0.3, 12, 14), matTex(THREE, "reboco", [5, 4], { corTex: "#e8d0ae" })); pl.position.set(-6, 6, 0); pl.receiveShadow = true; root.add(pl);
+  // lambri de madeira na parte de baixo das paredes + rodapé
+  const lb = new THREE.Mesh(new THREE.BoxGeometry(16, 1.3, 0.1), matTex(THREE, "madeira", [6, 1], { corTex: "#8a5a36" })); lb.position.set(0, 0.65, -4.0); root.add(lb);
+  const lb2 = new THREE.Mesh(new THREE.BoxGeometry(0.1, 1.3, 14), matTex(THREE, "madeira", [6, 1], { corTex: "#8a5a36" })); lb2.position.set(-5.8, 0.65, 0); root.add(lb2);
+  root.add(em(rb(16, 0.1, 0.16, 0x6a4022, 0.03), 0, 1.32, -3.96)); root.add(em(rb(0.16, 0.1, 14, 0x6a4022, 0.03), -5.76, 1.32, 0));
+  // cortinas, quadros de família, luminária pendente e sofá
+  for (const sx of [-1, 1]) { const ct = new THREE.Group(); for (let k = 0; k < 4; k++) ct.add(em(capsula(0.13, 2.6, k % 2 ? 0x8a3a3a : 0x9a4a42), k * 0.24, 0, 0)); ct.position.set(3.2 + sx * 1.45 - 0.36, 2.8, -3.9); root.add(ct); }
+  root.add(em(capsula(0.05, 3.9, 0x5a3a22), 3.2, 4.25, -3.9, 0, 0, Math.PI / 2));
+  for (const [x, y, w, h, c] of [[0.6, 3.4, 0.9, 0.7, 0xe8d0a0], [1.7, 3.0, 0.6, 0.8, 0xa8c8d8], [0.4, 2.4, 0.5, 0.5, 0xd8b8c8]]) { root.add(em(rb(w + 0.12, h + 0.12, 0.06, 0x6a4022, 0.03), x, y, -4.02)); root.add(em(rb(w, h, 0.04, c, 0.02), x, y, -3.98)); }
+  root.add(em(cil(0.02, 0.02, 2.0, 0x3a3a3a), 1.6, 5.2, -0.8)); root.add(em(cil(0.35, 0.6, 0.45, 0xf2e6c8, { emissive: 0xffd8a0, emissiveIntensity: 0.5 }), 1.6, 4.0, -0.8));
+  const sofa = new THREE.Group(); sofa.add(em(rb(3.0, 0.6, 1.2, 0x5a7a5a, 0.2), 0, 0.5, 0)); sofa.add(em(rb(3.0, 1.0, 0.35, 0x5a7a5a, 0.18), 0, 1.1, -0.45)); for (const sx of [-1, 1]) sofa.add(em(rb(0.35, 0.8, 1.2, 0x4e6e4e, 0.16), sx * 1.4, 0.75, 0));
+  sofa.add(em(rb(0.6, 0.5, 0.2, 0xe8c04a, 0.12), -0.7, 1.0, -0.15, 0.2)); sofa.position.set(5.2, 0, 1.6); sofa.rotation.y = -1.3; root.add(sofa);
   root.add(em(cil(2.6, 2.6, 0.04, 0xb85a4a), 0.8, 0.02, -0.4)); root.add(em(cil(1.9, 1.9, 0.05, 0xe8c48a), 0.8, 0.03, -0.4));
   // janela com noite, quadro com cruz, estante e plantas
   root.add(em(rb(2.2, 1.8, 0.12, 0xffffff, 0.15), 3.2, 2.9, -4.02)); root.add(em(rb(1.9, 1.5, 0.05, 0x1e2a5a, 0.12), 3.2, 2.9, -3.98));

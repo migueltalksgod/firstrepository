@@ -49,5 +49,5 @@ export function construir(THREE, kit) {
       { de: 0.8, fn: plano(THREE, [-3.6, 2.4, 4.6], [-3.3, 2.35, 4.2], [-0.8, 2.15, -1.1], [-0.8, 2.1, -1.1], 38) },
     ], inicio, fim);
   }
-  return { root, atualizar, planos, estilo: P.estilo, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: ELAM_POS, rotY: 0 } }, exposicao: 1.0 };
+  return { root, atualizar, planos, estilo: { ...P.estilo, ao: { raio: 0.6, forca: 0.55 } }, nevoa: P.nevoa, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: ELAM_POS, rotY: 0 } }, exposicao: 1.0 };
 }

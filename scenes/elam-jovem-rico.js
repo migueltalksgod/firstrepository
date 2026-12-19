@@ -2,7 +2,7 @@
 // diante de Jesus ("Eu quero a vida eterna"). [acao: recusa] Jesus aponta para os pobres sentados na beira da estrada
 // e estende a mão: "segue a Mim". O jovem balança a cabeça, segura a bolsa e vai embora; Jesus fica olhando, triste.
 import { criar, plano as plano0 } from "../engine/lib/cenario.js";
-import { vilaElam, casinha, palmeira, luzVila } from "./_elam-vila.js";
+import { vilaElam, casinha, palmeira, luzVila, adereçosVila } from "./_elam-vila.js";
 import { pecas } from "./_redondo.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
@@ -19,6 +19,7 @@ export function construir(THREE, kit) {
   const { rb, bola, em } = pecas(THREE, kit);
   for (const [x, z, ry, c] of [[-8.5, -8, 0.5, 0xe8cfa4], [8.8, -9, -0.4, 0xf0d8b0], [-12.5, 1.5, 1.2, 0xe0c498], [13, 0.5, -1.2, 0xe8d0a8]]) { const k = casinha(THREE, kit, { cor: c }); k.g.position.set(x, 0, z); k.g.rotation.y = ry; root.add(k.g); }
   for (const [x, z, e] of [[-4.2, -12, 1.1], [4.4, -13.5, 1.2], [-14, -7, 1.0], [14, -5, 0.9]]) root.add(palmeira(THREE, kit, x, z, e));
+  adereçosVila(THREE, kit, root, [["poco", -7.5, -2.5], ["caixas", 5.5, -2.5, -0.4], ["jarros", -6.0, 2.8, 0.6], ["mureta", 4.0, 4.2, -0.2], ["tapete", 6.4, 1.0, 0.3], ["caixas", -10.5, -3.5, 0.5]]);
   const jesus = criar(THREE, kit, "jesusElam"); const jovem = criar(THREE, kit, "jovemRico");
   const disc = [0, 1].map((i) => { const b = criar(THREE, kit, "paiElam", { semente: 410 + i, pele: i ? "media" : "clara", barba: [0x3e2311], roupa: { tunica: true, tronco: i ? 0x8aa07a : 0xb88a5a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } }); root.add(b.root); return b; });
   const pobres = [0, 1, 2].map((i) => { const b = criar(THREE, kit, i === 2 ? "filhoElam" : "voElam", { semente: 420 + i, oculos: null, roupa: { tunica: true, tronco: [0xb8a888, 0xa89878, 0xc8b898][i], cinto: 0x6a5a40, sandalia: 0x6a4a2a } }); root.add(b.root); return b; });
@@ -62,5 +63,5 @@ export function construir(THREE, kit) {
       { inicio: tr + D2 * 0.5, fim, fn: plano(THREE, [2.4, 3.8, -2.4], [2.3, 3.7, -2.1], [1.0, 1.6, 7], [1.4, 1.6, 9], 46) },
     ];
   }
-  return { root, atualizar, planos, estilo: V.estilo, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };
+  return { root, atualizar, planos, estilo: V.estilo, nevoa: V.nevoa, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.0 };
 }
