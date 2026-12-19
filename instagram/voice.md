@@ -256,3 +256,9 @@ parecida com a de lá, reescrever.
 13. **Duração**: 180 a 320 palavras (~1min20 a 1min50). Mais curto e mais rápido que os primeiros roteiros do Elam.
 14. **Gancho na tela**: nos vídeos de referência o gancho muitas vezes é a própria pergunta. A regra atual do canal (gancho
     ≠ 1ª pergunta) continua até o usuário decidir.
+
+15. **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, hospital,
+    cozinha, telhado…) e esse lugar ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
+16. **Efeitos sonoros no roteiro**: marcar toda ação que faz barulho. Exemplos: coçar a cabeça, tosse fraca de desconversa
+    com a mão na boca e uma inchada no corpo ("Eu oro todo dia, quer dizer… *(tosse)* quase todo dia"), páginas de livro,
+    gole de água, porta, passos, bola, chuva. O som acontece no instante da ação.
