@@ -94,6 +94,10 @@ export function construir(THREE, kit) {
     verde: [0x5fae5a, 0x4c9448], celeste: [0x5aa8e8, 0x468ccc], creme: [0xf2ead8, 0xd9cfba], mostarda: [0xd9a62e, 0xbf8f22] };
   if (VAR && typeof window !== "undefined" && window.ELAM_MOLETOM && COR_MOL[window.ELAM_MOLETOM]) C = { ...C, moletom: COR_MOL[window.ELAM_MOLETOM][0], moletomEscuro: COR_MOL[window.ELAM_MOLETOM][1] };
   if (VAR && typeof window !== "undefined" && window.ELAM_CABELO_COR && COR_CAB[window.ELAM_CABELO_COR]) C = { ...C, cabelo: COR_CAB[window.ELAM_CABELO_COR] };
+  // (19/dez) VISUAL V2 do Elam (sugestões aprovadas p/ teste; `visual: v2` no roteiro): boca maior e mais clara, 2º brilho
+  // nos olhos sempre, estrelinha no peito, tênis cinza-quente, bochecha rosada leve fixa
+  const V2 = !!VAR && typeof window !== "undefined" && window.ELAM_VISUAL === "v2";
+  if (V2) C = { ...C, boca: 0xb84a44, bocaDentro: 0x7a2420, tenis: 0xddd3cb, sola: 0xb7aab4 };
   const ARRED = VAR ? VAR.arred : 1;
   const ESTILO = VAR ? ((typeof window !== "undefined" && window.ELAM_CABELO) || VAR.cabelo) : "cacheado";
   // o raio do roundedBox é relativo ao cubo unitário (antes de escalar): até ~0.4 fica bem redondinho
@@ -138,6 +142,12 @@ export function construir(THREE, kit) {
   const barra = box(0.94, 0.1, 0.54, C.moletomEscuro, { radius: 0.04 });
   barra.position.set(0, 0.05, 0);
   tronco.add(barra);
+  if (V2) { // estrelinha bordada no peito (lado esquerdo dele)
+    const est = new THREE.Shape(); for (let k = 0; k < 10; k++) { const ang = Math.PI / 2 + (k * Math.PI) / 5, rr = k % 2 ? 0.045 : 0.1; k ? est.lineTo(Math.cos(ang) * rr, Math.sin(ang) * rr) : est.moveTo(Math.cos(ang) * rr, Math.sin(ang) * rr); }
+    const estM = new THREE.Mesh(new THREE.ExtrudeGeometry(est, { depth: 0.02, bevelEnabled: true, bevelSize: 0.008, bevelThickness: 0.008, bevelSegments: 2 }),
+      new THREE.MeshStandardMaterial({ color: 0xffd35a, emissive: 0x6a4a10, emissiveIntensity: 0.35, roughness: 0.6 }));
+    estM.position.set(0.26, 0.62, 0.265); tronco.add(estM);
+  }
   const bolso = box(0.52, 0.2, 0.04, C.moletomEscuro, { radius: 0.03 });
   bolso.position.set(0, 0.26, 0.26);
   tronco.add(bolso);
@@ -428,6 +438,7 @@ export function construir(THREE, kit) {
   }
   const boca = new THREE.Group();
   boca.position.set(0, -0.25, 0.01);
+  if (V2) boca.scale.set(1.4, 1.35, 1);
   rosto.add(boca);
   const bocaMeio = box(0.1, 0.035, 0.03, C.boca, { radius: 0.008, castShadow: false });
   const bocaDentro = box(0.08, 0.02, 0.031, C.bocaDentro, { radius: 0.006, castShadow: false });
@@ -564,8 +575,8 @@ export function construir(THREE, kit) {
       const tb = 0.06 * Math.min(tx, ty) * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
       o.brilho.scale.set(tb, tb, 0.02);
       o.brilho.position.set((0.035 - e.shine * 0.005 + (e.brX || 0)) * tx, (0.05 + e.shine * 0.005 + (e.brY || 0)) * ty, 0.02); // brX/brY: olhar pensando (Elam)
-      o.brilho2.visible = o.brilho.visible && e.shine > 0.15;
-      const tb2 = 0.035 * Math.max(0.0001, e.shine) * (1 + 0.15 * Math.sin(t * 4.1 + o.lado));
+      o.brilho2.visible = o.brilho.visible && (e.shine > 0.15 || V2);
+      const tb2 = 0.035 * Math.max(V2 ? 0.6 : 0.0001, e.shine) * (1 + 0.15 * Math.sin(t * 4.1 + o.lado));
       o.brilho2.scale.set(tb2, tb2, 0.02);
       o.arco.scale.setScalar(Math.max(0.0001, feliz));
       o.arco.position.y = -0.02;
@@ -581,7 +592,7 @@ export function construir(THREE, kit) {
       // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
       const rr = o.lado === 1 ? e.bLr : e.bRr;
       o.sob.rotation.z = -rr * o.lado;
-      o.rub.material.opacity = e.blush * 0.6;
+      o.rub.material.opacity = V2 ? Math.max(0.22, e.blush * 0.6) : e.blush * 0.6;
       const comp = Math.max(0.0001, e.tear * (0.16 + 0.05 * Math.sin(t * 2.3 + o.lado)));
       o.lag.scale.set(0.05, comp, 0.02);
       o.lag.position.y = -0.11 - comp / 2;

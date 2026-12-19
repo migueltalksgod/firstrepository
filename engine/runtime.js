@@ -299,7 +299,7 @@ export async function iniciar(ep, canvas, base) {
     const m = tr.mundo;
     let poses = {};
     if (m.tipo === "acao") poses = m.cena.atualizar(t, { marcos, inicio: tr.inicio }) || {};
-    else m.cena.atualizar(t, {});
+    else m.cena.atualizar(t, { fimEp: ep.cenas[ep.cenas.length - 1].fim });
     for (const id of presencas) if (m.atores[id]) m.atores[id].atualizar(t, { presenca: nivelPresenca(id, t), fala: falaDe(id, t) });
 
     for (const id of corpos) {

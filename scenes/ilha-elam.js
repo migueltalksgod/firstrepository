@@ -595,8 +595,44 @@ export function construir(THREE, kit) {
     hemiL.color.set(0xd4d8ff); hemiL.groundColor.set(0x33324f); hemiL.intensity = forte ? 0.75 : 1.0;
   }
 
+  // ---------------- (19/dez) VISUAL V2 (`visual: v2` no roteiro): sugestões em teste ----------------
+  const V2 = typeof window !== "undefined" && window.ELAM_VISUAL === "v2";
+  let luzDeus = null; const brilhosChao = [];
+  if (V2) {
+    // luz quente e suave vindo de onde ele olha (Deus: frente-esquerda, acima) — sem mostrar fonte nenhuma
+    luzDeus = new THREE.SpotLight(0xffd9a8, 2.2, 16, 0.42, 1.0, 1.1);
+    luzDeus.position.set(-3.6, 5.2, 5.0); luzDeus.target.position.set(0, 1.9, -0.42); root.add(luzDeus, luzDeus.target);
+    // planeta atrás do ombro nos retratos de frente (canto superior direito do quadro)
+    const pg = new THREE.SphereGeometry(4.0, 48, 32), cc = [];
+    for (let i = 0; i < pg.attributes.position.count; i++) { const y = pg.attributes.position.getY(i), x = pg.attributes.position.getX(i);
+      const k = 0.5 + 0.5 * Math.sin(y * 1.3 + Math.sin(x * 0.7) * 1.5); const c = new THREE.Color(0x5fc9c0).lerp(new THREE.Color(0x2f7fa8), k); cc.push(c.r, c.g, c.b); }
+    pg.setAttribute("color", new THREE.Float32BufferAttribute(cc, 3));
+    const pl = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, emissive: 0x0d3040, emissiveIntensity: 0.5, fog: false }));
+    const halo = new THREE.Mesh(new THREE.SphereGeometry(4.4, 48, 32), new THREE.MeshBasicMaterial({ color: 0x9fe8ff, transparent: true, opacity: 0.14, side: THREE.BackSide, depthWrite: false, fog: false }));
+    const plG = new THREE.Group(); plG.add(pl, halo); plG.position.set(4.6, 10.5, -60); root.add(plG); planetas.push(pl);
+    // primeiro plano: flores e pedrinhas brilhantes na frente dele (ficam desfocadas nos planos baixos)
+    const cores = [0xffb3c8, 0xfff0a0, 0xc8b8ff, 0xffffff, 0xffd0b0];
+    for (let k = 0; k < 26; k++) {
+      const x = (r() - 0.5) * 4.6, z = 1.4 + r() * 3.0;
+      if (Math.abs(x) < 0.7 && z < 2.2) continue;
+      const g = new THREE.Group();
+      const caule = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.22, 5), new THREE.MeshStandardMaterial({ color: 0x3f8f35 })); caule.position.y = 0.11;
+      const cor1 = cores[k % cores.length];
+      const fl = new THREE.Mesh(new THREE.SphereGeometry(0.06, 12, 8), new THREE.MeshStandardMaterial({ color: cor1, emissive: cor1, emissiveIntensity: 0.15 }));
+      fl.position.y = 0.23; g.add(caule, fl); root.add(alinhar(g, x, z));
+    }
+    for (let k = 0; k < 9; k++) {
+      const x = (r() - 0.5) * 5, z = 1.2 + r() * 3.2;
+      const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.07, 1), new THREE.MeshStandardMaterial({ color: 0xbfe4ff, emissive: 0x7fc8ff, emissiveIntensity: 1.6 }));
+      alinhar(m, x, z); m.position.y += 0.05; root.add(m); brilhosChao.push(m);
+    }
+  }
+
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
-  function atualizar(t, { escalaPontos = 1 } = {}) {
+  function atualizar(t, { escalaPontos = 1, fimEp = 0 } = {}) {
+    // (V2) no final do vídeo (quando ele entende o amor de Deus) as luzinhas ficam maiores e mais quentes
+    const finalK = V2 && fimEp ? Math.min(1, Math.max(0, (t - (fimEp - 12)) / 6)) : 0;
+    if (V2) { brilhosChao.forEach((m, i) => (m.material.emissiveIntensity = 1.4 + 0.5 * Math.sin(t * 1.7 + i * 2.3) + finalK)); if (luzDeus) luzDeus.intensity = 2.2 + finalK * 1.2; vag.material.color.setHex(finalK > 0 ? 0xffc560 : 0xffd27a); }
     matE.uniforms.uT.value = t; matE.uniforms.uEsc.value = escalaPontos;
     planetas.forEach((m, i) => (m.rotation.y = t * (0.03 + i * 0.01)));
     pls.forEach((g, i) => (g.position.y += Math.sin(t * 0.5 + i * 1.7) * 0.004));
@@ -635,7 +671,7 @@ export function construir(THREE, kit) {
       const ang = a + t * (0.08 + s1 * 0.1);
       Pv.set(Math.cos(ang) * (2.5 + d), hh + Math.sin(t * (0.6 + s2) + i) * 0.3, Math.sin(ang) * (1.5 + d) - 1);
       const pis = 0.5 + 0.5 * Math.sin(t * (1.5 + s1 * 2) + i * 2.1);
-      Mx.compose(Pv, Qv, Sv.setScalar(0.03 + 0.05 * pis * (0.5 + s2)));
+      Mx.compose(Pv, Qv, Sv.setScalar((0.03 + 0.05 * pis * (0.5 + s2)) * (1 + finalK * 0.9)));
       vag.setMatrixAt(i, Mx);
     }
     vag.instanceMatrix.needsUpdate = true;
