@@ -38,9 +38,9 @@ para que a pessoa veja Deus em todos eles. Os vídeos nascem de PERGUNTAS.
   e termina com o DETALHE de Deus — a mão dEle estava ali o tempo todo.
 - O que mais toca: alívio de culpa e de medo por quem a pessoa ama.
 
-## FORMATO DA 1ª PERGUNTA (dono do canal, 17/dez/2026 — o que funcionou nos vídeos MAIS virais)
+## FORMATO DA 1ª PERGUNTA (dono do canal, 17/dez/2026; 19/dez: virou OPÇÃO, não obrigatório — a abertura pode variar como no guia de essência)
 
-A 1ª fala do Elam é SEMPRE de um destes dois jeitos:
+Duas aberturas que funcionaram nos vídeos mais virais (usar quando couber):
 1. **Direto e reto:** "Dad, {pergunta}?" — ex.: "Dad, if You know everything, why did You create people who will never believe in You?"
 2. **Pedindo licença:** "Dad, can I ask You something? {pergunta}?"
 
@@ -74,46 +74,49 @@ O poder dEle não aparece como imposição: aparece como **segurança e cuidado*
   - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
 - Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
 
-## GUIA DE ESSÊNCIA (19/dez/2026 — aprovado pelo usuário)
-Tirado da leitura de 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Daqui se absorve só a
-ESSÊNCIA: estrutura, ritmo e tipo de recurso. 🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou
-piadas desses vídeos. Todo roteiro do Elam tem contexto, imagem central e frases próprias. Se um rascunho tiver uma fala
-parecida com a de lá, reescrever.
+## GUIA DE ESSÊNCIA (19/dez/2026 — v2: SÓ o que aparece nos 22 vídeos de referência)
+Tirado APENAS da leitura dos 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Nada aqui é
+regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada conversa usa o que couber nela.
+🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou piadas desses vídeos. Só a essência.
 
-1. **Abertura (1ª fala do Elam, 10 a 15 palavras)**: a pergunta grande direto ("Pai, por que…?") OU um pedido/pergunta de
-   criança concreto e um pouco engraçado que esconde a dor de verdade. Nunca uma afirmação.
-2. **1ª resposta de Deus (rápida, ~1 s depois)**: prova que Ele já sabe com um DETALHE específico, espirituoso e visual do
-   contexto (o lugar, o objeto, a hora). É o momento mais forte do vídeo. Curta.
-3. **Contexto do mundo do Elam**: escola, recreio, prova, trabalho, irmã, mãe, amigos. A dor é real, mas entra por um
-   detalhe pequeno e concreto (um bilhete, um caderno, uma tarefa).
-4. **Ping-pong rápido**: 20 a 30 trocas; o Elam fala com 3 a 10 palavras, jeito de criança ("ué", "né", "peraí", "tá");
-   ele interrompe Deus no meio da frase, e isso vira humor ou curiosidade.
-5. **Humor em todo vídeo**: Deus ri de 2 a 4 vezes (`[chuckles softly]`); o Elam entende algo errado de um jeito
-   engraçado; Deus brinca com carinho, nunca humilha. Uma graça boa nos primeiros 10 s.
-6. **UMA imagem central visual** do mundo do Elam que explica a ideia, de preferência nascida do próprio contexto (a
-   tarefa, o objeto, a brincadeira). Vira cena na animação e volta no final.
-7. **Uma história bíblica** simples e visual (Jesus pelo nome; os outros personagens sem nome, como "um rapaz", "um
-   pescador", "um rei"). O Elam comenta no meio e depois aplica a si mesmo ("igual eu…").
-8. **Uma objeção do Elam** que mantém a tensão ("então é só…?"); Deus fecha a brecha com uma frase curta.
-9. **1 ou 2 frases de Deus que viram citação**: curtas, com contraste (X faz isso; o amor faz aquilo).
-10. **Final = callback com virada**: a última fala (quase sempre de Deus) volta a um detalhe do começo e revela a mão de
-    Deus na própria vida do Elam ou reafirma quem ele é (filho amado). Tem que arrepiar ou fazer sorrir.
-11. **Temas que sempre voltam**: identidade (filho), intimidade em vez de religião, Jesus e a cruz como resposta final,
-    objeções grandes (filosofia, ciência, sofrimento) respondidas com analogias de criança.
-12. **Tom de Deus**: Pai misericordioso, forte e único, brincalhão e espirituoso, firme na verdade, nunca autoritário;
-    sem sermão longo.
-13. **Duração**: 180 a 320 palavras (~1min20 a 1min50). Mais curto e mais rápido que os primeiros roteiros do Elam.
-14. **Gancho na tela**: nos vídeos de referência o gancho muitas vezes é a própria pergunta. A regra atual do canal (gancho
-    ≠ 1ª pergunta) continua até o usuário decidir.
+1. **Abertura (1ª fala, curta)**: varia. Pode ser a pergunta grande direto ("Pai, por que…?"), um pedido absurdo de
+   criança que esconde a dor ("me deixa doente amanhã"), uma pergunta "hipotética" que entrega o próprio erro, uma
+   confissão ("eu falei que ia parar e fiz de novo") ou uma notícia ("hoje eu vi fulano chorando").
+2. **1ª resposta de Deus**: também varia. Em cerca de metade dos vídeos, Deus mostra que já sabe, com um detalhe
+   específico e engraçado do contexto. Nos outros, Deus vira a pergunta de um jeito espirituoso ("pra Mim não tem nada
+   de difícil"), devolve a pergunta ("Eu ouço. E você, tem Me ouvido?"), acolhe com simplicidade ("pode começar com um
+   oi") ou dá perspectiva ("essa pergunta é das mais antigas").
+3. **Contexto do mundo da criança**: escola, recreio, prova, bilhete, caderno, trabalho escolar, irmã, mãe, amigos. A dor
+   aparece por um detalhe pequeno e concreto. Às vezes a criança tenta esconder ("quem falou em fulana?") e Deus revela aos
+   poucos.
+4. **Ping-pong**: muitas trocas curtas; a criança fala pouco e com jeito de criança ("ué", "né", "peraí", "tá", "pô"),
+   interrompe Deus no meio da frase, chuta errado e comenta no meio das histórias.
+5. **Humor**: na maioria dos vídeos, Deus ri e faz piada carinhosa, e a criança entende algo errado de um jeito engraçado.
+   Alguns vídeos mais emotivos quase não têm humor.
+6. **Imagem do dia a dia**: muitos vídeos usam uma imagem concreta para explicar a ideia (o pote de lavar pincel, a
+   semente, o cadeado, o cajado, o bombeiro, o autor e o personagem). Nem todos têm.
+7. **Bíblia**: a maioria traz uma história bíblica contada de forma simples, às vezes com o nome do personagem, às vezes
+   sem; ou cita um versículo direto ("Tá escrito: …"). A criança comenta e se aplica ("igual eu").
+8. **Objeção da criança**: muitas vezes ela tenta uma brecha ("então é só…?") e Deus fecha com uma frase curta.
+9. **Frases de Deus que viram citação**: curtas, muitas vezes com contraste.
+10. **Final**: quase sempre volta a um detalhe do começo com uma virada (engraçada ou emocionante), ou termina
+    reafirmando quem a criança é ("você é meu filho"). A última fala costuma ser de Deus.
+11. **Temas**: identidade de filho, intimidade com Deus em vez de religião, Jesus e a cruz, dúvidas grandes (filosofia,
+    ciência, sofrimento) respondidas com analogias de criança. Às vezes quem conversa com Deus é outro personagem (um
+    amigo que não acredita).
+12. **Jeito de Deus nos vídeos**: brincalhão, direto, carinhoso, chama a criança de "filho", fala a verdade sem rodeio
+    ("a cola foi errada") e não faz sermão.
+13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
+14. **Gancho na tela**: nos vídeos de referência, muitas vezes é a própria pergunta.
 
-15. **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, hospital,
-    cozinha, telhado…) e esse lugar ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
-16. **Efeitos sonoros no roteiro**: marcar toda ação que faz barulho. Exemplos: coçar a cabeça, tosse fraca de desconversa
-    com a mão na boca e uma inchada no corpo ("Eu oro todo dia, quer dizer… *(tosse)* quase todo dia"), páginas de livro,
-    gole de água, porta, passos, bola, chuva. O som acontece no instante da ação.
+## Regras de produção do usuário (não vêm dos vídeos de referência)
+- **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, cozinha…) e esse lugar
+  ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
+- **Efeitos sonoros**: toda ação que faz barulho ganha som no instante certo (`[som: tosse @palavra]`, coçar, páginas,
+  gole, porta, passos, bola…).
 
 ## Regras que continuam valendo (de antes)
-- **Personagens bíblicos sem nome**, exceto **Jesus**, sempre pelo nome ("um rapaz", "um pescador", "um rei").
+- **Personagens bíblicos**: Jesus sempre pelo nome; os outros podem ter o nome ou não, o que ficar mais claro na conversa (como nos vídeos de referência).
 - **Deus nunca sussurra**: não usar `[softly]`/`[whispers]`.
 - **Sem diminutivos** (EN: "little root", "tiny bit"; PT: "pouquinho", "raizinha") e **sem papo de terapia** ("validate your
   feelings", "self-care", "safe space"). Deus é Deus, não psicólogo.
