@@ -1,0 +1,31 @@
+titulo: Teste Elam campeao 6
+idioma: en
+cenario: ilha-elam
+musica: assets/musica/musica-elam-b.mp3
+gancho: If God is love, why does *hell exist*?
+marca: ELAM & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+
+Elam (curioso): Dad, if You already know everything, why did You create people who will never believe in You?
+
+God: Are you asking this because of Emma? {Elam: surpresa}
+
+Elam (preocupacao): Yes! I try to tell her about You, but she never believes me. Did You already know she would be like this?
+
+God: Yes, I knew. {Elam: tristeza}
+
+Elam (confuso): Then why did You create her?
+
+God: Answer Me this: When you met Emma at school, did you already know she didn’t believe in Me? {Elam: pensativo}
+
+Elam (alegria): I did! But I like her… she’s so nice.
+
+God: Then you’ve arrived at the answer. I created Emma because I love her, even though I knew she wouldn’t love Me back. {Elam: comovido}
+
+Elam (preocupacao): Father, is she going to burn in hell?
+
+God: That is not My will, Miguel. And that tightness you’re feeling… I’m the one who put it there. It’s the same feeling I have for Emma. And her story isn’t over yet. {Elam: comovido}
+

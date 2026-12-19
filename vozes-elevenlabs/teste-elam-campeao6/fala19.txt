@@ -1,0 +1,1 @@
+{"texto":"[tenderly] My desire is for them to know Me… and to know that I care for and love those who trust in Me… every day, and for all eternity.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

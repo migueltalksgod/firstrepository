@@ -1,0 +1,1 @@
+{"texto":"[warmly] Answer Me this… When you met Emma at school… did you already know she didn’t believe in Me?","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}

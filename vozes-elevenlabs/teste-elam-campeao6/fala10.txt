@@ -1,0 +1,1 @@
+{"texto":"[gently] [slowly] That is not My will, Miguel. And that tightness you’re feeling… I’m the one who put it there. [short pause] It’s the same feeling I have for Emma. And her story isn’t over yet.","voice_id":"CstacWqMhJQlnfLPxRG4","modelo":"eleven_v4","estabilidade":0.6,"similaridade":0.85}
