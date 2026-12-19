@@ -158,6 +158,21 @@ export const FIGURINOS = {
   aluno9: { pele: "clara", semente: 39, cabelo: { estilo: "cacheado", cor: PRETO }, roupa: { tronco: 0x2c3a6c, estampa: { cor: 0x9ab4e0, w: 0.86, h: 0.1, y: 0.45 }, calca: 0xc8b48a, shorts: true, meia: 0xffffff, sapato: 0x2c3a6c }, mochila: 0x2e2e33 },
 };
 
+// ---------------- (19/dez) UNIVERSO DO ELAM: personagens NOVOS, arredondados (nunca os do Miguel) ----------------
+Object.assign(FIGURINOS, {
+  // Ava: amiga do Elam na escola — cabelo preto longo com tiara turquesa, moletom pêssego, calça jeans clara
+  ava: { arred: 1.5, escala: 1.12, pele: "morena", semente: 301, tiara: 0x3fc0b0, cabelo: { estilo: "longo", cor: [0x5a3420, 0x6a3e26, 0x4e2c1a] }, roupa: { tronco: 0xf4a582, capuz: true, calca: 0x7fa6d6, meia: 0xffffff, sapato: 0xf6f2ec }, mochila: 0x3fc0b0, expr: { smile: 0.55 } },
+  // Jesus (visual do universo do Elam): túnica creme, manto azul-acinzentado, cabelo castanho, barba
+  jesusElam: { arred: 1.5, adulto: true, pele: "media", semente: 302, cabelo: { estilo: "volumoso", cor: [0x5e3a22, 0x6e4428, 0x52321c] }, barba: [0x52321c, 0x5e3a22], roupa: { tunica: true, tronco: 0xf3ead8, faixa: 0x4f7fa8, cinto: 0x8a6a48, sandalia: 0x8a5a34 }, expr: { smile: 0.45 } },
+  // jovem rico: túnica roxa com faixa dourada e colete vinho, cabelo preto bem arrumado
+  jovemRico: { arred: 1.5, adulto: true, pele: "clara", semente: 303, cabelo: { estilo: "curto", cor: [0x1e1612, 0x2a1d16] }, roupa: { tunica: true, tronco: 0x6a3fa0, colete: 0x8a2a4a, faixa: 0xe8c04a, cinto: 0xe8c04a, sandalia: 0xc89a4a } },
+  // família que confia em Deus: vó lendo a Bíblia, pai, mãe e filho
+  voElam: { arred: 1.5, adulto: true, pele: "clara", semente: 304, oculos: 0x8a6a4a, cabelo: { estilo: "curto", cor: [0xe8e4e0, 0xd8d4d0] }, sobrancelha: 0xc8c0b8, roupa: { tronco: 0x9a7ac8, calca: 0x5a5a7a, sapato: 0x6a4a3a }, expr: { smile: 0.5 } },
+  paiElam: { arred: 1.5, adulto: true, pele: "escura", semente: 305, cabelo: { estilo: "curto", cor: [0x1e1612] }, barba: [0x1e1612], roupa: { tronco: 0x4a8a7a, calca: 0x3a3a52, sapato: 0x4a3a2a } },
+  maeElam: { arred: 1.5, adulto: true, pele: "escura", semente: 306, cabelo: { estilo: "volumoso", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xe8a04a, calca: 0x5a4a7a, sapato: 0xffffff } },
+  filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
+});
+
 export function criar(THREE, kit, nome, extra = {}) {
   const f = FIGURINOS[nome];
   if (!f) throw new Error("Figurino desconhecido: " + nome);

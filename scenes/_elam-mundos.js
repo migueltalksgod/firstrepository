@@ -1,0 +1,109 @@
+// (19/dez/2026) Cenários LISOS do universo do ELAM (flashbacks, exemplos e partes bíblicas).
+// Tudo contínuo e arredondado (nada de "pecinhas"/voxels como no mundo do Miguel): chão liso, formas suaves,
+// luz quente de sol ou de abajur, fundo levemente desfocado. Cada cena monta o seu lugar com estas peças.
+import { pecas } from "./_redondo.js";
+
+export const ESTILO_DIA = { dof: { abertura: 0.006, max: 0.012 }, grade: { contraste: 1.05, saturacao: 1.08, vinheta: 0.22 }, quente: 0.05 };
+export const ESTILO_NOITE = { dof: { abertura: 0.006, max: 0.012 }, grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0.28 }, quente: 0.04 };
+
+// céu em degradê (esfera grande, sem névoa)
+export function ceuGrad(THREE, root, baixo = [0.98, 0.86, 0.72], alto = [0.46, 0.68, 0.95]) {
+  const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false,
+    uniforms: { a: { value: new THREE.Vector3(...baixo) }, b: { value: new THREE.Vector3(...alto) } },
+    vertexShader: "varying vec3 d; void main(){ d = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }",
+    fragmentShader: "uniform vec3 a; uniform vec3 b; varying vec3 d; void main(){ gl_FragColor = vec4(mix(a, b, smoothstep(-0.05, 0.55, d.y)), 1.); }" });
+  const s = new THREE.Mesh(new THREE.SphereGeometry(180, 32, 16), m); s.renderOrder = -10; root.add(s); return s;
+}
+
+// nuvens fofas (bolhas brancas)
+export function nuvens(THREE, kit, root, lista) {
+  const { bola, em } = pecas(THREE, kit); const gs = [];
+  for (const [x, y, z, s] of lista) {
+    const g = new THREE.Group();
+    for (const [dx, dy, r] of [[0, 0, 1], [1.1, -0.2, 0.75], [-1.0, -0.25, 0.7], [0.4, 0.45, 0.65]]) g.add(em(bola(r * s, r * s * 0.8, r * s, 0xffffff, { emissive: 0xffffff, emissiveIntensity: 0.25 }), dx * s, dy * s, 0));
+    g.position.set(x, y, z); root.add(g); gs.push(g);
+  }
+  return gs;
+}
+
+// chão liso (disco grande) com uma variação suave de tom
+export function chaoLiso(THREE, kit, root, cor = 0x79b85a, raio = 90) {
+  const g = new THREE.CircleGeometry(raio, 96); const c = [], p = new THREE.Vector3(), a = new THREE.Color(cor), b = a.clone().offsetHSL(0, 0, -0.06);
+  for (let i = 0; i < g.attributes.position.count; i++) { p.fromBufferAttribute(g.attributes.position, i); const k = 0.5 + 0.5 * Math.sin(p.x * 0.35) * Math.cos(p.y * 0.3); const cc = a.clone().lerp(b, k); c.push(cc.r, cc.g, cc.b); }
+  g.setAttribute("color", new THREE.Float32BufferAttribute(c, 3));
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 })); m.rotation.x = -Math.PI / 2; m.receiveShadow = true; root.add(m); return m;
+}
+
+// árvore lisa de copa redonda
+export function arvoreLisa(THREE, kit, root, x, z, esc = 1, folhas = [0x5aa845, 0x4f9a3c, 0x67b650]) {
+  const { bola, cil, em } = pecas(THREE, kit); const g = new THREE.Group();
+  g.add(em(cil(0.22 * esc, 0.32 * esc, 2.6 * esc, 0x8a5a36), 0, 1.3 * esc, 0));
+  for (const [dx, dy, dz, r, k] of [[0, 3.2, 0, 1.5, 0], [-1.0, 2.8, 0.3, 1.05, 1], [1.05, 2.9, -0.2, 1.1, 2], [0.2, 3.9, -0.3, 1.0, 1], [-0.3, 2.7, -0.9, 0.9, 2]])
+    g.add(em(bola(r * esc, r * esc * 0.85, r * esc, folhas[k]), dx * esc, dy * esc, dz * esc));
+  g.position.set(x, 0, z); root.add(g); return g;
+}
+
+// arbustos redondos e florzinhas
+export function arbustos(THREE, kit, root, lista, cor = 0x4f9a3c) {
+  const { bola, em } = pecas(THREE, kit);
+  for (const [x, z, s] of lista) { root.add(em(bola(0.7 * s, 0.55 * s, 0.7 * s, cor), x, 0.3 * s, z)); root.add(em(bola(0.45 * s, 0.4 * s, 0.45 * s, 0x5fae45), x + 0.5 * s, 0.25 * s, z + 0.2 * s)); }
+}
+export function florzinhas(THREE, kit, root, n, { x0 = -6, x1 = 6, z0 = -4, z1 = 6, evitar = null, semente = 3 } = {}) {
+  const { bola, cil, em } = pecas(THREE, kit); const r = kit.rng(semente); const cores = [0xffb3c8, 0xfff0a0, 0xffffff, 0xc8b8ff, 0xffc890];
+  for (let i = 0; i < n; i++) { const x = x0 + r() * (x1 - x0), z = z0 + r() * (z1 - z0); if (evitar && evitar(x, z)) continue;
+    root.add(em(cil(0.012, 0.012, 0.22, 0x3f8f35), x, 0.11, z)); root.add(em(bola(0.06, 0.05, 0.06, cores[i % 5], { emissive: cores[i % 5], emissiveIntensity: 0.1 }), x, 0.23, z)); }
+}
+
+// banco liso (assento no topo em y = 0.62)
+export function banco(THREE, kit, root, x, z, larg = 3.4, ry = 0, cor = 0xc8864a) {
+  const { rb, em } = pecas(THREE, kit); const g = new THREE.Group();
+  g.add(em(rb(larg, 0.16, 0.9, cor, 0.07), 0, 0.54, 0));
+  g.add(em(rb(larg, 0.7, 0.14, cor, 0.07), 0, 1.05, -0.45, -0.12));
+  for (const sx of [-1, 1]) g.add(em(rb(0.16, 0.5, 0.75, 0x6a5a5a, 0.06), sx * (larg / 2 - 0.3), 0.25, 0));
+  g.position.set(x, 0, z); g.rotation.y = ry; root.add(g); return g;
+}
+
+// prédio da escola: bloco de cantos redondos, janelas, porta e telhado suave
+export function escolaLisa(THREE, kit, root, x, z, ry = 0) {
+  const { rb, bola, cil, em } = pecas(THREE, kit); const g = new THREE.Group();
+  g.add(em(rb(16, 5.2, 4, 0xf2d6a8, 0.4), 0, 2.6, 0));
+  g.add(em(rb(16.6, 0.5, 4.6, 0xd8704a, 0.22), 0, 5.35, 0));
+  for (let i = -3; i <= 3; i++) if (i !== 0) {
+    g.add(em(rb(1.5, 1.4, 0.12, 0xffffff, 0.12), i * 2.2, 3.4, 2.02));
+    g.add(em(rb(1.25, 1.15, 0.1, 0x9ad0f0, 0.1, { emissive: 0x3a6a8a, emissiveIntensity: 0.25 }), i * 2.2, 3.4, 2.07));
+  }
+  g.add(em(rb(2.0, 2.8, 0.15, 0x4a8ac8, 0.2), 0, 1.4, 2.02));
+  g.add(em(bola(0.08, 0.08, 0.05, 0xf2c94a), 0.6, 1.4, 2.12));
+  const relogio = em(cil(0.6, 0.6, 0.12, 0xffffff), 0, 4.4, 2.05, Math.PI / 2); g.add(relogio);
+  g.position.set(x, 0, z); g.rotation.y = ry; root.add(g); return g;
+}
+
+// luz de sol quente + céu (para cenas de dia)
+export function luzDia(THREE, root, { sol = 2.0, hemi = 1.05, pos = [-6, 10, 8] } = {}) {
+  root.add(new THREE.HemisphereLight(0xfff4e0, 0x7a8a5a, hemi));
+  const l = new THREE.DirectionalLight(0xffe2b8, sol); l.position.set(...pos); l.castShadow = true;
+  Object.assign(l.shadow.camera, { left: -10, right: 10, top: 10, bottom: -6, near: 1, far: 40 }); l.shadow.mapSize.set(2048, 2048); l.shadow.radius = 6; l.shadow.bias = -0.0005; l.shadow.normalBias = 0.03;
+  root.add(l);
+  const pre = new THREE.DirectionalLight(0xd8e4ff, 0.5); pre.position.set(6, 4, 6); root.add(pre);
+  return l;
+}
+
+// Bíblia azul (caixa lisa com cruz dourada)
+export function biblia(THREE, kit, cor = 0x2f5aa8) {
+  const { rb, em } = pecas(THREE, kit); const g = new THREE.Group();
+  g.add(rb(0.34, 0.44, 0.09, cor, 0.03)); g.add(em(rb(0.3, 0.4, 0.07, 0xf6f0e0, 0.02), 0.02, 0, 0));
+  g.add(em(rb(0.04, 0.17, 0.012, 0xe8c04a, 0.005), 0, 0.04, 0.05)); g.add(em(rb(0.12, 0.04, 0.012, 0xe8c04a, 0.005), 0, 0.08, 0.05));
+  return g;
+}
+
+// coração liso (extrudado e arredondado)
+export function coracaoGeo(THREE, s = 1, prof = 0.35) {
+  const sh = new THREE.Shape();
+  sh.moveTo(0, -1.0 * s);
+  sh.bezierCurveTo(-0.2 * s, -0.75 * s, -1.15 * s, -0.25 * s, -1.0 * s, 0.35 * s);
+  sh.bezierCurveTo(-0.9 * s, 0.95 * s, -0.15 * s, 1.0 * s, 0, 0.45 * s);
+  sh.bezierCurveTo(0.15 * s, 1.0 * s, 0.9 * s, 0.95 * s, 1.0 * s, 0.35 * s);
+  sh.bezierCurveTo(1.15 * s, -0.25 * s, 0.2 * s, -0.75 * s, 0, -1.0 * s);
+  const g = new THREE.ExtrudeGeometry(sh, { depth: prof * s, bevelEnabled: true, bevelSize: 0.12 * s, bevelThickness: 0.12 * s, bevelSegments: 6, curveSegments: 36 });
+  g.center(); return { geo: g, shape: sh };
+}

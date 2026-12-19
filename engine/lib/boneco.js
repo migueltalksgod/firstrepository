@@ -12,7 +12,9 @@
 const PELE = { clara: 0xf2b88c, media: 0xd99a6c, morena: 0xb97a4e, escura: 0x8a5634 };
 
 export function boneco(THREE, kit, cfg = {}) {
-  const { box, Batch, rng, jitter } = kit;
+  const { Batch, rng, jitter } = kit;
+  // (19/dez) universo do ELAM: personagens mais ARREDONDADOS (cfg.arred multiplica o raio dos cantos, como o Elam)
+  const box = cfg.arred ? (sx, sy, sz, c, o = {}) => kit.box(sx, sy, sz, c, { ...o, radius: Math.min(0.4, (o.radius ?? 0.04) * cfg.arred) }) : kit.box;
   const adulto = cfg.adulto ?? false;
   const S = cfg.escala ?? 1;
   const pele = PELE[cfg.pele] ?? cfg.pele ?? PELE.clara;
