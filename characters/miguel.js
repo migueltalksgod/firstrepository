@@ -88,10 +88,10 @@ export function construir(THREE, kit) {
   // 12/dez/2026: o usuário escolheu a variante C para o ELAM (perfil novo) → padrão. "miguel" = visual original.
   const VAR = VARIANTES[(typeof window !== "undefined" && window.ELAM_BONECO) || "c"] || null;
   C = VAR ? { ...COR, ...VAR.cores } : COR;
-  const COR_CAB = { mel: [0xc8944a, 0xd0a058, 0xbf8a42], claro: [0xe0b868, 0xe8c478, 0xd6ad5c], escuro: [0xa8743a, 0xb07c40, 0x9a6a34], ruivo: [0xc0703a, 0xc87a42, 0xb46434] };
+  const COR_CAB = { mel: [0xc8944a, 0xd0a058, 0xbf8a42], claro: [0xe0b868, 0xe8c478, 0xd6ad5c], escuro: [0xa8743a, 0xb07c40, 0x9a6a34], ruivo: [0xc0703a, 0xc87a42, 0xb46434], cobre: [0xdc7c2c, 0xe28532, 0xd47428] };
   // (13/dez) cor do moletom do Elam em teste: window.ELAM_MOLETOM (o céu roxo "clássico" pede uma cor que contraste com violeta)
   const COR_MOL = { lilas: [0x8a6ad0, 0x7356b8], verdeagua: [0x3fb8a8, 0x2f9a8c], laranja: [0xf08a3c, 0xd8742a], vermelho: [0xd8553f, 0xbc4532],
-    verde: [0x5fae5a, 0x4c9448], celeste: [0x5aa8e8, 0x468ccc], creme: [0xf2ead8, 0xd9cfba], mostarda: [0xd9a62e, 0xbf8f22] };
+    verde: [0x5fae5a, 0x4c9448], celeste: [0x5aa8e8, 0x468ccc], creme: [0xf2ead8, 0xd9cfba], mostarda: [0xd9a62e, 0xbf8f22], roxo: [0x7a3fd8, 0x6532b8] };
   if (VAR && typeof window !== "undefined" && window.ELAM_MOLETOM && COR_MOL[window.ELAM_MOLETOM]) C = { ...C, moletom: COR_MOL[window.ELAM_MOLETOM][0], moletomEscuro: COR_MOL[window.ELAM_MOLETOM][1] };
   if (VAR && typeof window !== "undefined" && window.ELAM_CABELO_COR && COR_CAB[window.ELAM_CABELO_COR]) C = { ...C, cabelo: COR_CAB[window.ELAM_CABELO_COR] };
   // (19/dez) VISUAL V2 do Elam (sugestões aprovadas p/ teste; `visual: v2` no roteiro): boca maior e mais clara, 2º brilho
@@ -285,6 +285,27 @@ export function construir(THREE, kit) {
         cabelo.add(0.26 * lado, HH * 0.88, HD / 2 + 0.04, 0.42, 0.24, 0.1, cor());
         cabelo.add(0.43 * lado, HH * 0.78, HD / 2 + 0.02, 0.16, 0.26, 0.12, cor());
       }
+    } else if (ESTILO === "perfil") { // (19/dez) como na FOTO DE PERFIL do Instagram: cabelo cheio de blocos grandes, volume
+      // saindo pelos lados e pelo topo, franja em degraus caindo na testa
+      const rr = rng(4242), S = 0.25;
+      cabelo.add(0, topo + 0.05, -0.02, W2 + 0.06, 0.2, D2 + 0.06, cor());                                   // casco cheio
+      const yB = HH * 0.5, hL = topo + 0.1 - yB;
+      for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.07) * lado, yB + hL / 2, -0.04, 0.16, hL, D2, cor());
+      cabelo.add(0, HH * 0.45 + (topo + 0.1 - HH * 0.45) / 2, -HD / 2 - 0.07, W2 + 0.06, topo + 0.1 - HH * 0.45, 0.16, cor());
+      // volume: blocos grandes numa "nuvem" elíptica em volta da parte de cima da cabeça
+      const cx = 0, cy = HH * 0.74, cz = -0.05, ax = HW / 2 + 0.27, ay = 0.62, az = HD / 2 + 0.22;
+      for (let x = -ax; x <= ax + 0.01; x += S * 0.78) for (let y = HH * 0.3; y <= cy + ay + 0.01; y += S * 0.78) for (let z = -az; z <= az + 0.01; z += S * 0.78) {
+        const d = Math.hypot((x - cx) / ax, (y - cy) / ay, (z - cz) / az);
+        if (d > 1.0 || d < 0.8) continue;
+        if (z > HD / 2 - 0.16 && y < topo + 0.02 && Math.abs(x) < HW / 2 + 0.02) continue; // não cobre o rosto
+        if (y < HH * 0.42 && z > 0.05) continue;                               // laterais descem até a bochecha
+        const s2 = S * (1.0 + rr() * 0.1);
+        cabelo.add(x + (rr() - 0.5) * 0.015, y + (rr() - 0.5) * 0.015, z + (rr() - 0.5) * 0.015, s2, s2, s2, cor());
+      }
+      // franja em degraus (comprimentos alternados, como na foto)
+      const fr = [[-0.42, 0.3], [-0.24, 0.4], [-0.06, 0.3], [0.12, 0.42], [0.3, 0.32], [0.46, 0.38]];
+      for (const [x, h] of fr) cabelo.add(x, topo - h / 2 + 0.06, HD / 2 + 0.07, 0.19, h, 0.2, cor());
+      cabelo.add(0, topo + 0.04, HD / 2 + 0.02, W2 + 0.04, 0.16, 0.18, cor());
     } else if (ESTILO.startsWith("bagcheio")) { // o BAGUNÇADO escolhido (nº 5), agora PREENCHIDO: casco fechado + mechas por cima, sem falhas
       const curto = ESTILO === "bagcheio3", sim = ESTILO === "bagcheio2";
       const B = 0.14, F = 0.12, k = curto ? 0.65 : 1;
@@ -588,6 +609,7 @@ export function construir(THREE, kit) {
         o.sob.position.y = 0.15 + Math.min(0.085, (o.lado === 1 ? e.bLy : e.bRy)) + e.wide * 0.015;
         o.sob.position.z = 0.004;
         o.sob.scale.z = 0.006;
+        if (ESTILO === "perfil") { o.sob.scale.y = 0.095; o.sob.scale.x = 0.28; } // sobrancelhas grossas como na foto de perfil
       }
       // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
       const rr = o.lado === 1 ? e.bLr : e.bRr;
