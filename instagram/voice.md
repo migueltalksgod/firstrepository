@@ -223,3 +223,36 @@ O poder dEle não aparece como imposição: aparece como **segurança e cuidado*
   - carinho: `[tenderly]` · explicação: `[patiently]` · risinho: `[chuckles softly]`
   - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
 - Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
+
+
+## GUIA DE ESSÊNCIA (19/dez/2026 — aprovado pelo usuário)
+Tirado da leitura de 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Daqui se absorve só a
+ESSÊNCIA: estrutura, ritmo e tipo de recurso. 🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou
+piadas desses vídeos. Todo roteiro do Elam tem contexto, imagem central e frases próprias. Se um rascunho tiver uma fala
+parecida com a de lá, reescrever.
+
+1. **Abertura (1ª fala do Elam, 10 a 15 palavras)**: a pergunta grande direto ("Pai, por que…?") OU um pedido/pergunta de
+   criança concreto e um pouco engraçado que esconde a dor de verdade. Nunca uma afirmação.
+2. **1ª resposta de Deus (rápida, ~1 s depois)**: prova que Ele já sabe com um DETALHE específico, espirituoso e visual do
+   contexto (o lugar, o objeto, a hora). É o momento mais forte do vídeo. Curta.
+3. **Contexto do mundo do Elam**: escola, recreio, prova, trabalho, irmã, mãe, amigos. A dor é real, mas entra por um
+   detalhe pequeno e concreto (um bilhete, um caderno, uma tarefa).
+4. **Ping-pong rápido**: 20 a 30 trocas; o Elam fala com 3 a 10 palavras, jeito de criança ("ué", "né", "peraí", "tá");
+   ele interrompe Deus no meio da frase, e isso vira humor ou curiosidade.
+5. **Humor em todo vídeo**: Deus ri de 2 a 4 vezes (`[chuckles softly]`); o Elam entende algo errado de um jeito
+   engraçado; Deus brinca com carinho, nunca humilha. Uma graça boa nos primeiros 10 s.
+6. **UMA imagem central visual** do mundo do Elam que explica a ideia, de preferência nascida do próprio contexto (a
+   tarefa, o objeto, a brincadeira). Vira cena na animação e volta no final.
+7. **Uma história bíblica** simples e visual (Jesus pelo nome; os outros personagens sem nome, como "um rapaz", "um
+   pescador", "um rei"). O Elam comenta no meio e depois aplica a si mesmo ("igual eu…").
+8. **Uma objeção do Elam** que mantém a tensão ("então é só…?"); Deus fecha a brecha com uma frase curta.
+9. **1 ou 2 frases de Deus que viram citação**: curtas, com contraste (X faz isso; o amor faz aquilo).
+10. **Final = callback com virada**: a última fala (quase sempre de Deus) volta a um detalhe do começo e revela a mão de
+    Deus na própria vida do Elam ou reafirma quem ele é (filho amado). Tem que arrepiar ou fazer sorrir.
+11. **Temas que sempre voltam**: identidade (filho), intimidade em vez de religião, Jesus e a cruz como resposta final,
+    objeções grandes (filosofia, ciência, sofrimento) respondidas com analogias de criança.
+12. **Tom de Deus**: Pai misericordioso, forte e único, brincalhão e espirituoso, firme na verdade, nunca autoritário;
+    sem sermão longo.
+13. **Duração**: 180 a 320 palavras (~1min20 a 1min50). Mais curto e mais rápido que os primeiros roteiros do Elam.
+14. **Gancho na tela**: nos vídeos de referência o gancho muitas vezes é a própria pergunta. A regra atual do canal (gancho
+    ≠ 1ª pergunta) continua até o usuário decidir.
