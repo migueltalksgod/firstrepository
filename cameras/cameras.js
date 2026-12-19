@@ -230,8 +230,9 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
   CICLO_DEUS = ELAM() ? ["baixoCeu", "closePerto", "corpoFixo", "deslizaFrente", "closeFixo2"] : CICLO_DEUS_PADRAO;
   const FRENTE = typeof window !== "undefined" && window.ELAM_DEFRENTE;
   if (FRENTE) {
-    CICLO_MIGUEL = ["frRetrato", "frTresQuartos", "frRetrato2", "frHeroi"];
-    CICLO_DEUS = ["frHeroi", "frSimetrico", "frTresQuartos", "frAlto", "frRetrato", "frCostas", "frRetrato2"];
+    // (19/dez) o usuário reprovou o três-quartos (frTresQuartos) e o de cima (frAlto): fora dos ciclos
+    CICLO_MIGUEL = ["frRetrato", "frRetrato2", "frHeroi"];
+    CICLO_DEUS = ["frHeroi", "frSimetrico", "frRetrato", "frCostas", "frRetrato2"];
   }
   if (!falas.length) return [{ tipo: FRENTE ? "frSimetrico" : "lento", inicio, fim }];
   const out = [];
