@@ -545,7 +545,7 @@ export function construir(THREE, kit) {
       if ((olhar.elamMov || VAR) && !pp) { // (15/dez) o Elam mantém SÓ este movimento próprio: pés alternando
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
-        p.coxa.rotation.x += Math.sin(t * 3.4) * p.lado * 0.07; // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível
+        p.coxa.rotation.x += Math.sin(t * 2.3) * p.lado * 0.03; // (19/dez) o usuário achou os pés se mexendo DEMAIS: mais calmo e menor // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível
       }
     });
 

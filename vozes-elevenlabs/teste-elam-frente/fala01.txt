@@ -1,0 +1,1 @@
+{"texto":"[curious] Dad… if You already know everything… why did You create people who will never believe in You?","voice_id":"VCgLBmBjldJmfphyB8sZ","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

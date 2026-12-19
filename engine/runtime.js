@@ -227,6 +227,8 @@ export async function iniciar(ep, canvas, base) {
       const d = fonte.clone().sub(mundo.A.cabeca);
       mundo.yawLuz = Math.atan2(d.x, d.z);
       mundo.pitchLuz = -Math.atan2(d.y, Math.hypot(d.x, d.z));
+      // (19/dez) ELAM DE FRENTE: Deus fica à frente dele, um pouco à esquerda da tela e acima (as câmeras ficam à direita)
+      if (window.ELAM_DEFRENTE) { mundo.yawLuz = -0.6; mundo.pitchLuz = -0.5; }
     }
     mundos[idCena] = mundo;
   }
@@ -322,6 +324,8 @@ export async function iniciar(ep, canvas, base) {
         const k = deusFalando ? 0.9 : 0.72;
         // olhar variado (pedido do usuário): mistura "para Deus" com frente/lado/baixo
         const o = amostrar(td.to, t, 0.55);
+        // (19/dez) ELAM DE FRENTE: todo olhar que não é pra Deus vai pro lado ESQUERDO da tela (longe das câmeras)
+        if (window.ELAM_DEFRENTE) { if (o.yaw > 0) { o.yaw = -o.yaw * 1.1; o.ex = -o.ex; } o.ex -= 0.03; o.ey += 0.012; }
         const w = o.deus, nw = 1 - w;
         const vai = o.vai * nw * (Math.sin(t * 0.47) * 0.09 + Math.sin(t * 0.83 + 2) * 0.04); // cabeça de um lado pro outro
         olhar = {
@@ -417,7 +421,7 @@ export async function iniciar(ep, canvas, base) {
     // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)
     // (16/dez) Elam: a ABERTURA e o final ficam na mesma distância do Miguel (recuo 1,3 por ele ser maior); os outros planos
     // da conversa vêm BEM MAIS PERTO dele (ELAM_CAM_PERTO), pedido do usuário
-    if (!p.fn && window.ELAM_CAM && m.tipo !== "acao") {
+    if (!p.fn && window.ELAM_CAM && m.tipo !== "acao" && !String(p.tipo).startsWith("fr")) {
       const k = ["gancho", "afastar", "aberto"].includes(p.tipo) ? window.ELAM_CAM : (window.ELAM_CAM_PERTO ?? window.ELAM_CAM);
       c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(k));
     }

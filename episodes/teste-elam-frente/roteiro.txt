@@ -1,0 +1,40 @@
+titulo: Teste Elam de frente
+idioma: en
+cenario: ilha-elam
+musica: assets/musica/musica-2.mp3
+gancho: If God is love, why does *hell exist*?
+marca: ELAM & GOD
+sem_livros: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+frente: sim
+
+Elam (curioso): Dad, if You already know everything, why did You create people who will never believe in You?
+
+[camera: frHeroi]
+God: Are you asking this because of Emma? {Elam: surpresa}
+
+[camera: frRetrato]
+Elam (preocupacao): Yes! I try to tell her about You, but she never believes me. Did You already know she would be like this?
+
+[camera: frSimetrico]
+God: Yes, I knew. {Elam: tristeza}
+
+[camera: frTresQuartos]
+Elam (confuso): Then why did You create her?
+
+[camera: frAlto]
+God: Answer Me this: When you met Emma at school, did you already know she didn’t believe in Me? {Elam: pensativo}
+
+[camera: frRetrato2]
+Elam (alegria): I did! But I like her… she’s so nice.
+
+[camera: frPerfil]
+God: Then you’ve arrived at the answer. I created Emma because I love her, even though I knew she wouldn’t love Me back. {Elam: comovido}
+
+[camera: frCostas]
+Elam (preocupacao): Father, is she going to burn in hell?
+
+God: That is not My will, Miguel. And that tightness you’re feeling… I’m the one who put it there. It’s the same feeling I have for Emma. And her story isn’t over yet. {Elam: comovido}
+
