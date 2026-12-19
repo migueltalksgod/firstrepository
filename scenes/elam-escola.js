@@ -26,6 +26,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
+    P.atualizar(t);
     const mostra = smooth(0.04, 0.16, u) * (1 - smooth(0.62, 0.74, u));
     const nega = smooth(0.36, 0.43, u) * (1 - smooth(0.58, 0.64, u));
     const ombros = smooth(0.6, 0.68, u) * (1 - smooth(0.86, 0.96, u));

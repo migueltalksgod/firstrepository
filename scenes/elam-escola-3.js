@@ -31,6 +31,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
+    P.atualizar(t);
     const acende = smooth(0.02, 0.2, u), chega = smooth(0.66, 0.78, u);
     cor.position.copy(peito); cor.material.opacity = acende * (0.85 + 0.15 * Math.sin(t * 4)); cor.scale.setScalar(0.9 + 0.08 * Math.sin(t * 4));
     orbe.mover(caminho, t, { visivel: smooth(0.3, 0.36, u) * (1 - smooth(0.74, 0.8, u)) });

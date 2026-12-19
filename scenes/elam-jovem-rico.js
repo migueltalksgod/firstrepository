@@ -29,6 +29,7 @@ export function construir(THREE, kit) {
   let M = { recusa: null }, C = { inicio: 0, fim: 10 };
   function atualizar(t, { marcos, inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    V.atualizar(t);
     const tr = marcos?.recusa ?? M.recusa ?? C.inicio + (C.fim - C.inicio) * 0.4;
     const q = clamp01((t - tr) / Math.max(1, C.fim - tr));
     const chega = ease.inOut(clamp01((t - C.inicio) / Math.max(0.5, (tr - C.inicio) * 0.55)));

@@ -299,7 +299,11 @@ export async function iniciar(ep, canvas, base) {
     const m = tr.mundo;
     let poses = {};
     if (m.tipo === "acao") poses = m.cena.atualizar(t, { marcos, inicio: tr.inicio }) || {};
-    else m.cena.atualizar(t, { fimEp: ep.cenas[ep.cenas.length - 1].fim });
+    else {
+      let deusFala = 0;
+      for (const f of falas) if (semCorpo.includes(f.personagem)) { const a = Math.min(1, Math.max(0, (t - f.inicio + 0.4) / 0.8)) * Math.min(1, Math.max(0, (f.fim + 0.8 - t) / 0.8)); deusFala = Math.max(deusFala, a); }
+      m.cena.atualizar(t, { fimEp: ep.cenas[ep.cenas.length - 1].fim, deusFala });
+    }
     for (const id of presencas) if (m.atores[id]) m.atores[id].atualizar(t, { presenca: nivelPresenca(id, t), fala: falaDe(id, t) });
 
     for (const id of corpos) {
@@ -325,7 +329,7 @@ export async function iniciar(ep, canvas, base) {
         // olhar variado (pedido do usuário): mistura "para Deus" com frente/lado/baixo
         const o = amostrar(td.to, t, 0.55);
         // (19/dez) ELAM DE FRENTE: todo olhar que não é pra Deus vai pro lado ESQUERDO da tela (longe das câmeras)
-        if (window.ELAM_DEFRENTE) { if (o.yaw > 0) { o.yaw = -o.yaw * 1.1; o.ex = -o.ex; } o.ex -= 0.03; o.ey += 0.012; }
+        if (window.ELAM_DEFRENTE) { if (o.yaw > 0) o.yaw = -o.yaw * 1.1; o.ex = 0; o.ey = 0; o.vai = 0; } // (19/dez) olhos CENTRADOS no rosto: acompanham a cabeça (não escorregam)
         const w = o.deus, nw = 1 - w;
         const vai = o.vai * nw * (Math.sin(t * 0.47) * 0.09 + Math.sin(t * 0.83 + 2) * 0.04); // cabeça de um lado pro outro
         olhar = {
@@ -400,6 +404,15 @@ export async function iniciar(ep, canvas, base) {
         if (dt >= 0 && dt < 0.6) pulso = Math.sin((dt / 0.18) * Math.PI) * Math.exp(-dt * 8); // inchada bem rápida
       }
       let pisc = piscar(t, id.length);
+      // (19/dez, pedido do usuário) ELAM DE FRENTE: em momentos comoventes (reação comovido/paz/tristeza do Elam a uma fala
+      // de Deus) ele FECHA os olhos por ~1,3 s, no meio da fala, e abre de novo
+      if (window.ELAM_DEFRENTE && m.tipo !== "acao") for (const f of falas) {
+        const r = f.reacao && (f.reacao[id] || f.reacao.Elam || f.reacao.Miguel);
+        if (f.personagem === id || !r || !/comovido|paz|tristeza|brilho/.test(r)) continue;
+        const a0 = f.inicio + (f.fim - f.inicio) * 0.55, a1 = a0 + 1.3;
+        const k = Math.min(1, Math.max(0, (t - a0) / 0.12)) * Math.min(1, Math.max(0, (a1 - t) / 0.12));
+        if (k > 0) pisc = Math.max(pisc, k);
+      }
       if (window.ELAM_MOV && window.ELAM_FECHA_OLHOS) for (const f of falas) if (f.personagem === id) { // (14/dez) DESLIGADO: fechar os olhos no começo da fala
         const d = t - (f.inicio + 0.05); if (d >= 0 && d < 0.16) pisc = Math.max(pisc, Math.sin((d / 0.16) * Math.PI));
       }
@@ -417,6 +430,7 @@ export async function iniciar(ep, canvas, base) {
     // (14/dez) Elam: a câmera se move SEM PARAR até o corte (velocidade constante, suave só no começo) — nada de mexer e parar do nada
     if (window.ELAM_MOV && !p.fn && !["ganchoElam", "gancho", "afastar"].includes(p.tipo)) { const x = u; uu = x < 0.15 ? (x * x) / 0.3 : x - 0.075; uu /= 0.925; }
     if (p.tipo === "ganchoElam") uu = u;
+    if (p.fn || String(p.tipo).startsWith("fr")) uu = u; // (19/dez) velocidade CONSTANTE (sem acelerar/frear)
     const c = p.fn ? p.fn(t, uu) : (PLANOS[p.tipo] || PLANOS.medio)(THREE, m.A, uu, p);
     // Elam é maior que o Miguel: os planos da conversa recuam um pouco (nunca rosto enchendo a tela)
     // (16/dez) Elam: a ABERTURA e o final ficam na mesma distância do Miguel (recuo 1,3 por ele ser maior); os outros planos

@@ -3,8 +3,8 @@
 // luz quente de sol ou de abajur, fundo levemente desfocado. Cada cena monta o seu lugar com estas peças.
 import { pecas } from "./_redondo.js";
 
-export const ESTILO_DIA = { dof: { abertura: 0.006, max: 0.012 }, grade: { contraste: 1.05, saturacao: 1.08, vinheta: 0.22 }, quente: 0.05 };
-export const ESTILO_NOITE = { dof: { abertura: 0.006, max: 0.012 }, grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0.28 }, quente: 0.04 };
+export const ESTILO_DIA = { /* (19/dez) SEM desfoque: a imagem nunca pode ficar embaçada */ grade: { contraste: 1.05, saturacao: 1.08, vinheta: 0.22 }, quente: 0.05 };
+export const ESTILO_NOITE = { grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0.28 }, quente: 0.04 };
 
 // céu em degradê (esfera grande, sem névoa)
 export function ceuGrad(THREE, root, baixo = [0.98, 0.86, 0.72], alto = [0.46, 0.68, 0.95]) {
@@ -107,3 +107,57 @@ export function coracaoGeo(THREE, s = 1, prof = 0.35) {
   const g = new THREE.ExtrudeGeometry(sh, { depth: prof * s, bevelEnabled: true, bevelSize: 0.12 * s, bevelThickness: 0.12 * s, bevelSegments: 6, curveSegments: 36 });
   g.center(); return { geo: g, shape: sh };
 }
+
+// ---------------- (19/dez) VIDA NO CENÁRIO: nada de plano parado sem nada acontecendo ----------------
+// vaga-lumes / luzinhas: pontos brilhantes voando devagar numa caixa em volta de `centro`
+export function vagalumes(THREE, kit, root, { n = 28, centro = [0, 1.6, 0], raio = [4, 1.4, 3], cor = 0xfff2a0, tam = 0.045, semente = 9 } = {}) {
+  const r = kit.rng(semente);
+  const geo = new THREE.SphereGeometry(1, 8, 6);
+  const mat = new THREE.MeshBasicMaterial({ color: cor, toneMapped: false, transparent: true, opacity: 1 });
+  const im = new THREE.InstancedMesh(geo, mat, n); im.frustumCulled = false; root.add(im);
+  const S = Array.from({ length: n }, () => [r() * 6.28, r() * 6.28, r() * 6.28, 0.25 + r() * 0.35, r()]);
+  const M = new THREE.Matrix4(), P = new THREE.Vector3(), Q = new THREE.Quaternion(), E = new THREE.Vector3();
+  return { im, mat, atualizar(t, { forca = 1, junta = 0 } = {}) {
+    for (let i = 0; i < n; i++) {
+      const [a, b, c, v, k] = S[i];
+      P.set(centro[0] + Math.sin(a + t * v) * raio[0] * (1 - 0.45 * junta), centro[1] + Math.sin(b + t * v * 1.3) * raio[1] * (1 - 0.3 * junta), centro[2] + Math.cos(c + t * v * 0.8) * raio[2] * (1 - 0.45 * junta));
+      const pis = 0.45 + 0.55 * Math.max(0, Math.sin(t * (1.6 + k * 2.2) + i * 1.7));
+      M.compose(P, Q, E.setScalar(tam * pis * (0.6 + 0.6 * forca))); im.setMatrixAt(i, M);
+    }
+    im.instanceMatrix.needsUpdate = true;
+  } };
+}
+// bando de pássaros cruzando o céu (asas batendo), em loop
+export function passaros(THREE, kit, root, { n = 5, y = 9, z = -18, de = -26, ate = 26, dur = 14, cor = 0x3a3440, esc = 1, off = 0 } = {}) {
+  const { capsula, rb, em } = pecas(THREE, kit); const bs = [];
+  for (let i = 0; i < n; i++) {
+    const g = new THREE.Group(); g.add(em(capsula(0.1 * esc, 0.35 * esc, cor), 0, 0, 0, 0, 0, Math.PI / 2));
+    const a1 = rb(0.7 * esc, 0.04, 0.24 * esc, cor, 0.02), a2 = rb(0.7 * esc, 0.04, 0.24 * esc, cor, 0.02); a1.geometry.translate(0.35 * esc, 0, 0); a2.geometry.translate(-0.35 * esc, 0, 0);
+    const w1 = new THREE.Group(), w2 = new THREE.Group(); w1.add(a1); w2.add(a2); w1.rotation.y = Math.PI / 2; w2.rotation.y = Math.PI / 2; g.add(w1, w2);
+    root.add(g); bs.push({ g, w1, w2, dx: (i % 3) * 1.3 - i * 0.6, dy: (i % 2) * 0.8 + i * 0.25, f: i * 1.3 });
+  }
+  return { atualizar(t) { const u = (((t + off) / dur) % 1 + 1) % 1;
+    bs.forEach((b) => { b.g.position.set(de + (ate - de) * u + b.dx, y + b.dy + Math.sin(t * 1.2 + b.f) * 0.3, z + b.dx * 0.4);
+      const bate = Math.sin(t * 9 + b.f) * 0.7; b.w1.rotation.z = bate; b.w2.rotation.z = -bate; }); } };
+}
+// folhas caindo devagar, balançando, de uma copa
+export function folhasCaindo(THREE, kit, root, { centro = [0, 4, 0], n = 8, cor = 0x6ab84f, raio = 1.5, altura = 4, semente = 5 } = {}) {
+  const r = kit.rng(semente); const fs = [];
+  for (let i = 0; i < n; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 8, 6), new THREE.MeshStandardMaterial({ color: i % 2 ? cor : 0xb8c84a, roughness: 0.8 }));
+    m.scale.set(0.1, 0.025, 0.07); root.add(m); fs.push({ m, x: (r() - 0.5) * raio * 2, z: (r() - 0.5) * raio * 2, o: r() * 10, v: 0.18 + r() * 0.1 }); }
+  return { atualizar(t) { fs.forEach((f) => { const u = ((t * f.v + f.o) % 1);
+    f.m.position.set(centro[0] + f.x + Math.sin(t * 1.6 + f.o) * 0.5, centro[1] - u * altura, centro[2] + f.z + Math.cos(t * 1.2 + f.o) * 0.3);
+    f.m.rotation.set(Math.sin(t * 3 + f.o) * 0.8, t + f.o, Math.cos(t * 2.4 + f.o) * 0.8); }); } };
+}
+// borboletinhas coloridas voando em volta de um ponto
+export function borboletas(THREE, kit, root, { n = 3, centro = [0, 1, 2], raio = 2.5, cores = [0xffd24a, 0xff9ac8, 0x9ad8ff] } = {}) {
+  const bs = [];
+  for (let i = 0; i < n; i++) { const g = new THREE.Group(); const geo = new THREE.CircleGeometry(0.11, 10); geo.translate(0.11, 0, 0);
+    const mat = new THREE.MeshStandardMaterial({ color: cores[i % cores.length], side: THREE.DoubleSide, emissive: cores[i % cores.length], emissiveIntensity: 0.2 });
+    const a1 = new THREE.Mesh(geo, mat), a2 = new THREE.Mesh(geo, mat); a2.rotation.y = Math.PI; g.add(a1, a2); root.add(g); bs.push({ g, a1, a2, f: i * 2.1 }); }
+  return { atualizar(t) { bs.forEach((b, i) => { const a = b.f + t * (0.35 + i * 0.07);
+    b.g.position.set(centro[0] + Math.cos(a) * raio, centro[1] + 0.5 * Math.sin(t * 1.7 + i) + 0.3, centro[2] + Math.sin(a) * raio * 0.6); b.g.rotation.y = -a;
+    const bate = 0.3 + 1.0 * Math.abs(Math.sin(t * 10 + i)); b.a1.rotation.y = -bate; b.a2.rotation.y = Math.PI + bate; }); } };
+}
+// nuvens que andam devagar (lista vinda de nuvens())
+export function andarNuvens(gs, t, v = 0.35) { gs.forEach((g, i) => { if (g.userData.x0 === undefined) g.userData.x0 = g.position.x; g.position.x = g.userData.x0 + ((t * v * (0.7 + 0.15 * i)) % 30) - 8; }); }

@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano as plano0 } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 import { criarOrbe } from "./_luz.js";
-import { biblia, ESTILO_NOITE } from "./_elam-mundos.js";
+import { biblia, ESTILO_NOITE, vagalumes } from "./_elam-mundos.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
 const K_CAM = 1.6;
@@ -19,9 +19,9 @@ export function construir(THREE, kit) {
   const { smooth, clamp01 } = kit;
   const { rb, bola, cil, capsula, em } = pecas(THREE, kit);
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  root.add(em(rb(14, 0.2, 12, 0xc89a6a, 0.08), 0, -0.1, 0));
-  root.add(em(rb(14, 5.5, 0.3, 0xf2dcc0, 0.12), 0, 2.75, -4.2));
-  root.add(em(rb(0.3, 5.5, 12, 0xead2b4, 0.12), -6, 2.75, 0));
+  root.add(em(rb(34, 0.2, 34, 0xc89a6a, 0.08), 0, -0.1, 0));
+  root.add(em(rb(16, 12, 0.3, 0xf2dcc0, 0.12), 0, 6, -4.2));
+  root.add(em(rb(0.3, 12, 14, 0xead2b4, 0.12), -6, 6, 0));
   root.add(em(cil(2.6, 2.6, 0.04, 0xb85a4a), 0.8, 0.02, -0.4)); root.add(em(cil(1.9, 1.9, 0.05, 0xe8c48a), 0.8, 0.03, -0.4));
   // janela com noite, quadro com cruz, estante e plantas
   root.add(em(rb(2.2, 1.8, 0.12, 0xffffff, 0.15), 3.2, 2.9, -4.02)); root.add(em(rb(1.9, 1.5, 0.05, 0x1e2a5a, 0.12), 3.2, 2.9, -3.98));
@@ -53,6 +53,7 @@ export function construir(THREE, kit) {
   const quente = new THREE.PointLight(0xffc890, 6, 9, 1.4); quente.position.set(-4.6, 2.2, -0.4); root.add(quente);
   const mesaL = new THREE.PointLight(0xffd8a0, 4, 6, 1.5); mesaL.position.set(1.6, 2.4, -0.6); root.add(mesaL);
   const dir = new THREE.DirectionalLight(0xfff0e0, 0.8); dir.position.set(4, 7, 6); dir.castShadow = true; dir.shadow.mapSize.set(2048, 2048); Object.assign(dir.shadow.camera, { left: -8, right: 8, top: 8, bottom: -4 }); root.add(dir);
+  const poeira = vagalumes(THREE, kit, root, { n: 26, centro: [-1.2, 2.4, 0], raio: [4, 1.2, 2.2], cor: 0xffe8c0, tam: 0.02, semente: 41 });
   let C = { inicio: 0, fim: 9 };
   const pontos = [v3(-3.2, 2.6, 1.0), v3(-1.0, 2.9, 0.6), v3(0.6, 2.6, 0.9), v3(1.6, 2.8, 0.2), v3(2.9, 2.6, -0.2), v3(1.6, 3.4, -0.8)];
   const caminho = (t) => { const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio)) * (pontos.length - 1); const i = Math.min(pontos.length - 2, Math.floor(u)); const k = u - i; const s = k * k * (3 - 2 * k);
@@ -61,6 +62,8 @@ export function construir(THREE, kit) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
     orbe.mover(caminho, t, { visivel: smooth(0.0, 0.06, u) });
+    poeira.atualizar(t, { forca: 0.7 + 0.5 * u });
+    mesaL.intensity = 4 + Math.sin(t * 11) * 0.35 + Math.sin(t * 17) * 0.2; quente.intensity = 6 + Math.sin(t * 1.1) * 0.4;
     const voOlha = smooth(0.05, 0.18, u) * (1 - smooth(0.3, 0.4, u));
     vo.pose(t, { sentado: true, bracos: { lx: -0.9, lz: 0.25, le: 0.9, rx: -0.9, rz: -0.25, re: 0.9 }, cabeca: { pitch: 0.35 - 0.5 * voOlha, yaw: -0.1 }, expr: { smile: 0.5 + 0.4 * smooth(0.05, 0.2, u), brilho: voOlha } });
     bib.position.copy(vo.root.position).add(v3(0.35, 0.75, 0.45)); bib.rotation.set(-0.9, 0.7, 0);

@@ -4,7 +4,7 @@
 import { criar, planosProporcionais, plano as plano0 } from "../engine/lib/cenario.js";
 import { pecas } from "./_redondo.js";
 import { criarOrbe } from "./_luz.js";
-import { ESTILO_NOITE } from "./_elam-mundos.js";
+import { ESTILO_NOITE, vagalumes } from "./_elam-mundos.js";
 
 // (19/dez) os personagens do universo do Elam são grandes: as câmeras ficam mais longe do alvo (K)
 const K_CAM = 1.6;
@@ -29,7 +29,8 @@ export function construir(THREE, kit) {
   root.add(em(anel(0.95, 0.12, 0xffffff), 1.8, 2.4, -3.02));
   const ceu = new THREE.Mesh(new THREE.CircleGeometry(0.92, 40), new THREE.MeshBasicMaterial({ color: 0x1a2458 })); ceu.position.set(1.8, 2.4, -3.06); root.add(ceu);
   const lua = new THREE.Mesh(new THREE.CircleGeometry(0.22, 24), new THREE.MeshBasicMaterial({ color: 0xfff4c8 })); lua.position.set(2.15, 2.75, -3.05); root.add(lua);
-  for (const [x, y] of [[1.4, 2.8], [1.6, 2.0], [2.3, 2.1], [1.2, 2.3]]) { const s = new THREE.Mesh(new THREE.CircleGeometry(0.03, 8), new THREE.MeshBasicMaterial({ color: 0xffffff })); s.position.set(x, y, -3.05); root.add(s); }
+  const estrelinhas = []; for (const [x, y] of [[1.4, 2.8], [1.6, 2.0], [2.3, 2.1], [1.2, 2.3], [1.9, 1.75], [2.5, 2.5]]) { const s = new THREE.Mesh(new THREE.CircleGeometry(0.03, 8), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true })); s.position.set(x, y, -3.05); root.add(s); estrelinhas.push(s); }
+  const brilhos = vagalumes(THREE, kit, root, { n: 22, centro: [0.4, 1.8, -0.8], raio: [2.2, 1.0, 1.6], cor: 0xdfe8ff, tam: 0.025, semente: 31 });
   // berço liso: estrado, colchão, grades de cilindros e corrimão arredondado
   const berco = new THREE.Group();
   berco.add(em(rb(2.2, 0.16, 1.3, 0xf2e2c8, 0.06), 0, 0.6, 0)); berco.add(em(rb(2.05, 0.18, 1.18, 0xffffff, 0.08), 0, 0.75, 0));
@@ -68,7 +69,9 @@ export function construir(THREE, kit) {
     bebe.root.rotation.y = 0.2;
     bebe.pose(t, { sentado: true, bracos: { lx: -1.0 - 1.5 * estica + Math.sin(t * 5) * 0.15 * estica, lz: 0.2 + 0.3 * estica, le: 0, rx: -1.0 - 1.5 * estica + Math.cos(t * 5) * 0.15 * estica, rz: -0.2 - 0.3 * estica, re: 0 },
       cabeca: { yaw: Math.sin(t * 1.3) * 0.15, pitch: -0.15 * estica }, expr: { smile: 0.3 + 0.7 * alegria, aberta: 0.5 * alegria, brilho: alegria } });
-    mobile.rotation.y = t * 0.4;
+    mobile.rotation.y = t * 0.4; brilhos.atualizar(t, { forca: 0.6 + 0.6 * alegria, junta: 0.4 * alegria });
+    estrelinhas.forEach((s, i) => (s.material.opacity = 0.55 + 0.45 * Math.sin(t * 2.6 + i * 1.9)));
+    quente.intensity = 6 + Math.sin(t * 1.3) * 0.6;
     return { miguel: { visivel: false } };
   }
   function planos(marcos, fim, inicio) {

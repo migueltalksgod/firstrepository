@@ -628,8 +628,20 @@ export function construir(THREE, kit) {
     }
   }
 
+  // (19/dez) VIDA na conversa: vaga-lumes dourados em volta do Elam; quando Deus fala eles brilham mais e se juntam perto dele
+  const vagaE = (() => { const n = 30, geo = new THREE.SphereGeometry(1, 8, 6), mat = new THREE.MeshBasicMaterial({ color: 0xffe8a0, toneMapped: false });
+    const im = new THREE.InstancedMesh(geo, mat, n); im.frustumCulled = false; root.add(im);
+    const S = Array.from({ length: n }, () => [r() * 6.28, r() * 6.28, r() * 6.28, 0.2 + r() * 0.3, r()]); return { im, S, n }; })();
+  const luzVaga = new THREE.PointLight(0xffd89a, 0, 5, 1.6); luzVaga.position.set(0, 2.0, 0.6); root.add(luzVaga);
   const eixoX = new THREE.Vector3(1, 0, 0), qs = new THREE.Quaternion(), um = new THREE.Vector3();
-  function atualizar(t, { escalaPontos = 1, fimEp = 0 } = {}) {
+  function atualizar(t, { escalaPontos = 1, fimEp = 0, deusFala = 0 } = {}) {
+    { const Mv = new THREE.Matrix4(), Pv2 = new THREE.Vector3(), Qv2 = new THREE.Quaternion(), Sv2 = new THREE.Vector3();
+      const jt = 1 - 0.35 * deusFala;
+      for (let i = 0; i < vagaE.n; i++) { const [a, b, c, v, k] = vagaE.S[i];
+        Pv2.set(Math.sin(a + t * v) * 2.8 * jt, 1.9 + Math.sin(b + t * v * 1.4) * 1.1 * jt, -0.4 + Math.cos(c + t * v * 0.8) * 2.2 * jt);
+        const pis = 0.4 + 0.6 * Math.max(0, Math.sin(t * (1.5 + k * 2) + i * 1.9));
+        Mv.compose(Pv2, Qv2, Sv2.setScalar(0.03 * pis * (0.8 + 0.7 * deusFala))); vagaE.im.setMatrixAt(i, Mv); }
+      vagaE.im.instanceMatrix.needsUpdate = true; luzVaga.intensity = 0.9 * deusFala; }
     // (V2) no final do vídeo (quando ele entende o amor de Deus) as luzinhas ficam maiores e mais quentes
     const finalK = V2 && fimEp ? Math.min(1, Math.max(0, (t - (fimEp - 12)) / 6)) : 0;
     if (V2) { brilhosChao.forEach((m, i) => (m.material.emissiveIntensity = 1.4 + 0.5 * Math.sin(t * 1.7 + i * 2.3) + finalK)); if (luzDeus) luzDeus.intensity = 2.2 + finalK * 1.2; vag.material.color.setHex(finalK > 0 ? 0xffc560 : 0xffd27a); }

@@ -25,6 +25,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
+    P.atualizar(t);
     const abaixa = smooth(0.0, 0.18, u) * (1 - smooth(0.32, 0.45, u));
     const entrega = ease.inOut(smooth(0.3, 0.55, u));
     const ri = smooth(0.55, 0.65, u);

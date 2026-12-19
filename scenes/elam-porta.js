@@ -34,7 +34,9 @@ export function construir(THREE, kit) {
   const chao = v3(0.6, 0.2, -0.1);
   function atualizar(t, { inicio }) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
+    V.atualizar(t);
     const u = clamp01((t - C.inicio) / Math.max(0.5, C.fim - C.inicio));
+    luzJan.intensity = 3 + Math.sin(t * 9) * 0.3 + Math.sin(t * 14) * 0.2;
     const bate = (smooth(0.06, 0.1, u) - smooth(0.2, 0.26, u)) * 1;
     const toc = bate * (0.5 + 0.5 * Math.sin((t - C.inicio) * 22));
     const espera = smooth(0.26, 0.32, u) * (1 - smooth(0.46, 0.52, u));
