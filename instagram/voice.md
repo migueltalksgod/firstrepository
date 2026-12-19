@@ -206,3 +206,20 @@ testimonials. Lead with the question and the story, not with results.
 - **Where the link goes:** the product page for that series (set per product).
 - **Default ask (sugestão):** "Follow for the next question Miguel asks God" or
   "Comment the question you'd ask God".
+
+
+## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
+
+Deus fala como **Pai misericordioso** e, ao mesmo tempo, como o **Deus forte e único que pode tudo** — mas **nunca autoritário**.
+O poder dEle não aparece como imposição: aparece como **segurança e cuidado**. Ele pode tudo **para beneficiar aqueles que Ele ama**.
+
+- Sente-se: calma, firmeza, acolhimento, confiança total. Quem ouve sente que está seguro.
+- Nunca: ordem seca, bronca, frieza, ironia, tom de juiz ou de chefe.
+- No texto: frases curtas e seguras; promessas ditas com certeza ("Eu cuido.", "Eu fico."); o poder sempre ligado ao amor
+  ("Eu posso tudo… e uso isso a seu favor").
+- Tags do ElevenLabs (eleven_v4):
+  - abertura das falas: `[warmly] [like a merciful, loving father]`
+  - frases de poder/promessa: `[with gentle, confident strength]` ou `[calmly] [reassuring]`
+  - carinho: `[tenderly]` · explicação: `[patiently]` · risinho: `[chuckles softly]`
+  - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
+- Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
