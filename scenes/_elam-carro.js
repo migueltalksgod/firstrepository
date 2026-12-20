@@ -78,7 +78,13 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   const g = new THREE.Group();
   const lata = (w, h, d, x, y, z, c = cor, rr = 0.2) => { const m = em(rb(w, h, d, c, rr), x, y, z); g.add(m); return m; };
   // lataria de baixo (portas), capô e porta-malas
-  const corpo = lata(6.2, 1.6, 11.6, 0, 1.25, 0.2);
+  // lataria OCA (o interior não pode ficar dentro de um bloco sólido): laterais (portas), assoalho, traseira e frente
+  const corpo = new THREE.Group(); g.add(corpo);
+  const painelL = (w, h, d, x, y, z) => { const m = em(rb(w, h, d, cor, 0.15), x, y, z); corpo.add(m); return m; };
+  for (const sx of [-1, 1]) painelL(0.25, 1.6, 11.6, sx * 2.98, 1.25, 0.2);       // portas
+  corpo.add(em(rb(6.0, 0.25, 11.4, 0x1e2026, 0.08), 0, 0.5, 0.2));                 // assoalho
+  const tras = painelL(6.2, 1.6, 0.3, 0, 1.25, -5.6);                               // traseira
+  const frenteP = painelL(6.2, 1.6, 0.3, 0, 1.25, 5.95);                            // frente
   const capo = lata(6.0, 0.7, 3.2, 0, 2.05, 5.0, cor, 0.3);   // capô
   lata(6.0, 0.6, 2.2, 0, 2.0, -4.8, cor, 0.3);   // porta-malas
   const pcF = lata(6.3, 0.5, 0.5, 0, 0.75, 6.1, 0x2a2a30, 0.2); lata(6.3, 0.5, 0.5, 0, 0.75, -5.7, 0x2a2a30, 0.2); // para-choques
@@ -135,7 +141,7 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   }
   if (semFrente) {
     capo.visible = false; pcF.visible = false;
-    corpo.scale.z = 6.0 / 11.6; corpo.position.z = -2.6; // lataria só até o banco de trás (não tampa as câmeras)
+    frenteP.visible = false; corpo.children.forEach((m) => { if (Math.abs(m.position.x) > 2.5) { m.scale.z = 7.0 / 11.6; m.position.z = -2.1; } }); // portas só até o banco de trás
     tela.visible = false;
     rodas.slice(0, 2).forEach((w) => (w.visible = false));
     g.children.forEach((c) => { if (c.isMesh && c.position.z > 2.9 && c.position.y > 2.2 && Math.abs(c.position.x) > 2.5) c.visible = false; }); // colunas da frente

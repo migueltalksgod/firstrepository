@@ -6,7 +6,7 @@ gancho: Why do I always expect the *worst*?
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
-planos: frClose, frRetrato, frSimetrico, frCostas, frClose, frRetrato
+planos: frClose, frRetrato
 expressao_inicial: preocupacao
 expressao_final: comovido
 cauda: 6
@@ -27,6 +27,7 @@ Elam (el_nervoso): Thirteen. I already have "throw up on the bus," "nobody sits 
 
 [cena: elam-carro]
 [som: prato @camp +0.25]
+[camera: frClose]
 Deus: (risos) If anything happens, there's a lake right next to the camp. {Elam: el_seco @camp}
 
 [pausa: 2]

@@ -102,7 +102,7 @@ export function flash(THREE, kit, modo) {
     const sun = new THREE.DirectionalLight(0xfff0d0, 2.4); sun.position.set(20, 15, 8); root.add(sun);
     const brilho = new THREE.PointLight(0xffe2a8, 0, 5, 1.5); brilho.position.set(2.7, 3, 1.2); root.add(brilho);
     upd = (t) => { brilho.intensity = 2 + Math.sin(t * 3) * 0.5; };
-    planosFn = (inicio, fim) => [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-0.2 + 0.3 * u, 3.1 - 0.2 * u, 5.4 - 1.6 * u), alvo: v3(1.9 + 0.2 * u, 2.3, 0.35), fov: 44 }) }];
+    planosFn = (inicio, fim) => [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-0.3 + 0.3 * u, 3.9 - 0.2 * u, 4.6 - 1.2 * u), alvo: v3(1.95, 2.3, 0.35), fov: 46 }) }];
   }
 
   function atualizar(t) { upd(t); return { miguel: { visivel: false } }; }

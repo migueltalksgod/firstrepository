@@ -60,7 +60,7 @@ export function cadernoCena(THREE, kit, modo) {
   }
   root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a2a34, 1.1));
   const luar = new THREE.DirectionalLight(0x9ab0ff, 0.8); luar.position.set(-30, 40, 30); root.add(luar);
-  const leitura = new THREE.PointLight(0xffe2b8, ehKai ? 4 : 7, 8, 1.4); leitura.position.set(0.4, 4.2, -0.3); carroG.add(leitura); // luz de teto acesa
+  const leitura = new THREE.PointLight(0xffe2b8, ehKai ? 9 : 7, 8, 1.4); leitura.position.set(0.4, ehKai ? 3.6 : 4.2, ehKai ? 0.8 : -0.3); carroG.add(leitura); // luz de teto acesa
   const painel = new THREE.PointLight(0x5ab0ff, 1.6, 7, 1.5); painel.position.set(0, 2.9, 2.3); carroG.add(painel);
 
   let C0 = { inicio: 0, fim: 4 }, M = {};
