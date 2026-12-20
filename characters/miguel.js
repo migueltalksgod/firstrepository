@@ -189,7 +189,7 @@ export function construir(THREE, kit) {
     const mao = box(0.27, 0.24, 0.27, C.pele, { radius: 0.06 });
     mao.position.set(0, -0.42, 0);
     cotovelo.add(mao);
-    bracos.push({ ombro, cotovelo, lado });
+    bracos.push({ ombro, cotovelo, lado, mao });
   }
 
   // ---------------- cabeça ----------------
@@ -482,6 +482,7 @@ export function construir(THREE, kit) {
     cabeca: () => cabeca.localToWorld(tmp.set(0, HH / 2, 0)).clone(),
     peito: () => tronco.localToWorld(tmp.set(0, 0.5, 0)).clone(),
     corpo: () => tronco.localToWorld(tmp.set(0, 0.1, 0.2)).clone(),
+    mao: (lado) => bracos.find((b) => b.lado === lado).mao.getWorldPosition(tmp).clone(), // (20/dez) mãos (cenas de segurar a mão)
   };
 
   // ---------------- atualização por quadro ----------------

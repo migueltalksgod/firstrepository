@@ -204,9 +204,9 @@ falas.forEach((f) => {
     }
     if (idCena && idCena !== cenas[cenas.length - 1].id) cenas.push({ id: idCena, inicio: +Math.max(0, tCena).toFixed(3) });
   }
-  if (f.marco) {
+  for (const marcoTx of (f.marco || "").split(";").filter(Boolean)) {
     // (20/dez) [acao: x @Palavra] -> o marco cai na sílaba inicial dessa palavra
-    let [nomeM, palM] = f.marco.split("@").map((x) => x.trim()); let tM = f.inicio;
+    let [nomeM, palM] = marcoTx.split("@").map((x) => x.trim()); let tM = f.inicio;
     if (palM) {
       const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
       const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palM));

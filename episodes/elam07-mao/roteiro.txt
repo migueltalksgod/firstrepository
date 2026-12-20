@@ -17,8 +17,11 @@ Deus: All the ones I wrote for her, son. And I know every single one of them. {E
 
 # pela fresta da porta: a mãe sentada na cama, no escuro, ao telefone, chorando
 [cena: elam-telefone]
+[acao: resultado @test]
+[acao: espia @heard]
 Elam (tristeza): It's just… last night she was crying on the phone. She said "test results." I heard it from the door.
 
+[acao: foto @wasnt]
 Deus: I know. But she wasn't crying about the test. She was crying about you.
 
 [cena: elam-quarto]
@@ -26,6 +29,9 @@ Elam (surpresa): About me?!
 
 # a mãe desliga, abaixa o telefone e olha para a porta do quarto do Elam
 [cena: elam-telefone2]
+[acao: desliga @hung]
+[acao: reza1 @said]
+[acao: olhaporta @It]
 Deus: When she hung up, the first thing she said to Me wasn't "what about me?" It was: "What about Elam? Who's going to take care of him?" {Elam: comovido}
 
 [cena: elam-quarto]
@@ -35,6 +41,8 @@ Deus: I already know the result, son. And I won't hand you tomorrow before its t
 
 # o Elam sentado na beira da cama da mãe, segurando a mão dela; ela de olhos fechados
 [cena: elam-mao]
+[acao: entra @went]
+[acao: segura @held]
 Elam (tristeza): I got so scared I went in and held her hand. She didn't even see it was me.
 
 [cena: elam-quarto]
@@ -62,16 +70,29 @@ Deus: (risos) He had said "the other side." And when I say the other side, the b
 [cena: elam-quarto]
 Elam (preocupacao): And what if one day she goes away?
 
+# a mãe dorme em paz no quarto ao lado
+[cena2: elam-dorme @today]
 Deus: Whoever is Mine never goes far, son. They go home. And whoever stays, I hold. But today she's here, in the room next door. And I'm with you both. {Elam: comovido}
 
+[cena: elam-quarto]
 Elam (tristeza): I wish I could help…
 
 # a mãe deitada no escuro, orando de olhos fechados; um minuto depois a mão do Elam segura a dela; a luz de Deus envolve as duas mãos
 [cena: elam-ora]
-[acao: mao @minute]
+[acao: desliga2 @hung]
+[acao: deita @lay]
+[acao: reza @Lord]
+[acao: pede @Hold]
+[acao: abre @minute]
+[acao: mao @holding]
 Deus: You already did, Elam. Last night, when she hung up the phone, she lay down in the dark and said to Me: "Lord, I'm so scared. Hold my hand." A minute later, a hand was holding hers.
 
 Elam (comovido): …It was mine.
 
+# a luz envolve as mãos; flashback: Deus acorda o Elam no quarto dele; volta pras mãos no final
 [acao: luz]
+[acao: acorda @woken]
+[acao: levanta @go]
+[cena2: elam-acorda @Because]
 Deus: (risos) It was Me holding her hand through yours, Elam. Because before your mom ever asked Me, I had already woken you up to go into that room.
+[cena: elam-ora]

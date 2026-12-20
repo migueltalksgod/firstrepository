@@ -297,6 +297,7 @@ export async function iniciar(ep, canvas, base) {
     let tr = trechos[0];
     for (const q of trechos) if (t >= q.inicio) tr = q;
     const m = tr.mundo;
+    window.__mundoAtual = m;
     let poses = {};
     if (m.tipo === "acao") poses = m.cena.atualizar(t, { marcos, inicio: tr.inicio }) || {};
     else {
@@ -417,6 +418,7 @@ export async function iniciar(ep, canvas, base) {
         }
       }
       let pisc = piscar(t, id.length);
+      if (pz?.fechaOlhos) pisc = Math.max(pisc, pz.fechaOlhos); // (20/dez) cena de ação pode fechar os olhos (dormindo)
       // (19/dez, pedido do usuário) ELAM DE FRENTE: em momentos comoventes (reação comovido/paz/tristeza do Elam a uma fala
       // de Deus) ele FECHA os olhos por ~1,3 s, no meio da fala, e abre de novo
       if (window.ELAM_DEFRENTE && m.tipo !== "acao") for (const f of falas) {

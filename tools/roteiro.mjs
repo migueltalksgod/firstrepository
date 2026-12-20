@@ -30,7 +30,9 @@ export function lerRoteiro(texto, personagensConhecidos) {
     if (!linha || linha.startsWith("#")) continue;
     const d = linha.match(DIRETIVA);
     if (d) {
-      pendente[d[1].toLowerCase()] = d[2].trim();
+      const kD = d[1].toLowerCase();
+      // (20/dez) várias [acao: x @Palavra] antes da mesma fala se acumulam (separadas por ";")
+      pendente[kD] = (kD === "acao" || kD === "marco") && pendente[kD] ? pendente[kD] + ";" + d[2].trim() : d[2].trim();
       continue;
     }
     const f = linha.match(FALA);
