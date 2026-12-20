@@ -106,6 +106,16 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     amigo que não acredita).
 12. **Jeito de Deus nos vídeos**: brincalhão, direto, carinhoso, chama a criança de "filho", fala a verdade sem rodeio
     ("a cola foi errada") e não faz sermão.
+    🔴 **Postura de Deus (relida nos 22 vídeos, 20/dez — regra do usuário)**: Deus é ABSOLUTO. Nunca fala como quem não sabe
+    ("não sei ao certo", "não sei o que você queria", "vamos ver"). O único "não sei" dos vídeos é piada. O que aparece:
+    - **Ele vê o fim e o que ninguém vê**: "Eu vejo o fim dela", "você vê o recreio, Eu vejo a casa dele".
+    - **Ele já estava agindo nos bastidores**, num plano que ninguém previu, revelado no final: "Eu mandei a Maju",
+      "Eu te respondi hoje cedo, no sol da janela", "esse aperto fui Eu que coloquei aí", "Eu plantei em você antes de você nascer".
+    - **Ele traz tudo para Si porque Ele é a solução**: "a prosperidade sou Eu com você", "o prêmio é estar perto de Mim",
+      "Eu sou essa saída", "paz Eu te dou", "todo coração tem um espaço do Meu tamanho".
+    - **Ele promete com certeza**: "Eu posso, Eu quero e Eu vou. Só que ainda não terminei", "então Eu te levanto de novo",
+      "do Meu ombro ninguém te tira", "Eu mando a chuva, Eu mando o sol, e quem faz crescer sou Eu".
+    - Sem arrogância: o poder aparece sempre como CUIDADO, atenção a detalhes pequenos e amor pela criança.
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
