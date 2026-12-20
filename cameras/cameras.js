@@ -240,6 +240,8 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     CICLO_MIGUEL = ["frClose", "frRetrato", "frRetrato2", "frHeroi"];
     CICLO_DEUS = ["frClose", "frHeroi", "frSimetrico", "frRetrato", "frCostas", "frRetrato2"];
   }
+  // (20/dez) o roteiro pode escolher os ângulos da conversa (`planos: frClose, frRetrato, ...`) — ex.: dentro do carro
+  if (typeof window !== "undefined" && window.ELAM_CICLO) { CICLO_MIGUEL = window.ELAM_CICLO.split(",").map((x) => x.trim()); CICLO_DEUS = [...CICLO_MIGUEL.slice(1), CICLO_MIGUEL[0]]; }
   if (!falas.length) return [{ tipo: FRENTE ? "frSimetrico" : "lento", inicio, fim }];
   const out = [];
   const idx = { miguel: 0, deus: 0 };

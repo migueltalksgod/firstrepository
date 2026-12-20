@@ -17,9 +17,9 @@ export function fora(THREE, kit, modo) {
   if (modo === "partida") carroG.position.set(0, 0, 0);
   // fumaça do escapamento (bolinhas que crescem, sobem e somem)
   const fumaca = [];
-  const fMat = () => new THREE.MeshStandardMaterial({ color: 0x1a1a1e, transparent: true, opacity: 0, roughness: 1, depthWrite: false }); // fumaça PRETA
+  const fMat = () => new THREE.MeshStandardMaterial({ color: 0x2a2a30, emissive: 0x111114, transparent: true, opacity: 0, roughness: 1, depthWrite: false }); // fumaça PRETA (cinza-escura pra aparecer na noite)
   for (let i = 0; i < 14; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.35, 14, 10), fMat()); root.add(b); fumaca.push(b); }
-  root.add(new THREE.HemisphereLight(0x7a8ac8, 0x1a2028, modo === "partida" ? 1.2 : 1.0));
+  root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a3a30, modo === "final" ? 1.8 : modo === "partida" ? 1.2 : 1.0));
   const luar = new THREE.DirectionalLight(0xaabfff, 2.2); luar.position.set(-30, 40, 30); root.add(luar);
   const traseira = new THREE.PointLight(0xff3a3a, 0, 6, 1.6); traseira.position.set(0, 1.8, -6.6); carroG.add(traseira);
   const rostoLuz = new THREE.PointLight(0xffd8b0, 0, 8, 1.5); rostoLuz.position.set(-4.5, 3.6, -1.2); root.add(rostoLuz);
@@ -37,7 +37,7 @@ export function fora(THREE, kit, modo) {
       carroG.position.y = Math.sin(t * 7.3) * 0.015;
       C.rodas.forEach((w) => (w.rotation.x = t * VEL / 1.1));
     }
-    C.farois.forEach((f) => (f.intensity = 55 * liga));
+    C.farois.forEach((f) => (f.intensity = 900 * liga));
     traseira.intensity = 3 * liga;
     mundo.atualizar(modo === "partida" ? 0 : t, { vel });
     // baforada de fumaça
@@ -78,5 +78,5 @@ export function fora(THREE, kit, modo) {
       { inicio: k1, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(-7.8 - 30 * e, 3.6 + 38 * e, 1.0 - 24 * e), alvo: v3(-1.7 - 70 * e, 3.2 + 100 * e, -1.6 + 190 * e), fov: 38 + 16 * e }; } },
     ];
   }
-  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x0a1024, densidade: modo === "estrada" ? 0.018 : 0.01 }, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.1 };
+  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: modo === "final" ? 0x2a3468 : 0x0a1024, densidade: modo === "estrada" ? 0.018 : 0.008 }, ancoras: { centro: () => v3(0, 1, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } }, exposicao: 1.1 };
 }

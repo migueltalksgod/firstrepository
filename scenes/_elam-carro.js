@@ -105,13 +105,13 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   // cones de luz dos faróis (SpotLights) — iluminam só um pedaço da estrada
   const farois = [];
   for (const s of [-1, 1]) {
-    const sp = new THREE.SpotLight(0xfff0d0, 55, 42, 0.42, 0.55, 1.3); sp.position.set(s * 2.2, 1.7, 6.2); sp.target.position.set(s * 1.2, 0, 26);
+    const sp = new THREE.SpotLight(0xfff0d0, 900, 48, 0.42, 0.55, 1.0); sp.position.set(s * 2.2, 1.7, 6.2); sp.target.position.set(s * 1.2, 0, 26);
     g.add(sp, sp.target); farois.push(sp);
   }
   // feixe visível (cone translúcido)
   // escapamento (de onde sai a fumaça na partida)
   const escap = em(cil(0.16, 0.16, 0.6, 0x6a6a72), 1.9, 0.55, -5.9); escap.rotation.x = Math.PI / 2; g.add(escap);
-  let painel = null, volante = null;
+  let painel = null, volante = null, tela = null;
   if (interior) {
     const tecido = 0x3a3e4a, tecido2 = 0x464a58;
     // banco traseiro (o Elam) e bancos da frente
@@ -125,7 +125,7 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
     // painel com luzinhas
     painel = em(rb(5.8, 0.6, 1.2, 0x22252e, 0.25), 0, 1.25, 3.3); g.add(painel); // painel baixo (não tampa as câmeras de baixo)
     const telaMat = new THREE.MeshStandardMaterial({ color: 0x0a1420, emissive: 0x2a8ac8, emissiveIntensity: 1.2 });
-    const tela = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.5, 0.05), telaMat); tela.position.set(0, 1.6, 2.72); tela.rotation.x = -0.4; g.add(tela);
+    tela = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.5, 0.05), telaMat); tela.position.set(0, 1.6, 2.72); tela.rotation.x = -0.4; g.add(tela);
     const relogio = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.35, 0.05), new THREE.MeshStandardMaterial({ color: 0x0a0a10, emissive: 0xff9a3a, emissiveIntensity: 1.0 })); relogio.position.set(1.75, 1.62, 2.8); relogio.rotation.x = -0.4; g.add(relogio);
     volante = new THREE.Group(); volante.position.set(1.75, 2.2, 2.3); volante.rotation.x = -0.5;
     const aro = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.08, 10, 28), new THREE.MeshStandardMaterial({ color: 0x18181c, roughness: 0.6 })); volante.add(aro);
@@ -135,7 +135,8 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   }
   if (semFrente) {
     capo.visible = false; pcF.visible = false;
-    corpo.scale.z = 8.0 / 11.6; corpo.position.z = -1.6; // lataria só até as portas da frente
+    corpo.scale.z = 6.0 / 11.6; corpo.position.z = -2.6; // lataria só até o banco de trás (não tampa as câmeras)
+    tela.visible = false;
     rodas.slice(0, 2).forEach((w) => (w.visible = false));
     g.children.forEach((c) => { if (c.isMesh && c.position.z > 2.9 && c.position.y > 2.2 && Math.abs(c.position.x) > 2.5) c.visible = false; }); // colunas da frente
     g.children.forEach((c) => { if (c.isMesh && c.material === farolMat) c.visible = false; });

@@ -48,7 +48,7 @@ export function flash(THREE, kit, modo) {
     estilo = ESTILO_NOITE; nevoa = { cor: 0x05040c, densidade: 0.0005 };
     const ceu = new THREE.Mesh(new THREE.SphereGeometry(500, 24, 12), new THREE.MeshBasicMaterial({ color: 0x04030a, side: THREE.BackSide, fog: false })); root.add(ceu);
     // nebulosas (sprites coloridos)
-    for (const [x, y, z, s, c0, c1] of [[-60, 20, -200, 220, "rgba(150,90,255,0.55)", "rgba(80,40,160,0.0)"], [80, -30, -240, 260, "rgba(60,140,255,0.5)", "rgba(20,60,140,0.0)"], [10, 60, -280, 200, "rgba(255,120,200,0.35)", "rgba(120,40,120,0.0)"]]) {
+    for (const [x, y, z, s, c0, c1] of [[-70, 40, -260, 150, "rgba(150,90,255,0.55)", "rgba(80,40,160,0.0)"], [90, -50, -300, 170, "rgba(60,140,255,0.5)", "rgba(20,60,140,0.0)"], [10, 90, -320, 140, "rgba(255,120,200,0.35)", "rgba(120,40,120,0.0)"]]) {
       const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE, c0, c1), transparent: true, depthWrite: false, fog: false, blending: THREE.AdditiveBlending })); sp.scale.setScalar(s); sp.position.set(x, y, z); root.add(sp);
     }
     // estrelas que acendem uma a uma
@@ -65,7 +65,7 @@ export function flash(THREE, kit, modo) {
     for (let i = 0; i < 160; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.12, 6, 4), nMat); m.userData = { a: r() * Math.PI * 2, rr: 4 + r() * 10, h: (r() - 0.5) * 3, v: 0.5 + r() }; root.add(m); nuvem.push(m); }
     const planeta = new THREE.Mesh(new THREE.SphereGeometry(3, 48, 32), new THREE.MeshStandardMaterial({ color: 0x3a7ad8, emissive: 0x0a2a6a, emissiveIntensity: 0.4, roughness: 0.6 })); root.add(planeta);
     const cont = new THREE.Mesh(new THREE.SphereGeometry(3.02, 48, 32), new THREE.MeshStandardMaterial({ color: 0x4aa85a, transparent: true, opacity: 0, roughness: 0.8 })); cont.scale.set(1, 0.6, 1); planeta.add(cont);
-    const luz = new THREE.PointLight(0xfff2d8, 12, 80, 1.2); luz.position.set(-14, 8, 10); root.add(luz);
+    const luz = new THREE.DirectionalLight(0xfff2d8, 2.6); luz.position.set(-14, 8, 10); root.add(luz);
     const brilho = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE), transparent: true, depthWrite: false, fog: false })); brilho.scale.setScalar(18); root.add(brilho);
     root.add(new THREE.AmbientLight(0x404060, 0.6));
     let ini = 0, dur = 3;
@@ -102,7 +102,7 @@ export function flash(THREE, kit, modo) {
     const sun = new THREE.DirectionalLight(0xfff0d0, 2.4); sun.position.set(20, 15, 8); root.add(sun);
     const brilho = new THREE.PointLight(0xffe2a8, 0, 5, 1.5); brilho.position.set(2.7, 3, 1.2); root.add(brilho);
     upd = (t) => { brilho.intensity = 2 + Math.sin(t * 3) * 0.5; };
-    planosFn = (inicio, fim) => [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.0 + 0.3 * u, 3.2 - 0.2 * u, 5.0 - 1.6 * u), alvo: v3(2.0 + 0.6 * u, 2.3, 0.35), fov: 42 }) }];
+    planosFn = (inicio, fim) => [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-0.2 + 0.3 * u, 3.1 - 0.2 * u, 5.4 - 1.6 * u), alvo: v3(1.9 + 0.2 * u, 2.3, 0.35), fov: 44 }) }];
   }
 
   function atualizar(t) { upd(t); return { miguel: { visivel: false } }; }

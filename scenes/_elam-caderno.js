@@ -35,6 +35,7 @@ export function cadernoCena(THREE, kit, modo) {
   const root = new THREE.Group();
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const ehKai = modo === "kai";
+  const CP = ehKai ? [0.1, 2.2, -0.8] : [0, 1.95, -0.6], ROT = ehKai ? -1.0 : -Math.PI / 2, S = ehKai ? 0.42 : 1;
   const mundo = noite(THREE, kit, root, { semente: ehKai ? 21 : 7 });
   const C = carro(THREE, kit, { cor: ehKai ? 0x3a6ab0 : 0xb8302a, semFrente: true });
   const carroG = new THREE.Group(); carroG.add(C.root); root.add(carroG);
@@ -49,13 +50,13 @@ export function cadernoCena(THREE, kit, modo) {
     kai = criar(THREE, kit, "kai"); kai.root.position.set(0, 1.0, -1.7); carroG.add(kai.root);
     maeKai = criar(THREE, kit, "mamaeElam", { semente: 401 }); maeKai.root.position.set(1.75, 1.05, 1.55); carroG.add(maeKai.root);
     // o caderno do Kai no colo dele (no plano aberto o close mostra a página)
-    cad.scale.setScalar(0.42); cad.position.set(0.1, 2.15, -0.75); cad.rotation.x = -1.0; carroG.add(cad);
-    mao.scale.setScalar(0.42); carroG.add(mao);
+    cad.scale.setScalar(S); cad.position.set(...CP); cad.rotation.x = ROT; carroG.add(cad);
+    mao.scale.setScalar(S * 0.6); carroG.add(mao);
   } else {
     // close: caderno grande no colo, dentro do carro
     colo.position.set(0, 1.55, -0.6); carroG.add(colo);
-    cad.position.set(0, 1.95, -0.6); cad.rotation.x = -Math.PI / 2 + 0.05; carroG.add(cad);
-    carroG.add(mao);
+    cad.position.set(...CP); cad.rotation.x = ROT; carroG.add(cad);
+    mao.scale.setScalar(0.6); carroG.add(mao);
   }
   root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a2a34, 1.1));
   const luar = new THREE.DirectionalLight(0x9ab0ff, 0.8); luar.position.set(-30, 40, 30); root.add(luar);
@@ -64,9 +65,11 @@ export function cadernoCena(THREE, kit, modo) {
 
   let C0 = { inicio: 0, fim: 4 }, M = {};
   // ponta do lápis numa linha da página (x de 0..1 na linha, linha 0..13) -> posição no mundo
+  // (conta direta, sem matrizes: o caderno tem posição CP, rotação ROT em x e escala S fixas)
   const ptPagina = (u, linha) => {
-    const lx = 0.77 - 0.75 + 0.13 + u * 1.25, ly = 1.0 - (62 + linha * 44 - 8) / 680 * 2.0; // página: 1.5 x 2.0, centro em x=0.77
-    return cad.localToWorld(v3(lx, ly, 0.02));
+    const lx = 0.15 + u * 1.25, ly = 1.0 - (62 + linha * 44 - 8) / 680 * 2.0; // página: 1.5 x 2.0, centro em x=0.77
+    const c = Math.cos(ROT), sn = Math.sin(ROT), z0 = 0.02;
+    return v3(CP[0] + S * lx, CP[1] + S * (ly * c - z0 * sn), CP[2] + S * (ly * sn + z0 * c));
   };
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
@@ -85,15 +88,14 @@ export function cadernoCena(THREE, kit, modo) {
       n14 = kit.clamp01((t - tC) / 1.6);
       L.pagina(1, 13, n14); linha = 13; escreveK = n14;
       // Kai sentado escrevendo, olhando o caderno; a mãe dele dirigindo
-      kai.pose(t, { sentado: true, lean: 0.25, bracos: { lx: -0.7, lz: -0.2, le: 0.6, rx: -0.85, rz: 0.25, re: 0.9 }, cabeca: { pitch: 0.45, yaw: 0.05 + Math.sin(t * 0.8) * 0.05 }, expr: { smile: 0.2 + 0.3 * n14 } });
+      kai.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.7, lz: -0.2, le: 0.6, rx: -0.85, rz: 0.25, re: 0.9 }, cabeca: { pitch: 0.22, yaw: 0.05 + Math.sin(t * 0.8) * 0.05 }, expr: { smile: 0.2 + 0.3 * n14 } });
       maeKai.pose(t, { sentado: true, lean: 0.05, bracos: { lx: -1.15, lz: -0.05, le: 0.35, rx: -1.15, rz: 0.05, re: 0.35 }, cabeca: { pitch: -0.05, yaw: 0 }, expr: { smile: 0.4 } });
     }
     // o lápis: ondula pela linha enquanto escreve; parado no fim da última palavra escrita
     const u = escreveK > 0 && escreveK < 1 ? escreveK : escreveK >= 1 ? 1 : 0;
     const p = ptPagina(Math.min(0.92, u * 0.95), linha);
     const ond = escreveK > 0 && escreveK < 1 ? Math.sin(t * 38) * 0.02 : 0;
-    const local = carroG.worldToLocal(p.clone());
-    mao.position.set(local.x + 0.12 * mao.scale.x, local.y + (0.18 + ond) * mao.scale.x, local.z + 0.2 * mao.scale.x);
+    mao.position.set(p.x + 0.16 * mao.scale.x, p.y + (0.2 + ond) * mao.scale.x, p.z + 0.25 * mao.scale.x);
     return { miguel: { visivel: false } };
   }
   const P = (p0, p1, a0, a1, fov) => (tt, u) => ({ pos: v3(...p0).lerp(v3(...p1), u), alvo: v3(...a0).lerp(v3(...a1), u), fov });
@@ -103,20 +105,20 @@ export function cadernoCena(THREE, kit, modo) {
     if (!ehKai) {
       // de cima do caderno: começa no topo da lista e desce até o item 13 (que ele escreve)
       const topo = ptPagina(0.4, 1), fim13 = ptPagina(0.45, 12);
-      return [{ inicio, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); const a = topo.clone().lerp(fim13, e); return { pos: a.clone().add(v3(0.12, 1.55 - 0.25 * e, 0.55)), alvo: a, fov: 42 }; } }];
+      return [{ inicio, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); const a = topo.clone().lerp(fim13, e); return { pos: a.clone().add(v3(0.1, 1.9 - 0.3 * e, 0.6)), alvo: a.clone().add(v3(0, 0, -0.1)), fov: 42 }; } }];
     }
     // Kai: plano de frente (pelo para-brisa) -> close no caderno dele (o item 14)
     const tC = M.catorze;
-    const lista = [{ inicio, fim, fn: P([0.8, 2.6, 7.2], [0.6, 2.7, 5.8], [0, 2.6, -1.6], [0, 2.5, -1.4], 40) }];
+    const lista = [{ inicio, fim, fn: P([0.9, 2.9, 6.6], [0.6, 2.8, 5.4], [0, 2.4, -1.4], [0, 2.35, -1.3], 40) }];
     if (tC && tC - 0.4 > inicio && tC < fim) {
       const pg = ptPagina(0.5, 13);
       lista[0].fim = tC - 0.4;
-      lista.push({ inicio: tC - 0.4, fim, fn: (tt, u) => ({ pos: pg.clone().add(v3(0.03, 0.62 - 0.08 * u, 0.32)), alvo: pg.clone().add(v3(0, 0, 0.02)), fov: 40 }) });
+      lista.push({ inicio: tC - 0.4, fim, fn: (tt, u) => ({ pos: pg.clone().add(v3(0.04, 0.55 - 0.06 * u, 0.55)), alvo: pg.clone(), fov: 40 }) });
     } else if (!tC || tC > fim) {
       // 1ª aparição do Kai (fala19): no fim, aproxima do caderno dele
       const m = inicio + (fim - inicio) * 0.6, pg = ptPagina(0.5, 8);
       lista[0].fim = m;
-      lista.push({ inicio: m, fim, fn: (tt, u) => ({ pos: pg.clone().add(v3(0.05, 0.75 - 0.1 * u, 0.4)), alvo: pg, fov: 40 }) });
+      lista.push({ inicio: m, fim, fn: (tt, u) => ({ pos: pg.clone().add(v3(0.05, 0.6 - 0.08 * u, 0.62)), alvo: pg, fov: 40 }) });
     }
     return lista;
   }

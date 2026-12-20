@@ -1,11 +1,12 @@
-titulo: What if everything goes wrong?
+titulo: Why do I always expect the worst?
 idioma: en
 cenario: elam-partida
 musica: assets/musica/musica-tema-suave.mp3
-gancho: What if *everything* goes wrong?
+gancho: Why do I always expect the *worst*?
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
+planos: frClose, frRetrato, frSimetrico, frCostas, frClose, frRetrato
 expressao_inicial: preocupacao
 expressao_final: comovido
 cauda: 6
