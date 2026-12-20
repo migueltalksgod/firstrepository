@@ -236,7 +236,7 @@ cenas.forEach((c, i) => {
 });
 // (19/dez) efeitos sonoros marcados no roteiro: [som: tosse @quase; cocar @Mas; paginas +0.4]
 const nzS = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-const VOL_SOM = { tosse: 0.9, cocar: 0.8, paginas: 0.75, gole: 0.85, passos: 0.6, porta: 0.7, bola: 0.7, risadinha: 0.7 };
+const VOL_SOM = { prato: 0.7, badumtss: 0.75, lapis: 0.6, livro: 0.7, tosse: 0.9, cocar: 0.8, paginas: 0.75, gole: 0.85, passos: 0.6, porta: 0.7, bola: 0.7, risadinha: 0.7 };
 falas.forEach((f) => {
   if (!f.som) return;
   f.eventos = [];

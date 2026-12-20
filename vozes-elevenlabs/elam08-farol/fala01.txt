@@ -1,1 +1,1 @@
-{"texto":"[worried] Dad, how do I stop thinking about everything that could go wrong?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[curious] [clear, normal speaking voice] Dad, how do I stop thinking about everything that could go wrong?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

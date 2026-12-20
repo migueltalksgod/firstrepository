@@ -1,0 +1,193 @@
+// ELAM 08 "O farol": ABRAÃO e o filho subindo o monte (Gn 22). Liso, com texturas, deserto de pedras claras.
+//   "subida": os três dias passam no céu (dia -> noite -> dia) enquanto os dois caminham; o filho pergunta ("Father, where is
+//             the lamb?" -> [acao: pergunta]); Abraão responde com calma ([acao: responde]); a câmera sobe até o TOPO e mostra o
+//             carneiro preso pelos chifres no arbusto, já esperando ([acao: topo])
+//   "topo"  : o carneiro já está lá em cima enquanto os dois ainda estão lá embaixo começando a subir; no fim ([acao: descansa])
+//             Abraão chega, senta numa pedra, respira e descansa; o filho do lado
+import { pecas } from "./_redondo.js";
+import { criar } from "../engine/lib/cenario.js";
+import { matTex, ESTILO_DIA } from "./_elam-mundos.js";
+
+// caminho em zigue-zague da base (z +26) até o topo (y 15, z -18)
+const CAMINHO = [[-6, 0.2, 30], [6, 2.2, 22], [-5, 4.6, 13], [6, 7.2, 4], [-4, 9.8, -5], [4, 12.4, -12], [0.5, 14.6, -17.5]];
+const TOPO = [0, 15, -19];
+
+function noCaminho(THREE, s) {
+  // s: 0..1 ao longo do caminho
+  const n = CAMINHO.length - 1, x = Math.min(0.9999, Math.max(0, s)) * n, i = Math.floor(x), f = x - i;
+  const a = CAMINHO[i], b = CAMINHO[i + 1];
+  return { p: new THREE.Vector3(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f), ang: Math.atan2(b[0] - a[0], b[2] - a[2]) };
+}
+
+function carneiro(THREE, kit) {
+  const { bola, cil, em } = pecas(THREE, kit);
+  const g = new THREE.Group();
+  const la = 0xf2ead8, cara = 0x4a3a32, chifre = 0xc8b088;
+  for (const [x, y, z, s] of [[0, 1.15, 0, 0.75], [0.35, 1.25, 0.3, 0.5], [-0.35, 1.25, 0.3, 0.5], [0.3, 1.2, -0.35, 0.5], [-0.3, 1.2, -0.35, 0.5], [0, 1.5, 0, 0.5], [0, 1.2, 0.6, 0.45], [0, 1.2, -0.6, 0.45]])
+    g.add(em(bola(s, s * 0.9, s, la), x, y, z));
+  for (const [x, z] of [[0.3, 0.45], [-0.3, 0.45], [0.3, -0.45], [-0.3, -0.45]]) g.add(em(cil(0.09, 0.08, 0.85, cara), x, 0.42, z));
+  const cab = new THREE.Group(); cab.position.set(0, 1.55, 1.05); g.add(cab);
+  cab.add(em(bola(0.32, 0.3, 0.42, cara), 0, 0, 0.1));
+  cab.add(em(bola(0.3, 0.22, 0.3, la), 0, 0.2, -0.05));
+  for (const s of [-1, 1]) {
+    const c = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.08, 10, 18, Math.PI * 1.6), new THREE.MeshStandardMaterial({ color: chifre, roughness: 0.6 }));
+    c.position.set(s * 0.3, 0.12, 0); c.rotation.set(0, s * Math.PI / 2, 0.6); cab.add(c);
+    const o = em(bola(0.04, 0.04, 0.02, 0x111111), s * 0.13, 0.08, 0.42); cab.add(o);
+  }
+  g.userData.cab = cab;
+  return g;
+}
+
+function arbustoEnroscado(THREE, kit, r) {
+  const { bola, cil, em } = pecas(THREE, kit);
+  const g = new THREE.Group();
+  for (let i = 0; i < 22; i++) {
+    const b = em(cil(0.05, 0.07, 1.2 + r() * 1.2, 0x6a4a2a), (r() - 0.5) * 1.6, 0.8 + r() * 0.6, (r() - 0.5) * 1.2);
+    b.rotation.set((r() - 0.5) * 2.2, r() * 3, (r() - 0.5) * 2.2); g.add(b);
+  }
+  for (let i = 0; i < 14; i++) g.add(em(bola(0.35 + r() * 0.3, 0.3 + r() * 0.2, 0.35 + r() * 0.3, [0x6a8a3a, 0x7a9a46, 0x5a7a30][i % 3]), (r() - 0.5) * 2, 1.0 + r() * 1.0, (r() - 0.5) * 1.4));
+  return g;
+}
+
+export function monte(THREE, kit, modo) {
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const root = new THREE.Group();
+  const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const r = kit.rng(2222);
+  // céu com ciclo dia/noite (uniforms)
+  const U = { baixo: { value: new THREE.Color(0xf4d8b0) }, alto: { value: new THREE.Color(0x6aa0d8) }, estrelas: { value: 0 } };
+  const ceu = new THREE.Mesh(new THREE.SphereGeometry(420, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: U,
+    vertexShader: "varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+    fragmentShader: "uniform vec3 baixo; uniform vec3 alto; uniform float estrelas; varying vec3 vP; float h(vec3 p){ return fract(sin(dot(p, vec3(12.9898,78.233,45.164)))*43758.5453); } void main(){ float k = clamp(vP.y*1.3+0.12,0.0,1.0); vec3 c = mix(baixo, alto, k); vec3 q = floor(vP*260.0); float s = step(0.996, h(q)) * estrelas * smoothstep(0.0,0.3,vP.y); gl_FragColor = vec4(c + vec3(s), 1.0); }" }));
+  ceu.renderOrder = -10; root.add(ceu);
+  const sol = new THREE.Mesh(new THREE.SphereGeometry(10, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff0c8, fog: false })); root.add(sol);
+  const lua = new THREE.Mesh(new THREE.SphereGeometry(7, 24, 16), new THREE.MeshBasicMaterial({ color: 0xeef0ff, fog: false })); root.add(lua);
+  // chão de areia e o monte (morros lisos empilhados) + morros ao fundo
+  const areia = matTex(THREE, "areia", [30, 30], { corTex: "#d8c29a" });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(700, 700), areia); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
+  const pedraMat = matTex(THREE, "pedra", [6, 6], { corTex: "#c8a882" });
+  const morro = (x, y, z, sx, sy, sz, mat = pedraMat) => { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), mat); m.scale.set(sx, sy, sz); m.position.set(x, y, z); m.receiveShadow = true; m.castShadow = true; root.add(m); return m; };
+  morro(0, -6, -14, 30, 21, 26); morro(0, 6, -17, 12, 9.5, 9); // o monte (topo achatado ~ y 15)
+  const topoChato = new THREE.Mesh(new THREE.CylinderGeometry(6.5, 8, 1.2, 40), pedraMat); topoChato.position.set(...TOPO); topoChato.position.y = 14.7; topoChato.receiveShadow = true; root.add(topoChato);
+  const longe = matTex(THREE, "pedra", [4, 4], { corTex: "#b89a7a" });
+  for (const [x, z, sx, sy] of [[-80, -90, 50, 26], [70, -110, 60, 30], [-120, -40, 40, 18], [120, -30, 45, 20], [0, -160, 90, 34]]) morro(x, -4, z, sx, sy, sx * 0.7, longe);
+  // trilha clara
+  const trilhaMat = new THREE.MeshStandardMaterial({ color: 0xe8d4b0, roughness: 1 });
+  for (let i = 0; i < CAMINHO.length - 1; i++) {
+    const a = v3(...CAMINHO[i]), b = v3(...CAMINHO[i + 1]); const d = b.clone().sub(a); const L = d.length();
+    const seg = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.12, L + 1.5), trilhaMat); seg.position.copy(a).add(b).multiplyScalar(0.5); seg.position.y += 0.05;
+    seg.lookAt(b.x, seg.position.y + d.y / 2, b.z); seg.receiveShadow = true; root.add(seg);
+  }
+  // pedras, arbustos secos e algumas oliveiras
+  for (let i = 0; i < 60; i++) { const a = r() * Math.PI * 2, d = 18 + r() * 70; root.add(em(bola(0.6 + r() * 1.4, 0.4 + r() * 0.8, 0.6 + r() * 1.2, [0xc8b090, 0xb89a7a, 0xd8c0a0][i % 3]), Math.cos(a) * d, 0.2, Math.sin(a) * d + 10)); }
+  for (let i = 0; i < 18; i++) { const x = (r() - 0.5) * 90, z = 10 + r() * 60; const g = new THREE.Group(); g.add(em(cil(0.2, 0.3, 1.8, 0x6a5a42), 0, 0.9, 0)); g.add(em(bola(1.4, 0.9, 1.4, 0x8a9a62), 0, 2.2, 0)); g.position.set(x, 0, z); root.add(g); }
+  // o carneiro preso no arbusto, no topo
+  const arb = arbustoEnroscado(THREE, kit, r); arb.position.set(TOPO[0] - 2.2, 15.3, TOPO[2] - 1.5); root.add(arb);
+  const ram = carneiro(THREE, kit); ram.position.set(TOPO[0] - 1.0, 15.3, TOPO[2] - 0.6); ram.rotation.y = 0.9; root.add(ram);
+  const brilhoTopo = new THREE.PointLight(0xffe2a8, 0, 14, 1.5); brilhoTopo.position.set(TOPO[0] - 1, 18, TOPO[2] + 1); root.add(brilhoTopo);
+  // pedra onde Abraão senta (modo topo)
+  const banco = em(bola(1.1, 0.6, 0.9, 0xc0a888), TOPO[0] + 1.6, 15.55, TOPO[2] + 2.6); root.add(banco);
+  // os dois
+  const ab = criar(THREE, kit, "abraao"); root.add(ab.root);
+  const is = criar(THREE, kit, "isaque"); root.add(is.root);
+  // cajado de Abraão (na mão direita) e o feixe de lenha nas costas do filho
+  const cajado = em(cil(0.06, 0.07, 3.4, 0x6a4a2a), 0, -0.9, 0.1); ab.bracos.find((b) => b.lado === -1).segura.add(cajado);
+  const lenha = new THREE.Group(); for (let i = 0; i < 5; i++) { const l = em(cil(0.11, 0.11, 1.7, [0x7a5232, 0x8a6240, 0x6a4628][i % 3]), (i - 2) * 0.16, 0, (i % 2) * 0.08); l.rotation.z = Math.PI / 2 + (r() - 0.5) * 0.15; lenha.add(l); } lenha.add(em(cil(0.03, 0.03, 0.9, 0xc8a878), 0, 0, 0.1));
+  is.tronco.add(lenha); lenha.position.set(0, 0.55, -0.42);
+  // luzes
+  const hemi = new THREE.HemisphereLight(0xcfe0ff, 0x8a6a4a, 1.0); root.add(hemi);
+  const sun = new THREE.DirectionalLight(0xffe8c8, 2.6); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -45, right: 45, top: 45, bottom: -45, far: 200 }); root.add(sun, sun.target);
+  const frente = new THREE.PointLight(0xffd8b0, 0, 12, 1.4); root.add(frente);
+
+  let C0 = { inicio: 0, fim: 20 }, M = {};
+  const sm = (a, b, t) => kit.smooth(a, b, t);
+  function ceuEm(k) {
+    // k: 0 dia, 1 noite
+    U.baixo.value.setRGB(0.96 - 0.82 * k, 0.85 - 0.7 * k, 0.69 - 0.4 * k);
+    U.alto.value.setRGB(0.42 - 0.38 * k, 0.63 - 0.58 * k, 0.88 - 0.72 * k);
+    U.estrelas.value = k;
+    hemi.intensity = 1.0 - 0.65 * k; sun.intensity = 2.6 * (1 - k) + 0.25; sun.color.setRGB(1, 0.91 - 0.1 * k, 0.78 + 0.2 * k);
+  }
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    if (marcos) M = { ...M, ...marcos };
+    const tl = t - C0.inicio, D = Math.max(1, C0.fim - C0.inicio);
+    let s = 0, sIs = 0, noite = 0, senta = 0;
+    if (modo === "subida") {
+      const tP = M.pergunta ?? C0.inicio + D * 0.4, tT = M.topo ?? C0.inicio + D * 0.85;
+      // "três dias": nos primeiros ~6 s o céu passa por dia -> noite -> dia -> noite -> dia
+      const ciclos = kit.clamp01(tl / 6.0);
+      noite = ciclos < 1 ? Math.max(0, Math.sin(ciclos * Math.PI * 4 - Math.PI / 2) * 0.5 + 0.5) * Math.sin(ciclos * Math.PI) : 0;
+      s = 0.05 + 0.55 * kit.clamp01(tl / (tT - C0.inicio));
+      sIs = s - 0.025;
+    } else {
+      const tD = M.descansa ?? C0.fim - 3;
+      // começam lá embaixo e chegam no topo pouco antes de "rest"
+      s = 0.0 + 0.97 * kit.clamp01((t - C0.inicio) / Math.max(1, tD - 0.6 - C0.inicio));
+      sIs = Math.max(0, s - 0.02);
+      senta = sm(tD - 0.6, tD + 0.4, t);
+      noite = 0.0;
+    }
+    ceuEm(noite * 0.95);
+    // sol/lua
+    const angS = modo === "subida" ? kit.clamp01(tl / 6.0) * Math.PI * 4 : 0.9;
+    sol.position.set(Math.cos(angS) * 300, 60 + Math.sin(angS) * 140, -260); sol.visible = noite < 0.5;
+    lua.position.set(-Math.cos(angS) * 300, 60 - Math.sin(angS) * 140, -250); lua.visible = noite > 0.3;
+    sun.position.set(-40, 70, 40); sun.target.position.set(0, 8, -6);
+    if (modo === "topo") { sun.position.set(-60, 30, 30); sun.color.setRGB(1, 0.8, 0.6); U.baixo.value.setRGB(0.98, 0.72, 0.5); U.alto.value.setRGB(0.42, 0.52, 0.82); }
+    // personagens andando
+    const A = noCaminho(THREE, s), I = noCaminho(THREE, sIs);
+    const anda = (modo === "subida" ? 1 : 1 - senta);
+    ab.root.position.copy(A.p); ab.root.rotation.y = A.ang;
+    is.root.position.copy(I.p).add(v3(0.9, 0, 0)); is.root.rotation.y = I.ang;
+    let abCab = { pitch: 0.05, yaw: 0 }, isCab = { pitch: 0, yaw: 0 }, abBr = { lx: -0.3, lz: 0.15, le: 0.2, rx: -0.55, rz: -0.12, re: 0.5 }, isBr = { lx: -0.6, lz: 0.2, le: 1.0, rx: -0.6, rz: -0.2, re: 1.0 };
+    let abExpr = { smile: 0.25 }, isExpr = { smile: 0.2 };
+    if (modo === "subida") {
+      const tP = M.pergunta ?? 1e9, tR = M.responde ?? 1e9;
+      const pg = sm(tP - 0.6, tP, t) * (1 - sm(tR + 1.2, tR + 2.0, t)), rs = sm(tR - 0.3, tR + 0.4, t);
+      isCab = { pitch: -0.45 * pg, yaw: -0.6 * pg }; isExpr = { smile: 0.1, triste: 0.3 * pg };
+      abCab = { pitch: 0.15 * rs - 0.35 * (1 - rs) * pg, yaw: 0.5 * rs }; abExpr = { smile: 0.25 + 0.35 * rs };
+      abBr = { ...abBr, lx: -0.3 - 0.5 * rs, lz: 0.15 - 0.55 * rs, le: 0.2 + 0.4 * rs }; // mão no ombro do filho
+    }
+    if (senta > 0) {
+      // Abraão senta na pedra e descansa; o filho senta ao lado
+      ab.root.position.lerp(v3(TOPO[0] + 1.6, 15.85, TOPO[2] + 2.6), senta); ab.root.rotation.y = ab.root.rotation.y * (1 - senta) + 0.35 * senta;
+      is.root.position.lerp(v3(TOPO[0] + 0.0, 15.4, TOPO[2] + 2.9), senta); is.root.rotation.y = is.root.rotation.y * (1 - senta) + 0.1 * senta;
+      abCab = { pitch: -0.25 * senta, yaw: -0.2 * senta }; abExpr = { smile: 0.55 * senta, fechados: 0.6 * senta };
+      isExpr = { smile: 0.5 };
+    }
+    ab.pose(t, { sentado: senta > 0.5, andar: anda, fase: s * 60, lean: 0.06 * anda, bracos: abBr, cabeca: abCab, expr: abExpr });
+    is.pose(t, { sentado: senta > 0.5, andar: anda, fase: sIs * 62 + 0.3, lean: 0.12 * anda, bracos: isBr, cabeca: isCab, expr: isExpr });
+    // carneiro mexe a cabeça, preso pelos chifres
+    ram.userData.cab.rotation.set(Math.sin(t * 1.3) * 0.12, Math.sin(t * 0.9) * 0.25, Math.sin(t * 1.7) * 0.08);
+    const tT = M.topo ?? 1e9;
+    brilhoTopo.intensity = modo === "topo" ? 6 : 8 * sm(tT - 0.3, tT + 1.2, t);
+    frente.position.copy(A.p).add(v3(0, 4, 4)); frente.intensity = 2.5 * noite;
+    return { miguel: { visivel: false } };
+  }
+  const P = (p0, p1, a0, a1, fov) => (tt, u) => ({ pos: v3(...p0).lerp(v3(...p1), u), alvo: v3(...a0).lerp(v3(...a1), u), fov });
+  const seguir = (offA, offB, alvoOff, fov, quem = "ab") => (tt, u) => {
+    atualizar(tt); const base = (quem === "ab" ? ab : is).root.position.clone();
+    return { pos: base.clone().add(v3(...offA).lerp(v3(...offB), u)), alvo: base.clone().add(v3(...alvoOff)), fov };
+  };
+  function planos(marcos, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(marcos || {}) };
+    if (modo === "subida") {
+      const tP = M.pergunta ?? inicio + (fim - inicio) * 0.45, tR = M.responde ?? inicio + (fim - inicio) * 0.65, tT = M.topo ?? inicio + (fim - inicio) * 0.85;
+      return [
+        { inicio, fim: inicio + 6, fn: P([34, 22, 70], [28, 18, 58], [0, 6, 0], [0, 7, -4], 46) },                                     // os 3 dias: monte inteiro, céu girando
+        { inicio: inicio + 6, fim: tP - 0.5, fn: seguir([9, 3.2, 8], [8, 3.0, 5], [0, 2.4, 0], 42) },                                  // andando, de lado
+        { inicio: tP - 0.5, fim: tR - 0.4, fn: seguir([4.6, 1.6, 4.4], [4.2, 1.5, 4.0], [0, 2.3, 0], 40, "is") },                       // o filho pergunta, olhando pro pai
+        { inicio: tR - 0.4, fim: tT - 0.3, fn: seguir([-4.2, 3.6, 5.6], [-3.8, 3.5, 5.0], [0.4, 3.2, 0], 40) },                         // Abraão responde, calmo
+        { inicio: tT - 0.3, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(8 - 3 * e, 20 + 3 * e, -6 - 3 * e), alvo: v3(TOPO[0] - 1.2, 15.8 + 0.4 * e, TOPO[2] - 0.8), fov: 42 - 6 * e }; } }, // sobe até o topo: o carneiro
+      ].filter((p) => p.fim > p.inicio + 0.2);
+    }
+    const tD = M.descansa ?? fim - 3;
+    return [
+      { inicio, fim: inicio + (tD - inicio) * 0.5, fn: P([-6, 20, -10], [-5, 21, -8], [6, 2, 30], [5, 3, 26], 44) },          // do topo (carneiro em primeiro plano) vendo os dois lá embaixo
+      { inicio: inicio + (tD - inicio) * 0.5, fim: tD - 0.7, fn: seguir([8, 3, 7], [7, 3, 5], [0, 2.5, 0], 42) },                // subindo
+      { inicio: tD - 0.7, fim, fn: P([TOPO[0] - 3, 18.2, TOPO[2] + 10], [TOPO[0] - 2.4, 18.0, TOPO[2] + 8.6], [TOPO[0] + 0.6, 16.8, TOPO[2] + 2.4], [TOPO[0] + 0.6, 16.9, TOPO[2] + 2.4], 40) }, // ele senta e descansa
+    ].filter((p) => p.fim > p.inicio + 0.2);
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8d8c0, densidade: 0.004 }, ancoras: { centro: () => v3(0, 8, 0) }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
