@@ -1,0 +1,87 @@
+# Elam — temas por dor (20/dez/2026)
+Uma DOR = um produto futuro. Cada SUBTEMA = um vídeo (e, depois, uma série dentro do produto).
+Para cada um: a 1ª PERGUNTA do Elam (a essência do vídeo), a MENSAGEM que Deus quer passar, e sugestões de história bíblica
+e de imagem do dia a dia. Cuidado sempre: nada de prometer cura nem substituir tratamento; Deus pode lembrar que médico,
+psicólogo e conversa também são a mão dEle.
+
+## 1. ANSIEDADE
+**1.1 Ansiedade é pecado?** — "Pai, ansiedade é pecado?"
+- Mensagem: medo não é pecado; é um alarme que Deus colocou em você. Fé não é não sentir, é pra onde você corre quando sente.
+- Bíblia: Jesus no Getsêmani (a mesma oração 3 vezes, suor como gotas de sangue, o anjo que veio fortalecer).
+- Imagem: detector de fumaça que apita até por causa de torrada.
+
+**1.2 Pensar em tudo que pode dar errado** — "Pai, por que eu fico pensando em tudo que pode dar errado?"
+- Mensagem: Deus já está no amanhã. Ele dá força pra HOJE, não pra amanhã antes da hora; o amanhã que você imagina vem sem Ele, o de verdade vem com Ele.
+- Bíblia: Abraão subindo o monte sem saber o fim e dizendo "Deus proverá" (Gn 22); "basta a cada dia o seu mal" (Mt 6:34).
+- Imagem: farol do carro à noite: ilumina só alguns metros, e mesmo assim dá pra chegar em casa.
+
+**1.3 Medo de decepcionar** — "Pai, e se eu decepcionar todo mundo?"
+- Mensagem: o amor de Deus não está em jogo no seu desempenho. Ele te amou antes de você fazer qualquer coisa.
+- Bíblia: "Este é o Meu Filho amado, em quem Me agrado" dito no batismo de Jesus, ANTES de qualquer milagre (Mt 3:17).
+- Imagem: boletim escondido na mochila.
+
+## 2. DEPRESSÃO
+**2.1 Ninguém percebe** — "Pai, por que ninguém percebe que eu não tô bem?"
+- Mensagem: Deus vê através do sorriso. Primeiro cuida do corpo, nunca chama de fraqueza e já preparou alguém pra ouvir. Contar é coragem.
+- Bíblia: Elias pedindo pra morrer no dia da maior vitória; o anjo com pão e água duas vezes; o amigo Eliseu (1 Rs 19).
+- Imagem: fotos da festa, sorriso em todas.
+
+**2.2 Sem vontade de nada** — "Pai, por que eu não tenho vontade de nada?"
+- Mensagem: falta de vontade não é preguiça nem falta de amor por Deus. Nos dias vazios, Ele carrega; você não precisa sentir nada pra continuar sendo amado. Um passo pequeno também é caminho.
+- Bíblia: o salmista conversando com a própria alma: "Por que estás abatida, ó minha alma? Espera em Deus" (Sl 42).
+- Imagem: celular com 1% de bateria: não é celular ruim, precisa de carregador (e de alguém que empreste o carregador).
+
+**2.3 Não consigo mais orar** — "Pai, por que eu não consigo mais orar?"
+- Mensagem: Deus não se afastou. Quando você não tem palavras, o Espírito ora por você com gemidos; um suspiro já é oração.
+- Bíblia: "o Espírito intercede por nós com gemidos inexprimíveis" (Rm 8:26).
+- Imagem: bebê que só chora, e a mãe entende tudo.
+
+## 3. SOLIDÃO
+**3.1 Sozinho no meio de gente** — "Pai, por que eu me sinto sozinho mesmo com todo mundo perto?"
+- Mensagem: estar perto não é o mesmo que ser conhecido. Deus te conhece inteiro, até o que você nunca falou, e fez em você um espaço do tamanho dEle.
+- Bíblia: "Tu me sondas e me conheces; sabes quando me sento e quando me levanto" (Sl 139).
+- Imagem: mesa cheia no recreio e ele olhando o celular sem mensagem.
+
+**3.2 Ninguém quer ser meu amigo** — "Pai, por que ninguém quer ser meu amigo?"
+- Mensagem: você foi escolhido primeiro por Deus. Jesus escolheu justamente quem ninguém escolhia, e Deus manda pessoas; às vezes o primeiro passo é você chamar alguém que também está sozinho.
+- Bíblia: Zaqueu, que ninguém queria por perto, em cima da árvore, e Jesus parando e dizendo "hoje preciso ficar na tua casa" (Lc 19).
+- Imagem: grupo da turma que fez um passeio e ele não foi chamado.
+
+**3.3 Ninguém lembra de mim** — "Pai, por que ninguém lembra de mim?"
+- Mensagem: Deus nunca esquece. Mesmo que até quem mais ama esqueça, Ele te escreveu na palma da mão.
+- Bíblia: "Ainda que a mãe se esquecesse, Eu não Me esquecerei de ti; gravei-te nas palmas das Minhas mãos" (Is 49:15-16).
+- Imagem: aniversário que ninguém lembrou; no final, Deus revela quem Ele mandou lembrar.
+
+## 4. AUTOESTIMA
+**4.1 Nunca sou bom o bastante** — "Pai, por que eu nunca sou bom o bastante?"
+- Mensagem: seu valor não vem do que você faz. Deus não te ama porque você é bom, mas porque você é dEle, e Ele te chama pelo que Ele vê em você.
+- Bíblia: Gideão, escondido e "o menor da casa do meu pai", e o anjo chamando ele de "homem valente" (Jz 6).
+- Imagem: prova com nota vermelha / régua na parede.
+
+**4.2 Comparação** — "Pai, por que a vida dos outros parece melhor que a minha?"
+- Mensagem: você compara os seus bastidores com o palco dos outros. Deus não te fez cópia de ninguém; o caminho dEle pra você é só seu.
+- Bíblia: Pedro perguntando a Jesus "e ele?" sobre João, e Jesus: "que te importa? Segue-Me tu" (Jo 21).
+- Imagem: foto com filtro vs. o quarto bagunçado fora da foto.
+
+**4.3 Não gosto do que vejo no espelho** — "Pai, por que eu não gosto do que vejo no espelho?"
+- Mensagem: Deus olha o coração, e o que Ele fez em você foi feito com cuidado, de propósito.
+- Bíblia: Samuel achando que o rei seria o irmão mais alto e Deus: "o homem vê a aparência, Eu vejo o coração" (1 Sm 16:7).
+- Imagem: espelho do banheiro embaçado.
+
+## 5. LUTO
+**5.1 Por que o Senhor não curou?** — "Pai, por que o Senhor não curou o meu avô?"
+- Mensagem: Deus não é indiferente à dor: Ele chora junto. Ele não tira todas as perguntas, mas fica no choro com você, e a morte não é o fim pra quem é dEle. (Máximo cuidado: nada que soe como "foi melhor assim" ou culpa.)
+- Bíblia: Jesus chorando no túmulo do amigo Lázaro, mesmo sabendo o que ia fazer (Jo 11:35).
+- Imagem: a cadeira do avô na varanda.
+
+**5.2 Ela está bem?** — "Pai, a vovó tá bem aí com o Senhor?"
+- Mensagem: quem é de Deus está em casa, sem dor nem lágrima, e vai ter reencontro.
+- Bíblia: Jesus na cruz ao homem do lado: "HOJE estarás comigo no paraíso" (Lc 23:43), não "um dia"; "Ele enxugará toda lágrima" (Ap 21:4).
+- Imagem: o bolo da vovó / a receita escrita à mão.
+
+**5.3 Não me despedi** — "Pai, e se eu não falei tchau direito?"
+- Mensagem: amor não se mede pela última conversa. Deus guardou cada momento, a pessoa sabia, e o tchau não foi o fim.
+- Bíblia: o rei Davi, depois de perder o filho: "eu irei até ele, mas ele não voltará pra mim" (2 Sm 12:23).
+- Imagem: mensagem que ficou sem enviar no celular.
+
+**Extra** — "Pai, quando vai parar de doer?" — Mensagem: o luto é o amor que continua; Deus está perto de quem tem o coração partido (Sl 34:18).
