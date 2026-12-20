@@ -129,6 +129,11 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     🔴 **Consolo de Deus, não de psicólogo (20/dez)**: as respostas de Deus esclarecem e consolam com o que SÓ Deus pode dar
     (Ele sustenta cada batida do coração, já sabe o resultado, chega antes em cada lugar, escreveu os dias, é dono do mar, a morte
     não leva quem é dEle para longe). Nada de frase de terapia ("o medo te leva pra um dia que não existe", "respira", "valide").
+    🔴 **Nunca sozinho (20/dez)**: em TODA resposta de Deus o Elam (e quem assiste) sente que não está sozinho e que pode se
+    SEGURAR em Deus. Deus mostra quem se segurou nEle e por quê: alguém da Bíblia E alguém do mundo do Elam (avó, vizinho…).
+    Que fora dEle não é seguro e não tem vida aparece de forma SUAVE ("tudo isso escorrega; Eu não escorrego").
+    🔴 **Final que arrepia (20/dez)**: volta a algo que aconteceu no COMEÇO e Deus revela o toque dEle ali, como no copo d'água da
+    mãe do Miguel (ela orou pedindo, e o filho, sem saber, foi a resposta: "Ela pediu. Eu respondi. Só usei as suas mãos").
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).

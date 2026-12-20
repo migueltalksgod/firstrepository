@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiro 2 = versão 7** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 8** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -11,35 +11,35 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 
 ---
 
-## 2. A luz do corredor — Gancho: E se eu perder quem eu *mais amo*?
-**Versão 7 (20/dez).** **Lugar:** quarto escuro, luz do corredor entrando pela fresta. **Lição para o adulto:** o medo de perder quem você ama. Nenhum dia de quem você ama está fora da mão de Deus. Ele já sabe o resultado, sustenta cada batida do coração e entrou no barco antes da tempestade.
-**Bíblia (só Deus cita):** Jesus dormindo no barco durante a tempestade (Marcos 4) · Davi: "todos os meus dias foram escritos no Teu livro" (Salmo 139).
-**Plano revelado no fim:** foi Deus quem fez a mãe parar na porta e deixar a luz acesa.
+## 2. A mão no escuro — Gancho: E se eu perder quem eu *mais amo*?
+**Versão 8 (20/dez).** **Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto:** o medo de perder quem você ama. Você não atravessa isso sozinho: os dias de quem você ama estão na mão de Deus, e é nEle que dá pra se segurar quando tudo o mais escorrega.
+**Quem se segurou em Deus:** os discípulos na tempestade (Marcos 4) · a avó do Elam, nas noites de hospital do avô · promessa pelo profeta Isaías: "Eu te seguro com a Minha mão direita" (Isaías 41:10).
+**Plantado no começo:** o Elam entrou no quarto e segurou a mão da mãe até ela dormir. **Revelado no fim:** antes dele entrar, ela tinha pedido a Deus "segura a minha mão". Deus respondeu com a mão do Elam.
 
 - **Elam:** Pai, quantos anos a minha mãe ainda tem?
 - **Deus:** Todos os que Eu escrevi pra ela. Nem um dia a menos.
 - **Elam:** É que ontem de madrugada ela chorou no telefone. Falou "exame". Eu ouvi da porta.
-- **Deus:** Eu ouvi também. E antes daquela ligação, Eu já sabia cada palavra que o médico ia dizer. Nada na vida da sua mãe chega em Mim como notícia.
-- **Elam:** Ela vai morrer?
-- **Deus:** Agora mesmo, enquanto ela dorme no quarto ao lado, quem faz o coração dela bater sou Eu. Uma batida de cada vez. Desde o dia em que ela nasceu, Eu nunca esqueci nenhuma.
+- **Deus:** Eu sei. E antes daquela ligação, Eu já sabia cada palavra que o médico ia dizer. Você não ouviu aquilo sozinho, filho. Eu estava do seu lado, naquela porta.
+- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela até ela dormir. Ela tava de olho fechado, nem viu que era eu. Pai… ela vai morrer?
+- **Deus:** Agora mesmo, enquanto ela dorme, quem faz o coração dela bater sou Eu. Uma batida de cada vez. E quem está segurando você agora, nesse escuro, também sou Eu.
 - **Elam:** Mas e se o exame for ruim?
-- **Deus:** Então ele vai ser ruim dentro da Minha mão. Não existe resultado, hospital ou médico fora de onde Eu estou. Em cada sala que ela entrar, Eu chego antes.
-- **Elam:** E esse medo aqui dentro? O Senhor faz ele parar?
-- **Deus:** Faço. Quando o Meu Filho, Jesus, viveu aqui na terra, uma noite Ele entrou num barco com os Seus discípulos, os amigos que andavam com Ele, e disse: "Vamos para o outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco.
+- **Deus:** Então ele vai ser ruim dentro da Minha mão. Não existe resultado, hospital ou médico fora de onde Eu estou. Em cada sala que ela entrar, Eu chego antes. E em cada noite que você tiver medo, Eu fico.
+- **Elam:** Mas eu me seguro no quê?
+- **Deus:** Em Mim. De madrugada, a gente tenta se segurar em muita coisa: no celular, numa notícia, numa resposta da internet. Tudo isso escorrega, filho. Não tem vida ali. Eu não escorrego.
+- **Elam:** E alguém já se segurou no Senhor numa tempestade assim?
+- **Deus:** Muita gente. Quando o Meu Filho, Jesus, viveu aqui na terra, Ele entrou num barco com os Seus discípulos, os amigos que andavam com Ele, e disse: "Vamos para o outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco.
 - **Elam:** E Jesus fez o quê?
 - **Deus:** Dormiu. Num travesseiro, lá no fundo do barco.
 - **Elam:** Dormiu?! No meio da tempestade?
-- **Deus:** *(risos)* Dormiu. Ele já tinha dito "outro lado". E quando Eu digo "outro lado", o barco chega, com tempestade ou sem. Os discípulos acordaram Ele gritando de medo. Ele levantou, falou com o vento, e o mar ficou liso como um espelho. Eles achavam que iam morrer… e quem estava no barco com eles era o dono do mar.
-- **Elam:** E quem tá no barco com a minha mãe?
-- **Deus:** Eu. E com você também. Eu entrei nesse barco antes da tempestade começar. Davi, um rei que Me amava muito, escreveu numa oração: "Todos os meus dias foram escritos no Teu livro antes que qualquer um deles existisse." Os dias da sua mãe foram escritos pela Minha mão. Ninguém apaga uma linha dali. Nem uma doença. Nem um exame.
-- **Elam:** E se um dia ela for embora?
-- **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E no dia em que Eu levar alguém pra casa, Eu fico com quem ficou. Mas hoje ela está aqui. E Eu também.
-- **Elam:** Pai… a luz do corredor tá acesa. Ela sempre apaga.
-- **Deus:** Hoje, antes de deitar, ela parou na sua porta. Ficou um tempo ali, sem saber por quê, e deixou a luz acesa.
-- **Elam:** Sem saber por quê?
-- **Deus:** Ela não sabia. Eu sabia. Fui Eu que parei ela ali. Eu sabia que você ia acordar com medo às três da manhã.
-- **Elam:** O Senhor deixou a luz acesa pra mim?
-- **Deus:** Deixei. E deixo em todas as noites que vierem. Os dias da sua mãe estão no Meu livro, e as noites de vocês dois, na Minha mão. Dorme, filho. Eu fico acordado por nós três.
+- **Deus:** *(risos)* Dormiu. Ele já tinha dito "outro lado", e quando Eu digo "outro lado", o barco chega. Os discípulos podiam ter se agarrado no mastro, nos remos… mas correram pra Ele. Ele levantou, falou com o vento, e o mar ficou liso como um espelho. Eles se seguraram nEle. E Ele segurou o mar.
+- **Elam:** E gente de agora? Gente normal?
+- **Deus:** A sua avó. Quando o seu avô ficou internado, ela passou quarenta noites numa cadeira de hospital. Toda noite ela Me dizia: "Pai, eu não aguento sozinha." E ela nunca esteve sozinha. Eu segurei ela em cada uma daquelas noites. É por isso que ela canta até hoje lavando a louça.
+- **Elam:** E se um dia a minha mãe for embora?
+- **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E no dia em que Eu levo alguém pra casa, Eu seguro quem ficou. Pelo Meu profeta Isaías, Eu prometi: "Não tenha medo, porque Eu estou com você. Eu te seguro com a Minha mão direita." Mas hoje ela está aqui. E Eu também.
+- **Elam:** Pai… e ontem? Eu segurar a mão dela ajudou em alguma coisa?
+- **Deus:** Ontem, depois que desligou o telefone, antes de você entrar, ela deitou no escuro, fechou os olhos e Me disse: "Pai, eu tô com medo. Segura a minha mão." Um minuto depois, uma mão segurou a dela.
+- **Elam:** …Era a minha.
+- **Deus:** Era a sua. Ela pediu. Eu respondi. Só usei a sua mão. Dorme, filho. A mão dela está na Minha. E a sua também.
 
 ---
 
