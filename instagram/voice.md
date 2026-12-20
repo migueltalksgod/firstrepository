@@ -205,7 +205,7 @@ Things we believe that part of the audience does not (where the best episodes co
   no medical advice.
 
 ## Nichos do perfil do Elam (20/dez, decisão do usuário: pensando em vender produtos depois)
-Atrair desde o início quem sofre de **ANSIEDADE** e **DEPRESSÃO** (+ uma 3ª dor vendável, a definir). Cada vídeo ataca um
+Atrair desde o início quem sofre destas **5 DORES** (decididas pelo usuário, 20/dez; cada uma vira um produto): **ANSIEDADE**, **DEPRESSÃO**, **AUTOESTIMA** (não sou suficiente), **SOLIDÃO** e **LUTO**. Cada vídeo ataca um
 SUBTEMA específico dessas dores, do jeito do Elam (criança pergunta, Deus responde). Produto futuro: séries de vídeos exclusivos do
 Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
 - Cuidado obrigatório: nunca prometer cura, nunca dizer que fé substitui tratamento, nunca dar conselho médico; Deus pode dizer que
