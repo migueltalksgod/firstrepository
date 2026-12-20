@@ -204,6 +204,15 @@ Things we believe that part of the audience does not (where the best episodes co
 - **Claims we do not make:** no promises of healing, prosperity or specific outcomes;
   no medical advice.
 
+## Aprendizados com números reais (Elam)
+- **Vídeo 1 "A mão no escuro"** (mãe, exame; 2min44; postado 20/dez): 1.100 views, likes > 10%, **21% saem logo no início**
+  (meta < 20%; ruim > 30%), **15% chegam na metade** (meta ≥ 40%), **0 comentários, 1 compartilhamento, 6 reposts**.
+- Leitura: o tema emociona e a pessoa se identifica, mas é uma dor ÍNTIMA que ninguém conta em público e o vídeo não deu um
+  motivo para comentar. Longo demais (2min44) e o meio (história do barco, falas de Deus de 14–16 s) derrubou a retenção.
+- Regras que saem daqui (usuário, 20/dez): temas que as pessoas JÁ CONVERSAM entre si e gostam de contar a própria história ou dar
+  opinião; algo no vídeo que faça a pessoa querer RESPONDER (a pergunta do Elam é a pergunta dela); vídeos ≤ 2 min; falas de Deus
+  curtas no meio (≤ ~8 s cada); a 1ª frase e o 1º quadro precisam prender (meta < 20% de saída).
+
 ## Proof I can use
 
 The skills never invent numbers. The Instagram account is brand new: no posts, no
