@@ -8,6 +8,7 @@ import { ease, clamp01, lerp, noise1 } from "./kit.js";
 // smile: -1 (triste) .. 1 (sorriso W), open: boca aberta base, blush: rubor
 // tear: lágrimas (SÓ tristeza de verdade), shine: olhos brilhando (emoção boa, revelações de Deus)
 const BASE = {
+  gota: 0, seco: 0, // (20/dez) gota de suor de nervoso / rosto 😑
   bLy: 0, bRy: 0, bLr: 0, bRr: 0,
   eye: 1, happy: 0, wide: 0,
   smile: 0, open: 0, mouthW: 1,
@@ -114,6 +115,9 @@ export const EXPRESSOES = {
   el_p3v9: { bLr: 0, bRr: 0, bLy: 0.04, bRy: 0.04, brX: -0.08, brY: 0.015, olhoTam: 0.88, bocaVA: 1, eye: 0.95, smile: 0 },
   // (14/dez) rosto NORMAL/padrão do Elam (sorrisinho tranquilo) — para onde ele volta depois de cada reação
   el_normal: { smile: 0.5, bLy: 0.02, bRy: 0.02 },
+  // (20/dez) Elam 08: riso de NERVOSO (sobrancelhas preocupadas + sorriso amarelo + gota de suor) e o "😑" (olhos e boca em traço reto)
+  el_nervoso: { bLr: 0.3, bRr: 0.3, bLy: 0.04, bRy: 0.04, smile: 0.55, mouthW: 1.15, wide: 0.15, gota: 1 },
+  el_seco: { eye: 0.16, smile: 0, mouthW: 1.1, bLy: -0.01, bRy: -0.01, bLr: 0, bRr: 0, olhoTamX: 1.25, seco: 1 },
   // (20/dez, EM TESTE) 8 rostos de "garoto curioso" com a MESMA estrutura do Elam (folha: SO=cur node tools/imagens.mjs)
   el_cur1: { bLy: 0.1, bRy: 0.0, bRr: -0.08, wide: 0.45, open: 0.28, mouthW: 0.5, bocaQuad: 1, brY: 0.02 },              // uma sobrancelha sobe + boquinha "o"
   el_cur2: { olhoTamX: 1.12, olhoTamY: 1.25, shine: 0.7, bLy: 0.06, bRy: 0.06, smile: 0.35 },                               // olhões brilhando

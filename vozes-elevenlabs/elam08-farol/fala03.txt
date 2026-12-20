@@ -1,0 +1,1 @@
+{"texto":"[nervous laugh] Thirteen. [nervously] I already have \"throw up on the bus,\" \"nobody sits with me,\" and now… \"the camp catches on fire.\"","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

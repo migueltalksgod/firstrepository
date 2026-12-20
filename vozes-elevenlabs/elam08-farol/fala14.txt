@@ -1,0 +1,1 @@
+{"texto":"[warmly] I prepared it before they even started climbing. [calmly] I didn't look at how much faith he had, or whether he was afraid it wouldn't work out. [tenderly] I prepared what he needed, and I just waited for him to rest in Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

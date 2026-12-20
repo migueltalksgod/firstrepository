@@ -176,6 +176,12 @@ Object.assign(FIGURINOS, {
   discipuloA: { arred: 1.5, adulto: true, pele: "media", semente: 309, cabelo: { estilo: "curto", cor: [0x3a2618, 0x4a3020] }, barba: [0x3a2618], roupa: { tunica: true, tronco: 0xc8a878, faixa: 0x8a5a3a, cinto: 0x6a4a2a, sandalia: 0x7a5030 } },
   discipuloB: { arred: 1.5, adulto: true, pele: "media", semente: 310, cabelo: { estilo: "curto", cor: [0x5a3a22, 0x6a4428] }, barba: [0x5a3a22], roupa: { tunica: true, tronco: 0x9a6a5a, faixa: 0x5a6a8a, cinto: 0x4a3a2a, sandalia: 0x6a4a2a } },
   discipuloC: { arred: 1.5, adulto: true, pele: "clara", semente: 311, cabelo: { estilo: "curto", cor: [0x8a5a2a, 0x9a6a3a] }, barba: [0x8a5a2a], roupa: { tunica: true, tronco: 0x7a8a6a, faixa: 0xc8b088, cinto: 0x5a4a32, sandalia: 0x7a5030 } },
+  // (20/dez) Elam 08 "O farol": o PAI do Elam (pele clara e cabelo mel como o filho, barba curta, jaqueta azul), o Kai (colega do
+  // ônibus) e, na história, Abraão (idoso, barba grisalha longa, manto) e o filho Isaque (menino de túnica)
+  papaiElam: { arred: 1.5, adulto: true, pele: "clara", semente: 312, cabelo: { estilo: "curto", cor: [0x9a6a3a, 0xa8784a, 0x8a5e32] }, barba: [0x8a5e32, 0x9a6a3a], roupa: { tronco: 0x2f4f7f, calca: 0x4a5a7a, sapato: 0x3a2a22 }, expr: { smile: 0.35 } },
+  kai: { arred: 1.5, escala: 0.95, pele: "media", semente: 313, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x3a2618] }, roupa: { tronco: 0x3aa87a, capuz: true, calca: 0x3a4a6a, sapato: 0xffffff }, expr: { smile: 0.3 } },
+  abraao: { arred: 1.5, adulto: true, pele: "media", semente: 314, cabelo: { estilo: "volumoso", cor: [0xd8d4cc, 0xc8c4bc, 0xe4e0d8] }, barba: [0xdcd8d0, 0xc8c4bc], sobrancelha: 0xc0b8b0, roupa: { tunica: true, tronco: 0xd8c8a4, colete: 0x7a5a3a, cinto: 0x4a3420, sandalia: 0x6a4a2a } },
+  isaque: { arred: 1.5, escala: 0.85, pele: "media", semente: 315, cabelo: { estilo: "cacheado", cor: [0x3a2618, 0x4a3020] }, roupa: { tunica: true, tronco: 0xe8dcc0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.3 } },
   filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
 });
 

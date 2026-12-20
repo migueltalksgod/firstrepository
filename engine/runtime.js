@@ -299,11 +299,15 @@ export async function iniciar(ep, canvas, base) {
     const m = tr.mundo;
     window.__mundoAtual = m;
     let poses = {};
+    let parciais = {};
     if (m.tipo === "acao") poses = m.cena.atualizar(t, { marcos, inicio: tr.inicio }) || {};
     else {
       let deusFala = 0;
       for (const f of falas) if (semCorpo.includes(f.personagem)) { const a = Math.min(1, Math.max(0, (t - f.inicio + 0.4) / 0.8)) * Math.min(1, Math.max(0, (f.fim + 0.8 - t) / 0.8)); deusFala = Math.max(deusFala, a); }
-      m.cena.atualizar(t, { fimEp: ep.cenas[ep.cenas.length - 1].fim, deusFala });
+      // (20/dez) cena de DIÁLOGO pode devolver { miguel: { pose, olhar, olharPeso } }: só os braços/corpo (e, se quiser, o olhar)
+      // vêm da cena (ex.: segurar um livro no carro); expressões, falas e câmeras continuam do roteiro
+      const rp = m.cena.atualizar(t, { fimEp: ep.cenas[ep.cenas.length - 1].fim, deusFala, marcos });
+      if (rp && rp.miguel) parciais = rp;
     }
     for (const id of presencas) if (m.atores[id]) m.atores[id].atualizar(t, { presenca: nivelPresenca(id, t), fala: falaDe(id, t) });
 
@@ -436,7 +440,9 @@ export async function iniciar(ep, canvas, base) {
         const k = 1 - Math.min(1, Math.max(0, (t - falas[0].fim) / 0.4));
         if (k > 0) olhar = { ...olhar, yaw: (olhar.yaw || 0) * (1 - k), pitch: (olhar.pitch || 0) * (1 - k) + 0.05 * k, ex: (olhar.ex || 0) * (1 - k), ey: (olhar.ey || 0) * (1 - k) };
       }
-      ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || null, pulso });
+      const pp = !pz && parciais[id];
+      if (pp && pp.olhar) { const w = pp.olharPeso ?? 1; olhar = { ...olhar, yaw: (olhar.yaw || 0) * (1 - w) + pp.olhar.yaw * w, pitch: (olhar.pitch || 0) * (1 - w) + pp.olhar.pitch * w }; }
+      ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || (pp && pp.pose) || null, pulso });
     }
 
     // câmera

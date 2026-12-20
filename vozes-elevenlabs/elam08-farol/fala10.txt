@@ -1,0 +1,1 @@
+{"texto":"[warmly] [with gentle, confident strength] I see it. Both the piece you and your father can see, [short pause] and the part you can't.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

@@ -470,6 +470,17 @@ export function construir(THREE, kit) {
     rosto.add(lag);
     olhos.push({ g, olho, brilho, brilho2, arco, sob, rub, lado, lag });
   }
+  // (20/dez) gota de suor de nervoso (e.gota): azul-clara, no canto da testa, escorrendo um pouco
+  const gota = new THREE.Group();
+  const gotaCorpo = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 12), new THREE.MeshStandardMaterial({ color: 0x9ad8ff, emissive: 0x3a8ac8, emissiveIntensity: 0.5, roughness: 0.15, transparent: true, opacity: 0.92 }));
+  gotaCorpo.scale.set(0.8, 1.05, 0.5);
+  const gotaPonta = new THREE.Mesh(new THREE.ConeGeometry(0.058, 0.11, 14), gotaCorpo.material);
+  gotaPonta.position.y = 0.09; gotaPonta.scale.z = 0.6;
+  const gotaBrilho = new THREE.Mesh(new THREE.SphereGeometry(0.018, 8, 6), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+  gotaBrilho.position.set(-0.025, 0.02, 0.035);
+  gota.add(gotaCorpo, gotaPonta, gotaBrilho);
+  gota.position.set(0.42, 0.24, 0.04); gota.visible = false;
+  rosto.add(gota);
   const boca = new THREE.Group();
   boca.position.set(0, ND ? -0.27 : -0.25, 0.01);
   if (ND) boca.scale.set(0.75, 0.85, 1); // boquinha pequena
@@ -597,6 +608,8 @@ export function construir(THREE, kit) {
       }
     });
 
+    gota.visible = (e.gota || 0) > 0.05;
+    if (gota.visible) { const k = e.gota; gota.scale.setScalar(k); gota.position.y = 0.24 - ((t * 0.25) % 0.12); }
     // olhos
     const abre0 = Math.max(0.05, e.eye * (1 - piscada)) * (1 + e.wide * 0.25);
     for (const o of olhos) {
@@ -632,6 +645,7 @@ export function construir(THREE, kit) {
       const rr = o.lado === 1 ? e.bLr : e.bRr;
       o.sob.rotation.z = -rr * o.lado;
       o.rub.material.opacity = V2 ? Math.max(0.22, e.blush * 0.6) : e.blush * 0.6;
+      if (e.seco > 0.5) { o.olho.scale.y = 0.05; o.olho.scale.x = Math.max(o.olho.scale.x, 0.2); o.brilho.visible = false; o.brilho2.visible = false; o.arco.scale.setScalar(0.0001); } // 😑: olho = traço reto
       const comp = Math.max(0.0001, e.tear * (0.16 + 0.05 * Math.sin(t * 2.3 + o.lado)));
       o.lag.scale.set(0.05, comp, 0.02);
       o.lag.position.y = -0.11 - comp / 2;

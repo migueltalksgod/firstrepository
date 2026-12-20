@@ -1,0 +1,1 @@
+{"texto":"[calmly] [reassuring] They only light up a small piece of the road. Your father can't see what's up ahead, [short pause] and you still make it home every day.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
