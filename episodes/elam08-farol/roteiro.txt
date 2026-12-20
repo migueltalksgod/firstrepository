@@ -1,0 +1,72 @@
+titulo: What if everything goes wrong?
+idioma: en
+cenario: elam-carro
+musica: assets/musica/musica-tema-suave.mp3
+gancho: What if *everything* goes wrong?
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressao_inicial: preocupacao
+expressao_final: comovido
+cauda: 4
+
+# banco de trás do carro, à noite; a mãe dirigindo; o farol iluminando a estrada
+[som: motor]
+Elam (preocupacao): Dad, why do I keep thinking about everything that could go wrong?
+
+Deus: You're already on number twelve on your list. {Elam: surpresa}
+
+Elam (preocupacao): Thirteen. What if I throw up on the bus? What if nobody sits with me? What if the camp catches on fire?
+
+Deus: (risos) The camp is right next to a lake.
+
+[som: cocar @What]
+Elam (pensativo): What if the lake dries up?
+
+Deus: Son. Look at the headlights.
+
+Elam (curioso): What about them?
+
+# o carro na estrada escura, de fora: o farol ilumina só um pedaço
+[cena: elam-estrada]
+Deus: They only light up a small piece of the road. And you still make it home.
+
+[cena: elam-carro]
+Elam (pensativo): But I want to see everything.
+
+Deus: Seeing everything is My part. You see today's piece. I'm already in tomorrow. {Elam: surpresa}
+
+Elam (preocupacao): Then why don't You just make nothing go wrong?
+
+Deus: In the beginning, nothing went wrong. People let go of My hand, and the world broke. I didn't come to patch one piece. I'm going to fix all of it, once and for all. And until then, I'm not letting go of yours. {Elam: comovido}
+
+Elam (preocupacao): What if I can't handle what comes?
+
+# Abraão e o filho subindo o monte com a lenha; lá em cima, o carneiro preso no arbusto
+[cena: elam-abraao]
+Deus: Abraham climbed a mountain for three days without knowing what he'd find at the top. On the way, his son asked him: "Father, where is the lamb?"
+
+Elam (surpresa): He was worried too!
+
+[acao: carneiro @top]
+Deus: And Abraham answered: "God will provide." At the top, I had already left everything ready.
+
+[cena: elam-carro]
+Elam (surpresa): Before they got there?
+
+Deus: Before. I always get there first. {Elam: sorriso}
+
+Elam (curioso): Even at camp?
+
+Deus: Even on the bus. The seat next to you already has a name.
+
+Elam (surpresa): Whose?!
+
+# outro carro, outro banco de trás: o Leo fazendo a lista dele
+[cena: elam-leo @Leo's]
+Deus: Leo's. Your teacher drew the names this afternoon. He's in the back seat of a car right now too, making his own list.
+
+[cena: elam-carro]
+Elam (sorriso): …Thirteen things?
+
+Deus: (risos) Fourteen. Tomorrow, you two will laugh about it.

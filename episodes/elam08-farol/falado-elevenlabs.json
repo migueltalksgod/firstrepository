@@ -1,0 +1,32 @@
+{
+  "_info": "Elam 08 'O farol' (ansiedade 1.2, aprovado 20/dez). Elam = Christopher; Deus = Voz de Deus.",
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+  },
+  "fala01": "[worried] Dad, why do I keep thinking about everything that could go wrong?",
+  "fala02": "[warmly] [like a merciful, loving father] You're already on number twelve on your list.",
+  "fala03": "[worried] [quickly] Thirteen. What if I throw up on the bus? What if nobody sits with me? What if the camp catches on fire?",
+  "fala04": "[chuckles softly] [warmly] The camp is right next to a lake.",
+  "fala05": "[thoughtful] [worried] What if the lake dries up?",
+  "fala06": "[tenderly] Son. [short pause] Look at the headlights.",
+  "fala07": "[curious] What about them?",
+  "fala08": "[calmly] [reassuring] They only light up a small piece of the road. [short pause] And you still make it home.",
+  "fala09": "[thoughtful] But I want to see everything.",
+  "fala10": "[warmly] Seeing everything is My part. You see today's piece. [short pause] [with gentle, confident strength] I'm already in tomorrow.",
+  "fala11": "[worried] Then why don't You just make nothing go wrong?",
+  "fala12": "[calmly] In the beginning, nothing went wrong. People let go of My hand, and the world broke. [short pause] [with gentle, confident strength] I didn't come to patch one piece. I'm going to fix all of it, once and for all. [tenderly] And until then, I'm not letting go of yours.",
+  "fala13": "[worried] [hesitant] What if I can't handle what comes?",
+  "fala14": "[warmly] Abraham climbed a mountain for three days without knowing what he'd find at the top. On the way, his son asked him: \"Father, where is the lamb?\"",
+  "fala15": "[surprised] He was worried too!",
+  "fala16": "[calmly] [reassuring] And Abraham answered: \"God will provide.\" [short pause] [with gentle, confident strength] At the top, I had already left everything ready.",
+  "fala17": "[surprised] Before they got there?",
+  "fala18": "[warmly] Before. [short pause] I always get there first.",
+  "fala19": "[curious] Even at camp?",
+  "fala20": "[warmly] Even on the bus. The seat next to you already has a name.",
+  "fala21": "[surprised] [excited] Whose?!",
+  "fala22": "[chuckles softly] Leo's. Your teacher drew the names this afternoon. [short pause] [tenderly] He's in the back seat of a car right now too, making his own list.",
+  "fala23": "[playful] …Thirteen things?",
+  "fala24": "[chuckles softly] [warmly] Fourteen. [tenderly] Tomorrow, you two will laugh about it."
+}
