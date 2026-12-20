@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiro 2 = versão 13** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 14** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -12,7 +12,7 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 ---
 
 ## 2. A mão no escuro — Gancho: E se eu perder quem eu *mais amo*?
-**Versão 13 (20/dez), ~2 min.** Guia de Essência + informação nova a cada troca + Deus sábio e sensível (nenhuma resposta que revolte quem já perdeu alguém).
+**Versão 14 (20/dez), ~2 min, final escrito pelo usuário.** Guia de Essência + informação nova a cada troca + Deus sábio e sensível (nenhuma resposta que revolte quem já perdeu alguém).
 **Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto (passada, nunca anunciada):** o medo de perder é do tamanho do amor; Deus não tira o amor para tirar o medo, Ele entra no barco. E quando você acha que está segurando alguém sozinho, é Ele quem está segurando vocês dois.
 
 - **Elam:** Deus, quantos anos a minha mãe ainda tem?
@@ -35,14 +35,10 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 - **Deus:** *(risos)* Ele tinha dito "outro lado". E quando Eu digo outro lado, o barco chega. Ele acordou, falou com o vento, e o mar virou um espelho. Eles entraram no barco com medo da tempestade. Saíram sabendo quem estava no barco com eles. Era isso que a tempestade tinha pra ensinar.
 - **Elam:** E se um dia ela for embora?
 - **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E quem fica, Eu seguro. Mas hoje ela está aqui, no quarto do lado. E Eu estou com vocês dois.
-- **Elam:** Pai… eu segurar a mão dela ajudou em alguma coisa?
-- **Deus:** Ontem, quando desligou o telefone, ela deitou no escuro e Me disse: "Pai, eu tô com tanto medo. Segura a minha mão." Um minuto depois, uma mão segurou a dela.
+- **Elam:** Eu queria conseguir ajudar…
+- **Deus:** Você já ajudou, Elam. Ontem, quando desligou o telefone, ela deitou no escuro e Me disse: "Pai, eu tô com tanto medo. Segura a minha mão." Um minuto depois, uma mão estava segurando a dela.
 - **Elam:** …Era a minha.
-- **Deus:** Era a sua. E tem mais: ela não estava dormindo.
-- **Elam:** Ela sabia que era eu?
-- **Deus:** Sabia. Fechou os olhos pra você não ver ela chorar. Ela pediu. Eu respondi. Só usei a sua mão.
-- **Elam:** E a minha? Quem segurou a minha?
-- **Deus:** Eu, filho. Desde a porta. Fui Eu que te levei até aquele quarto.
+- **Deus:** *(risos)* Era Eu segurando a mão dela através da sua, Elam. Porque antes da sua mãe Me pedir, Eu já tinha te acordado pra você entrar naquele quarto.
 
 ---
 
