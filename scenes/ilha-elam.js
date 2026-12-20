@@ -102,6 +102,7 @@ export function construir(THREE, kit) {
   seixoGeo.computeVertexNormals();
   const pedra = new THREE.Mesh(seixoGeo, matSeixo);
   pedra.scale.set(1.05, 0.5, 0.8); pedra.position.set(0, 0.28, -0.48); pedra.rotation.y = 0.12; // topo ≈ 0.62
+  if (typeof window !== "undefined" && window.ELAM_SENTADO === "joelhos") { pedra.scale.z = 0.62; pedra.position.z = -0.72; pedra.rotation.y = 0; } // (20/dez) joelhos dobrados: ele senta na beirada e as pernas descem pela frente
   pedra.castShadow = pedra.receiveShadow = true; root.add(pedra);
   for (const [x, y, z, sx, sy, sz, c] of [[1.15, 0.12, -0.15, 0.38, 0.22, 0.32, 0x9a93b2], [-1.12, 0.09, -0.75, 0.28, 0.16, 0.24, 0xb3abc9]]) {
     const m = new THREE.Mesh(seixoGeo, new THREE.MeshStandardMaterial({ color: c, roughness: 0.75 }));

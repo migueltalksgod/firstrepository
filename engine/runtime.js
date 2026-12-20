@@ -431,6 +431,11 @@ export async function iniciar(ep, canvas, base) {
       if (window.ELAM_MOV && window.ELAM_FECHA_OLHOS) for (const f of falas) if (f.personagem === id) { // (14/dez) DESLIGADO: fechar os olhos no começo da fala
         const d = t - (f.inicio + 0.05); if (d >= 0 && d < 0.16) pisc = Math.max(pisc, Math.sin((d / 0.16) * Math.PI));
       }
+      // (20/dez) `olhar_abertura: camera`: na 1ª fala (abertura frontal) ele olha reto pra lente, como na referência do usuário
+      if (!pz && window.ELAM_OLHAR_ABERTURA === "camera" && falas[0]) {
+        const k = 1 - Math.min(1, Math.max(0, (t - falas[0].fim) / 0.4));
+        if (k > 0) olhar = { ...olhar, yaw: (olhar.yaw || 0) * (1 - k), pitch: (olhar.pitch || 0) * (1 - k) + 0.05 * k, ex: (olhar.ex || 0) * (1 - k), ey: (olhar.ey || 0) * (1 - k) };
+      }
       ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || null, pulso });
     }
 

@@ -71,6 +71,7 @@ function piscarElam(t) {
   return Math.max(um(local), h(n + 0.5) > 0.6 ? um(local - 0.24) : 0);
 }
 const PERNA_ESTICADA = { coxa: 0.32, joelho: -Math.PI / 2 };
+const PERNA_JOELHOS = { coxa: 0.05, joelho: 0 }; // (20/dez) `sentado: joelhos`: coxa reta pra frente, canela descendo, pés no chão
 
 // 12/dez/2026 — VARIANTES do ELAM (perfil novo): um menino um pouco mais ARREDONDADO que o Miguel.
 // Em teste: window.ELAM_BONECO = "a" | "b" | "c" (sem variante = o Miguel original).
@@ -573,8 +574,9 @@ export function construir(THREE, kit) {
     }
     pernas.forEach((p, i) => {
       const pp = pose?.pernas?.[i];
-      p.coxa.rotation.x = pp ? pp.coxa : PERNA_ESTICADA.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
-      p.joelho.rotation.x = pp ? pp.joelho : PERNA_ESTICADA.joelho;
+      const PS = typeof window !== "undefined" && window.ELAM_SENTADO === "joelhos" ? PERNA_JOELHOS : PERNA_ESTICADA;
+      p.coxa.rotation.x = pp ? pp.coxa : PS.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
+      p.joelho.rotation.x = pp ? pp.joelho : PS.joelho;
       if ((olhar.elamMov || VAR) && !pp) { // (15/dez) o Elam mantém SÓ este movimento próprio: pés alternando
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)

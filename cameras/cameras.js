@@ -18,14 +18,20 @@ export const PLANOS_FRENTE = {
   // abertura: corpo inteiro centrado e simétrico, vindo num zoom contínuo até o retrato
   frGancho: (THREE, a, u) => { const k = u * (0.6 + 0.4 * u * (3 - 2 * u));
     return { pos: R(THREE, a, 0.15 + 0.2 * k, -0.55 + 0.6 * k, 11.5 - 6.2 * k), alvo: R(THREE, a, 0, -0.75 + 0.35 * k, 0), fov: 40 - 2 * k }; },
+  // (20/dez) abertura FRONTAL reta (referência do usuário): câmera bem de frente, na altura do peito, olhando reto;
+  // corpo inteiro centralizado na metade de baixo da tela e o céu livre em cima para o título-gancho; aproxima bem devagar
+  frAbertura: (THREE, a, u) => ({ pos: R(THREE, a, -0.5 + 1.0 * u, -0.9, 10.5 - 1.2 * u), alvo: R(THREE, a, 0, -0.1, 0), fov: 40 }),
+  // (20/dez) close de frente (referência do usuário): do peito pra cima, câmera um pouco abaixo do rosto olhando de leve
+  // pra cima, o rosto grande no meio da tela; a câmera desliza devagar pro lado o tempo todo
+  frClose: (THREE, a, u) => ({ pos: R(THREE, a, -0.5 + 1.0 * u, -0.8, 6.0 - 0.4 * u), alvo: R(THREE, a, 0, -0.45, 0), fov: 38 }),
   // retrato frontal (da barriga pra cima), quase na altura dos olhos
-  frRetrato: (THREE, a, u) => ({ pos: R(THREE, a, 0.45, 0.1, 5.3 - u * 0.7), alvo: R(THREE, a, 0, -0.4, 0), fov: 38 }),
+  frRetrato: (THREE, a, u) => ({ pos: R(THREE, a, 0.05 + 0.8 * u, 0.1, 5.3 - u * 0.7), alvo: R(THREE, a, 0, -0.4, 0), fov: 38 }),
   // retrato um pouco mais baixo e mais perto (variação)
   frRetrato2: (THREE, a, u) => ({ pos: R(THREE, a, 1.3 - u * 0.25, -0.8, 6.3 - u * 0.5), alvo: R(THREE, a, 0, -0.6, 0), fov: 38 }),
   // herói: câmera baixa olhando pra cima — rosto com a Via Láctea atrás
-  frHeroi: (THREE, a, u) => ({ pos: R(THREE, a, 0.7, -2.3, 6.4 - u * 0.5), alvo: R(THREE, a, 0, 0.1, 0), fov: 44 }),
+  frHeroi: (THREE, a, u) => ({ pos: R(THREE, a, 1.1 - 0.8 * u, -2.3, 6.4 - u * 0.5), alvo: R(THREE, a, 0, 0.1, 0), fov: 44 }),
   // simétrico: corpo inteiro centralizado, ilha e céu em volta
-  frSimetrico: (THREE, a, u) => ({ pos: R(THREE, a, 0.1, -0.5, 11.0 - u * 1.3), alvo: R(THREE, a, 0, -1.5, 0), fov: 38 }),
+  frSimetrico: (THREE, a, u) => ({ pos: R(THREE, a, -0.5 + 1.0 * u, -0.5, 11.0 - u * 1.3), alvo: R(THREE, a, 0, -1.5, 0), fov: 38 }),
   // 3/4: câmera à direita da tela; ele olha pra frente/esquerda, o olhar atravessa o quadro
   frTresQuartos: (THREE, a, u) => ({ pos: R(THREE, a, 3.9 - u * 0.3, 0.1, 5.0 - u * 0.5), alvo: R(THREE, a, 0, -0.6, 0), fov: 38 }),
   // de cima: Deus olhando para ele (ele continua olhando pra frente/cima, fora da lente)
@@ -231,8 +237,8 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
   const FRENTE = typeof window !== "undefined" && window.ELAM_DEFRENTE;
   if (FRENTE) {
     // (19/dez) o usuário reprovou o três-quartos (frTresQuartos) e o de cima (frAlto): fora dos ciclos
-    CICLO_MIGUEL = ["frRetrato", "frRetrato2", "frHeroi"];
-    CICLO_DEUS = ["frHeroi", "frSimetrico", "frRetrato", "frCostas", "frRetrato2"];
+    CICLO_MIGUEL = ["frClose", "frRetrato", "frRetrato2", "frHeroi"];
+    CICLO_DEUS = ["frClose", "frHeroi", "frSimetrico", "frRetrato", "frCostas", "frRetrato2"];
   }
   if (!falas.length) return [{ tipo: FRENTE ? "frSimetrico" : "lento", inicio, fim }];
   const out = [];
@@ -264,7 +270,7 @@ export function dirigir(falas, fim, { inicio = 0, abertura = true, ultimaGeral =
     if (f.camera) { add(f.camera, ini); return; }
     // abertura: o zoom cobre só a 1ª fala. Pedido do usuário (todos os vídeos): quando Deus dá a
     // 1ª resposta a câmera SEMPRE troca de ângulo (não fica parada onde o zoom terminou).
-    if (abertura && i === 0) { add(FRENTE ? "frGancho" : ELAM() ? "ganchoElam" : "gancho", ini); return; }
+    if (abertura && i === 0) { add(FRENTE ? (typeof window !== "undefined" && window.ELAM_ABERTURA) || "frGancho" : ELAM() ? "ganchoElam" : "gancho", ini); return; }
     if (ultima) {
       // última fala: troca de ângulo nos primeiros trechos e termina na aproximação lenta
       if (cortes.length) {

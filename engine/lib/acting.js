@@ -205,7 +205,12 @@ export const GESTO_DA_EXPRESSAO = {
 // (14/dez) o Elam nunca levanta os DOIS braços lá em cima: espanto/uau = um braço + corpo pra trás
 export const ELAM_GESTO = { surpresa: "el_espanto", medo: "el_espanto", el_vitoria: "el_vitoria1", el_cabeca: "el_espanto", el_preguica: "repouso", abrir: "el_espanto", cocar: "el_pergunta" }; // coçar a cabeça some atrás da cabeça grande
 export const ELAM_GESTO_EXPR = { el_uau: "el_espanto", espanto: "el_espanto", surpresa: "el_espanto", admirado: "el_espanto", assustado: "el_espanto", el_eu: "el_espanto" };
+// (20/dez) `sentado: joelhos` no roteiro: o Elam senta com os joelhos dobrados e os pés no chão, e no repouso
+// os braços ficam retos com as mãos apoiadas em cima das coxas, perto dos joelhos
+const REPOUSO_JOELHOS = { lx: -0.22, lz: 0.17, le: 0, rx: -0.22, rz: -0.17, re: 0 };
 export function gesto(nome) {
+  const joelhos = typeof window !== "undefined" && window.ELAM_SENTADO === "joelhos";
+  if (joelhos && (!GESTOS[nome] || nome === "repouso")) return { ...G0, ...REPOUSO_JOELHOS };
   return { ...G0, ...(GESTOS[nome] || GESTOS.repouso) };
 }
 
