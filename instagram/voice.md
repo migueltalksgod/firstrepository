@@ -85,6 +85,10 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
    🔴 **Regra do usuário (20/dez)**: os primeiros segundos decidem o vídeo. A 1ª fala vai DIRETO no assunto principal, de um jeito
    inteligente (como "Pai, por que quem faz o mal se dá tão bem?", "Pai, me deixa doente amanhã", "Pai, eu falei que ia parar e fiz
    de novo"). Nada de rodeio antes do tema ("não consigo dormir", "posso perguntar uma coisa?" sem ir ao ponto).
+   🔴 **Regra do usuário (20/dez, v2)**: o Elam é criança/pré-adolescente: a 1ª fala é "Pai," + UMA pergunta curta, simples e direta
+   que diz o ponto de incômodo da pessoa (como o Nilo: "Pai, por que quem faz o mal se dá tão bem?"). Nada de pergunta com "né?" no
+   fim, nada de frase longa ou condicional ("se eu tivesse fé de verdade…, né?"). Base: SÓ os vídeos do Nilo e os nossos do Elam
+   (esquecer os vídeos do Miguel). Antes de escrever, pesquisar o que as pessoas falam dessa dor (frases, dúvidas, culpas mais comentadas).
 2. **1ª resposta de Deus**: também varia. Em cerca de metade dos vídeos, Deus mostra que já sabe, com um detalhe
    específico e engraçado do contexto. Nos outros, Deus vira a pergunta de um jeito espirituoso ("pra Mim não tem nada
    de difícil"), devolve a pergunta ("Eu ouço. E você, tem Me ouvido?"), acolhe com simplicidade ("pode começar com um
