@@ -44,6 +44,7 @@ const usados = [...new Set(falas.map((f) => f.personagem))];
 const cenario = meta.cenario || "ilha-flutuante";
 // idioma do episódio (cabeçalho "idioma: en"). Padrão: inglês (pedido do usuário: todos os vídeos em inglês).
 const IDIOMA = (meta.idioma || "en").toLowerCase();
+const VOZ_DEUS_ELAM = "GCgFky6Q3DxI6fjURGvx"; // "Voz de Deus" (clonada pelo usuário, aprovada 20/dez/2026)
 const nomeDe = (p) => p.nomes?.[IDIOMA] || p.nome;
 log(`Episódio ${epId}: ${falas.length} falas, personagens: ${usados.join(", ")}`);
 
@@ -94,6 +95,8 @@ falas.forEach((f, i) => {
     const pad = falado._padrao || {};
     voz = { ...perfilDe[f.personagem].voz, modelo: pad.modelo || voz.modelo, estilo: undefined, velocidade: undefined, ...(pad[f.personagem] || {}), idioma: IDIOMA, lang: voz.lang };
   }
+  // (20/dez) mundo do ELAM: Deus fala com a "Voz de Deus" criada pelo usuário (vídeos do Miguel continuam com a Will)
+  if (f.personagem === "deus" && !/MIGUEL/i.test(meta.marca || "") && !(falado?._padrao?.deus?.voice_id)) voz.voice_id = VOZ_DEUS_ELAM;
   f.frasesLegenda = dividirFrases(f.texto);
   f.frasesFaladas = [...f.frasesLegenda];
   if (f.acao === "risos") {

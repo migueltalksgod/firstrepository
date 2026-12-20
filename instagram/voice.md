@@ -72,7 +72,7 @@ O poder dEle não aparece como imposição: aparece como **segurança e cuidado*
   - frases de poder/promessa: `[with gentle, confident strength]` ou `[calmly] [reassuring]`
   - carinho: `[tenderly]` · explicação: `[patiently]` · risinho: `[chuckles softly]`
   - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
-- Ajustes: estabilidade 0.55, similaridade 0.9. Voz: Will (`CstacWqMhJQlnfLPxRG4`).
+- Ajustes: estabilidade 0.55, similaridade 0.9. Voz (20/dez): **"Voz de Deus" `GCgFky6Q3DxI6fjURGvx`**, criada pelo usuário (a Will ficou só para os vídeos do Miguel).
 
 ## GUIA DE ESSÊNCIA (19/dez/2026 — v2: SÓ o que aparece nos 22 vídeos de referência)
 Tirado APENAS da leitura dos 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Nada aqui é
