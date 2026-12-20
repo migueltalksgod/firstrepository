@@ -204,6 +204,20 @@ Things we believe that part of the audience does not (where the best episodes co
 - **Claims we do not make:** no promises of healing, prosperity or specific outcomes;
   no medical advice.
 
+## Nichos do perfil do Elam (20/dez, decisão do usuário: pensando em vender produtos depois)
+Atrair desde o início quem sofre de **ANSIEDADE** e **DEPRESSÃO** (+ uma 3ª dor vendável, a definir). Cada vídeo ataca um
+SUBTEMA específico dessas dores, do jeito do Elam (criança pergunta, Deus responde). Produto futuro: séries de vídeos exclusivos do
+Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
+- Cuidado obrigatório: nunca prometer cura, nunca dizer que fé substitui tratamento, nunca dar conselho médico; Deus pode dizer que
+  procurar ajuda (médico, psicólogo, alguém de confiança) é uma das formas dEle cuidar. Em depressão, nada que soe como culpa ou
+  "falta de fé". O produto é companhia espiritual, não tratamento.
+- Subtemas de ANSIEDADE: medo do futuro / "e se der errado"; pensar demais à noite e não dormir; ataque de pânico; medo de
+  decepcionar (pais, chefe, Deus); ansiedade é falta de fé?; medo de doença/morte de quem amo; ansiedade social (falar em público,
+  sentir que todos julgam); preocupação com dinheiro; querer controlar tudo; orar e continuar ansioso.
+- Subtemas de DEPRESSÃO: não ter vontade de nada / cansaço que dormir não resolve; sentir que Deus sumiu; depressão é pecado/fraqueza?;
+  sorrir por fora e estar mal por dentro; sentir que é um peso para os outros; não ver sentido / vazio; dias em que não consegue nem
+  orar; culpa por estar triste "sem motivo"; solidão no meio de gente; recaída depois de melhorar.
+
 ## Aprendizados com números reais (Elam)
 - **Vídeo 1 "A mão no escuro"** (mãe, exame; 2min44; postado 20/dez): 1.100 views, likes > 10%, **21% saem logo no início**
   (meta < 20%; ruim > 30%), **15% chegam na metade** (meta ≥ 40%), **0 comentários, 1 compartilhamento, 6 reposts**.
