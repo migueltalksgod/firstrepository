@@ -1,0 +1,1 @@
+{"texto":"[warmly] You already did, Eelaam. [tenderly] Last night, when she hung up the phone, she lay down in the dark and said to Me: \"Lord, I'm so scared. Hold my hand.\" [short pause] A minute later, a hand was holding hers.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

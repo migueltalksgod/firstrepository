@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] Whoever is Mine never goes far, son. They go home. [with gentle, confident strength] And whoever stays, I hold. [short pause] [warmly] But today she's here, in the room next door. And I'm with you both.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

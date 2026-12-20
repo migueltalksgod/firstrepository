@@ -1,0 +1,1 @@
+{"texto":"[warmly] Jesus slept. [short pause] On a cushion, in the back of the boat.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

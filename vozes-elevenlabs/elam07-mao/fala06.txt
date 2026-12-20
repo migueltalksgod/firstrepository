@@ -1,0 +1,1 @@
+{"texto":"[tenderly] When she hung up, the first thing she said to Me wasn't \"what about me?\" It was: \"What about Eelaam? Who's going to take care of him?\"","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

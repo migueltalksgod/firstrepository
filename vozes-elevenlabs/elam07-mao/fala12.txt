@@ -1,0 +1,1 @@
+{"texto":"[warmly] Because you love so much. This fear is the size of your love. [short pause] [with gentle, confident strength] And I won't take away your love to take away your fear. [tenderly] I'll stay with you inside it.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

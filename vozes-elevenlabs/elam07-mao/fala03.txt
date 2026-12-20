@@ -1,0 +1,1 @@
+{"texto":"[sad] [hesitant] It's just… last night she was crying on the phone. She said \"test results.\" I heard it from the door.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

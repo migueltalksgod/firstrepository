@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] I already know the result, son. And I won't hand you tomorrow before its time. [short pause] [with gentle, confident strength] But there's one thing I can tell you today: nothing that comes will find the two of you alone.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

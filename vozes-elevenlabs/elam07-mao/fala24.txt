@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [tenderly] It was Me holding her hand through yours, Eelaam. [with gentle, confident strength] Because before your mom ever asked Me, I had already woken you up to go into that room.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

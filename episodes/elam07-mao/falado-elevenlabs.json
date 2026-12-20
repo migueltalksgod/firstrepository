@@ -1,0 +1,32 @@
+{
+  "_info": "Elam 07 'A mão no escuro' (roteiro 2 v14, aprovado 20/dez). Elam = Christopher; Deus = Voz de Deus (criada pelo usuário).",
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+  },
+  "fala01": "[worried] God… how many years does my mom have left?",
+  "fala02": "[warmly] [like a merciful, loving father] All the ones I wrote for her, son. And I know every single one of them.",
+  "fala03": "[sad] [hesitant] It's just… last night she was crying on the phone. She said \"test results.\" I heard it from the door.",
+  "fala04": "[warmly] [tenderly] I know. But she wasn't crying about the test. [short pause] She was crying about you.",
+  "fala05": "[surprised] About me?!",
+  "fala06": "[tenderly] When she hung up, the first thing she said to Me wasn't \"what about me?\" It was: \"What about Elam? Who's going to take care of him?\"",
+  "fala07": "[worried] Dad… is it bad?",
+  "fala08": "[warmly] [like a merciful, loving father] I already know the result, son. And I won't hand you tomorrow before its time. [short pause] [with gentle, confident strength] But there's one thing I can tell you today: nothing that comes will find the two of you alone.",
+  "fala09": "[sad] I got so scared I went in and held her hand. She didn't even see it was me.",
+  "fala10": "[tenderly] I saw.",
+  "fala11": "[sad] Why does it hurt so much?",
+  "fala12": "[warmly] Because you love so much. This fear is the size of your love. [short pause] [with gentle, confident strength] And I won't take away your love to take away your fear. [tenderly] I'll stay with you inside it.",
+  "fala13": "[hesitant] [curious] But You can do anything. Why don't You just take this storm away?",
+  "fala14": "[warmly] [patiently] When Jesus got into the boat with His disciples, He said: \"Let's go over to the other side of the lake.\" Several of them were fishermen. They'd known that lake since they were kids. [short pause] And a storm came so strong that even they thought they were going to die.",
+  "fala15": "[curious] And Jesus rowed super fast?",
+  "fala16": "[warmly] Jesus slept. [short pause] On a cushion, in the back of the boat.",
+  "fala17": "[surprised] [amused] He slept?! Dad, even I would've helped bail out the water!",
+  "fala18": "[chuckles softly] [warmly] He had said \"the other side.\" [with gentle, confident strength] And when I say the other side, the boat gets there. He woke up, spoke to the wind, and the sea turned into a mirror. [short pause] [tenderly] They got into that boat afraid of the storm. They got out knowing who was in the boat with them.",
+  "fala19": "[worried] And what if one day she goes away?",
+  "fala20": "[tenderly] [like a merciful, loving father] Whoever is Mine never goes far, son. They go home. [with gentle, confident strength] And whoever stays, I hold. [short pause] [warmly] But today she's here, in the room next door. And I'm with you both.",
+  "fala21": "[sad] I wish I could help…",
+  "fala22": "[warmly] You already did, Elam. [tenderly] Last night, when she hung up the phone, she lay down in the dark and said to Me: \"Lord, I'm so scared. Hold my hand.\" [short pause] A minute later, a hand was holding hers.",
+  "fala23": "[emotional] …It was mine.",
+  "fala24": "[chuckles softly] [tenderly] It was Me holding her hand through yours, Elam. [with gentle, confident strength] Because before your mom ever asked Me, I had already woken you up to go into that room."
+}

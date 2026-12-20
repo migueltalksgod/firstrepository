@@ -204,7 +204,16 @@ falas.forEach((f) => {
     }
     if (idCena && idCena !== cenas[cenas.length - 1].id) cenas.push({ id: idCena, inicio: +Math.max(0, tCena).toFixed(3) });
   }
-  if (f.marco) marcos[f.marco] = f.inicio;
+  if (f.marco) {
+    // (20/dez) [acao: x @Palavra] -> o marco cai na sílaba inicial dessa palavra
+    let [nomeM, palM] = f.marco.split("@").map((x) => x.trim()); let tM = f.inicio;
+    if (palM) {
+      const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palM));
+      if (w) tM = f.inicio + w.inicio - f.corte - 0.04; else log(`⚠ palavra "${palM}" não encontrada na ${f.id}; o marco fica no começo da fala`);
+    }
+    marcos[nomeM] = +tM.toFixed(3);
+  }
 });
 if (meta.cena_final) cenas.push({ id: meta.cena_final, inicio: +(falas[falas.length - 1].fim + 0.45).toFixed(3) });
 cenas.forEach((c, i) => (c.fim = i + 1 < cenas.length ? cenas[i + 1].inicio : duracao));

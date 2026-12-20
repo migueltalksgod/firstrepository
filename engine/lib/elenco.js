@@ -170,6 +170,12 @@ Object.assign(FIGURINOS, {
   voElam: { arred: 1.5, adulto: true, pele: "clara", semente: 304, oculos: 0x8a6a4a, cabelo: { estilo: "curto", cor: [0xe8e4e0, 0xd8d4d0] }, sobrancelha: 0xc8c0b8, roupa: { tronco: 0x9a7ac8, calca: 0x5a5a7a, sapato: 0x6a4a3a }, expr: { smile: 0.5 } },
   paiElam: { arred: 1.5, adulto: true, pele: "escura", semente: 305, cabelo: { estilo: "curto", cor: [0x1e1612] }, barba: [0x1e1612], roupa: { tronco: 0x4a8a7a, calca: 0x3a3a52, sapato: 0x4a3a2a } },
   maeElam: { arred: 1.5, adulto: true, pele: "escura", semente: 306, cabelo: { estilo: "volumoso", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xe8a04a, calca: 0x5a4a7a, sapato: 0xffffff } },
+  // (20/dez) Elam 07 "A mão no escuro": a MÃE do Elam (pele clara como ele, cabelo longo castanho-mel, pijama azul-claro)
+  mamaeElam: { arred: 1.5, adulto: true, pele: "clara", semente: 308, cabelo: { estilo: "longo", cor: [0x8a5a30, 0x9a6a3a, 0x7a4e28] }, roupa: { tronco: 0x9fb8d8, calca: 0x8a9ac0, sapato: 0xf2efe8 }, expr: { smile: 0.3 } },
+  // discípulos no barco (pescadores): túnicas de cores terrosas, barbas
+  discipuloA: { arred: 1.5, adulto: true, pele: "media", semente: 309, cabelo: { estilo: "curto", cor: [0x3a2618, 0x4a3020] }, barba: [0x3a2618], roupa: { tunica: true, tronco: 0xc8a878, faixa: 0x8a5a3a, cinto: 0x6a4a2a, sandalia: 0x7a5030 } },
+  discipuloB: { arred: 1.5, adulto: true, pele: "media", semente: 310, cabelo: { estilo: "curto", cor: [0x5a3a22, 0x6a4428] }, barba: [0x5a3a22], roupa: { tunica: true, tronco: 0x9a6a5a, faixa: 0x5a6a8a, cinto: 0x4a3a2a, sandalia: 0x6a4a2a } },
+  discipuloC: { arred: 1.5, adulto: true, pele: "clara", semente: 311, cabelo: { estilo: "curto", cor: [0x8a5a2a, 0x9a6a3a] }, barba: [0x8a5a2a], roupa: { tunica: true, tronco: 0x7a8a6a, faixa: 0xc8b088, cinto: 0x5a4a32, sandalia: 0x7a5030 } },
   filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
 });
 

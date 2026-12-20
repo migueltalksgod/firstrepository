@@ -1,0 +1,77 @@
+titulo: What if I lose the one I love most?
+idioma: en
+cenario: elam-quarto
+musica: assets/musica/musica-tema-suave.mp3
+gancho: What if I lose the one I *love most*?
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 5
+
+# conversa no quarto do Elam, de madrugada (abajur de estrelas, lua na janela, porta entreaberta com a luz do corredor)
+Elam (preocupacao): God… how many years does my mom have left?
+
+Deus: All the ones I wrote for her, son. And I know every single one of them. {Elam: pensativo}
+
+# pela fresta da porta: a mãe sentada na cama, no escuro, ao telefone, chorando
+[cena: elam-telefone]
+Elam (tristeza): It's just… last night she was crying on the phone. She said "test results." I heard it from the door.
+
+Deus: I know. But she wasn't crying about the test. She was crying about you.
+
+[cena: elam-quarto]
+Elam (surpresa): About me?!
+
+# a mãe desliga, abaixa o telefone e olha para a porta do quarto do Elam
+[cena: elam-telefone2]
+Deus: When she hung up, the first thing she said to Me wasn't "what about me?" It was: "What about Elam? Who's going to take care of him?" {Elam: comovido}
+
+[cena: elam-quarto]
+Elam (preocupacao): Dad… is it bad?
+
+Deus: I already know the result, son. And I won't hand you tomorrow before its time. But there's one thing I can tell you today: nothing that comes will find the two of you alone. {Elam: pensativo}
+
+# o Elam sentado na beira da cama da mãe, segurando a mão dela; ela de olhos fechados
+[cena: elam-mao]
+Elam (tristeza): I got so scared I went in and held her hand. She didn't even see it was me.
+
+[cena: elam-quarto]
+Deus: I saw. {Elam: surpresa}
+
+Elam (tristeza): Why does it hurt so much?
+
+Deus: Because you love so much. This fear is the size of your love. And I won't take away your love to take away your fear. I'll stay with you inside it. {Elam: comovido}
+
+Elam (pensativo): But You can do anything. Why don't You just take this storm away?
+
+# o barco na tempestade: discípulos tirando água, Jesus dormindo na almofada; depois o mar vira espelho
+[cena: elam-barco]
+Deus: When Jesus got into the boat with His disciples, He said: "Let's go over to the other side of the lake." Several of them were fishermen. They'd known that lake since they were kids. And a storm came so strong that even they thought they were going to die.
+
+Elam (curioso): And Jesus rowed super fast?
+
+Deus: Jesus slept. On a cushion, in the back of the boat.
+
+Elam (surpresa): He slept?! Dad, even I would've helped bail out the water!
+
+[acao: calma @spoke]
+Deus: (risos) He had said "the other side." And when I say the other side, the boat gets there. He woke up, spoke to the wind, and the sea turned into a mirror. They got into that boat afraid of the storm. They got out knowing who was in the boat with them.
+
+[cena: elam-quarto]
+Elam (preocupacao): And what if one day she goes away?
+
+Deus: Whoever is Mine never goes far, son. They go home. And whoever stays, I hold. But today she's here, in the room next door. And I'm with you both. {Elam: comovido}
+
+Elam (tristeza): I wish I could help…
+
+# a mãe deitada no escuro, orando de olhos fechados; um minuto depois a mão do Elam segura a dela; a luz de Deus envolve as duas mãos
+[cena: elam-ora]
+[acao: mao @minute]
+Deus: You already did, Elam. Last night, when she hung up the phone, she lay down in the dark and said to Me: "Lord, I'm so scared. Hold my hand." A minute later, a hand was holding hers.
+
+Elam (comovido): …It was mine.
+
+[acao: luz]
+Deus: (risos) It was Me holding her hand through yours, Elam. Because before your mom ever asked Me, I had already woken you up to go into that room.

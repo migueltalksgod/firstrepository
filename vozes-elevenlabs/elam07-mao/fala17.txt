@@ -1,0 +1,1 @@
+{"texto":"[surprised] [amused] He slept?! Dad, even I would've helped bail out the water!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

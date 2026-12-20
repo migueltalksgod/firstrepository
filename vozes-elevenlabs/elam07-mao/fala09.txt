@@ -1,0 +1,1 @@
+{"texto":"[sad] I got so scared I went in and held her hand. She didn't even see it was me.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
