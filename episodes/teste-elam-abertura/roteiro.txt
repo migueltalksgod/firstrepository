@@ -10,6 +10,7 @@ expressao_final: comovido
 cauda: 4
 frente: sim
 sentado: joelhos
+boneco: d
 abertura: frAbertura
 olhar_abertura: camera
 

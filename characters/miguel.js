@@ -82,6 +82,11 @@ const VARIANTES = {
        cabelo: [0x141216, 0x18161b, 0x100e12], sobrancelha: 0x141216, pele: 0xc68a5e, peleSombra: 0xb0764c } },
   c: { arred: 1.4, escala: 1.18, cabelo: "bagcheio3", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0xcfc6d8,
        cabelo: [0xc8944a, 0xd0a058, 0xbf8a42], sobrancelha: 0xa8743a, pele: 0xf6c49e, peleSombra: 0xe8ad84 } },
+  // (20/dez, TESTE) "d": rosto ABERTO que funciona de frente — cabeça mais larga, testa livre (cabelo só no topo, sem franja),
+  // olhos altos e mais separados com brilho grande, sobrancelhas finas e compridas lá em cima, boquinha pequena, tronco mais curto.
+  // Mesmas cores do Elam (cabelo mel, moletom lilás). `boneco: d` no roteiro (window.ELAM_BONECO = "d").
+  d: { arred: 1.5, escala: 1.18, cabelo: "topo", rosto: "aberto", cores: { moletom: 0x8a6ad0, moletomEscuro: 0x7356b8, calca: 0x2c3f7c, tenis: 0xf4f0ea, sola: 0xcfc6d8,
+       cabelo: [0xc8944a, 0xd0a058, 0xbf8a42], sobrancelha: 0x8a5a2a, pele: 0xf6c49e, peleSombra: 0xe8ad84, olho: 0x2a201c } },
 };
 let C = COR;
 
@@ -201,7 +206,8 @@ export function construir(THREE, kit) {
   // ordem YXZ: virar (yaw) e olhar para cima (pitch) NÃO inclinam a cabeça para o lado
   cabeca.rotation.order = "YXZ";
   pescocoPivo.add(cabeca);
-  const HW = 1.0, HH = 1.04, HD = 0.96;
+  const ND = VAR?.rosto === "aberto"; // (20/dez) variante d: rosto aberto
+  const HW = ND ? 1.12 : 1.0, HH = ND ? 1.0 : 1.04, HD = 0.96;
   const cranio = box(HW, HH, HD, C.pele, { radius: 0.07 });
   cranio.position.set(0, HH / 2, 0);
   cabeca.add(cranio);
@@ -253,9 +259,11 @@ export function construir(THREE, kit) {
   } else {
     // ELAM: cabelo CURTO e simples, em poucos blocos grandes (estrutura da referência, penteados nossos)
     const W2 = HW + 0.08, D2 = HD + 0.08;
+    if (ESTILO !== "topo") { // (20/dez) o "topo" (variante d) não usa a calota/laterais comuns (viravam uma tampa)
     cabelo.add(0, topo + 0.07, -0.01, W2, 0.16, D2, cor());                    // calota
     cabelo.add(0, HH * 0.72, -HD / 2 - 0.05, W2, HH * 0.5, 0.12, cor());       // nuca
     for (const lado of [1, -1]) cabelo.add((HW / 2 + 0.04) * lado, HH * 0.84, -0.12, 0.1, HH * 0.3, HD * 0.62, cor()); // laterais
+    }
     if (ESTILO === "lado") { // repartido de lado, franja caindo em diagonal
       for (const [x, y, w, h] of [[-0.3, 0.93, 0.42, 0.2], [0.0, 0.95, 0.3, 0.16], [0.22, 0.97, 0.2, 0.12]]) cabelo.add(x, HH * y, HD / 2 + 0.04, w, h, 0.1, cor());
       cabelo.add(-0.1, topo + 0.17, 0.12, 0.6, 0.08, 0.5, cor());
@@ -407,6 +415,10 @@ export function construir(THREE, kit) {
       cabelo.add(-0.05, topo + 0.16, 0.05, W2, 0.2, D2 * 0.9, cor());
       cabelo.add(-0.3, topo + 0.2, 0.3, 0.5, 0.24, 0.36, cor());
       cabelo.add(0.3, HH * 0.93, HD / 2 + 0.05, 0.36, 0.2, 0.12, cor());
+    } else if (ESTILO === "topo") { // (20/dez, variante d) só no TOPO da cabeça: testa livre, um topete pequeno
+      cabelo.add(0, topo + 0.03, -0.08, W2 - 0.12, 0.1, D2 - 0.2, cor());                 // base fina, recuada (não parece tampa)
+      for (const [x, z, h, w] of [[-0.24, 0.16, 0.2, 0.36], [0.04, 0.22, 0.28, 0.34], [0.3, 0.08, 0.18, 0.3], [-0.05, -0.18, 0.16, 0.5]])
+        cabelo.add(x, topo + 0.05 + h / 2, z, w, h, 0.36, cor());                        // tufos macios, mais altos na frente
     } else if (ESTILO === "raspado") { // bem curtinho, rente
       cabelo.add(0, HH * 0.97, HD / 2 + 0.02, W2 * 0.92, 0.07, 0.05, cor());
     }
@@ -418,7 +430,7 @@ export function construir(THREE, kit) {
   const rosto = new THREE.Group();
   rosto.position.set(0, HH * 0.43, HD / 2 + 0.005);
   cabeca.add(rosto);
-  const matOlho = new THREE.MeshBasicMaterial({ color: 0x0b0a0e }); // preto chapado, como nas referências
+  const matOlho = new THREE.MeshBasicMaterial({ color: ND ? C.olho : 0x0b0a0e }); // preto chapado, como nas referências
   const olhos = [];
   for (const lado of [1, -1]) {
     const g = new THREE.Group();
@@ -459,7 +471,8 @@ export function construir(THREE, kit) {
     olhos.push({ g, olho, brilho, brilho2, arco, sob, rub, lado, lag });
   }
   const boca = new THREE.Group();
-  boca.position.set(0, -0.25, 0.01);
+  boca.position.set(0, ND ? -0.27 : -0.25, 0.01);
+  if (ND) boca.scale.set(0.75, 0.85, 1); // boquinha pequena
   if (V2) boca.scale.set(1.4, 1.35, 1);
   rosto.add(boca);
   const bocaMeio = box(0.1, 0.035, 0.03, C.boca, { radius: 0.008, castShadow: false });
@@ -589,14 +602,14 @@ export function construir(THREE, kit) {
     for (const o of olhos) {
       const abre = abre0 * ((o.lado === 1 ? e.eyeL : e.eyeR) ?? 1);
       const feliz = e.happy;
-      o.g.position.set(0.2 * o.lado + (olhar.ex || 0), (olhar.ey || 0) + (e.olhoY || 0), 0); // os olhos acompanham o olhar
+      o.g.position.set((ND ? 0.25 : 0.2) * o.lado + (olhar.ex || 0), (olhar.ey || 0) + (e.olhoY || 0), 0); // os olhos acompanham o olhar
       const tam = e.olhoTam || 1; // (14/dez) olhos menores no rosto de pergunta do Elam
-      const tx = (e.olhoTamX ?? 1) * tam, ty = (e.olhoTamY ?? 1) * tam; // olho estreito e alto (pergunta)
+      const tx = (e.olhoTamX ?? 1) * tam * (ND ? 1.12 : 1), ty = (e.olhoTamY ?? 1) * tam * (ND ? 1.35 : 1); // olho estreito e alto (pergunta)
       o.olho.scale.set(0.17 * (1 + e.wide * 0.15) * tx, 0.22 * abre * (1 - feliz) * ty + 0.0001, 0.03);
       o.brilho.visible = abre * (1 - feliz) > 0.5;
       // olhos brilhando: o brilho cresce e "cintila" de leve; aparece o segundo brilho
       const cint = 1 + 0.12 * Math.sin(t * 5.2 + o.lado * 1.3);
-      const tb = 0.06 * Math.min(tx, ty) * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
+      const tb = (ND ? 0.075 : 0.06) * Math.min(tx, ty) * (1 + e.shine * 0.75 * cint); // a escala do bloco É o tamanho dele
       o.brilho.scale.set(tb, tb, 0.02);
       o.brilho.position.set((0.035 - e.shine * 0.005 + (e.brX || 0)) * tx, (0.05 + e.shine * 0.005 + (e.brY || 0)) * ty, 0.02); // brX/brY: olhar pensando (Elam)
       o.brilho2.visible = o.brilho.visible && (e.shine > 0.15 || V2);
@@ -613,6 +626,7 @@ export function construir(THREE, kit) {
         o.sob.position.z = 0.004;
         o.sob.scale.z = 0.006;
         if (ESTILO === "perfil") { o.sob.scale.y = 0.095; o.sob.scale.x = 0.28; } // sobrancelhas grossas como na foto de perfil
+        if (ND) { o.sob.scale.y = 0.045; o.sob.scale.x = 0.3; o.sob.position.x = 0.25 * o.lado; o.sob.position.y = 0.27 + (o.lado === 1 ? e.bLy : e.bRy) * 0.8 + e.wide * 0.02; } // finas, compridas e altas (testa livre)
       }
       // r>0: ponta interna sobe (preocupado). Lado esquerdo (+x) tem a ponta interna em -x.
       const rr = o.lado === 1 ? e.bLr : e.bRr;
@@ -700,7 +714,7 @@ export function construir(THREE, kit) {
     pescoco.visible = false;
     pescocoPivo.position.y = 0.86;
     // barriga/tronco mais COMPRIDO (não mais gordo): estica o moletom na vertical e sobe ombros, capuz e cabeça
-    const KT = 1.25;
+    const KT = ND ? 1.05 : 1.25;
     for (const ch of tronco.children) ch.position.y *= KT;
     corpo.scale.y *= KT;
     for (const { coxa } of pernas) coxa.scale.set(1.03, 1.06, 1.02);
