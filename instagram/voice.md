@@ -123,6 +123,12 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     - **Ele promete com certeza**: "Eu posso, Eu quero e Eu vou. Só que ainda não terminei", "então Eu te levanto de novo",
       "do Meu ombro ninguém te tira", "Eu mando a chuva, Eu mando o sol, e quem faz crescer sou Eu".
     - Sem arrogância: o poder aparece sempre como CUIDADO, atenção a detalhes pequenos e amor pela criança.
+    🔴 **Regra do usuário (20/dez)**: quem PERGUNTA é o Elam; Deus RESPONDE (99% do tempo). Deus não faz pergunta de professor
+    ("e sabe o que Ele fazia?", "você sabe pra que servia…?"): nesses pontos é o Elam que pergunta ("E Jesus fez o quê?").
+    Deus raramente pede a opinião do Elam.
+    🔴 **Consolo de Deus, não de psicólogo (20/dez)**: as respostas de Deus esclarecem e consolam com o que SÓ Deus pode dar
+    (Ele sustenta cada batida do coração, já sabe o resultado, chega antes em cada lugar, escreveu os dias, é dono do mar, a morte
+    não leva quem é dEle para longe). Nada de frase de terapia ("o medo te leva pra um dia que não existe", "respira", "valide").
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
