@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiro 2 = versão 11** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 12** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -12,32 +12,36 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 ---
 
 ## 2. A mão no escuro — Gancho: E se eu perder quem eu *mais amo*?
-**Versão 11 (20/dez), enxuta (~2 min), feita com o Guia de Essência.** Uma pergunta, uma imagem (a mão no escuro), uma história bíblica (a tempestade) e o toque de Deus revelado no fim. Cada fala abre a próxima: retenção do começo ao fim.
+**Versão 12 (20/dez), ~2 min, Guia de Essência + "informação nova o tempo todo".** Cada troca entrega algo que quem assiste não esperava.
 **Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto (passada, nunca anunciada):** você pede que a tempestade passe; Deus está cuidando da vida inteira de quem você ama. E quando você acha que está segurando alguém sozinho, é Ele quem está segurando vocês dois.
-**Ganchos de retenção:** 0–5 s: "quantos anos a minha mãe ainda tem?" · 15 s: "É grave?" → "Grave seria você atravessar isso sozinho." · 25 s: "Ela nem viu que era eu." → "Eu vi." (semente) · meio: a tempestade com humor ("até eu ia ajudar a tirar água!") · fim: a oração da mãe e "Fui Eu que te levei até aquele quarto."
+**Surpresas, em ordem:** ela não chorou pelo exame, chorou pelo Elam → "E o Elam? Quem vai cuidar dele?" → "Eu vi" (semente) → 1,5 bilhão de batidas do coração dela, nenhuma sem Deus → os discípulos eram pescadores que conheciam aquele lago desde criança → Jesus dormia numa almofada → saíram do barco com MAIS medo, de quem estava com eles → a oração da mãe → ela NÃO estava dormindo: fechou os olhos pra ele não ver ela chorar → "Fui Eu que te levei até aquele quarto."
 
 - **Elam:** Pai, quantos anos a minha mãe ainda tem?
 - **Deus:** Todos os que Eu escrevi pra ela. Nem um dia a menos.
 - **Elam:** É que ontem de madrugada ela chorou no telefone. Falou "exame". Eu ouvi da porta.
-- **Deus:** Eu sei. Eu estava do seu lado, naquela porta. E o resultado Eu já conhecia antes do médico pedir.
-- **Elam:** Então me fala. É grave?
-- **Deus:** Grave seria você atravessar isso sozinho. E isso não vai acontecer.
-- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela até ela dormir. Ela nem viu que era eu.
+- **Deus:** Eu sei. Mas ela não chorou pelo exame, filho. Chorou por você.
+- **Elam:** Por mim?!
+- **Deus:** Quando desligou, a primeira coisa que ela Me disse não foi "e eu?". Foi: "E o Elam? Quem vai cuidar dele?"
+- **Elam:** Pai… é grave?
+- **Deus:** O resultado Eu já conhecia antes do médico pedir. Grave seria vocês dois atravessarem isso sozinhos. E isso não vai acontecer.
+- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela. Ela tava de olho fechado. Nem viu que era eu.
 - **Deus:** Eu vi.
-- **Elam:** Pai, faz o exame dar bom. Só isso.
-- **Deus:** Você tá pedindo um papel com uma notícia boa. Eu tô cuidando da vida inteira dela. Até o coração dela batendo agora, no quarto do lado, sou Eu que faço bater.
+- **Elam:** Então faz o exame dar bom. Só isso.
+- **Deus:** Você tá pedindo um papel com uma notícia boa. Eu tô cuidando do coração dela. Já são mais de um bilhão e meio de batidas. Nenhuma aconteceu sem Mim.
 - **Elam:** Mas se o Senhor pode tudo, por que não tira logo essa tempestade?
-- **Deus:** Uma vez, o Meu Filho, Jesus, entrou num barco com os amigos que andavam com Ele e disse: "Vamos para o outro lado." No meio do lago, veio uma tempestade que começou a afundar o barco.
+- **Deus:** Uma vez, o Meu Filho, Jesus, entrou num barco com os amigos que andavam com Ele. Vários eram pescadores, conheciam aquele lago desde criança. E veio uma tempestade tão forte que até eles acharam que iam morrer.
 - **Elam:** E Jesus remou rapidinho?
-- **Deus:** Jesus dormiu.
+- **Deus:** Jesus dormiu. Numa almofada, lá no fundo do barco.
 - **Elam:** Dormiu?! Pai, até eu ia ajudar a tirar água!
-- **Deus:** *(risos)* Ele tinha dito "outro lado". Quando Eu digo outro lado, o barco chega. Eles acordaram Jesus, Ele falou com o vento, e o mar virou um espelho. Eles só queriam que a água parasse. Mas saíram de lá sabendo quem segura o mar.
-- **Elam:** E se um dia a minha mãe for embora?
+- **Deus:** *(risos)* Antes de sair, Ele tinha dito: "Vamos para o outro lado." E quando Eu digo outro lado, o barco chega. Ele acordou, falou com o vento, e o mar virou um espelho. Eles entraram no barco com medo da tempestade. E saíram com medo de outra coisa: de quem estava no barco com eles.
+- **Elam:** E se um dia ela for embora?
 - **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E quem fica, Eu seguro. Mas hoje ela está aqui. E Eu também.
 - **Elam:** Pai… eu segurar a mão dela ajudou em alguma coisa?
 - **Deus:** Ontem, quando desligou o telefone, ela deitou no escuro e Me disse: "Pai, eu tô com tanto medo. Segura a minha mão." Um minuto depois, uma mão segurou a dela.
 - **Elam:** …Era a minha.
-- **Deus:** Era a sua. Ela pediu. Eu respondi. Só usei a sua mão.
+- **Deus:** Era a sua. E tem mais: ela não estava dormindo.
+- **Elam:** Ela sabia que era eu?
+- **Deus:** Sabia. Fechou os olhos pra você não ver ela chorar. Ela pediu. Eu respondi. Só usei a sua mão.
 - **Elam:** E a minha? Quem segurou a minha?
 - **Deus:** Eu, filho. Desde a porta. Fui Eu que te levei até aquele quarto.
 

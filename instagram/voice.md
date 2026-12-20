@@ -139,6 +139,11 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     Padrão dos vídeos: a criança pede X, Deus mostra o Y maior que Ele está fazendo ("bater no lobo protege a ovelha, mas não muda
     o lobo; Eu queria lobo virando ovelha", "ajudar não é fazer a semente nascer numa noite", "o mundo chama de prosperidade, Eu
     chamo de fome"). Respostas = cuidado + esclarecimento, nunca só "Eu estou aqui".
+    🔴 **Informação nova o tempo todo (20/dez, regra do usuário)**: quem assiste NUNCA pode prever a próxima fala. Cada troca
+    entrega algo que a pessoa não imaginava que estaria ali (um detalhe escondido da história, um fato pouco conhecido da passagem
+    bíblica, um número, uma revelação sobre outra pessoa, uma virada dentro da virada). Nos vídeos de referência: "o caderno tem o
+    nome dela em todas as páginas", "as proteínas são um cadeado de 150 números", "guardaram o pão e de manhã tava cheio de bicho".
+    Antes de fechar um roteiro, conferir fala por fala: "isso o público já esperava?" Se sim, trocar.
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
