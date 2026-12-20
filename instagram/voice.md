@@ -82,6 +82,9 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
 1. **Abertura (1ª fala, curta)**: varia. Pode ser a pergunta grande direto ("Pai, por que…?"), um pedido absurdo de
    criança que esconde a dor ("me deixa doente amanhã"), uma pergunta "hipotética" que entrega o próprio erro, uma
    confissão ("eu falei que ia parar e fiz de novo") ou uma notícia ("hoje eu vi fulano chorando").
+   🔴 **Regra do usuário (20/dez)**: os primeiros segundos decidem o vídeo. A 1ª fala vai DIRETO no assunto principal, de um jeito
+   inteligente (como "Pai, por que quem faz o mal se dá tão bem?", "Pai, me deixa doente amanhã", "Pai, eu falei que ia parar e fiz
+   de novo"). Nada de rodeio antes do tema ("não consigo dormir", "posso perguntar uma coisa?" sem ir ao ponto).
 2. **1ª resposta de Deus**: também varia. Em cerca de metade dos vídeos, Deus mostra que já sabe, com um detalhe
    específico e engraçado do contexto. Nos outros, Deus vira a pergunta de um jeito espirituoso ("pra Mim não tem nada
    de difícil"), devolve a pergunta ("Eu ouço. E você, tem Me ouvido?"), acolhe com simplicidade ("pode começar com um
@@ -95,8 +98,12 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
    Alguns vídeos mais emotivos quase não têm humor.
 6. **Imagem do dia a dia**: muitos vídeos usam uma imagem concreta para explicar a ideia (o pote de lavar pincel, a
    semente, o cadeado, o cajado, o bombeiro, o autor e o personagem). Nem todos têm.
-7. **Bíblia**: a maioria traz uma história bíblica contada de forma simples, às vezes com o nome do personagem, às vezes
-   sem; ou cita um versículo direto ("Tá escrito: …"). A criança comenta e se aplica ("igual eu").
+7. **Bíblia**: a maioria traz uma história bíblica contada de forma simples, ou um versículo citado direto ("Tá escrito: …").
+   A criança comenta e se aplica ("igual eu").
+   🔴 **Regra do usuário (20/dez)**: quem cita a Bíblia é SÓ Deus. O Elam nunca cita nomes nem histórias: ele só pergunta e aprende.
+   Deus NUNCA troca o nome de uma pessoa real da Bíblia nem inventa um apelido ("um rapaz chamado…" com outro nome, nada de
+   chamar Pedro ou Paulo de outra coisa). Deus chama pelo NOME ("Pedro", "Davi", "Paulo") ou pelo que a pessoa era para Ele
+   ("um dos Meus discípulos", "Meu servo", "Meu profeta", "um rei que Me amava"). Vale variar: em alguns vídeos o nome, em outros o papel.
 8. **Objeção da criança**: muitas vezes ela tenta uma brecha ("então é só…?") e Deus fecha com uma frase curta.
 9. **Frases de Deus que viram citação**: curtas, muitas vezes com contraste.
 10. **Final**: quase sempre volta a um detalhe do começo com uma virada (engraçada ou emocionante), ou termina
@@ -120,6 +127,14 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
 14. **Gancho na tela**: nos vídeos de referência, muitas vezes é a própria pergunta.
+15. **Público que não sabe nada**: escrever SEMPRE como se quem assiste não soubesse nada de Bíblia, de Deus nem do Elam
+    (regra do usuário, 20/dez). Toda pessoa e toda história bíblica é apresentada em uma frase simples ("Jesus, o Meu Filho, quando
+    viveu aqui na terra…", "os Meus discípulos, os amigos que andavam com Ele"). Nada de "lembra de…" nem de palavra de igreja sem explicar.
+16. **Que respostas os adultos procuraram** (pelos títulos e ganchos dos 22 vídeos): por que o mal parece vencer; medo de voltar
+    para Deus depois de muito tempo; se Deus castiga/manda pro inferno; quem eu amo e não crê; amar a si mesmo; por que sofro se não
+    é vontade de Deus; por que alguém morreu; vício que não consigo parar; depressão e fé; Deus existe/foi inventado; medo de Deus;
+    sofrer antes de acontecer; prosperidade; só lembrar de Deus na crise; oração sem resposta. A RESPOSTA que eles encontram é quase
+    sempre a mesma: Deus vê a história inteira, está presente e agindo, ama antes de qualquer mérito, e a pessoa é FILHO dEle.
 
 ## Regras de produção do usuário (não vêm dos vídeos de referência)
 - **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, cozinha…) e esse lugar
@@ -128,7 +143,7 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
   gole, porta, passos, bola…).
 
 ## Regras que continuam valendo (de antes)
-- **Personagens bíblicos**: Jesus sempre pelo nome; os outros podem ter o nome ou não, o que ficar mais claro na conversa (como nos vídeos de referência).
+- **Personagens bíblicos**: só Deus cita. Pelo nome real ou pelo papel ("Meu discípulo", "Meu profeta"); nunca nome trocado ou inventado. Jesus sempre pelo nome.
 - **Deus nunca sussurra**: não usar `[softly]`/`[whispers]`.
 - **Sem diminutivos** (EN: "little root", "tiny bit"; PT: "pouquinho", "raizinha") e **sem papo de terapia** ("validate your
   feelings", "self-care", "safe space"). Deus é Deus, não psicólogo.

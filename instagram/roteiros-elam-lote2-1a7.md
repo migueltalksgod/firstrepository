@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiros 2, 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 6** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -11,33 +11,33 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 
 ---
 
-## 2. A luz do corredor — Gancho: O medo que ninguém conta às *3 da manhã*
-**Lugar:** quarto escuro, luz do corredor entrando pela fresta. **Lição para o adulto:** o medo de perder quem você ama. Nenhum dia de quem você ama está fora da mão de Deus. Ele já viu o fim da história e está no barco desde antes da tempestade.
-**Bíblia:** Jesus dormindo na tempestade (Marcos 4) · "todos os meus dias foram escritos no Teu livro" (Salmo 139).
+## 2. A luz do corredor — Gancho: E se eu perder quem eu *mais amo*?
+**Versão 6 (20/dez).** **Lugar:** quarto escuro, luz do corredor entrando pela fresta. **Lição para o adulto:** o medo de perder quem você ama. Nenhum dia de quem você ama está fora da mão de Deus. Ele já viu o fim da história e está no barco desde antes da tempestade.
+**Bíblia (só Deus cita):** Jesus dormindo no barco durante a tempestade (Marcos 4) · Davi: "todos os meus dias foram escritos no Teu livro" (Salmo 139).
 **Plano revelado no fim:** foi Deus quem fez a mãe parar na porta e deixar a luz acesa.
 
-- **Elam:** Pai, eu não consigo dormir.
-- **Deus:** Eu também não durmo. Mas no Meu caso é de propósito. *(risos)*
-- **Elam:** Gente de quarenta anos já é velha?
-- **Deus:** Quarenta e um, no caso da sua mãe. E não, filho, não é.
-- **Elam:** …Ela falou no telefone de madrugada. Falou "exame" e chorou. Pai, ela vai morrer?
-- **Deus:** Escuta bem. Antes do médico pedir esse exame, Eu já sabia o resultado. E sei tudo o que vem depois dele. Você tá deitado aí vivendo um amanhã que ainda nem existe. Eu já tô lá. E não tem nada nesse amanhã que Eu não esteja segurando.
+- **Elam:** Pai, quantos anos a minha mãe ainda tem?
+- **Deus:** Todos os que Eu escrevi pra ela. Nem um dia a menos.
+- **Elam:** É que ontem de madrugada ela chorou no telefone. Falou "exame". Eu ouvi da porta.
+- **Deus:** Eu sei. Você foi buscar água… e ficou quarenta minutos parado com o copo vazio na mão. *(risos)*
+- **Elam:** Pai, é sério. Ela vai morrer?
+- **Deus:** Escuta, filho. Antes do médico pedir esse exame, Eu já sabia o resultado. E sei tudo o que vem depois dele. Desde aquela ligação, você já viveu mil amanhãs deitado nessa cama, e nenhum deles aconteceu. O medo te leva pra um dia que ainda não existe. Eu já estou nesse dia. E não tem nada nele que Eu não esteja segurando.
 - **Elam:** Mas e se for grave?
-- **Deus:** Uma noite, Jesus disse aos amigos: "Vamos pro outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco. E sabe onde Ele estava?
+- **Deus:** Quando o Meu Filho, Jesus, viveu aqui na terra, uma noite Ele entrou num barco com os Seus discípulos, os amigos que andavam com Ele, e disse: "Vamos para o outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco. E sabe o que Jesus estava fazendo?
 - **Elam:** Remando?
 - **Deus:** Dormindo. Num travesseiro, lá no fundo.
-- **Elam:** Que folga!
-- **Deus:** *(risos)* Não era folga. Era certeza. Ele tinha dito "outro lado". E quando Eu digo outro lado, o barco chega. Eles acordaram Ele gritando: "O Senhor não liga que a gente vai morrer?" Ele levantou, falou com o vento, e o mar ficou liso como um espelho. O vento obedeceu. As ondas obedeceram. A única coisa que não obedeceu foi o medo deles.
+- **Elam:** Dormindo?! No meio da tempestade?
+- **Deus:** *(risos)* Não era descuido. Era certeza. Ele tinha dito "outro lado". E quando Eu digo outro lado, o barco chega. Eles acordaram Ele gritando: "Mestre, o Senhor não liga que a gente vai morrer?" Ele levantou, falou com o vento, e o mar ficou liso como um espelho. O vento obedeceu. As ondas obedeceram. Só o medo deles é que não.
 - **Elam:** Igual o meu.
-- **Deus:** Igual o seu. Por isso escuta o que Davi escreveu: "Todos os meus dias foram escritos no Teu livro, antes de qualquer um deles existir." Todos, filho. Os da sua mãe também. Nenhum dia dela vai Me pegar de surpresa. E nenhum vai passar sem Mim.
-- **Elam:** Mas eu tô com medo. Isso é falta de fé?
+- **Deus:** Igual o seu. Por isso guarda o que Davi, um rei que Me amava muito, escreveu numa oração: "Todos os meus dias foram escritos no Teu livro antes que qualquer um deles existisse." Todos, filho. Os da sua mãe também. Nenhum dia dela vai Me pegar de surpresa. E nenhum vai passar sem Mim.
+- **Elam:** Mas eu tô com medo. Isso é ter pouca fé?
 - **Deus:** Não. Fé não é não sentir medo. Fé é saber pra quem correr. E às três da manhã, você correu pra Mim.
 - **Elam:** Pai… a luz do corredor tá acesa. Ela sempre apaga.
-- **Deus:** Hoje, antes de deitar, ela parou na sua porta. Ficou um tempo ali, sem saber por quê, e deixou a luz acesa.
+- **Deus:** Hoje, antes de deitar, ela parou na sua porta. Ficou ali um tempo, sem saber por quê, e deixou a luz acesa.
 - **Elam:** Sem saber por quê?
 - **Deus:** Ela não sabia. Eu sabia. Fui Eu que parei ela ali. Eu sabia que você ia acordar com medo às três da manhã.
 - **Elam:** O Senhor deixou a luz acesa pra mim?
-- **Deus:** Filho, Eu sou a luz que não apaga. Dorme. Eu cuido da sua mãe e de você. Eu fico acordado por nós três.
+- **Deus:** Filho, Eu sou a luz que não apaga. Os dias da sua mãe estão no Meu livro. E as noites de vocês dois, na Minha mão. Dorme. Eu fico acordado por nós três.
 
 ---
 
