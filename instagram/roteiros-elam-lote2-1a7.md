@@ -103,34 +103,38 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 # Roteiros 5, 6 e 7 (versão 3, esperando a sua vez)
 
 ## 5. A cadeira vazia — Gancho: Quando quem devia estar lá *não vem*
-**Lugar:** auditório da escola depois da peça; o Elam fantasiado de árvore ao lado de uma cadeira "reservada". **Lição para o adulto:** a ferida do pai ausente. Quem não aparece fala da ferida dele, não do seu valor, e Deus nunca perdeu uma apresentação sua.
+**Versão 4 (20/dez), ~2min20, ~380 palavras.** Guia de Essência + regras novas (abertura direto no assunto, Deus absoluto e sensível, informação nova a cada troca, nunca sozinho, final que volta ao começo).
+**Lugar:** o auditório da escola, vazio, depois da peça. O Elam, ainda fantasiado de árvore, sentado na 1ª fila ao lado de uma cadeira com o papel "RESERVADO: PAI DO ELAM". Flashbacks: o tropeço no palco; Davi no campo com as ovelhas; Samuel e os irmãos de pé em volta da mesa; Davi adulto escrevendo; a mãe orando à noite.
+**Lição para o adulto (nunca anunciada):** a ausência de quem devia estar lá fala da ferida dele, não do seu valor. Deus não apaga o lugar do pai, mas não deixa o buraco dizer quem você é. E Ele nunca perdeu nenhum momento seu.
 
-- **Elam:** Pai, árvore pode tropeçar?
-- **Deus:** *(risos)* Hoje pôde. Com muita elegância.
+- **Elam:** Deus… se eu fosse uma árvore melhor, meu pai tinha vindo?
+- **Deus:** *(risos)* Você foi a única árvore que tropeçou com elegância.
 - **Elam:** Árvore nem tem fala. Era só ficar parada.
-- **Deus:** E você tava olhando pra cadeira.
+- **Deus:** Era. Mas você ficou olhando pra cadeira da primeira fila.
 - **Elam:** Que cadeira?
-- **Deus:** A do papel "RESERVADO: PAI DO ELAM". Escrito três vezes porque a letra tava feia.
-- **Elam:** A terceira ficou boa.
+- **Deus:** A do papel "RESERVADO: PAI DO ELAM". Você escreveu três vezes porque a letra ficou torta.
+- **Elam:** …A terceira ficou boa.
 - **Deus:** Ficou linda.
-- **Elam:** Ele disse que vinha. De novo. Pai… foi por minha causa? Eu não sou legal o suficiente pra ele vir?
-- **Deus:** Não, filho. Quem não aparece tá falando da ferida dele. Não do seu valor.
-- **Elam:** Parece que fala do meu.
-- **Deus:** Eu sei que parece. Uma mulher foi mandada embora de casa com o filho pequeno. No deserto, a água acabou.
-- **Elam:** E alguém foi buscar ela?
-- **Deus:** Ninguém. Ela sentou longe do menino pra não ver ele chorar.
-- **Elam:** Que triste…
-- **Deus:** Aí Eu fui. Mostrei um poço bem do lado dela. E ela Me deu um nome que ninguém tinha dado: "o Deus que me vê".
-- **Elam:** O Senhor viu ela.
-- **Deus:** Eu vejo todo mundo que fica olhando pra porta.
+- **Elam:** Ele falou que vinha. De novo. Pai… é culpa minha? Eu não sou legal o bastante pra ele vir?
+- **Deus:** Não, filho. Eu conheço a história do seu pai desde antes de ele ser menino. O pai dele também não aparecia. Ele não falta porque você vale pouco. Ele falta porque ainda não aprendeu a ficar.
+- **Elam:** E quem ensina?
+- **Deus:** Eu. E com ele Eu ainda não terminei.
+- **Elam:** Mas dói igual.
+- **Deus:** Dói. Teve um menino que o pai também esqueceu. O Meu profeta Samuel chegou na casa dele e disse: "Chama os seus filhos." O pai chamou sete. O mais novo ficou lá no campo, cuidando das ovelhas. Ninguém lembrou dele.
+- **Elam:** Igual eu.
+- **Deus:** Igual você. Aí o Samuel disse: "Ninguém senta à mesa enquanto ele não chegar."
+- **Elam:** Ninguém sentou?!
+- **Deus:** Ninguém. Ficaram todos de pé, esperando o menino que o pai esqueceu. Era o Davi. Eu tinha escolhido ele pra ser rei.
+- **Elam:** E o pai dele pediu desculpa?
+- **Deus:** A Bíblia não conta. Mas conta o que o Davi escreveu quando cresceu: "Se meu pai e minha mãe me abandonarem, o Senhor me acolherá."
+- **Elam:** Ele escreveu isso?
+- **Deus:** Escreveu. Ele se segurou em Mim. A sua mãe também, filho. Ela já sentou do lado de muita cadeira vazia. Foi aí que ela começou a conversar Comigo toda noite.
 - **Elam:** Mas eu queria que fosse ele.
-- **Deus:** Pode querer. Eu não vim tomar o lugar dele. Eu vim pra que esse buraco não decida quem você é.
-- **Elam:** Então a cadeira ficou vazia.
-- **Deus:** Não ficou. Quando você tropeçou, alguém aplaudiu sozinho, bem alto, antes de todo mundo.
-- **Elam:** A dona Zélia, da cantina!
-- **Deus:** Eu cutuquei ela. *(risos)*
-- **Elam:** O Senhor cutucou a dona Zélia?
-- **Deus:** Filho, Eu sempre mando alguém pra cadeira. E nunca perdi nenhuma apresentação sua.
+- **Deus:** Pode querer. Eu não vim apagar o lugar dele. Eu vim pra que esse buraco não diga quem você é. Quem diz sou Eu. E Eu digo: filho.
+- **Elam:** Então a cadeira ficou vazia a peça toda.
+- **Deus:** Não ficou. Você escreveu "Pai do Elam".
+- **Elam:** …
+- **Deus:** *(risos)* E o Pai do Elam veio. Sentei antes de a cortina abrir. Não perdi nenhuma fala. Nem o tropeço, que, aliás, foi a melhor parte.
 
 ---
 
