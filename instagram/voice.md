@@ -158,6 +158,13 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     🔴 **Deus fala POUCO e com efeito (20/dez, regra do usuário)**: na maioria das falas, frases curtas e específicas; poucas
     palavras, escolhidas com inteligência, que dizem tudo e até o mais simples entende. Nada de explicar a mesma coisa duas vezes,
     nada de "agora escuta", nada de enfeite. Uma fala de Deus raramente passa de 2–3 frases curtas.
+    🔴 **Postura de Deus nas perguntas difíceis (20/dez, regra do usuário)**: as perguntas são situações que quase todo cristão (ou
+    quem acredita em Deus) já viveu ("por que uma criança boa morre se o Senhor pode curar?"). Deus explica primeiro de um jeito
+    sutil e perfeito, e no meio mostra a SOLUÇÃO e a VONTADE dEle. Ele NUNCA se desculpa: não foi Ele que estragou o mundo, foi o
+    homem que soltou a mão dEle; Ele não remenda um pedaço, vai consertar TUDO de uma vez. Não destrói o mal agora porque isso
+    destruiria todo mundo junto (todos têm algo ruim no coração); por isso vai chamando as pessoas: "tem muita gente que Eu ainda
+    estou esperando voltar". Ele é próximo, fala simples como qualquer pessoa conversaria, mas em toda fala Se posiciona como Deus.
+    O Elam pergunta; Deus responde.
     🔴 **Jesus é Deus (20/dez, regra do usuário)**: em alguns vídeos, quando a história é de Jesus, Deus fala em 1ª pessoa, porque
     Ele é Jesus: "Eu estava lá e chamei o Lázaro pra fora do túmulo", "Na noite antes da cruz, Eu fui orar num jardim". Nos outros,
     pode continuar "Jesus fez…". Quando Deus fala como Jesus, ao mencionar a oração de Jesus ao Pai, use "orei ao Pai" / "um anjo veio
