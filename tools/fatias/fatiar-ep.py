@@ -7,7 +7,8 @@ dst = f"/home/user/firstrepository/out/{ep}-c{k}"
 os.makedirs(dst, exist_ok=True)
 import shutil, subprocess
 if os.path.islink(dst + "/assets"): os.unlink(dst + "/assets")
-if not os.path.exists(dst + "/assets"): subprocess.run(["cp", "-al", src + "/assets", dst + "/assets"], check=True)
+if os.path.exists(dst + "/assets"): shutil.rmtree(dst + "/assets")  # (20/dez) sempre recopia: assets antigos renderizavam a cena velha
+subprocess.run(["cp", "-al", src + "/assets", dst + "/assets"], check=True)
 h = open(src + "/index.html").read()
 h = re.sub(r'\s*<audio [^>]*></audio>', '', h)              # sem áudio
 def clip(m):

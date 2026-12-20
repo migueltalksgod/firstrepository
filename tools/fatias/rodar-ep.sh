@@ -8,8 +8,9 @@ for k in $(seq 0 $((N-1))); do
   OFF=$((k*10)); LEN=$(python3 -c "print(round(min(10, $D-$OFF),3))")
   [ -s $C/c$k.mp4 ] && continue
   python3 $R/tools/fatias/fatiar-ep.py $k $OFF $LEN $EP > /dev/null
-  cd $R/out/$EP-c$k && HYPERFRAMES_RENDER_DETACHED=1 npx --prefix $R hyperframes render -o $C/tmp$k.mp4 -q looks -f 30 < /dev/null > $C/log$k.txt 2>&1 && mv $C/tmp$k.mp4 $C/c$k.mp4
-  echo "fatia $k/$N pronta $(TZ=America/Sao_Paulo date +%H:%M)" >> $C/progresso.txt
+  cd $R/out/$EP-c$k && HYPERFRAMES_RENDER_DETACHED=1 npx --prefix $R hyperframes render -o $C/tmp$k.mp4 -q looks -f 30 < /dev/null > $C/log$k.txt 2>&1 && mv $C/tmp$k.mp4 $C/c$k.mp4 \
+    && echo "fatia $k/$N pronta $(TZ=America/Sao_Paulo date +%H:%M)" >> $C/progresso.txt \
+    || echo "fatia $k/$N FALHOU $(TZ=America/Sao_Paulo date +%H:%M)" >> $C/progresso.txt
 done
 cd $C; : > lista.txt; for k in $(seq 0 $((N-1))); do echo "file 'c$k.mp4'" >> lista.txt; done
 ffmpeg -loglevel error -y -f concat -safe 0 -i lista.txt -i $R/out/$EP/mix-referencia.wav -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart $R/out/$EP.mp4 \
