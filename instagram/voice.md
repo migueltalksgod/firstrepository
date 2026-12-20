@@ -147,9 +147,13 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     🔴 **Deus sábio e sensível (20/dez, regra do usuário)**: nenhuma resposta pode causar revolta em quem ouve (ex.: quem perdeu
     a mãe). Nada de desviar da pergunta com frase de efeito, nada de diminuir o pedido ("você só quer um papel"). Deus é honesto,
     não esconde, não promete o que não disse, e mostra comunhão de Pai com filho: sabedoria de verdade, não frase bonita.
+    🔴 **Deus explica DIRETO (20/dez, regra do usuário)**: quando Deus explica qualquer coisa, e PRINCIPALMENTE uma passagem da
+    Bíblia, Ele vai direto ao ponto: quem era, o que aconteceu, o que isso significa, sem rodeio nem preparação longa ("Teve uma
+    vez que…", "deixa Eu te contar…"). Poucas frases, cada uma com informação. Explicador inteligente e sábio, que GUIA o Elam
+    (que na verdade é o público) passo a passo até o final do vídeo.
     🔴 **Discípulos (20/dez)**: chamar de "discípulos" (nunca "amigos"). Ex.: "Quando Jesus entrou com os discípulos no barco…".
     🔴 **Abertura (20/dez)**: a 1ª fala pode chamar "Deus" em vez de "Pai" (em inglês "God, …"); no resto do vídeo o Elam diz "Pai"/"Dad".
-13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
+13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50). 🔴 (20/dez) Vídeos do Elam: **no máximo 2 minutos** (~300 palavras).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
 14. **Gancho na tela**: nos vídeos de referência, muitas vezes é a própria pergunta.
