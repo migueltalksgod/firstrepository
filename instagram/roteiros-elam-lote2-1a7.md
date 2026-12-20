@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiro 2 = versão 12** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 13** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -12,30 +12,29 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 ---
 
 ## 2. A mão no escuro — Gancho: E se eu perder quem eu *mais amo*?
-**Versão 12 (20/dez), ~2 min, Guia de Essência + "informação nova o tempo todo".** Cada troca entrega algo que quem assiste não esperava.
-**Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto (passada, nunca anunciada):** você pede que a tempestade passe; Deus está cuidando da vida inteira de quem você ama. E quando você acha que está segurando alguém sozinho, é Ele quem está segurando vocês dois.
-**Surpresas, em ordem:** ela não chorou pelo exame, chorou pelo Elam → "E o Elam? Quem vai cuidar dele?" → "Eu vi" (semente) → 1,5 bilhão de batidas do coração dela, nenhuma sem Deus → os discípulos eram pescadores que conheciam aquele lago desde criança → Jesus dormia numa almofada → saíram do barco com MAIS medo, de quem estava com eles → a oração da mãe → ela NÃO estava dormindo: fechou os olhos pra ele não ver ela chorar → "Fui Eu que te levei até aquele quarto."
+**Versão 13 (20/dez), ~2 min.** Guia de Essência + informação nova a cada troca + Deus sábio e sensível (nenhuma resposta que revolte quem já perdeu alguém).
+**Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto (passada, nunca anunciada):** o medo de perder é do tamanho do amor; Deus não tira o amor para tirar o medo, Ele entra no barco. E quando você acha que está segurando alguém sozinho, é Ele quem está segurando vocês dois.
 
-- **Elam:** Pai, quantos anos a minha mãe ainda tem?
-- **Deus:** Todos os que Eu escrevi pra ela. Nem um dia a menos.
+- **Elam:** Deus, quantos anos a minha mãe ainda tem?
+- **Deus:** Todos os que Eu escrevi pra ela, filho. E Eu conheço cada um deles.
 - **Elam:** É que ontem de madrugada ela chorou no telefone. Falou "exame". Eu ouvi da porta.
-- **Deus:** Eu sei. Mas ela não chorou pelo exame, filho. Chorou por você.
+- **Deus:** Eu sei. Mas ela não chorou pelo exame. Chorou por você.
 - **Elam:** Por mim?!
 - **Deus:** Quando desligou, a primeira coisa que ela Me disse não foi "e eu?". Foi: "E o Elam? Quem vai cuidar dele?"
 - **Elam:** Pai… é grave?
-- **Deus:** O resultado Eu já conhecia antes do médico pedir. Grave seria vocês dois atravessarem isso sozinhos. E isso não vai acontecer.
-- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela. Ela tava de olho fechado. Nem viu que era eu.
+- **Deus:** Eu já sei o resultado, filho. E não vou te entregar o amanhã antes da hora. Mas tem uma coisa que Eu posso te dizer hoje: nada do que vier vai encontrar vocês dois sozinhos.
+- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela. Ela nem viu que era eu.
 - **Deus:** Eu vi.
-- **Elam:** Então faz o exame dar bom. Só isso.
-- **Deus:** Você tá pedindo um papel com uma notícia boa. Eu tô cuidando do coração dela. Já são mais de um bilhão e meio de batidas. Nenhuma aconteceu sem Mim.
-- **Elam:** Mas se o Senhor pode tudo, por que não tira logo essa tempestade?
-- **Deus:** Uma vez, o Meu Filho, Jesus, entrou num barco com os amigos que andavam com Ele. Vários eram pescadores, conheciam aquele lago desde criança. E veio uma tempestade tão forte que até eles acharam que iam morrer.
+- **Elam:** Por que dói tanto?
+- **Deus:** Porque você ama muito. Esse medo tem o tamanho do seu amor. E Eu não vou tirar o seu amor pra tirar o seu medo. Eu vou ficar com você dentro dele.
+- **Elam:** Mas o Senhor pode tudo. Por que não tira logo essa tempestade?
+- **Deus:** Quando Jesus entrou com os discípulos no barco, Ele disse: "Vamos para o outro lado do lago." Vários deles eram pescadores, conheciam aquele lago desde criança. E veio uma tempestade tão forte que até eles acharam que iam morrer.
 - **Elam:** E Jesus remou rapidinho?
 - **Deus:** Jesus dormiu. Numa almofada, lá no fundo do barco.
 - **Elam:** Dormiu?! Pai, até eu ia ajudar a tirar água!
-- **Deus:** *(risos)* Antes de sair, Ele tinha dito: "Vamos para o outro lado." E quando Eu digo outro lado, o barco chega. Ele acordou, falou com o vento, e o mar virou um espelho. Eles entraram no barco com medo da tempestade. E saíram com medo de outra coisa: de quem estava no barco com eles.
+- **Deus:** *(risos)* Ele tinha dito "outro lado". E quando Eu digo outro lado, o barco chega. Ele acordou, falou com o vento, e o mar virou um espelho. Eles entraram no barco com medo da tempestade. Saíram sabendo quem estava no barco com eles. Era isso que a tempestade tinha pra ensinar.
 - **Elam:** E se um dia ela for embora?
-- **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E quem fica, Eu seguro. Mas hoje ela está aqui. E Eu também.
+- **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E quem fica, Eu seguro. Mas hoje ela está aqui, no quarto do lado. E Eu estou com vocês dois.
 - **Elam:** Pai… eu segurar a mão dela ajudou em alguma coisa?
 - **Deus:** Ontem, quando desligou o telefone, ela deitou no escuro e Me disse: "Pai, eu tô com tanto medo. Segura a minha mão." Um minuto depois, uma mão segurou a dela.
 - **Elam:** …Era a minha.

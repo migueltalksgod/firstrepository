@@ -144,6 +144,11 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     bíblica, um número, uma revelação sobre outra pessoa, uma virada dentro da virada). Nos vídeos de referência: "o caderno tem o
     nome dela em todas as páginas", "as proteínas são um cadeado de 150 números", "guardaram o pão e de manhã tava cheio de bicho".
     Antes de fechar um roteiro, conferir fala por fala: "isso o público já esperava?" Se sim, trocar.
+    🔴 **Deus sábio e sensível (20/dez, regra do usuário)**: nenhuma resposta pode causar revolta em quem ouve (ex.: quem perdeu
+    a mãe). Nada de desviar da pergunta com frase de efeito, nada de diminuir o pedido ("você só quer um papel"). Deus é honesto,
+    não esconde, não promete o que não disse, e mostra comunhão de Pai com filho: sabedoria de verdade, não frase bonita.
+    🔴 **Discípulos (20/dez)**: chamar de "discípulos" (nunca "amigos"). Ex.: "Quando Jesus entrou com os discípulos no barco…".
+    🔴 **Abertura (20/dez)**: a 1ª fala pode chamar "Deus" em vez de "Pai" (em inglês "God, …"); no resto do vídeo o Elam diz "Pai"/"Dad".
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
