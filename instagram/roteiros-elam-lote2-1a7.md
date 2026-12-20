@@ -1,6 +1,6 @@
 # Elam — lote 2 (20/dez/2026)
 
-**Roteiro 2 = versão 8** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
+**Roteiro 2 = versão 9** (regras novas: só Deus cita a Bíblia, pelo nome real ou pelo papel; o público não sabe nada de Bíblia; 1ª fala direto no assunto). **Roteiros 3 e 4 = versão 5.** Deus se coloca como nos vídeos de referência:
 - é absoluto: vê o fim, sabe o que ninguém sabe e nunca fala como quem não tem certeza;
 - já estava agindo nos bastidores, num plano que ninguém previu, revelado no final;
 - traz tudo para Si, porque Ele é a solução;
@@ -12,34 +12,33 @@ Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo.
 ---
 
 ## 2. A mão no escuro — Gancho: E se eu perder quem eu *mais amo*?
-**Versão 8 (20/dez).** **Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto:** o medo de perder quem você ama. Você não atravessa isso sozinho: os dias de quem você ama estão na mão de Deus, e é nEle que dá pra se segurar quando tudo o mais escorrega.
-**Quem se segurou em Deus:** os discípulos na tempestade (Marcos 4) · a avó do Elam, nas noites de hospital do avô · promessa pelo profeta Isaías: "Eu te seguro com a Minha mão direita" (Isaías 41:10).
-**Plantado no começo:** o Elam entrou no quarto e segurou a mão da mãe até ela dormir. **Revelado no fim:** antes dele entrar, ela tinha pedido a Deus "segura a minha mão". Deus respondeu com a mão do Elam.
+**Versão 9 (20/dez).** **Lugar:** quarto do Elam de madrugada; flashback do quarto da mãe. **Lição para o adulto (passada, nunca anunciada):** você pede que a tempestade passe; Deus usa a tempestade para você descobrir em quem se segurar, e às vezes para fazer de você a resposta da oração de quem você ama. Você nunca atravessa sozinho.
+**Propósito que o Elam não enxergava:** ele pede "faz o exame dar bom"; Deus cuida da vida inteira da mãe, mostra que a tempestade revela quem segura o mar, e usa o próprio Elam como resposta.
+**Quem se segurou em Deus:** os discípulos na tempestade, que saíram perguntando "quem é Esse, que até o vento obedece?" (Marcos 4) · a avó do Elam, nas 40 noites de hospital do avô · promessa pelo profeta Isaías (Isaías 41:10).
+**Plantado no começo:** o Elam segurou a mão da mãe até ela dormir. **Revelado no fim:** antes, ela tinha pedido a Deus "segura a minha mão".
 
 - **Elam:** Pai, quantos anos a minha mãe ainda tem?
 - **Deus:** Todos os que Eu escrevi pra ela. Nem um dia a menos.
 - **Elam:** É que ontem de madrugada ela chorou no telefone. Falou "exame". Eu ouvi da porta.
-- **Deus:** Eu sei. E antes daquela ligação, Eu já sabia cada palavra que o médico ia dizer. Você não ouviu aquilo sozinho, filho. Eu estava do seu lado, naquela porta.
-- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela até ela dormir. Ela tava de olho fechado, nem viu que era eu. Pai… ela vai morrer?
-- **Deus:** Agora mesmo, enquanto ela dorme, quem faz o coração dela bater sou Eu. Uma batida de cada vez. E quem está segurando você agora, nesse escuro, também sou Eu.
-- **Elam:** Mas e se o exame for ruim?
-- **Deus:** Então ele vai ser ruim dentro da Minha mão. Não existe resultado, hospital ou médico fora de onde Eu estou. Em cada sala que ela entrar, Eu chego antes. E em cada noite que você tiver medo, Eu fico.
-- **Elam:** Mas eu me seguro no quê?
-- **Deus:** Em Mim. De madrugada, a gente tenta se segurar em muita coisa: no celular, numa notícia, numa resposta da internet. Tudo isso escorrega, filho. Não tem vida ali. Eu não escorrego.
-- **Elam:** E alguém já se segurou no Senhor numa tempestade assim?
-- **Deus:** Muita gente. Quando o Meu Filho, Jesus, viveu aqui na terra, Ele entrou num barco com os Seus discípulos, os amigos que andavam com Ele, e disse: "Vamos para o outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco.
+- **Deus:** Eu sei. Antes daquela ligação, Eu já sabia cada palavra que o médico ia dizer. E você não ouviu aquilo sozinho, filho. Eu estava do seu lado, naquela porta.
+- **Elam:** Eu fiquei com tanto medo que entrei e segurei a mão dela até ela dormir. Ela tava de olho fechado, nem viu que era eu. Pai… faz o exame dar bom. Só isso.
+- **Deus:** Você tá pedindo um papel com uma notícia boa. Eu tô cuidando da vida inteira dela. Cada batida do coração dela, agora, enquanto ela dorme, sou Eu que dou. E tô cuidando de você também, nessa noite que você acha que tá atravessando sozinho.
+- **Elam:** Mas se o Senhor pode, por que não tira logo essa tempestade?
+- **Deus:** Porque tem coisa que só se descobre dentro dela. Quando o Meu Filho, Jesus, viveu aqui na terra, Ele entrou num barco com os Seus discípulos, os amigos que andavam com Ele, e disse: "Vamos para o outro lado do lago." No meio do caminho veio uma tempestade tão forte que a água começou a encher o barco.
 - **Elam:** E Jesus fez o quê?
 - **Deus:** Dormiu. Num travesseiro, lá no fundo do barco.
 - **Elam:** Dormiu?! No meio da tempestade?
-- **Deus:** *(risos)* Dormiu. Ele já tinha dito "outro lado", e quando Eu digo "outro lado", o barco chega. Os discípulos podiam ter se agarrado no mastro, nos remos… mas correram pra Ele. Ele levantou, falou com o vento, e o mar ficou liso como um espelho. Eles se seguraram nEle. E Ele segurou o mar.
-- **Elam:** E gente de agora? Gente normal?
-- **Deus:** A sua avó. Quando o seu avô ficou internado, ela passou quarenta noites numa cadeira de hospital. Toda noite ela Me dizia: "Pai, eu não aguento sozinha." E ela nunca esteve sozinha. Eu segurei ela em cada uma daquelas noites. É por isso que ela canta até hoje lavando a louça.
+- **Deus:** *(risos)* Dormiu. Ele tinha dito "outro lado", e quando Eu digo "outro lado", o barco chega. Os discípulos correram até Ele, Ele levantou, falou com o vento, e o mar ficou liso como um espelho. Eles só queriam que a água parasse. Mas saíram daquele barco perguntando: "Quem é Esse, que até o vento obedece?" Entraram conhecendo um mestre. Saíram sabendo quem segura o mar.
+- **Elam:** Então a tempestade era pra eles conhecerem Jesus?
+- **Deus:** Era pra eles saberem em quem se segurar quando o vento voltasse. Porque ele volta, filho. Quem se segura no que escorrega, no celular de madrugada, numa notícia, numa promessa de internet, afunda junto. Quem se segura em Mim atravessa.
+- **Elam:** E gente de agora? Alguém já se segurou assim?
+- **Deus:** A sua avó. Quando o seu avô ficou internado, ela passou quarenta noites numa cadeira de hospital. Ela Me pedia uma coisa só: "leva ele pra casa". E Eu levei. Ele voltou andando. Mas naquelas quarenta noites aconteceu outra coisa: ela entrou naquele hospital sabendo orar. Saiu Me conhecendo. É por isso que ela canta até hoje lavando a louça.
 - **Elam:** E se um dia a minha mãe for embora?
-- **Deus:** Quem é Meu nunca vai pra longe, filho. Vai pra casa. E no dia em que Eu levo alguém pra casa, Eu seguro quem ficou. Pelo Meu profeta Isaías, Eu prometi: "Não tenha medo, porque Eu estou com você. Eu te seguro com a Minha mão direita." Mas hoje ela está aqui. E Eu também.
+- **Deus:** Quem é Meu não vai pra longe, filho. Vai pra casa. E no dia em que Eu levo alguém pra casa, Eu seguro quem ficou. Pelo Meu profeta Isaías, Eu prometi: "Não tenha medo, porque Eu estou com você. Eu te seguro com a Minha mão direita." Mas hoje ela está aqui. E Eu também.
 - **Elam:** Pai… e ontem? Eu segurar a mão dela ajudou em alguma coisa?
 - **Deus:** Ontem, depois que desligou o telefone, antes de você entrar, ela deitou no escuro, fechou os olhos e Me disse: "Pai, eu tô com medo. Segura a minha mão." Um minuto depois, uma mão segurou a dela.
 - **Elam:** …Era a minha.
-- **Deus:** Era a sua. Ela pediu. Eu respondi. Só usei a sua mão. Dorme, filho. A mão dela está na Minha. E a sua também.
+- **Deus:** Era a sua. Você entrou naquele quarto querendo que alguém tirasse o seu medo. E saiu sendo a resposta da oração da sua mãe. Ela pediu. Eu respondi. Só usei a sua mão. E a sua, filho, está na Minha.
 
 ---
 

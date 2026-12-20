@@ -134,6 +134,11 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     Que fora dEle não é seguro e não tem vida aparece de forma SUAVE ("tudo isso escorrega; Eu não escorrego").
     🔴 **Final que arrepia (20/dez)**: volta a algo que aconteceu no COMEÇO e Deus revela o toque dEle ali, como no copo d'água da
     mãe do Miguel (ela orou pedindo, e o filho, sem saber, foi a resposta: "Ela pediu. Eu respondi. Só usei as suas mãos").
+    🔴 **Os propósitos de Deus (20/dez, relido nos 22 vídeos)**: o Elam só enxerga o que ele quer e o que o deixa seguro; Deus
+    enxerga além e ESCLARECE, mostrando o propósito completo dEle, sem anunciar ("isso é uma lição", "Meus planos são melhores").
+    Padrão dos vídeos: a criança pede X, Deus mostra o Y maior que Ele está fazendo ("bater no lobo protege a ovelha, mas não muda
+    o lobo; Eu queria lobo virando ovelha", "ajudar não é fazer a semente nascer numa noite", "o mundo chama de prosperidade, Eu
+    chamo de fome"). Respostas = cuidado + esclarecimento, nunca só "Eu estou aqui".
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
     🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
     mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
