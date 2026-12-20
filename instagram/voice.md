@@ -107,6 +107,8 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
 12. **Jeito de Deus nos vídeos**: brincalhão, direto, carinhoso, chama a criança de "filho", fala a verdade sem rodeio
     ("a cola foi errada") e não faz sermão.
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50).
+    🔴 Pedido do usuário (20/dez): para vídeos mais PROFUNDOS, Deus pode ter falas mais LONGAS (explicando com calma) e usar
+    mais de um exemplo bíblico. O ping-pong curto continua no começo e no fim; o meio pode respirar. Até ~420 palavras (~2min30).
 14. **Gancho na tela**: nos vídeos de referência, muitas vezes é a própria pergunta.
 
 ## Regras de produção do usuário (não vêm dos vídeos de referência)

@@ -1,55 +1,46 @@
-# Elam — lote 2, roteiros 2 a 7 (versão 3; 19/dez/2026)
+# Elam — lote 2 (20/dez/2026)
 
-Regerados com o guia de essência v2 (só o que aparece nos 22 vídeos de referência, como tendência):
-- a abertura varia: confissão, pergunta de criança que esconde o assunto, pergunta grande direto;
-- a 1ª resposta de Deus varia: só os roteiros 3 e 5 usam o "Eu já sei". Nos outros, Deus responde com uma
-  virada espirituosa (2 e 4) ou devolve a pergunta (6 e 7);
-- falas curtas, o Elam interrompe e chuta errado, Deus brincalhão e direto, chama de "filho";
-- final que volta a um detalhe do começo.
+**Roteiros 2, 3 e 4 = versão 4 (mais profundos).** Deus fala mais longo e com calma no meio do vídeo, e usa dois
+exemplos bíblicos em cada roteiro. O ping-pong curto e o humor ficam no começo e no fim. Cada um tem cerca de 400 palavras
+(~2min20). A 1ª resposta de Deus continua variada.
+Os roteiros 5, 6 e 7 continuam na versão 3, mais abaixo, esperando a sua vez.
 
 Nenhuma frase, história ou objeto dos vídeos de referência foi usado. O texto está em português e o vídeo sai em inglês.
-Você ainda vai incluir falas suas.
 
 ---
 
 ## 2. A luz do corredor — Gancho: O medo que ninguém conta às *3 da manhã*
-**Lugar:** quarto escuro, luz do corredor entrando pela fresta. **Lição para o adulto:** o medo de perder quem você ama. Deus não promete mar calmo, promete que você nunca está sozinho no barco.
+**Lugar:** quarto escuro, luz do corredor entrando pela fresta. **Lição para o adulto:** o medo de perder quem você ama. Ter medo não é falta de fé, e Deus não promete mar calmo: promete que você nunca atravessa nada sozinho.
+**Bíblia:** Jesus dormindo na tempestade (Marcos 4) · Davi no vale da sombra da morte (Salmo 23).
 
 - **Elam:** Pai, eu não consigo dormir.
 - **Deus:** Eu também não durmo. Mas no Meu caso é de propósito. *(risos)*
-- **Elam:** Tá, mas no meu é por causa de uma coisa.
-- **Deus:** Que coisa?
-- **Elam:** Nada. Gente de quarenta anos já é velha?
-- **Deus:** Isso é "nada"?
-- **Elam:** …A mamãe falou no telefone de madrugada. Falou "exame" e chorou.
-- **Deus:** E você ouviu tudo da porta.
-- **Elam:** Eu fui buscar água.
-- **Deus:** Com o copo vazio na mão até agora. *(risos)*
-- **Elam:** Pai, ela vai morrer?
-- **Deus:** Hoje, não. Hoje ela tá dormindo no quarto ao lado, filho. E você tá vivendo um amanhã que ainda não chegou.
-- **Elam:** Mas e se for grave?
-- **Deus:** Uma noite os amigos de Jesus estavam num barco e veio uma tempestade enorme.
-- **Elam:** E Jesus remou?
-- **Deus:** Jesus dormiu.
-- **Elam:** Dormiu?! Que folga!
-- **Deus:** *(risos)* Num travesseiro, lá no fundo. Eles acordaram Ele gritando: "O Senhor não liga que a gente vai morrer?"
-- **Elam:** Eu ia gritar igual.
-- **Deus:** Eu sei. Ele levantou, falou com o vento… e o mar parou na hora.
-- **Elam:** Então o Senhor para o exame?
-- **Deus:** Eu não prometo que o mar nunca fica bravo. Eu prometo que você nunca vai estar no barco sozinho.
-- **Elam:** E se o barco afundar?
-- **Deus:** Ninguém cai mais fundo do que Eu alcanço.
+- **Elam:** Gente de quarenta anos já é velha?
+- **Deus:** Pra quê você quer saber isso às três da manhã, filho?
+- **Elam:** …A mamãe falou no telefone de madrugada. Falou "exame" e chorou. Pai, ela vai morrer?
+- **Deus:** Hoje, não. Hoje ela tá dormindo no quarto ao lado. Mas desde aquela ligação você já foi no velório dela, já mudou de casa, já viu o Natal sem ela… tudo isso deitado nessa cama. O medo faz isso: ele pega um amanhã que ainda nem existe e coloca no seu peito hoje. E de tudo o que você imaginou, nada aconteceu.
+- **Elam:** Mas pode acontecer.
+- **Deus:** Pode. E Eu não vou mentir pra você. Uma noite, os amigos de Jesus atravessavam um lago e veio uma tempestade tão forte que a água começou a encher o barco. E sabe onde Jesus estava?
+- **Elam:** Remando?
+- **Deus:** Dormindo. Num travesseiro, lá no fundo.
+- **Elam:** Que folga!
+- **Deus:** *(risos)* Foi o que eles acharam. Acordaram Ele gritando: "O Senhor não liga que a gente vai morrer?" Ele levantou, falou com o vento, e o mar ficou liso como um espelho. Mas repara numa coisa, filho: Ele não tirou eles da tempestade antes dela chegar. Ele entrou no barco com eles antes de tudo começar.
+- **Elam:** Então o Senhor não vai parar o exame?
+- **Deus:** Eu não sei o que você queria que Eu prometesse. Mas escuta o que Eu prometo. Teve um homem, Davi, que passou por muita noite escura. E ele escreveu: "Ainda que eu ande pelo vale da sombra da morte, não temerei mal nenhum, porque Tu estás comigo." Ele não disse que não ia passar pelo vale. Ele disse que não ia passar sozinho.
+- **Elam:** Mas eu tô com medo. Isso é falta de fé?
+- **Deus:** Não. Fé não é não sentir medo. Fé é saber pra onde correr quando o medo chega. E você correu pra Mim às três da manhã.
 - **Elam:** Pai… a luz do corredor tá acesa. Ela sempre apaga.
 - **Deus:** Hoje ela parou na sua porta e pensou: "e se ele acordar com medo?"
 - **Elam:** Ela também tem medo?
-- **Deus:** Tem. E deixou a luz acesa mesmo assim. Isso é amor: ter medo e cuidar do mesmo jeito.
+- **Deus:** Tem. E deixou a luz acesa mesmo assim. Isso é amor, filho: ter medo e cuidar do mesmo jeito.
 - **Elam:** E o Senhor?
-- **Deus:** Eu sou a luz que não apaga. Dorme, filho. Eu fico acordado por nós dois.
+- **Deus:** Eu sou a luz que não apaga. Dorme. Eu fico acordado por nós dois.
 
 ---
 
 ## 3. A caixa de correio — Gancho: Por que Deus disse *não*?
-**Lugar:** portão de casa, caixa de correio. **Lição para o adulto:** Deus ouve o pedido escondido debaixo do pedido. O "não" de hoje pode ser a resposta mais amorosa.
+**Lugar:** portão de casa, caixa de correio. **Lição para o adulto:** Deus ouve o pedido escondido debaixo do pedido. O "não" dEle nunca é falta de amor: às vezes é o próprio amor salvando algo maior.
+**Bíblia:** o espinho de Paulo (2 Coríntios 12) · Jesus no Getsêmani (Mateus 26).
 
 - **Elam:** Pai, o Senhor tem endereço?
 - **Deus:** Isso é por causa das cartas, né?
@@ -57,31 +48,26 @@ Você ainda vai incluir falas suas.
 - **Deus:** As sete. "Para: Deus. Rua: Céu, perto das nuvens." Com selo de dinossauro.
 - **Elam:** *[som: caixa de correio]* O carteiro devolveu todas.
 - **Deus:** *(risos)* Eu li antes dele.
-- **Elam:** Então por que o Bento não voltou? Eu pedi todo dia.
-- **Deus:** Você pediu o Bento. Mas Eu ouvi mais coisa.
-- **Elam:** Tipo o quê?
-- **Deus:** "Eu não quero dormir sozinho." Carta três, embaixo do desenho.
-- **Elam:** Aquilo era um P.S.
-- **Deus:** O P.S. era a parte mais importante. *(risos)*
-- **Elam:** Mas o Senhor pode tudo. Por que disse não?
-- **Deus:** Paulo Me pediu três vezes pra tirar uma dor do corpo dele.
-- **Elam:** E na terceira o Senhor tirou?
-- **Deus:** Não.
-- **Elam:** Pai!
-- **Deus:** Calma. Eu disse: "A Minha graça te basta. É na sua fraqueza que a Minha força aparece." E ele escreveu isso numa carta.
-- **Elam:** Igual eu.
-- **Deus:** Igual você. Só que a dele o mundo inteiro lê até hoje.
-- **Elam:** Então "não" também é resposta?
-- **Deus:** É. Eu não respondo só ao que você pede hoje. Respondo ao que você vai precisar daqui a dez anos.
+- **Elam:** Então por que o Bento não voltou? Eu pedi todo dia. O Senhor pode tudo.
+- **Deus:** Posso. E às vezes é justamente por poder tudo que Eu digo não. Paulo, um dos homens que mais Me amaram, Me pediu três vezes pra tirar uma dor do corpo dele. Três vezes, de joelhos. E sabe o que Eu respondi?
+- **Elam:** Que na terceira tirava?
+- **Deus:** "A Minha graça te basta. É na sua fraqueza que a Minha força aparece." Ele continuou com a dor. E foi com aquela dor que ele escreveu cartas que o mundo inteiro lê até hoje. Se Eu tivesse dito sim, ele teria um corpo sem dor. Com o meu não, milhões de pessoas fracas descobriram que podiam ser fortes em Mim.
+- **Elam:** Mas eu não sou o Paulo. Eu só queria o meu cachorro.
+- **Deus:** Eu sei, filho. Então deixa Eu te contar um não que doeu em Mim. Na noite antes da cruz, Jesus foi pra um jardim e caiu com o rosto no chão. Ele suava de angústia e Me pediu: "Pai, se for possível, afasta de Mim esse cálice." Era o Meu Filho pedindo pra não sofrer.
+- **Elam:** E o Senhor disse não?
+- **Deus:** Disse. Foi o não mais difícil que Eu já disse. E ele salvou você. Quando Eu digo não, filho, Eu não paro de te amar. Às vezes é exatamente o amor dizendo não.
 - **Elam:** Mas dói.
-- **Deus:** Dói, filho. Eu não finjo que não. E o P.S.? Quem tá dormindo no pé da sua cama essa semana?
+- **Deus:** Dói. E Eu não finjo que não. Mas Eu não ouvi só o pedido. Na carta três, embaixo do desenho, tinha um P.S.: "Eu não quero dormir sozinho."
+- **Elam:** Aquilo era só um P.S.
+- **Deus:** O P.S. era a carta. *(risos)* Quem tá dormindo no pé da sua cama essa semana?
 - **Elam:** A vovó. Ela disse que a casa dela tá com goteira.
-- **Deus:** A casa da sua vó não tem goteira nenhuma. *(risos)*
+- **Deus:** A casa da sua vó não tem goteira nenhuma. *(risos)* Ela leu a carta três antes de você colocar no correio.
 
 ---
 
 ## 4. A régua na porta — Gancho: A vida dos outros é *melhor* que a sua?
-**Lugar:** cozinha, batente da porta com as marcas de altura. **Lição para o adulto:** comparação nas redes. Quem você inveja pode estar invejando o que você não enxerga.
+**Lugar:** cozinha, batente da porta com as marcas de altura. **Lição para o adulto:** comparação nas redes. Deus não dá igual, dá o certo pra cada um. E quem você inveja pode estar invejando o que você não enxerga.
+**Bíblia:** o irmão mais velho do filho pródigo (Lucas 15) · Pedro perguntando sobre João: "E esse aí?" (João 21).
 
 - **Elam:** Pai, o Senhor tem filho preferido?
 - **Deus:** Tenho.
@@ -92,23 +78,13 @@ Você ainda vai incluir falas suas.
 - **Elam:** *[som: cocar]* Eu vi umas… três vezes.
 - **Deus:** Quinze.
 - **Elam:** Ele ganha presente toda semana, viaja pra praia, tem cachorro… e eu tenho uma porta riscada.
-- **Deus:** Riscada?
-- **Elam:** A mamãe marca minha altura todo aniversário. Nove riscos.
-- **Deus:** Nove anos de alguém parando tudo pra ver o quanto você cresceu. E você chama isso de "só"?
+- **Deus:** Riscada? Ah, os nove riscos. Nove aniversários de alguém parando tudo pra ver o quanto você cresceu. E você chama isso de "só"?
 - **Elam:** Não dá pra postar uma porta, Pai.
-- **Deus:** *(risos)* Não dá. As melhores coisas nunca cabem num vídeo.
-- **Elam:** Mesmo assim, não é justo.
-- **Deus:** Um rapaz trabalhava com o pai todo dia. Aí o irmão, que tinha fugido e gastado tudo, voltou pra casa…
-- **Elam:** E levou bronca?
-- **Deus:** Ganhou festa.
-- **Elam:** Festa?! Ah, aí não.
-- **Deus:** Foi o que o mais velho disse. Ficou do lado de fora: "Eu nunca ganhei nem um cabrito!"
-- **Elam:** Ué, ele tava certo.
-- **Deus:** O pai saiu, sentou do lado dele e disse: "Filho, você está sempre comigo. Tudo o que é meu é seu."
-- **Elam:** Ele tinha tudo… e tava olhando a festa do outro.
-- **Deus:** Quem se mede pela régua do outro sempre sai pequeno.
-- **Elam:** Então eu não posso querer as coisas?
-- **Deus:** Pode. Só não acha que Eu te amo menos porque te dei diferente. Eu não dou igual pra todo mundo. Dou o certo pra cada um.
+- **Deus:** *(risos)* Não dá. As melhores coisas nunca cabem num vídeo. Escuta essa: um homem tinha dois filhos. O mais novo pegou a herança, foi embora e gastou tudo. O mais velho ficou, trabalhando com o pai todo dia, sem reclamar. Um dia o mais novo voltou, magro, sujo… e o pai fez uma festa enorme.
+- **Elam:** Ah, aí não!
+- **Deus:** Foi o que o mais velho disse. Ficou lá fora, com raiva: "Eu nunca ganhei nem um cabrito!" Aí o pai saiu, sentou do lado dele e disse: "Filho, você está sempre comigo. Tudo o que é meu é seu." Ele tinha a casa inteira, o pai do lado… e não enxergava nada, porque estava olhando a festa do outro.
+- **Elam:** Mas eu só queria saber por que ele tem mais.
+- **Deus:** Pedro também. Depois de tudo, Jesus disse pra ele como seria a vida dele. Sabe a primeira coisa que Pedro fez? Apontou pro João e perguntou: "E esse aí, Senhor?" E Jesus respondeu: "Que te importa? Você, me segue." Não foi bronca, filho. Foi um convite pra parar de olhar pro caminho do outro. Eu não dou igual pra todo mundo. Dou o certo pra cada um. Quem se mede pela régua do outro sempre sai pequeno.
 - **Elam:** Pai… tem um risco aqui sem nome. Mais pra cima.
 - **Deus:** É do Theo. Ele se mediu escondido no seu aniversário e perguntou pra sua mãe se podia de novo ano que vem.
 - **Elam:** Por quê?
@@ -117,6 +93,8 @@ Você ainda vai incluir falas suas.
 - **Deus:** Você viu o vídeo dele quinze vezes. Ele mediu a sua porta duas.
 
 ---
+
+# Roteiros 5, 6 e 7 (versão 3, esperando a sua vez)
 
 ## 5. A cadeira vazia — Gancho: Quando quem devia estar lá *não vem*
 **Lugar:** auditório da escola depois da peça; o Elam fantasiado de árvore ao lado de uma cadeira "reservada". **Lição para o adulto:** a ferida do pai ausente. Quem não aparece fala da ferida dele, não do seu valor, e Deus nunca perdeu uma apresentação sua.
