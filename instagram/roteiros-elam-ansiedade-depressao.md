@@ -10,52 +10,52 @@ Regras: Guia de Essência (só os vídeos do Nilo + os nossos do Elam) + Deus ex
   dormir; sozinho no meio de gente; Deus parece longe e não consegue orar; não tem "motivo".
 
 ## A. Ansiedade — "Pai, por que eu confio no Senhor e continuo com medo?"
-**Gancho na tela:** Se eu confio em Deus, por que *ainda* tenho medo?
+**Gancho na tela:** Ansiedade é *falta de fé*?  (a pergunta do debate fica na tela; a fala do Elam é a dor sentida)
 **Lugar:** a ilha. Flashbacks: o Elam na cama contando as manchinhas do teto; Jesus orando no jardim à noite (Deus fala como Jesus, em 1ª pessoa), os discípulos dormindo; o anjo chegando; o Elam dormindo e a luz de Deus ficando no quarto.
-**Lição para o adulto:** medo não é falta de fé; fé é para onde você corre com ele. Deus não se cansa da mesma oração, não dorme, cuida também por médico e remédio, e tem planos que o medo não deixa ver.
+**Lição para o adulto:** medo não é falta de fé; fé é para onde você corre com ele. Médico e remédio também são a mão de Deus. Ele vê um futuro que o medo não vê e não dorme.
 **Legenda:** "What's the thought that won't let you sleep? 🤍"
 
 - **Elam:** Pai, por que eu confio no Senhor e continuo com medo?
-- **Deus:** Porque confiar não desliga o medo, filho. Ontem você contou as manchinhas do teto até quarenta e sete.
+- **Deus:** Porque confiar não desliga o medo. Ontem você contou quarenta e sete manchinhas no teto.
 - **Elam:** Eu não conseguia parar de pensar. E se der tudo errado? E se o problema for eu?
-- **Deus:** Eu sei. Seu coração bateu cento e doze vezes por minuto. Eu contei cada uma.
+- **Deus:** Cento e doze batidas por minuto. Eu contei todas.
 - **Elam:** Então eu tenho pouca fé.
-- **Deus:** Não. Na noite antes da cruz, Eu fui orar num jardim e disse aos Meus discípulos: "A minha alma está triste até a morte." A angústia era tanta que o Meu suor caía no chão como gotas de sangue.
+- **Deus:** Não. Na noite antes da cruz, Eu orei num jardim e disse: "A minha alma está triste até a morte." O Meu suor caiu como gotas de sangue.
 - **Elam:** O Senhor sentiu isso?!
-- **Deus:** Senti. Na pele. E ali não faltava fé nenhuma.
-- **Elam:** Então sentir medo não é pecado…
-- **Deus:** Não é. Medo é o que você sente. Fé é pra onde você corre com ele. Naquela noite Eu orei ao Pai três vezes, a mesma oração.
-- **Elam:** E o medo passou?
-- **Deus:** Um anjo veio Me fortalecer. A noite não foi tirada. Foi atravessada. E é por isso que Eu sei atravessar a sua.
-- **Elam:** Eu queria que o meu parasse.
-- **Deus:** Eu sei. Eu também cuido por um médico, um remédio, uma conversa. Isso não é falta de fé, é a Minha mão. E Eu tenho planos pra você que o medo não deixa ver.
-- **Elam:** Que planos?
-- **Deus:** Coisas que você ainda vai fazer com essas mãos que hoje tremem. Por isso Eu fico acordado com você.
-- **Elam:** O Senhor fica acordado?
-- **Deus:** Eu nunca durmo. Ontem, na manchinha quarenta e oito, você disse "Pai, fica comigo". E dormiu. Eu fiquei.
+- **Deus:** Senti. E não Me faltava fé.
+- **Elam:** Então ter medo não é pecado…
+- **Deus:** Não. Medo é o que você sente. Fé é pra onde você corre com ele.
+- **Elam:** E o Seu medo passou?
+- **Deus:** Um anjo veio Me fortalecer. A noite não sumiu. Eu atravessei. Por isso sei atravessar a sua.
+- **Elam:** Mas eu queria que parasse.
+- **Deus:** Às vezes Eu ajudo com um médico, um remédio, uma conversa. Também é a Minha mão.
+- **Elam:** E se nunca parar?
+- **Deus:** O medo não vê o que Eu vejo: tudo o que você ainda vai fazer com essas mãos que hoje tremem.
+- **Elam:** E de noite?
+- **Deus:** De noite Eu fico acordado. Eu nunca durmo. Ontem, na manchinha quarenta e oito, você disse "Pai, fica comigo". E dormiu. Eu fiquei.
 
 ## B. Depressão — "Pai, por que ninguém percebe que eu não tô bem?"
 **Gancho na tela:** Sorrindo em *todas* as fotos
 **Lugar:** o quarto do Elam, à noite, depois da festa. Flashbacks: a festa da Ana com o Elam sorrindo nas fotos; Elias debaixo da árvore no deserto; o anjo acordando Elias com pão e água (duas vezes); Elias andando com o amigo Eliseu; a mãe olhando as fotos no celular; a mãe do lado de fora da porta.
-**Lição para o adulto:** dá pra estar mal sem motivo e ninguém perceber; Deus vê através do sorriso, cuida primeiro do corpo, não chama de fraqueza, manda alguém para caminhar junto e ainda tem caminho pela frente. Contar é o primeiro passo.
+**Lição para o adulto:** dá pra estar mal sem motivo e ninguém perceber; Deus vê através do sorriso, cuida primeiro do corpo, não chama de fraqueza e já preparou alguém para ouvir. Contar é coragem.
 **Legenda:** "Who noticed when you weren't okay? Tag them. 🤍"
 
 - **Elam:** Pai, por que ninguém percebe que eu não tô bem?
-- **Deus:** Porque você ficou bom demais em sorrir, filho. Catorze fotos na festa da Ana hoje. Sorriso em todas.
-- **Elam:** Era pra ninguém perguntar nada. Eu nem sei explicar. Eu durmo e acordo cansado. E nem tenho motivo pra ficar assim.
-- **Deus:** Às vezes não tem um motivo. Tem um peso. E esse peso Eu vejo, mesmo quando o sorriso esconde.
-- **Elam:** Eu achei que só eu ficava assim.
-- **Deus:** Não é só você. O Meu profeta Elias, no mesmo dia da maior vitória da vida dele, fugiu pro deserto, sentou debaixo de uma árvore e disse: "Já basta, Senhor."
+- **Deus:** Porque você ficou bom demais em sorrir. Catorze fotos hoje. Sorriso em todas.
+- **Elam:** Era pra ninguém perguntar. Eu durmo e acordo cansado. E nem tenho motivo.
+- **Deus:** Às vezes não é motivo. É peso. E Eu vejo o peso por trás do sorriso.
+- **Elam:** Achei que só eu era assim.
+- **Deus:** O Meu profeta Elias, no dia da maior vitória da vida dele, sentou debaixo de uma árvore e disse: "Já basta."
 - **Elam:** No dia da vitória?!
-- **Deus:** No mesmo dia. Por fora, todo mundo achava que ele estava ótimo.
+- **Deus:** Por fora, todos achavam que ele estava ótimo.
 - **Elam:** E o Senhor brigou com ele?
-- **Deus:** *(risos)* Não. Deixei ele dormir. Mandei um anjo com pão quente e água. Duas vezes. "Come, porque o caminho é longo demais pra você."
-- **Elam:** O Senhor deu lanche e soneca pra ele…
-- **Deus:** Primeiro cuidei do corpo. Depois falei com ele numa voz mansa. E dei a ele um amigo, o Eliseu, pra ele não andar mais sozinho. Ainda tinha muito caminho pela frente.
-- **Elam:** E se eu contar e acharem que eu sou fraco?
-- **Deus:** Contar não é fraqueza. É o primeiro passo do caminho. E Eu já preparei alguém pra ouvir você.
+- **Deus:** *(risos)* Não. Deixei ele dormir e mandei pão quente. Duas vezes. Depois dei um amigo pra caminhar com ele.
+- **Elam:** Lanche, soneca e um amigo…
+- **Deus:** Primeiro o corpo. Depois o coração. Nunca chamei ele de fraco.
+- **Elam:** E se eu contar e acharem que eu sou?
+- **Deus:** Contar é coragem. E Eu já preparei quem vai ouvir.
 - **Elam:** Quem?
-- **Deus:** Sua mãe. Hoje ela viu as catorze fotos. E em todas ela viu o que o sorriso tentou esconder.
+- **Deus:** Sua mãe. Ela viu as catorze fotos. E viu o que o sorriso escondeu.
 - **Elam:** …Ela percebeu?
-- **Deus:** Percebeu. Agora ela está do outro lado da sua porta, criando coragem pra bater.
+- **Deus:** Percebeu. Está atrás da sua porta, criando coragem pra bater.
 - *(toc, toc)*

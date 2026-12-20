@@ -155,6 +155,9 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     Bíblia, Ele vai direto ao ponto: quem era, o que aconteceu, o que isso significa, sem rodeio nem preparação longa ("Teve uma
     vez que…", "deixa Eu te contar…"). Poucas frases, cada uma com informação. Explicador inteligente e sábio, que GUIA o Elam
     (que na verdade é o público) passo a passo até o final do vídeo.
+    🔴 **Deus fala POUCO e com efeito (20/dez, regra do usuário)**: na maioria das falas, frases curtas e específicas; poucas
+    palavras, escolhidas com inteligência, que dizem tudo e até o mais simples entende. Nada de explicar a mesma coisa duas vezes,
+    nada de "agora escuta", nada de enfeite. Uma fala de Deus raramente passa de 2–3 frases curtas.
     🔴 **Jesus é Deus (20/dez, regra do usuário)**: em alguns vídeos, quando a história é de Jesus, Deus fala em 1ª pessoa, porque
     Ele é Jesus: "Eu estava lá e chamei o Lázaro pra fora do túmulo", "Na noite antes da cruz, Eu fui orar num jardim". Nos outros,
     pode continuar "Jesus fez…". Quando Deus fala como Jesus, ao mencionar a oração de Jesus ao Pai, use "orei ao Pai" / "um anjo veio
