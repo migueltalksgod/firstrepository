@@ -155,6 +155,10 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     Bíblia, Ele vai direto ao ponto: quem era, o que aconteceu, o que isso significa, sem rodeio nem preparação longa ("Teve uma
     vez que…", "deixa Eu te contar…"). Poucas frases, cada uma com informação. Explicador inteligente e sábio, que GUIA o Elam
     (que na verdade é o público) passo a passo até o final do vídeo.
+    🔴 **Jesus é Deus (20/dez, regra do usuário)**: em alguns vídeos, quando a história é de Jesus, Deus fala em 1ª pessoa, porque
+    Ele é Jesus: "Eu estava lá e chamei o Lázaro pra fora do túmulo", "Na noite antes da cruz, Eu fui orar num jardim". Nos outros,
+    pode continuar "Jesus fez…". Quando Deus fala como Jesus, ao mencionar a oração de Jesus ao Pai, use "orei ao Pai" / "um anjo veio
+    Me fortalecer" (sem confundir com o "Pai" que o Elam usa para Deus).
     🔴 **Discípulos (20/dez)**: chamar de "discípulos" (nunca "amigos"). Ex.: "Quando Jesus entrou com os discípulos no barco…".
     🔴 **Abertura (20/dez)**: a 1ª fala pode chamar "Deus" em vez de "Pai" (em inglês "God, …"); no resto do vídeo o Elam diz "Pai"/"Dad".
 13. **Duração**: de 180 a 320 palavras (~1min10 a 1min50). 🔴 (20/dez) Vídeos do Elam: **no máximo 2 minutos** (~300 palavras).

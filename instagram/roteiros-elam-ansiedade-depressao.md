@@ -11,7 +11,7 @@ Regras: Guia de Essência (só os vídeos do Nilo + os nossos do Elam) + Deus ex
 
 ## A. Ansiedade — "Pai, por que eu confio no Senhor e continuo com medo?"
 **Gancho na tela:** Se eu confio em Deus, por que *ainda* tenho medo?
-**Lugar:** a ilha. Flashbacks: o Elam na cama contando as manchinhas do teto; Jesus orando no jardim à noite, os discípulos dormindo; o anjo chegando; o Elam dormindo e a luz de Deus ficando no quarto.
+**Lugar:** a ilha. Flashbacks: o Elam na cama contando as manchinhas do teto; Jesus orando no jardim à noite (Deus fala como Jesus, em 1ª pessoa), os discípulos dormindo; o anjo chegando; o Elam dormindo e a luz de Deus ficando no quarto.
 **Lição para o adulto:** medo não é falta de fé; fé é para onde você corre com ele. Deus não se cansa da mesma oração, não dorme, cuida também por médico e remédio, e tem planos que o medo não deixa ver.
 **Legenda:** "What's the thought that won't let you sleep? 🤍"
 
@@ -20,13 +20,13 @@ Regras: Guia de Essência (só os vídeos do Nilo + os nossos do Elam) + Deus ex
 - **Elam:** Eu não conseguia parar de pensar. E se der tudo errado? E se o problema for eu?
 - **Deus:** Eu sei. Seu coração bateu cento e doze vezes por minuto. Eu contei cada uma.
 - **Elam:** Então eu tenho pouca fé.
-- **Deus:** Não. Na noite antes da cruz, Jesus foi orar num jardim e disse: "A minha alma está triste até a morte." A angústia era tanta que o suor dEle caía como gotas de sangue.
-- **Elam:** Jesus sentiu isso?!
-- **Deus:** Sentiu. E ninguém nunca teve mais fé do que Ele.
+- **Deus:** Não. Na noite antes da cruz, Eu fui orar num jardim e disse aos Meus discípulos: "A minha alma está triste até a morte." A angústia era tanta que o Meu suor caía no chão como gotas de sangue.
+- **Elam:** O Senhor sentiu isso?!
+- **Deus:** Senti. Na pele. E ali não faltava fé nenhuma.
 - **Elam:** Então sentir medo não é pecado…
-- **Deus:** Não é. Medo é o que você sente. Fé é pra onde você corre com ele. Jesus correu pra Mim três vezes na mesma noite. E Eu não reclamei da repetição.
-- **Elam:** E o Senhor tirou o medo dEle?
-- **Deus:** Mandei um anjo pra fortalecer Ele. Eu não tirei a noite. Atravessei a noite com Ele.
+- **Deus:** Não é. Medo é o que você sente. Fé é pra onde você corre com ele. Naquela noite Eu orei ao Pai três vezes, a mesma oração.
+- **Elam:** E o medo passou?
+- **Deus:** Um anjo veio Me fortalecer. A noite não foi tirada. Foi atravessada. E é por isso que Eu sei atravessar a sua.
 - **Elam:** Eu queria que o meu parasse.
 - **Deus:** Eu sei. Eu também cuido por um médico, um remédio, uma conversa. Isso não é falta de fé, é a Minha mão. E Eu tenho planos pra você que o medo não deixa ver.
 - **Elam:** Que planos?
