@@ -135,6 +135,10 @@ for (let i = 1; i <= 9; i++) window.TOMADAS["perg-" + i] = () => {
   mE.atualizar(1, { e: expressao("el_perg" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });
   olhar(V(0.0, 2.55, 4.2), V(0, 2.1, -0.42), 34, 700, 800); compor(estudio, 700, 800, 1.0).render();
 };
+// (20/dez) rostos de garoto curioso: SO=cur node tools/imagens.mjs
+["curioso", "el_cur1", "el_cur2", "el_cur3", "el_cur4", "el_cur5", "el_cur6", "el_cur7", "el_cur8"].forEach((x, i) => { window.TOMADAS["cur-" + i + "-" + x] = () => {
+  mE.atualizar(1, { e: expressao(x), g: gesto("repouso"), olhar: { yaw: 0, pitch: -0.05 } });
+  olhar(V(0.25, 2.3, 5.2), V(0, 2.05, -0.42), 32, 600, 700); compor(estudio, 600, 700, 1.0).render(); }; });
 // (14/dez) opções do rosto "tentando entender": SO=entende node tools/imagens.mjs
 for (let i = 1; i <= 8; i++) window.TOMADAS["entende-" + i] = () => {
   mE.atualizar(1, { e: expressao("el_entende" + i), g: gesto("repouso"), olhar: { yaw: 0, pitch: 0, elamMov: 1 } });

@@ -114,6 +114,15 @@ export const EXPRESSOES = {
   el_p3v9: { bLr: 0, bRr: 0, bLy: 0.04, bRy: 0.04, brX: -0.08, brY: 0.015, olhoTam: 0.88, bocaVA: 1, eye: 0.95, smile: 0 },
   // (14/dez) rosto NORMAL/padrão do Elam (sorrisinho tranquilo) — para onde ele volta depois de cada reação
   el_normal: { smile: 0.5, bLy: 0.02, bRy: 0.02 },
+  // (20/dez, EM TESTE) 8 rostos de "garoto curioso" com a MESMA estrutura do Elam (folha: SO=cur node tools/imagens.mjs)
+  el_cur1: { bLy: 0.1, bRy: 0.0, bRr: -0.08, wide: 0.45, open: 0.28, mouthW: 0.5, bocaQuad: 1, brY: 0.02 },              // uma sobrancelha sobe + boquinha "o"
+  el_cur2: { olhoTamX: 1.12, olhoTamY: 1.25, shine: 0.7, bLy: 0.06, bRy: 0.06, smile: 0.35 },                               // olhões brilhando
+  el_cur3: { bLy: 0.09, bRy: 0.09, wide: 0.5, olhoY: 0.03, open: 0.4, mouthW: 0.45, bocaQuad: 1 },                          // "ooh!" encantado
+  el_cur4: { bLy: 0.1, bRy: 0.01, smile: 0.45, ladoSorriso: 0.7, tilt: 0.08, wide: 0.2 },                                    // sorrisinho de canto, desconfiando que entendeu
+  el_cur5: { bLy: 0.05, bRy: 0.05, brX: -0.06, brY: 0.035, olhoY: 0.03, mouthW: 0.55, smile: 0.05, tilt: 0.1 },             // olhando pra cima, pensando
+  el_cur6: { smile: 0.75, open: 0.22, wide: 0.35, shine: 0.45, bLy: 0.08, bRy: 0.08 },                                      // animado, "conta mais!"
+  el_cur7: { olhoTamX: 0.92, olhoTamY: 1.3, bLr: 0.16, bRr: 0.16, bLy: 0.06, bRy: 0.06, mouthW: 0.5, smile: 0.1 },         // olhos altos, pergunta sincera
+  el_cur8: { wide: 0.6, bLy: 0.11, bRy: 0.07, bLr: -0.05, smile: 0.25, mouthW: 0.6, tilt: -0.08, shine: 0.3 },              // atento, cabeça inclinada
   el_preguica: { happy: 1, open: 0.6, mouthW: 0.7, smile: 0.1, bLy: 0.07, bRy: 0.07, nod: -0.15 },
 };
 // sinônimos aceitos no roteiro
