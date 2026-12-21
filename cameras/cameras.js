@@ -24,6 +24,11 @@ export const PLANOS_FRENTE = {
   // (20/dez) close de frente (referência do usuário): do peito pra cima, câmera um pouco abaixo do rosto olhando de leve
   // pra cima, o rosto grande no meio da tela; a câmera desliza devagar pro lado o tempo todo
   frClose: (THREE, a, u) => ({ pos: R(THREE, a, -0.5 + 1.0 * u, -0.8, 6.0 - 0.4 * u), alvo: R(THREE, a, 0, -0.45, 0), fov: 38 }),
+  // (21/dez) pedido do usuário: os cortes no Elam alternam um take na DISTÂNCIA NORMAL aproximando e outro com o ZOOM JÁ APLICADO (parado)
+  frAproxima: (THREE, a, u) => ({ pos: R(THREE, a, 0.1, -0.7, 8.2 - 2.6 * u), alvo: R(THREE, a, 0, -0.55 + 0.1 * u, 0), fov: 40 }),
+  frFixo: (THREE, a, u) => ({ pos: R(THREE, a, 0.15, -0.45, 4.9), alvo: R(THREE, a, 0, -0.3, 0), fov: 38 }),
+  // a piada: começa um pouco mais longe e chega no rosto num zoom constante e mais rápido
+  frPiada: (THREE, a, u) => ({ pos: R(THREE, a, 0.1, -0.75, 9.5 - 6.0 * u), alvo: R(THREE, a, 0, -0.55 + 0.3 * u, 0), fov: 40 }),
   // retrato frontal (da barriga pra cima), quase na altura dos olhos
   frRetrato: (THREE, a, u) => ({ pos: R(THREE, a, 0.05 + 0.8 * u, 0.1, 5.3 - u * 0.7), alvo: R(THREE, a, 0, -0.4, 0), fov: 38 }),
   // retrato um pouco mais baixo e mais perto (variação)

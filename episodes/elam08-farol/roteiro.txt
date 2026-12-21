@@ -6,9 +6,9 @@ gancho: Why do I always expect the *worst*?
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
-planos: frClose, frRetrato
+planos: frAproxima, frFixo
 expressao_inicial: preocupacao
-expressao_final: comovido
+expressao_final: sorriso
 cauda: 6
 
 # 2,2 s: o carro do pai do Elam liga à noite, sai fumaça do escapamento (som do motor ligando)
@@ -16,26 +16,34 @@ cauda: 6
 [cena: elam-carro]
 Elam (preocupacao): Dad, how do I stop thinking about everything that could go wrong?
 
-# o livro na mão do Elam: "WHAT COULD GO WRONG"
-[acao: livro]
+# (v2) no "twelve": o caderno FECHADO no colo do Elam ("WHAT COULD GO WRONG"); ele pega e abre
+[cena2: elam-lista @twelve]
 Deus: You're already on number twelve on your list. {Elam: el_nervoso @list}
 
-# close no livro aberto: a lista toda em inglês; o item 13 vai sendo escrito quando ele fala
+# close no livro aberto (por cima do ombro dele): a lista toda; o item 13 vai sendo escrito quando ele fala
 [cena: elam-lista]
+[acao: abre]
 [acao: escreve @camp]
 Elam (el_nervoso): Thirteen. I already have "throw up on the bus," "nobody sits with me," and now… "the camp catches on fire."
 
+# (v2) a piada: a câmera recua um pouco e vem num zoom constante até o rosto; no "camp" corta pro céu (a estrela-Deus + prato),
+# depois o Elam 😑 de perto por ~1 s; e volta pro Elam na distância normal, com o caderno no colo
 [cena: elam-carro]
-[som: prato @camp +0.25]
-[camera: frClose]
-Deus: (risos) If anything happens, there's a lake right next to the camp. {Elam: el_seco @camp}
+[camera: frPiada]
+[cena2: elam-piada @camp]
+Deus: (risos) If anything happens, there's a lake right next to the camp.
 
-[pausa: 2]
-Elam (serio): But what if the lake dries up?
+[pausa: 0.3]
+[cena: elam-carro]
+[camera: frAproxima]
+Elam (curioso): But what if the lake dries up?
 
-[acao: guarda]
+# (v2) no "headlights": o que o Elam vê — a estrada pelo para-brisa, o farol ilumina só um pedaço (~1,5 s) — e ele pergunta
+[cena2: elam-pov @headlights]
 Deus: (risos) Son. Look at the headlights.
 
+[pausa: 0.6]
+[cena: elam-carro]
 Elam (curioso): What about them?
 
 # de cima: o carro na estrada da floresta à noite; o farol ilumina só um pedaço, o resto é escuro
@@ -70,6 +78,8 @@ Elam (preocupacao): But what if one day You forget about me and everything goes 
 [cena4: elam-cosmos @looked]
 Deus: I never forget, son. I took care of your soul, the thing I cared about most, on the cross, two thousand years before you were born. You're looking at what could go wrong at camp. I looked at everything you would ever need before the world existed. {Elam: comovido}
 
+# (v2) a Terra fica 1 s a mais na tela
+[pausa: 1.0]
 [cena: elam-carro]
 [cena2: elam-onibus @seat]
 Deus: Even on the bus. The seat next to you already has a name.

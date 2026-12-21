@@ -63,8 +63,20 @@ export function flash(THREE, kit, modo) {
     // nuvem de luz que vira um planeta azul
     const nuvem = []; const nMat = new THREE.MeshBasicMaterial({ color: 0xbfe0ff, transparent: true, opacity: 0.8, fog: false, blending: THREE.AdditiveBlending, depthWrite: false });
     for (let i = 0; i < 160; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.12, 6, 4), nMat); m.userData = { a: r() * Math.PI * 2, rr: 4 + r() * 10, h: (r() - 0.5) * 3, v: 0.5 + r() }; root.add(m); nuvem.push(m); }
-    const planeta = new THREE.Mesh(new THREE.SphereGeometry(3, 48, 32), new THREE.MeshStandardMaterial({ color: 0x3a7ad8, emissive: 0x0a2a6a, emissiveIntensity: 0.4, roughness: 0.6 })); root.add(planeta);
-    const cont = new THREE.Mesh(new THREE.SphereGeometry(3.02, 48, 32), new THREE.MeshStandardMaterial({ color: 0x4aa85a, transparent: true, opacity: 0, roughness: 0.8 })); cont.scale.set(1, 0.6, 1); planeta.add(cont);
+    // (v2) a TERRA de verdade: oceano azul com CONTINENTES verdes (alguns desertos), calotas polares e nuvens
+    const ct = document.createElement("canvas"); ct.width = 1024; ct.height = 512; const gx = ct.getContext("2d");
+    const oc = gx.createLinearGradient(0, 0, 0, 512); oc.addColorStop(0, "#2a5fb8"); oc.addColorStop(0.5, "#2f78d8"); oc.addColorStop(1, "#2a5fb8");
+    gx.fillStyle = oc; gx.fillRect(0, 0, 1024, 512);
+    const blob = (cx, cy, raio, n, cor) => { gx.fillStyle = cor; for (let i = 0; i < n; i++) { const a = r() * 6.283, d = Math.sqrt(r()) * raio; for (const dx of [0, -1024, 1024]) { gx.beginPath(); gx.arc(cx + Math.cos(a) * d * 1.3 + dx, cy + Math.sin(a) * d * 0.8, raio * (0.25 + r() * 0.35), 0, 6.283); gx.fill(); } } };
+    for (const [cx, cy, rr] of [[180, 170, 70], [250, 330, 55], [520, 160, 60], [560, 300, 75], [760, 180, 95], [860, 360, 45], [430, 120, 30]]) { blob(cx, cy, rr, 38, "#3f9a48"); blob(cx + 8, cy - 6, rr * 0.55, 18, "#5ab85a"); }
+    blob(560, 260, 30, 14, "#c8b070"); blob(760, 220, 28, 12, "#c8b070");
+    gx.fillStyle = "#f4f8ff"; gx.fillRect(0, 0, 1024, 22); gx.fillRect(0, 490, 1024, 22);
+    gx.globalAlpha = 0.5; gx.strokeStyle = "#ffffff"; gx.lineCap = "round";
+    for (let i = 0; i < 26; i++) { gx.lineWidth = 6 + r() * 10; const x = r() * 1024, y = 60 + r() * 390; gx.beginPath(); gx.moveTo(x, y); gx.bezierCurveTo(x + 40, y - 12, x + 90, y + 14, x + 140 + r() * 60, y); gx.stroke(); }
+    gx.globalAlpha = 1;
+    const terraTex = new THREE.CanvasTexture(ct); terraTex.colorSpace = THREE.SRGBColorSpace; terraTex.anisotropy = 8;
+    const planeta = new THREE.Mesh(new THREE.SphereGeometry(3, 64, 40), new THREE.MeshStandardMaterial({ map: terraTex, emissive: 0x0a1a3a, emissiveIntensity: 0.35, roughness: 0.65 })); root.add(planeta);
+    const cont = { material: {} }; // (antigo: casca verde transparente)
     const luz = new THREE.DirectionalLight(0xfff2d8, 2.6); luz.position.set(-14, 8, 10); root.add(luz);
     const brilho = new THREE.Sprite(new THREE.SpriteMaterial({ map: textoGlow(THREE), transparent: true, depthWrite: false, fog: false })); brilho.scale.setScalar(18); root.add(brilho);
     root.add(new THREE.AmbientLight(0x404060, 0.6));

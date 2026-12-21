@@ -14,6 +14,7 @@ export function sons(m, c) { const l = []; for (let t = c.inicio; t < c.fim; t +
 // mãos do Elam segurando o caderno (pose medida com tools/elam-maos.mjs)
 const BR_LIVRO = { lx: -0.95, lz: -0.3, le: 0.25, rx: -0.95, rz: 0.3, re: 0.25, soUm: 1 };
 const LIVRO_POS = [0, 2.05, -0.62];
+const LIVRO_COLO = [0, Number(globalThis.LIVRO_Y ?? 1.6), Number(globalThis.LIVRO_Z ?? -0.6)];
 
 export function construir(THREE, kit) {
   const { rb, em } = pecas(THREE, kit);
@@ -62,15 +63,10 @@ export function construir(THREE, kit) {
     passa.intensity = ciclo > 0.8 ? 14 * Math.sin(((ciclo - 0.8) / 0.2) * Math.PI) : 0;
     passa.position.set(-6, 2.2, 40 - (ciclo - 0.8) * 5 * 60);
     painelLuz.intensity = 2.0 + Math.sin(t * 3.1) * 0.15;
-    // o caderninho: do começo até "guarda" ele segura na frente do peito; depois fica no colo
-    const tL = M.livro ?? -1e9, tG = M.guarda ?? 1e9;
-    const seg = kit.smooth(tL - 0.3, tL + 0.3, t) * (1 - kit.smooth(tG - 0.2, tG + 0.5, t));
+    // (v2) o caderninho fica SEMPRE no colo do Elam (ele só pega na cena da lista)
     cad.visible = true;
-    cad.position.set(LIVRO_POS[0], kit.lerp ? kit.lerp(1.25, LIVRO_POS[1], seg) : 1.25 + (LIVRO_POS[1] - 1.25) * seg, -0.95 + (LIVRO_POS[2] + 0.95) * seg);
-    cad.rotation.x = -1.45 + (-0.55 + 1.45) * seg;
-    const resp = Math.sin(t * 1.7) * 0.02;
-    const pose = seg > 0.01 ? { bracos: Object.fromEntries(Object.entries(BR_LIVRO).map(([k, v]) => [k, k === "soUm" ? v : (k[1] === "x" ? -0.12 : k[1] === "z" ? (k[0] === "l" ? 0.12 : -0.12) : 0) + (v - (k[1] === "x" ? -0.12 : k[1] === "z" ? (k[0] === "l" ? 0.12 : -0.12) : 0)) * seg])), lean: 0.04 + resp } : null;
-    return pose ? { miguel: { pose, olhar: { yaw: 0, pitch: 0.3 }, olharPeso: 0.35 * seg } } : null;
+    cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2 + 0.08, 0, 0);
+    return null;
   }
   atualizar(0);
 

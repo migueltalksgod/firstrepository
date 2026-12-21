@@ -12,11 +12,20 @@ import { matTex, ESTILO_DIA } from "./_elam-mundos.js";
 const CAMINHO = [[-6, 0.2, 30], [6, 2.2, 22], [-5, 4.6, 13], [6, 7.2, 4], [-4, 9.8, -5], [4, 12.4, -12], [0.5, 14.6, -17.5]];
 const TOPO = [0, 15, -19];
 
+// (v2) altura da superfície do monte em (x, z): os dois elipsoides + o topo achatado (antes eles andavam "dentro" do monte)
+const MORROS = [[0, -6, -14, 30, 21, 26], [0, 6, -17, 12, 9.5, 9]];
+export function alturaMonte(x, z) {
+  let y = 0;
+  for (const [cx, cy, cz, sx, sy, sz] of MORROS) { const q = 1 - ((x - cx) / sx) ** 2 - ((z - cz) / sz) ** 2; if (q > 0) y = Math.max(y, cy + sy * Math.sqrt(q)); }
+  if (Math.hypot(x - TOPO[0], z - TOPO[2]) < 6.8) y = Math.max(y, 15.3);
+  return y;
+}
 function noCaminho(THREE, s) {
   // s: 0..1 ao longo do caminho
   const n = CAMINHO.length - 1, x = Math.min(0.9999, Math.max(0, s)) * n, i = Math.floor(x), f = x - i;
   const a = CAMINHO[i], b = CAMINHO[i + 1];
-  return { p: new THREE.Vector3(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f), ang: Math.atan2(b[0] - a[0], b[2] - a[2]) };
+  const px = a[0] + (b[0] - a[0]) * f, pz = a[2] + (b[2] - a[2]) * f;
+  return { p: new THREE.Vector3(px, alturaMonte(px, pz) + 0.02, pz), ang: Math.atan2(b[0] - a[0], b[2] - a[2]) };
 }
 
 function carneiro(THREE, kit) {
@@ -73,10 +82,17 @@ export function monte(THREE, kit, modo) {
   for (const [x, z, sx, sy] of [[-80, -90, 50, 26], [70, -110, 60, 30], [-120, -40, 40, 18], [120, -30, 45, 20], [0, -160, 90, 34]]) morro(x, -4, z, sx, sy, sx * 0.7, longe);
   // trilha clara
   const trilhaMat = new THREE.MeshStandardMaterial({ color: 0xe8d4b0, roughness: 1 });
+  // (v2) a trilha acompanha a superfície do monte (pedacinhos de ~1,2 colados no chão)
   for (let i = 0; i < CAMINHO.length - 1; i++) {
-    const a = v3(...CAMINHO[i]), b = v3(...CAMINHO[i + 1]); const d = b.clone().sub(a); const L = d.length();
-    const seg = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.12, L + 1.5), trilhaMat); seg.position.copy(a).add(b).multiplyScalar(0.5); seg.position.y += 0.05;
-    seg.lookAt(b.x, seg.position.y + d.y / 2, b.z); seg.receiveShadow = true; root.add(seg);
+    const A = CAMINHO[i], B = CAMINHO[i + 1], n = Math.ceil(Math.hypot(B[0] - A[0], B[2] - A[2]) / 1.2);
+    for (let k = 0; k < n; k++) {
+      const f0 = k / n, f1 = (k + 1) / n;
+      const x0 = A[0] + (B[0] - A[0]) * f0, z0 = A[2] + (B[2] - A[2]) * f0, x1 = A[0] + (B[0] - A[0]) * f1, z1 = A[2] + (B[2] - A[2]) * f1;
+      if (Math.hypot(x0 - TOPO[0], z0 - TOPO[2]) < 7.2) continue; // no topo achatado não precisa de trilha
+      const a = v3(x0, alturaMonte(x0, z0) + 0.06, z0), b = v3(x1, alturaMonte(x1, z1) + 0.06, z1);
+      const seg = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.12, a.distanceTo(b) + 0.25), trilhaMat);
+      seg.position.copy(a).add(b).multiplyScalar(0.5); seg.lookAt(b); seg.receiveShadow = true; root.add(seg);
+    }
   }
   // pedras, arbustos secos e algumas oliveiras
   for (let i = 0; i < 60; i++) { const a = r() * Math.PI * 2, d = 18 + r() * 70; root.add(em(bola(0.6 + r() * 1.4, 0.4 + r() * 0.8, 0.6 + r() * 1.2, [0xc8b090, 0xb89a7a, 0xd8c0a0][i % 3]), Math.cos(a) * d, 0.2, Math.sin(a) * d + 10)); }
@@ -168,7 +184,9 @@ export function monte(THREE, kit, modo) {
   const P = (p0, p1, a0, a1, fov) => (tt, u) => ({ pos: v3(...p0).lerp(v3(...p1), u), alvo: v3(...a0).lerp(v3(...a1), u), fov });
   const seguir = (offA, offB, alvoOff, fov, quem = "ab") => (tt, u) => {
     atualizar(tt); const base = (quem === "ab" ? ab : is).root.position.clone();
-    return { pos: base.clone().add(v3(...offA).lerp(v3(...offB), u)), alvo: base.clone().add(v3(...alvoOff)), fov };
+    const pos = base.clone().add(v3(...offA).lerp(v3(...offB), u));
+    pos.y = Math.max(pos.y, alturaMonte(pos.x, pos.z) + 2.2); // (v2) a câmera nunca entra no monte
+    return { pos, alvo: base.clone().add(v3(...alvoOff)), fov };
   };
   function planos(marcos, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(marcos || {}) };
@@ -178,7 +196,7 @@ export function monte(THREE, kit, modo) {
         { inicio, fim: inicio + 6, fn: P([34, 22, 70], [28, 18, 58], [0, 6, 0], [0, 7, -4], 46) },                                     // os 3 dias: monte inteiro, céu girando
         { inicio: inicio + 6, fim: tP - 0.5, fn: seguir([9, 3.2, 8], [8, 3.0, 5], [0, 2.4, 0], 42) },                                  // andando, de lado
         { inicio: tP - 0.5, fim: tR - 0.4, fn: seguir([4.6, 1.6, 4.4], [4.2, 1.5, 4.0], [0, 2.3, 0], 40, "is") },                       // o filho pergunta, olhando pro pai
-        { inicio: tR - 0.4, fim: tT - 0.3, fn: seguir([-4.2, 3.6, 5.6], [-3.8, 3.5, 5.0], [0.4, 3.2, 0], 40) },                         // Abraão responde, calmo
+        { inicio: tR - 0.4, fim: tT - 0.3, fn: seguir([-7.0, 5.0, 8.4], [-6.2, 4.8, 7.4], [0.4, 3.0, 0], 40) },                         // Abraão responde, calmo
         { inicio: tT - 0.3, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(8 - 3 * e, 20 + 3 * e, -6 - 3 * e), alvo: v3(TOPO[0] - 1.2, 15.8 + 0.4 * e, TOPO[2] - 0.8), fov: 42 - 6 * e }; } }, // sobe até o topo: o carneiro
       ].filter((p) => p.fim > p.inicio + 0.2);
     }

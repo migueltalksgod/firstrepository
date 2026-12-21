@@ -17,11 +17,12 @@ export function fora(THREE, kit, modo) {
   if (modo === "partida") carroG.position.set(0, 0, 0);
   // fumaça do escapamento (bolinhas que crescem, sobem e somem)
   const fumaca = [];
-  const fMat = () => new THREE.MeshStandardMaterial({ color: 0x6a6a74, emissive: 0x26262c, transparent: true, opacity: 0, roughness: 1, depthWrite: false }); // fumaça PRETA (cinza-escura pra aparecer na noite)
+  const fMat = () => new THREE.MeshStandardMaterial({ color: 0x7a7a84, emissive: 0x2a2a30, transparent: true, opacity: 0, roughness: 1, depthWrite: false }); // fumaça PRETA (cinza-escura pra aparecer na noite)
   for (let i = 0; i < 14; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.35, 14, 10), fMat()); root.add(b); fumaca.push(b); }
   root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a3a30, modo === "final" ? 1.8 : modo === "partida" ? 1.2 : 1.0));
   const luar = new THREE.DirectionalLight(0xaabfff, 2.2); luar.position.set(-30, 40, 30); root.add(luar);
-  const traseira = new THREE.PointLight(0xff3a3a, 0, 6, 1.6); traseira.position.set(0, 1.8, -6.6); carroG.add(traseira);
+  const traseira = new THREE.PointLight(0xff3a3a, 0, 6, 1.6); traseira.position.set(0, 1.8, -6.6);
+  const luzEsc = new THREE.PointLight(0xc8d0ff, modo === "partida" ? 6 : 0, 6, 1.4); luzEsc.position.set(3.2, 2.2, -8.5); root.add(luzEsc); // ilumina o escapamento e a fumaça carroG.add(traseira);
   const rostoLuz = new THREE.PointLight(0xffd8b0, 0, 8, 1.5); rostoLuz.position.set(-4.5, 3.6, -1.2); root.add(rostoLuz);
   let C0 = { inicio: 0, fim: 3 };
 
@@ -45,9 +46,9 @@ export function fora(THREE, kit, modo) {
       const k = tl + 0.15 - i * 0.06;
       const vis = modo === "partida" && k > 0;
       const u = Math.max(0, k) / 1.1;
-      // sai pela grade/frestas do capô (o motor tossindo ao ligar) e sobe
-      b.position.set(Math.sin(i * 2.3) * 1.6 * (0.4 + u), 2.3 + u * 2.6, 6.0 + u * 1.2 + (i % 3) * 0.2);
-      b.scale.setScalar(0.8 + u * 3.2);
+      // (v2) sai pelo ESCAPAMENTO (traseira, lado direito) em baforadas escuras que crescem, vão pra trás e sobem
+      b.position.set(1.9 + Math.sin(i * 2.3) * 0.5 * u, 0.6 + u * 1.6 + u * u * 0.8, -6.25 - u * 2.6 - (i % 3) * 0.12);
+      b.scale.setScalar(0.22 + u * 1.3);
       b.material.opacity = vis ? Math.max(0, 0.85 * (1 - u)) : 0;
     });
     let elam = { visivel: false };
@@ -63,7 +64,7 @@ export function fora(THREE, kit, modo) {
   const P = (p0, p1, a0, a1, fov) => (tt, u) => ({ pos: v3(...p0).lerp(v3(...p1), u), alvo: v3(...a0).lerp(v3(...a1), u), fov });
   function planos(marcos, fim, inicio) {
     C0 = { inicio, fim };
-    if (modo === "partida") return [{ inicio, fim, fn: P([3.6, 2.1, 11.5], [2.8, 2.0, 9.6], [0.6, 2.2, 5.6], [0.4, 2.4, 5.8], 44) }]; // o motor de perto: frente do carro vermelho, faróis acendendo, fumaça preta
+    if (modo === "partida") return [{ inicio, fim, fn: P([4.2, 1.0, -10.0], [3.5, 0.9, -9.0], [1.6, 0.9, -6.6], [1.7, 0.95, -6.8], 46) }]; // (v2) o ESCAPAMENTO de perto: traseira do carro vermelho, lanternas acendendo, fumaça escura saindo
     if (modo === "estrada") {
       const m = inicio + (fim - inicio) * 0.5;
       return [

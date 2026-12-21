@@ -156,19 +156,19 @@ export const ITENS = ["Throw up on the bus", "Nobody sits with me", "Forget my t
 export const ITENS_KAI = ["Get carsick", "Lose my water bottle", "Spiders in the cabin", "Not making any friends", "Forget the camp song", "Sunburn", "Lose my shoe in the lake", "Nobody wants to be my partner", "Homesick", "Talk too much", "Mosquitoes", "Wet socks", "Get lost at night"];
 export function livro(THREE, { itens = ITENS, autor = "Elam", capa1 = "#c8452e", capa2 = "#e85a3e", item14 = "14. What if Elam doesn't like me?" } = {}) {
   // capa
-  const cc = document.createElement("canvas"); cc.width = 512; cc.height = 680;
-  const g = cc.getContext("2d");
+  const cc = document.createElement("canvas"); cc.width = 1024; cc.height = 1360; // 2x: letras nítidas
+  const g = cc.getContext("2d"); g.setTransform(2, 0, 0, 2, 0, 0);
   g.fillStyle = capa1; g.fillRect(0, 0, 512, 680);
   g.fillStyle = capa2; g.fillRect(24, 24, 464, 632);
   g.fillStyle = "#fff4e0"; g.font = "bold 64px 'Comic Sans MS', 'Chalkboard SE', sans-serif"; g.textAlign = "center";
   ["WHAT", "COULD", "GO", "WRONG"].forEach((w, i) => g.fillText(w, 256, 200 + i * 82));
   g.font = "bold 34px sans-serif"; g.fillText("by " + autor, 256, 590);
   g.strokeStyle = "#fff4e0"; g.lineWidth = 6; g.beginPath(); g.moveTo(130, 535); g.lineTo(382, 535); g.stroke();
-  const capaTex = new THREE.CanvasTexture(cc); capaTex.colorSpace = THREE.SRGBColorSpace;
+  const capaTex = new THREE.CanvasTexture(cc); capaTex.colorSpace = THREE.SRGBColorSpace; capaTex.anisotropy = 8;
   // página com a lista (redesenhada com o item 13 sendo escrito)
-  const cp = document.createElement("canvas"); cp.width = 512; cp.height = 680;
-  const pg = cp.getContext("2d");
-  const paginaTex = new THREE.CanvasTexture(cp); paginaTex.colorSpace = THREE.SRGBColorSpace;
+  const cp = document.createElement("canvas"); cp.width = 1024; cp.height = 1360;
+  const pg = cp.getContext("2d"); pg.setTransform(2, 0, 0, 2, 0, 0);
+  const paginaTex = new THREE.CanvasTexture(cp); paginaTex.colorSpace = THREE.SRGBColorSpace; paginaTex.anisotropy = 8;
   let ultimo = -1;
   function pagina(k13, ate = 13, n14 = 0) {
     // k13: 0..1 quanto do item 13 já foi escrito
@@ -178,10 +178,10 @@ export function livro(THREE, { itens = ITENS, autor = "Elam", capa1 = "#c8452e",
     pg.strokeStyle = "#a8c8e8"; pg.lineWidth = 2;
     for (let y = 70; y < 680; y += 44) { pg.beginPath(); pg.moveTo(0, y); pg.lineTo(512, y); pg.stroke(); }
     pg.strokeStyle = "#e88a8a"; pg.beginPath(); pg.moveTo(58, 0); pg.lineTo(58, 680); pg.stroke();
-    pg.fillStyle = "#2a3a6a"; pg.font = "28px 'Comic Sans MS', 'Chalkboard SE', cursive"; pg.textAlign = "left";
-    for (let i = 0; i < Math.min(ate, 12); i++) pg.fillText(`${i + 1}. ${itens[i]}`, 66, 62 + i * 44 + 2);
-    if (ate >= 13) { const tx = `13. ${itens[12]}`; pg.fillStyle = "#c8302a"; pg.fillText(tx.slice(0, Math.round(tx.length * k13)), 66, 62 + 12 * 44 + 2); }
-    if (n14 > 0) { const tx = item14; pg.fillStyle = "#2a3a6a"; pg.fillText(tx.slice(0, Math.round(tx.length * n14)), 66, 62 + 13 * 44 + 2); }
+    pg.fillStyle = "#1a2550"; pg.font = "bold 28px 'Comic Sans MS', 'Chalkboard SE', cursive"; pg.textAlign = "left";
+    for (let i = 0; i < Math.min(ate, 12); i++) pg.fillText(`${i + 1}. ${itens[i]}`, 66, 62 + i * 44 + 2, 438);
+    if (ate >= 13) { const tx = `13. ${itens[12]}`; pg.fillStyle = "#c8302a"; pg.fillText(tx.slice(0, Math.round(tx.length * k13)), 66, 62 + 12 * 44 + 2, 438); }
+    if (n14 > 0) { const tx = item14; pg.fillStyle = "#c8302a"; pg.fillText(tx.slice(0, Math.round(tx.length * n14)), 66, 62 + 13 * 44 + 2, 438); }
     paginaTex.needsUpdate = true;
   }
   pagina(0, 12);

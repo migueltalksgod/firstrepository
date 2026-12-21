@@ -446,7 +446,8 @@ const grupos = legendas.map((g, i) => {
 
 // Título-gancho do começo: *palavra* = destaque vermelho
 const gancho = meta.gancho || "";
-const ganchoFim = Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
+// (21/dez) Elam: o gancho fica na tela desde o 1º quadro até o fim da 1ª fala (+0,6 s) — tempo pra ler, até depois do zoom no Elam
+const ganchoFim = /ELAM/i.test(meta.marca || "") && falas[0] ? Math.min(falas[0].fim + 0.6, (falas[1]?.inicio ?? falas[0].fim + 1) - 0.1) : Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";
@@ -557,7 +558,7 @@ legendas.forEach((g, i) => {
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.08,ease:"power2.in"},${(g.fim - 0.09).toFixed(3)});`);
 });
 if (gancho) {
-  tweens.push(`tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`);
+  tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:1,scale:1},{opacity:1,scale:1,duration:0.01},0);` : `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
   tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFim - 0.27).toFixed(3)});`);
 }
 cenas.slice(1).forEach((c, i) => {
