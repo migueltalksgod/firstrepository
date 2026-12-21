@@ -255,6 +255,10 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
     andando; nunca a página inteira parada por muitos segundos.
   - Nenhum plano de texto/objeto parado > ~4 s; nada no começo do vídeo (até ~20 s) que soe como "preparação" antes da graça.
   - A pergunta mental do público precisa ser "e aí, o que acontece?", nunca "quanto falta?".
+  - **Ponto de estabilidade = 20 s**: aos 20 s ficaram 26% do público, e boa parte deles foi até o FINAL. Ou seja: quem entende
+    do que é o vídeo nos primeiros 20 s fica. Regra (usuário, 21/dez): os primeiros 20 s têm que ser MAIS RÁPIDOS e RESUMIDOS — até
+    ~15 s a pessoa já precisa saber qual é a dor/o assunto do vídeo e qual é a pergunta que ele vai responder (sem preparação,
+    sem cena longa antes da 2ª fala de Deus).
 
 ## Proof I can use
 
