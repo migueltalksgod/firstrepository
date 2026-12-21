@@ -1,1 +1,1 @@
-{"texto":"[warmly] Then he would've trusted the ram. [short pause] I wanted him to trust Me. [with gentle, confident strength] Faith that gets tested grows stronger.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [confident, direct] Then he would've trusted the ram. I wanted him to trust Me. Faith that gets tested grows stronger.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

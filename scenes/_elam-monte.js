@@ -119,13 +119,13 @@ export function monte(THREE, kit, modo) {
   const faca = new THREE.Group(); faca.add(em(rb(0.07, 0.6, 0.03, 0xd8dce4, 0.02), 0, -0.45, 0)); faca.add(em(cil(0.06, 0.06, 0.3, 0x4a3020), 0, -0.05, 0));
   ab.bracos.find((b) => b.lado === 1).segura.add(faca); faca.visible = false;
   const anjo = new THREE.Group(); root.add(anjo); anjo.visible = false;
-  const luzBranca = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff8e8, emissiveIntensity: 1.4, roughness: 0.5 });
+  const luzBranca = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff8e8, emissiveIntensity: 0.45, roughness: 0.5 });
   const manto = new THREE.Mesh(new THREE.ConeGeometry(1.0, 3.4, 24), luzBranca); manto.position.y = 1.7; anjo.add(manto);
-  const cabA = new THREE.Mesh(new THREE.SphereGeometry(0.5, 20, 14), new THREE.MeshStandardMaterial({ color: 0xfff6ec, emissive: 0xfff0dc, emissiveIntensity: 1.0 })); cabA.position.y = 3.7; anjo.add(cabA);
-  for (const sx of [-1, 1]) { const asa = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfffaf0, emissiveIntensity: 1.1, transparent: true, opacity: 0.8 })); asa.scale.set(0.25, 1.6, 0.9); asa.position.set(sx * 0.9, 2.9, -0.5); asa.rotation.z = sx * 0.35; anjo.add(asa); }
+  const cabA = new THREE.Mesh(new THREE.SphereGeometry(0.5, 20, 14), new THREE.MeshStandardMaterial({ color: 0xfff6ec, emissive: 0xfff0dc, emissiveIntensity: 0.4 })); cabA.position.y = 3.7; anjo.add(cabA);
+  for (const sx of [-1, 1]) { const asa = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfffaf0, emissiveIntensity: 0.4, transparent: true, opacity: 0.75 })); asa.scale.set(0.25, 1.6, 0.9); asa.position.set(sx * 0.9, 2.9, -0.5); asa.rotation.z = sx * 0.35; anjo.add(asa); }
   const bracoA = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 1, 12), luzBranca); anjo.add(bracoA);
   const maoA = new THREE.Mesh(new THREE.SphereGeometry(0.2, 14, 10), luzBranca); anjo.add(maoA);
-  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d"); const rg = g.createRadialGradient(64, 64, 0, 64, 64, 64); rg.addColorStop(0, "rgba(255,250,235,0.9)"); rg.addColorStop(1, "rgba(255,250,235,0)"); g.fillStyle = rg; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); halo.scale.setScalar(7); halo.position.y = 2.4; anjo.add(halo);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: (() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d"); const rg = g.createRadialGradient(64, 64, 0, 64, 64, 64); rg.addColorStop(0, "rgba(255,250,235,0.9)"); rg.addColorStop(1, "rgba(255,250,235,0)"); g.fillStyle = rg; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })(), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); halo.scale.setScalar(5); halo.position.y = 2.4; anjo.add(halo);
   const luzAnjo = new THREE.PointLight(0xfff6e0, 0, 12, 1.4); luzAnjo.position.y = 2.5; anjo.add(luzAnjo);
   // luzes
   const hemi = new THREE.HemisphereLight(0xcfe0ff, 0x8a6a4a, 1.0); root.add(hemi);
@@ -244,7 +244,7 @@ export function monte(THREE, kit, modo) {
       bracoA.position.copy(anjo.worldToLocal(meio.clone())); bracoA.scale.set(1, Math.max(0.1, dir.length()), 1);
       bracoA.quaternion.setFromUnitVectors(v3(0, 1, 0), dir.clone().normalize()); bracoA.quaternion.premultiply(anjo.quaternion.clone().invert());
       maoA.position.copy(anjo.worldToLocal(fim.clone()));
-      luzAnjo.intensity = 10 * (0.4 + 0.6 * chega); halo.material.opacity = 0.6 + 0.3 * Math.sin(t * 3);
+      luzAnjo.intensity = 4 * (0.4 + 0.6 * chega); halo.material.opacity = 0.3 + 0.1 * Math.sin(t * 3);
       brilhoTopo.intensity = 4 + 6 * sm(tCa - 0.2, tCa + 0.8, t);
     }
     // carneiro mexe a cabeça, preso pelos chifres
@@ -261,33 +261,40 @@ export function monte(THREE, kit, modo) {
     pos.y = Math.max(pos.y, alturaMonte(pos.x, pos.z) + 2.2); // (v2) a câmera nunca entra no monte
     return { pos, alvo: base.clone().add(v3(...alvoOff)), fov };
   };
+  // (22/dez) câmera relativa à FRENTE do personagem (z+ = na frente dele), para ver o rosto e não as costas
+  const seguirL = (offA, offB, alvoOff, fov, quem = "ab") => (tt, u) => {
+    atualizar(tt); const ro = (quem === "ab" ? ab : is).root, base = ro.position.clone(), q = new THREE.Quaternion().setFromAxisAngle(v3(0, 1, 0), ro.rotation.y);
+    const pos = base.clone().add(v3(...offA).lerp(v3(...offB), u).applyQuaternion(q));
+    pos.y = Math.max(pos.y, alturaMonte(pos.x, pos.z) + 2.2);
+    return { pos, alvo: base.clone().add(v3(...alvoOff)), fov };
+  };
   function planos(marcos, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(marcos || {}) };
     if (modo === "caminho3") {
       const tA = M.altar ?? inicio + 3, tDi = M.dias ?? inicio + 5, tP = M.pergunta ?? inicio + (fim - inicio) * 0.6, tR = M.responde ?? inicio + (fim - inicio) * 0.8;
       const altarPos = v3(ALT[0], 16.2, ALT[2]);
       return [
-        { inicio, fim: tA - 0.1, fn: seguir([3.2, 1.2, 6.2], [2.4, 1.0, 5.0], [0.4, 2.3, 0], 42, "is") },                                     // o filho com a lenha nas costas, Abraão olhando pra ele
+        { inicio, fim: tA - 0.1, fn: seguirL([8.4, 3.0, 2.6], [7.4, 2.8, 2.8], [0.3, 2.3, 0], 44, "is") },                                     // o filho com a lenha nas costas, Abraão olhando pra ele
         { inicio: tA - 0.1, fim: tDi - 0.1, fn: (tt, u) => ({ pos: altarPos.clone().add(v3(5 - 1.2 * u, 2.4, 7 - 1.5 * u)), alvo: altarPos, fov: 42 }) }, // o altar de pedras lá em cima
         { inicio: tDi - 0.1, fim: tP - 0.4, fn: P([34, 22, 70], [26, 17, 54], [0, 6, 0], [0, 7, -4], 46) },                                     // três dias: o monte inteiro, o céu passando
-        { inicio: tP - 0.4, fim: tR - 0.3, fn: seguir([3.6, 1.4, 4.0], [3.2, 1.3, 3.5], [0, 2.3, 0], 40, "is") },                                // "Father, where's the lamb?"
-        { inicio: tR - 0.3, fim, fn: seguir([-4.5, 2.2, 5.2], [-4.0, 2.0, 4.6], [0.3, 3.0, 0], 40) },                                           // "God will provide."
+        { inicio: tP - 0.4, fim: tR - 0.3, fn: seguirL([1.8, 2.2, 6.2], [1.5, 2.1, 5.4], [0, 2.6, 0], 42, "is") },                                // "Father, where's the lamb?"
+        { inicio: tR - 0.3, fim, fn: seguirL([-1.6, 2.6, 6.4], [-1.3, 2.5, 5.6], [0.3, 3.0, 0], 42) },                                           // "God will provide."
       ].filter((p) => p.fim > p.inicio + 0.2);
     }
     if (modo === "medo") {
       const tC = M.confia ?? inicio + (fim - inicio) * 0.5;
       return [
-        { inicio, fim: tC - 0.1, fn: seguir([-2.6, 0.9, 4.4], [-2.2, 0.8, 3.8], [0, 3.2, 0], 38) },                                             // o rosto preocupado de Abraão
-        { inicio: tC - 0.1, fim, fn: seguir([4.2, 1.6, 5.4], [3.8, 1.5, 4.8], [0.4, 2.2, 0], 42) },                                              // ele segura a mão do filho e segue
+        { inicio, fim: tC - 0.1, fn: seguirL([-1.0, 3.0, 5.6], [-0.8, 2.9, 4.9], [0, 3.1, 0], 40) },                                             // o rosto preocupado de Abraão
+        { inicio: tC - 0.1, fim, fn: seguirL([3.4, 2.8, 6.4], [3.0, 2.6, 5.6], [0.5, 2.4, 0], 44) },                                              // ele segura a mão do filho e segue
       ].filter((p) => p.fim > p.inicio + 0.2);
     }
     if (modo === "altar") {
       const tS = M.segura ?? inicio + 1, tCa = M.carneiro ?? inicio + (fim - inicio) * 0.6, c = v3(ALT[0], 16.6, ALT[2] + 1.2);
       const ramPos = v3(TOPO[0] - 1.0, 16.2, TOPO[2] - 0.6);
       return [
-        { inicio, fim: tS + 0.6, fn: (tt, u) => ({ pos: c.clone().add(v3(7.5 - 1.5 * u, 2.6, 6.5 - 1.2 * u)), alvo: c, fov: 44 }) },              // o altar: o filho deitado, a faca erguida, o anjo chegando
-        { inicio: tS + 0.6, fim: tCa - 0.1, fn: (tt, u) => ({ pos: c.clone().add(v3(4.2 - 0.6 * u, 3.6, 4.4 - 0.5 * u)), alvo: c.clone().add(v3(0, 1.6, 0.6)), fov: 40 }) }, // as mãos seguradas pelo anjo
-        { inicio: tCa - 0.1, fim, fn: (tt, u) => ({ pos: ramPos.clone().add(v3(4.6 - 1 * u, 1.4, 4.2 - 0.8 * u)), alvo: ramPos, fov: 40 }) },     // o carneiro preso no arbusto
+        { inicio, fim: tS + 0.6, fn: (tt, u) => ({ pos: c.clone().add(v3(5.5 - 1.0 * u, 3.0, -7.5 + 1.2 * u)), alvo: c.clone().add(v3(0.3, 0.6, 0.4)), fov: 46 }) },              // o altar: o filho deitado, a faca erguida, o anjo chegando
+        { inicio: tS + 0.6, fim: tCa - 0.1, fn: (tt, u) => ({ pos: c.clone().add(v3(2.6 - 0.4 * u, 3.4, -5.0 + 0.6 * u)), alvo: c.clone().add(v3(0.2, 2.4, 0.8)), fov: 42 }) }, // as mãos seguradas pelo anjo
+        { inicio: tCa - 0.1, fim, fn: (tt, u) => ({ pos: ramPos.clone().add(v3(1.4 - 0.3 * u, 2.4, 8.6 - 1.2 * u)), alvo: ramPos.clone().add(v3(-0.4, 0, -0.4)), fov: 40 }) },     // o carneiro preso no arbusto
       ].filter((p) => p.fim > p.inicio + 0.2);
     }
     if (modo === "subida") {

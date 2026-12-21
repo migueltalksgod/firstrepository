@@ -1,1 +1,1 @@
-{"texto":"[calmly] [with gentle, confident strength] At the top, I stopped his hand. [short pause] [tenderly] And I showed him a ram I had already prepared, to take his son's place.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [confident, direct] At the top, I stopped his hand. And I showed him a ram I had already prepared, to take his son's place.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

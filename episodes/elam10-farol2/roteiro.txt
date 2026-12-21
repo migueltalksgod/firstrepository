@@ -28,11 +28,11 @@ Deus: That's twelve things so far. All written in your notebook. {Elam: el_nervo
 Elam (el_nervoso): Thirteen. I forgot "What if the camp catches on fire?"
 
 # a piada: o acampamento com o lago e depois o 😑
-[cena: elam-carro @Well]
+[cena: elam-carro @If]
 [camera: frPiada]
-[acao: guarda @Well]
+[acao: guarda @If]
 [cena2: elam-piada @theres]
-Deus: (risos) Well, if anything happens, there's a lake right next to the camp.
+Deus: (risos) If anything happens, there's a lake right next to the camp.
 
 [pausa: 0.9]
 [cena: elam-carro]
@@ -82,8 +82,10 @@ Deus: At the top, I stopped his hand. And I showed him a ram I had already prepa
 [cena: elam-carro]
 Elam (pensativo): But wouldn't it be better to tell him about the ram before he started climbing?
 
+[cena2: elam-abraao-medo @wanted]
 Deus: Then he would've trusted the ram. I wanted him to trust Me. Faith that gets tested grows stronger.
 
+[cena: elam-carro]
 Elam (curioso): Like a muscle?
 
 # os discípulos no barco (maior) na tempestade, Jesus no barco o tempo todo

@@ -145,7 +145,7 @@ export function carro(THREE, kit, { cor, interior = true, semFrente = false } = 
     const aro = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.08, 10, 28), new THREE.MeshStandardMaterial({ color: 0x18181c, roughness: 0.6 })); volante.add(aro);
     volante.add(em(cil(0.12, 0.12, 0.3, 0x18181c), 0, 0, -0.1)); g.add(volante);
     // retrovisor
-    g.add(em(rb(0.9, 0.3, 0.1, 0x1a1a1e, 0.05), 0, 4.1, 3.2));
+    // (22/dez) removido: aparecia como barra escura no topo da tela (regra: nada parecendo interface)
   }
   if (semFrente) {
     capo.visible = false; pcF.visible = false;
