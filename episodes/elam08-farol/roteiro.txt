@@ -98,7 +98,7 @@ Elam (sorriso): …Thirteen things?
 
 # o Kai escrevendo o número 14 na lista dele; corta pro Elam emocionado e feliz olhando pela janela; zoom afastando: floresta, lua e estrelas
 [cena: elam-kai]
-[acao: catorze @Fourteen]
+[acao: catorze]
 Deus: (risos) Fourteen.
 
 [cena: elam-final]

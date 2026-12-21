@@ -27,6 +27,8 @@ export function construir(THREE, kit) {
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const mundo = noite(THREE, kit, root);
   const C = carro(THREE, kit, { semFrente: true });
+  // (v4) sem o retrovisor interno: de longe (abertura) ele aparecia como uma barra escura no topo da tela
+  C.root.children.forEach((o) => { if (o.isMesh && Math.abs(o.position.y - 4.1) < 0.01 && Math.abs(o.position.z - 3.2) < 0.01) o.visible = false; });
   const carroG = new THREE.Group(); carroG.add(C.root); root.add(carroG);
   // o pai dirigindo
   const pai = criar(THREE, kit, "papaiElam");

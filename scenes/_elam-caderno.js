@@ -142,7 +142,7 @@ export function cadernoCena(THREE, kit, modo) {
       return { miguel: { visivel: false } };
     }
     const tC = M.catorze ?? 1e9;
-    n14 = kit.clamp01((t - tC) / 1.6);
+    n14 = kit.clamp01((t - tC - 0.15) / 1.3); // (v4) escreve em 1,3 s e o item 14 fica inteiro na tela antes do corte
     L.pagina(1, 13, n14); linha = 13; escreveK = n14;
     // Kai sentado escrevendo, olhando o caderno; a mãe dele dirigindo
     kai.pose(t, { sentado: true, lean: 0.05, bracos: { lx: -0.75, lz: -0.2, le: 0.5, rx: -0.9, rz: 0.25, re: 0.8 }, cabeca: { pitch: 0.18, yaw: 0.05 + Math.sin(t * 0.8) * 0.05 }, expr: { smile: 0.2 + 0.3 * n14 } });
@@ -150,9 +150,9 @@ export function cadernoCena(THREE, kit, modo) {
     const u = escreveK > 0 && escreveK < 1 ? escreveK : escreveK >= 1 ? 1 : 0;
     const p = ptPagina(Math.min(0.92, u * 0.95), linha);
     const ond = escreveK > 0 && escreveK < 1 ? Math.sin(t * 38) * 0.02 : 0;
-    mao.visible = t > tC - 0.5 && t < tC + 2.4;
+    mao.visible = t > tC - 0.5 && t < tC + 2.1;
     // (v3) a mão do Kai vem DE BAIXO (lado da câmera), igual à do Elam: o braço sai pela parte de baixo da tela à direita
-    const sai = kit.smooth(tC + 1.7, tC + 2.3, t), entra = 1 - kit.smooth(tC - 0.5, tC - 0.1, t);
+    const sai = kit.smooth(tC + 1.5, tC + 2.0, t), entra = 1 - kit.smooth(tC - 0.5, tC - 0.1, t);
     const nrmK = v3(0, 0, 1).applyEuler(new THREE.Euler(...ROTE));
     mao.rotation.set(0, Math.PI + 0.65, 0);
     poeMao(THREE, mao, p.clone().add(nrmK.multiplyScalar(0.015 + ond * 0.3)).add(v3(0.25, -0.1, 0.45).multiplyScalar(Math.max(sai, entra))));
@@ -183,7 +183,10 @@ export function cadernoCena(THREE, kit, modo) {
     const lista = [{ inicio, fim, fn: P([0.9, 2.9, 6.6], [0.6, 2.8, 5.4], [0, 2.4, -1.4], [0, 2.35, -1.3], 40) }];
     const nrm = v3(0, 0, 1).applyEuler(new THREE.Euler(...ROTE)).normalize();
     const close = (pg, d, du) => (tt, u) => ({ pos: pg.clone().add(nrm.clone().multiplyScalar(d - du * u)).add(v3(0, 0.08, 0.06)), alvo: pg.clone(), fov: 40 });
-    if (tC && tC - 0.4 > inicio && tC < fim) {
+    if (tC && tC < fim && tC - 0.4 <= inicio + 0.3) {
+      // (v4) o "catorze" cai logo no começo do trecho: o trecho inteiro é o close da página (o item 14 sendo escrito)
+      return [{ inicio, fim, fn: close(ptPagina(0.5, 12.5), 1.6, 0.15) }];
+    } else if (tC && tC < fim) {
       lista[0].fim = tC - 0.4;
       lista.push({ inicio: tC - 0.4, fim, fn: close(ptPagina(0.5, 12.5), 1.6, 0.15) });
     } else if (!tC || tC > fim) {
