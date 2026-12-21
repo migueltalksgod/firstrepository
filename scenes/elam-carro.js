@@ -38,7 +38,7 @@ export function construir(THREE, kit) {
     new THREE.MeshStandardMaterial({ color: 0xc8452e }), new THREE.MeshStandardMaterial({ color: 0xc8452e }),
     new THREE.MeshStandardMaterial({ color: 0xfff6e8 }), new THREE.MeshStandardMaterial({ color: 0xfff6e8 }),
     new THREE.MeshStandardMaterial({ map: L.capaTex, roughness: 0.7 }), new THREE.MeshStandardMaterial({ color: 0xa8382a })]);
-  cad.add(capa); cad.position.set(...LIVRO_POS); cad.rotation.x = -0.55; carroG.add(cad);
+  cad.add(capa); cad.position.set(...LIVRO_POS); cad.rotation.x = -0.55; root.add(cad); // (v4) o livro fica no mundo (não balança com o carro): parado no colo do Elam
 
   // luzes: luar azul, painel, um preenchimento quente no rosto do Elam, luz de carro passando
   root.add(new THREE.HemisphereLight(0x7a8ac8, 0x2a2a34, 1.05));
@@ -92,7 +92,7 @@ export function construir(THREE, kit) {
     const mao = atores?.miguel?.ancoras?.mao?.(-1); if (!mao) return;
     const tG = M.guarda, k = kit.smooth(tG + 0.6, tG + 1.5, t);
     const off = OFF_PEGA.clone().lerp(OFF_SOLTA, k);
-    const local = carroG.worldToLocal(mao.clone()).add(off);
+    const local = root.worldToLocal(mao.clone()).add(off);
     cad.position.copy(local);
     cad.rotation.set(-Math.PI / 2 + 0.08 - 0.08 * k + 0.25 * Math.sin(k * Math.PI), 0, 0.25 * k);
   }

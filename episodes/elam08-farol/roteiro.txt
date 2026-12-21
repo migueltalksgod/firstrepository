@@ -3,6 +3,7 @@ idioma: en
 cenario: elam-partida
 musica: assets/musica/musica-tema-suave.mp3
 gancho: Why do I always expect the *worst*?
+gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
