@@ -416,6 +416,8 @@ A legenda usa o texto do roteiro; a VOZ usa este texto, com direções do v4:
    ```
    Progresso: `grep -o '"done":[0-9]*,"total":[0-9]*' render.log | tail -1`.
 
+7a. 🆕 **Progresso do render (23/dez, regra do usuário)**: sempre deixar um vigia (Monitor) avisando cada fatia pronta e SEMPRE com a PREVISÃO de conclusão em horário de Brasília (ritmo médio das fatias × fatias restantes + ~1 min para juntar).
+
 7b. 🆕 **Render em FATIAS (10/dez/2026)**: o container reinicia sozinho no meio de renders longos e perde tudo.
    Use `tools/fatias/` (fatiar.py + rodar-en22.sh como modelo): renderiza fatias de 10 s (cada uma fica salva),
    continua da que falta se reiniciar, e no fim junta tudo com o `mix-referencia.wav` como áudio.
