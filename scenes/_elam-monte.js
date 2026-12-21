@@ -28,6 +28,17 @@ function noCaminho(THREE, s) {
   return { p: new THREE.Vector3(px, alturaMonte(px, pz) + 0.02, pz), ang: Math.atan2(b[0] - a[0], b[2] - a[2]) };
 }
 
+// (23/dez) "jornada": posição por DISTÂNCIA andada (para o pé acompanhar o chão, sem deslizar)
+const SEGS = []; let L_TOT = 0;
+for (let i = 0; i < CAMINHO.length - 1; i++) { const a = CAMINHO[i], b = CAMINHO[i + 1], l = Math.hypot(b[0] - a[0], b[2] - a[2]); SEGS.push({ a, b, l, d0: L_TOT }); L_TOT += l; }
+function naDistancia(d) {
+  d = Math.max(0, Math.min(L_TOT - 0.01, d));
+  const sg = SEGS.find((q) => d <= q.d0 + q.l) || SEGS[SEGS.length - 1], f = (d - sg.d0) / sg.l;
+  const x = sg.a[0] + (sg.b[0] - sg.a[0]) * f, z = sg.a[2] + (sg.b[2] - sg.a[2]) * f;
+  return { x, z };
+}
+function rumo(d) { const a = naDistancia(d - 2.5), b = naDistancia(d + 2.5); return Math.atan2(b.x - a.x, b.z - a.z); } // curva suave
+
 function carneiro(THREE, kit) {
   const { bola, cil, em } = pecas(THREE, kit);
   const g = new THREE.Group();
@@ -96,7 +107,7 @@ export function monte(THREE, kit, modo) {
   }
   // pedras, arbustos secos e algumas oliveiras
   for (let i = 0; i < 60; i++) { const a = r() * Math.PI * 2, d = 18 + r() * 70; root.add(em(bola(0.6 + r() * 1.4, 0.4 + r() * 0.8, 0.6 + r() * 1.2, [0xc8b090, 0xb89a7a, 0xd8c0a0][i % 3]), Math.cos(a) * d, 0.2, Math.sin(a) * d + 10)); }
-  for (let i = 0; i < 18; i++) { const x = (r() - 0.5) * 90, z = 10 + r() * 60; const g = new THREE.Group(); g.add(em(cil(0.2, 0.3, 1.8, 0x6a5a42), 0, 0.9, 0)); g.add(em(bola(1.4, 0.9, 1.4, 0x8a9a62), 0, 2.2, 0)); g.position.set(x, 0, z); root.add(g); }
+  for (let i = 0; i < 18; i++) { const x = (r() - 0.5) * 90, z = 10 + r() * 60; if (modo === "jornada" && SEGS.some((q) => { const dx = q.b[0] - q.a[0], dz = q.b[2] - q.a[2], k = Math.max(0, Math.min(1, ((x - q.a[0]) * dx + (z - q.a[2]) * dz) / (q.l * q.l))); return Math.hypot(x - q.a[0] - dx * k, z - q.a[2] - dz * k) < 14; })) continue; const g = new THREE.Group(); g.add(em(cil(0.2, 0.3, 1.8, 0x6a5a42), 0, 0.9, 0)); g.add(em(bola(1.4, 0.9, 1.4, 0x8a9a62), 0, 2.2, 0)); g.position.set(x, 0, z); root.add(g); }
   // o carneiro preso no arbusto, no topo
   const arb = arbustoEnroscado(THREE, kit, r); arb.position.set(TOPO[0] - 2.2, 15.3, TOPO[2] - 1.5); root.add(arb);
   const ram = carneiro(THREE, kit); ram.position.set(TOPO[0] - 1.0, 15.3, TOPO[2] - 0.6); ram.rotation.y = 0.9; root.add(ram);
@@ -169,7 +180,7 @@ export function monte(THREE, kit, modo) {
       // amanhecer... — no ritmo da subida; quando eles chegam no topo é a MANHÃ do quarto dia
       const tD = M.descansa ?? C0.fim - 3;
       const tDi = M.dias ?? C0.inicio + 2, tPe = M.pergunta ?? C0.fim - 3;
-      const prog = modo === "caminho3" ? kit.clamp01((t - tDi) / Math.max(1, tPe - 0.3 - tDi)) : (modo === "medo" || modo === "altar") ? 1 : kit.clamp01((t - C0.inicio) / Math.max(1, tD - 0.6 - C0.inicio));
+      const prog = (modo === "caminho3" || modo === "jornada") ? kit.clamp01((t - tDi) / Math.max(1, tPe - 0.3 - tDi)) : (modo === "medo" || modo === "altar") ? 1 : kit.clamp01((t - C0.inicio) / Math.max(1, tD - 0.6 - C0.inicio));
       const h = 0.31 + 3 * prog;                                    // hora do dia (0,25 = nascer do sol; 0,75 = pôr do sol)
       const a = 2 * Math.PI * (h - 0.25), e = Math.sin(a);         // altura do sol (-1..1)
       noite = kit.clamp01((0.12 - e) / 0.42);
@@ -247,6 +258,27 @@ export function monte(THREE, kit, modo) {
       luzAnjo.intensity = 4 * (0.4 + 0.6 * chega); halo.material.opacity = 0.3 + 0.1 * Math.sin(t * 3);
       brilhoTopo.intensity = 4 + 6 * sm(tCa - 0.2, tCa + 0.8, t);
     }
+    if (modo === "jornada") {
+      // passada NORMAL: 1,9 m/s de cena (o Abraão ≈ 0,75 ciclo/s; o filho, de perna mais curta, ≈ 0,95 ciclo/s)
+      const V = 1.9, D0 = 3;
+      const tP = M.pergunta ?? 1e9, tR = M.responde ?? 1e9;
+      const fator = (x) => 1 - sm(tP - 0.5, tP + 0.3, x) * (1 - sm(tR + 0.5, tR + 1.3, x));   // param na pergunta e voltam a andar depois da resposta
+      let d = D0; for (let x = C0.inicio; x < t; x += 0.05) d += V * 0.05 * fator(Math.min(t, x + 0.025));
+      const k = fator(t);
+      const ang = rumo(d), Pa = naDistancia(d), dir = v3(Math.cos(ang), 0, -Math.sin(ang));
+      ab.root.position.set(Pa.x, alturaMonte(Pa.x, Pa.z) + 0.02, Pa.z); ab.root.rotation.set(0, ang, 0);
+      const Pi = naDistancia(d + 0.25), ip = v3(Pi.x, 0, Pi.z).addScaledVector(dir, 1.25);
+      is.root.position.set(ip.x, alturaMonte(ip.x, ip.z) + 0.02, ip.z); is.root.rotation.set(0, ang, 0);
+      const pg = sm(tP - 0.5, tP + 0.1, t) * (1 - sm(tR + 1.0, tR + 1.8, t)), rs = sm(tR - 0.3, tR + 0.5, t);
+      const olhaLonge = sm((M.altar ?? 1e9) - 0.3, (M.altar ?? 1e9) + 0.4, t) * (1 - sm((M.dias ?? 1e9) - 0.2, (M.dias ?? 1e9) + 0.6, t));
+      ab.pose(t, { andar: k, fase: d / 2.6, lean: 0.05 * k,
+        bracos: { lx: -0.15 - 0.55 * rs, lz: 0.12 - 0.62 * rs, le: 0.15 + 0.45 * rs, rx: -0.5, rz: -0.12, re: 0.55 },
+        cabeca: { pitch: 0.06 - 0.2 * olhaLonge + 0.18 * rs, yaw: 0.6 * rs + 0.25 * pg }, expr: { smile: 0.1 + 0.25 * rs, triste: 0.3 * (1 - rs) } });
+      is.pose(t, { andar: k, fase: d / 2.0 + 0.35, lean: 0.1 * k,
+        bracos: { lx: -0.6, lz: 0.2, le: 1.0, rx: -0.6, rz: -0.2, re: 1.0 },
+        cabeca: { pitch: -0.45 * pg - 0.12 * olhaLonge + Math.sin(t * 0.7) * 0.03, yaw: -0.75 * pg + Math.sin(t * 0.45) * 0.2 * (1 - pg) }, expr: { smile: 0.25 - 0.2 * pg + 0.15 * rs, triste: 0.15 * pg } });
+      cajado.visible = true; faca.visible = false; anjo.visible = false;
+    }
     // carneiro mexe a cabeça, preso pelos chifres
     ram.userData.cab.rotation.set(Math.sin(t * 1.3) * 0.12, Math.sin(t * 0.9) * 0.25, Math.sin(t * 1.7) * 0.08);
     const tT = M.topo ?? 1e9;
@@ -270,6 +302,23 @@ export function monte(THREE, kit, modo) {
   };
   function planos(marcos, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(marcos || {}) };
+    if (modo === "jornada") {
+      const tA = M.altar ?? inicio + 3, tDi = M.dias ?? inicio + 5, tP = M.pergunta ?? inicio + (fim - inicio) * 0.6, tR = M.responde ?? inicio + (fim - inicio) * 0.8;
+      // câmera e alvo no referencial do Abraão (z+ = pra onde ele anda, x+ = o lado do filho)
+      const parL = (offA, offB, alvoL, fov, alvoMundo) => (tt, u) => {
+        atualizar(tt); const ro = ab.root, q = new THREE.Quaternion().setFromAxisAngle(v3(0, 1, 0), ro.rotation.y);
+        const pos = ro.position.clone().add(v3(...offA).lerp(v3(...offB), u).applyQuaternion(q)); pos.y = Math.max(pos.y, alturaMonte(pos.x, pos.z) + 2.2);
+        const alvo = alvoMundo ? alvoMundo.clone() : ro.position.clone().add(v3(...alvoL).applyQuaternion(q));
+        return { pos, alvo, fov };
+      };
+      return [
+        { inicio, fim: tA - 0.1, fn: parL([-6.6, 3.2, 8.2], [-6.0, 3.1, 7.2], [0.6, 2.5, 0.6], 40) },                    // 3/4 de frente: os dois andando lado a lado, passada calma
+        { inicio: tA - 0.1, fim: tDi - 0.1, fn: parL([-1.8, 9.0, -9.0], [-1.6, 9.4, -10.0], null, 30, v3(TOPO[0] + 1.2, 16.2, TOPO[2] + 0.8)) }, // por trás deles: o monte lá longe
+        { inicio: tDi - 0.1, fim: tP - 0.4, fn: parL([-17, 7.5, 7], [-16, 7, 4], [0.6, 2.8, 0], 46) },                    // três dias: o céu girando, eles seguindo
+        { inicio: tP - 0.4, fim: tR - 0.3, fn: parL([3.9, 2.7, 7.8], [3.6, 2.7, 7.2], [0.9, 2.9, 0.2], 42) },            // o filho pergunta, olhando pro pai
+        { inicio: tR - 0.3, fim, fn: parL([3.2, 3.8, 7.4], [3.0, 3.8, 8.2], [0.3, 3.3, 0], 42) },                       // "God will provide." (e voltam a andar)
+      ].filter((p) => p.fim > p.inicio + 0.2);
+    }
     if (modo === "caminho3") {
       const tA = M.altar ?? inicio + 3, tDi = M.dias ?? inicio + 5, tP = M.pergunta ?? inicio + (fim - inicio) * 0.6, tR = M.responde ?? inicio + (fim - inicio) * 0.8;
       const altarPos = v3(ALT[0], 16.2, ALT[2]);

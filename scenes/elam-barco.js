@@ -53,7 +53,7 @@ export function construir(THREE, kit) {
   }
 
   // ---- lago: malha lisa com ondas na CPU ----
-  const N = 90, TAM = 120;
+  const N = globalThis.BARCO_V2 ? 150 : 90, TAM = globalThis.BARCO_V2 ? 230 : 120;
   const geo = new THREE.PlaneGeometry(TAM, TAM, N, N); geo.rotateX(-Math.PI / 2);
   const agua = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0x1e3a52, roughness: 0.25, metalness: 0.35, flatShading: false }));
   agua.position.z = -30; agua.receiveShadow = true; root.add(agua);
@@ -87,7 +87,11 @@ export function construir(THREE, kit) {
   // ---- personagens ----
   // (22/dez) barco maior quando pedido (elam-barco2): só o casco cresce, as pessoas ficam do mesmo tamanho
   const ESB = globalThis.BARCO_ESCALA || 1;
+  // (23/dez, Elam 10 v3) BARCO_V2: diferente do Elam 07 — ondas grandes vistas de LONGE, o barco subindo e descendo nelas,
+  // os discípulos SENTADOS agarrados nas bordas (sem ficar se abaixando), e a câmera vai no Jesus quando a fala fala dEle
+  const V2 = !!globalThis.BARCO_V2;
   if (ESB !== 1) { const cg = new THREE.Group(); [...barco.children].forEach((c) => cg.add(c)); cg.scale.set(ESB, 1 + (ESB - 1) * 0.45, ESB); barco.add(cg); }
+  if (V2) barco.add(em(cil(0.08, 0.1, 4.6, 0x6a4428), 0, 2.6, -0.4));  // 2º mastro (V2), para o outro discípulo se agarrar
   const jesus = criar(THREE, kit, "jesusElam"); barco.add(jesus.root);
   const disc = ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const d = criar(THREE, kit, n); barco.add(d.root); return d; });
   const baldes = disc.map((d) => { const b = em(cil(0.2, 0.15, 0.32, 0x8a6a4a), 0, -0.05, 0.12); d.bracos.find((x) => x.lado === -1).segura.add(b); return b; });
@@ -116,7 +120,7 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined && inicio !== C.inicio) C = { ...C, inicio };
     if (marcos && marcos.calma != null) tCalma = marcos.calma;
-    const tc = tCalma ?? (C.inicio + (C.fim - C.inicio) * 0.8);
+    const tc = tCalma ?? (V2 ? 1e9 : C.inicio + (C.fim - C.inicio) * 0.8);
     const calma = smooth(tc - 0.2, tc + 2.2, t);         // 0 = tempestade, 1 = espelho
     const acorda = smooth(tc - 2.6, tc - 1.4, t);          // Jesus acorda e levanta um pouco antes de "spoke"
     const forca = 1 - calma;
@@ -125,7 +129,7 @@ export function construir(THREE, kit) {
     nuvens.forEach((g, i) => { g.position.x += 0; g.children.forEach((b) => (b.material.opacity = 0.95 * (1 - calma))); g.position.y = 22 + (i % 5) + calma * 18; });
 
     // ondas
-    const a = 0.85 * forca + 0.02;
+    const a = (V2 ? 1.5 : 0.85) * forca + 0.02;
     const p = geo.attributes.position.array;
     for (let i = 0; i < p.length; i += 3) p[i + 1] = onda(base[i], base[i + 2] - 30, t, a);
     geo.attributes.position.needsUpdate = true; geo.computeVertexNormals();
@@ -138,6 +142,12 @@ export function construir(THREE, kit) {
     const yB = onda(0, 0, t, a) * 0.8 + 0.25;
     barco.position.set(0, yB, 0);
     barco.rotation.set(Math.sin(t * 1.25) * 0.16 * forca + 0.01 * Math.sin(t), 0.25, Math.sin(t * 1.6 + 1) * 0.12 * forca);
+    if (V2) {
+      // sobe e desce na onda e inclina seguindo a encosta da onda (proa sobe, popa desce)
+      const dz = (onda(0, 3, t, a) - onda(0, -3, t, a)) / 6, dx = (onda(1.5, 0, t, a) - onda(-1.5, 0, t, a)) / 3;
+      barco.position.y = onda(0, 0, t, a) * 0.95 + 0.3;
+      barco.rotation.set(-Math.atan(dz) * 0.9, 0.25, Math.atan(dx) * 0.8);
+    }
     aguaDentro.position.y = 0.5 + 0.08 * forca; aguaDentro.material.opacity = 0.75 * (0.3 + 0.7 * forca);
     lamp.position.x = 0.18 + Math.sin(t * 2.4) * 0.12 * (0.2 + forca); luzLamp.intensity = 4 + Math.sin(t * 9) * 0.4;
 
@@ -149,6 +159,23 @@ export function construir(THREE, kit) {
       const ciclo = Math.sin(t * 3.4 + i * 1.9);
       const olhaJesus = calma;
       d.root.rotation.y = ry * (1 - olhaJesus) + Math.atan2(0 - x, -2.6 - z) * olhaJesus;
+      if (V2) {
+        // (23/dez) DESESPERADOS tentando se equilibrar: dois agarrados nos MASTROS (braços pra cima segurando), um com as
+        // MÃOS NA CABEÇA no meio do barco; todos de pé, o corpo inclinando contra o balanço e os pés trocando de apoio
+        const P2 = [[-0.62, 0.62, 2.24, Math.PI / 2], [0.62, 0.62, -0.4, -Math.PI / 2], [-0.1, 0.62, 0.95, 0.5]][i];
+        d.root.position.set(P2[0] + Math.sin(t * 2.1 + i) * 0.06 * forca, P2[1], P2[2]);
+        const contra = -barco.rotation.z * 0.9 + Math.sin(t * 2.7 + i * 2) * 0.07 * forca;
+        d.root.rotation.set(0, P2[3] * (1 - olhaJesus) + Math.atan2(0 - P2[0], -2.6 - P2[2]) * olhaJesus, contra * (1 - olhaJesus));
+        const treme = Math.sin(t * 7 + i * 3) * 0.06 * forca;
+        const br = forca < 0.05 ? { lx: 0.1, lz: 0.12, le: 0, rx: 0.1, rz: -0.12, re: 0 }
+          : i < 2 ? { lx: -1.75 + treme, lz: 0.32, le: 0.55, rx: -2.15 - treme, rz: -0.32, re: 0.45 }     // agarrado no mastro
+          : { lx: -2.55 + treme, lz: 0.55, le: 1.9, rx: -2.55 - treme, rz: -0.55, re: 1.9 };               // mãos na cabeça
+        d.pose(t + i, { andar: 0.35 * forca, fase: t * 1.4 + i * 0.4, lean: (i < 2 ? 0.18 : -0.06) * forca + Math.sin(t * 1.9 + i) * 0.05 * forca, bracos: br,
+          cabeca: { pitch: (i === 2 ? -0.25 : 0.05) * forca - 0.12 * olhaJesus, yaw: Math.sin(t * 1.1 + i * 2) * 0.45 * forca }, expr: { smile: 0, triste: 0.5 * forca, susto: 0.95 * forca + 0.6 * calma, aberta: 0.6 * forca + 0.5 * calma } });
+        baldes[i].visible = false;
+        for (let k = 0; k < 12; k++) { M4.compose(P.set(0, -50, 0), Q, S3.setScalar(0.0001)); borrifo.setMatrixAt(i * 12 + k, M4); }
+        return;
+      }
       d.pose(t + i, { lean: (0.45 + 0.25 * ciclo) * forca + 0.05,
         bracos: forca > 0.05 ? { lx: -1.2 - 0.6 * ciclo, lz: 0.2, le: 0.4, rx: -1.0 - 0.9 * ciclo, rz: -0.2, re: 0.5 } : { lx: 0.1, lz: 0.12, le: 0, rx: 0.1, rz: -0.12, re: 0 },
         cabeca: { pitch: 0.2 * forca - 0.12 * olhaJesus, yaw: 0 }, expr: { smile: 0, triste: 0.5 * forca, susto: 0.7 * forca + 0.6 * calma, aberta: 0.5 * calma } });
@@ -198,6 +225,25 @@ export function construir(THREE, kit) {
     // coordenadas do barco (local) -> mundo (o barco gira 0.25 em y)
     const W = ([x, y, z]) => [x * Math.cos(0.25) + z * Math.sin(0.25), y, -x * Math.sin(0.25) + z * Math.cos(0.25)];
     const pl = (p0, p1, a0, a1, fov) => plano(THREE, W(p0), W(p1), W(a0), W(a1), fov);
+    if (V2) {
+      // segue a ALTURA do barco (sem girar junto, pra não enjoar)
+      const pb = (p0, p1, a0, a1, fov) => (tt, u) => { atualizar(tt); const dy = barco.position.y; const f = plano(THREE, W(p0), W(p1), W(a0), W(a1), fov)(tt, u); f.pos.y += dy * 0.7; f.alvo.y += dy; return f; };
+      const fr = (t) => clamp01((t - inicio) / D);
+      // os marcos são globais: usa o "jesus"/"jesus2" que cai DENTRO deste trecho, e a calma só se for neste trecho
+      const dentro = (x) => x != null && x > inicio && x < fim;
+      const mj = [marcos?.jesus, marcos?.jesus2].find(dentro);
+      const tJ = mj != null ? fr(mj - 0.15) : null;
+      const temCalma = dentro(tCalma);
+      const L = [
+        { de: 0, fn: temCalma ? pl([-30, 6, 18], [-24, 5, 14], [0, 2.5, -4], [0, 2.2, -2], 40) : pl([34, 13, 40], [27, 10.5, 32], [0, 1.5, 0], [0, 1.8, 0], 42) },                        // de LONGE: o barco nas ondas grandes
+      ];
+      if (tJ != null && tJ < 0.9) L.push({ de: tJ, fn: pb([7.4, 6.2, 2.0], [6.6, 5.8, 1.4], [0, 1.5, -2.6], [0, 1.5, -2.6], 40) }); // Jesus no barco (dormindo na almofada)
+      if (temCalma) {
+        L.push({ de: Math.max((tJ ?? 0) + 0.12, fc - 0.1), fn: pb([9.0, 6.6, 5.6], [8.0, 6.2, 4.8], [0, 2.4, -1.6], [0, 2.5, -1.6], 42) }); // Jesus levanta e acalma o vento
+        L.push({ de: fc + 0.14, fn: pl([-24, 9, 30], [-30, 12, 38], [0, 2, -2], [0, 3, -8], 44) });                           // o lago vira espelho, de longe
+      }
+      return planosProporcionais(L.filter((p, i, A) => i === 0 || p.de > A[i - 1].de + 0.04), inicio, fim);
+    }
     return planosProporcionais([
       { de: 0, fn: pl([10, 6.5, 16], [8.5, 6, 13.5], [0, 2.0, 0], [0, 2.2, 0], 46) },                          // o barco na tempestade
       { de: s(0.3), fn: pl([-7, 4.8, 7.5], [-6, 4.4, 6.5], [-0.3, 2.5, 1.5], [-0.3, 2.5, 1.4], 44) },            // discípulos tirando água

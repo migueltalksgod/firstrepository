@@ -1,1 +1,1 @@
-{"texto":"[warmly] [like a merciful, loving father] That's twelve things so far. [short pause] All written in your notebook.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [like a merciful, loving father] [clear, normal speaking voice] That's twelve things so far. [short pause] All written down in your book.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

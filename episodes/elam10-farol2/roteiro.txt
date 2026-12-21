@@ -20,7 +20,7 @@ cauda: 6
 Elam (preocupacao): Dad, why can't I stop thinking about everything that could go wrong?
 
 [cena2: elam-lista @twelve]
-Deus: That's twelve things so far. All written in your notebook. {Elam: el_nervoso @notebook}
+Deus: That's twelve things so far. All written down in your book. {Elam: el_nervoso @book}
 
 [cena: elam-lista]
 [acao: abre]
@@ -62,7 +62,7 @@ Deus: I see all of it. The piece you can see, and every mile you can't.
 Elam (preocupacao): But how do I know nothing's going to go wrong?
 
 # Abraão (Gn 22): o filho com a lenha, o altar lá em cima, três dias de caminhada, a pergunta do cordeiro
-[cena: elam-abraao3]
+[cena: elam-abraao4]
 [acao: altar @altar; dias @walked; pergunta @Father; responde @said]
 Deus: I asked Abraham for the one he loved most: his son. To offer him to Me on an altar. They walked three days to the mountain, and his son asked: "Father, where's the lamb?" Abraham said: "God will provide."
 
@@ -90,13 +90,14 @@ Elam (curioso): Like a muscle?
 
 # os discípulos no barco (maior) na tempestade, Jesus no barco o tempo todo
 [cena2: elam-barco2 @Once]
+[acao: jesus @I]
 Deus: (risos) Like a muscle. Once, My disciples were in a boat in a terrible storm. They were terrified… and I was in that boat with them the whole time.
 
 [cena: elam-carro]
 Elam (surpresa): They were scared with You right there?!
 
 [cena: elam-barco2]
-[acao: calma @After]
+[acao: jesus2 @who; calma @After]
 Deus: They were looking at the size of the waves, not at who was in the boat. After that night, they trusted Me more and worried less.
 
 [cena: elam-carro]
