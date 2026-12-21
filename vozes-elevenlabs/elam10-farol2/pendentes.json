@@ -2,13 +2,13 @@
   {
     "id": "fala06",
     "personagem": "deus",
-    "texto": "[chuckles softly] [tenderly] Son. [short pause] Look at the car's headlights.",
+    "texto": "[chuckles softly] Son. [short pause] [warmly] [clear, normal speaking voice] Look at the car's headlights.",
     "voice_id": "GCgFky6Q3DxI6fjURGvx",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.55,
     "similaridade": 0.9,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam10-farol2/fala06.mp3",
-    "assinatura": "{\"texto\":\"[chuckles softly] [tenderly] Son. [short pause] Look at the car's headlights.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+    "assinatura": "{\"texto\":\"[chuckles softly] Son. [short pause] [warmly] [clear, normal speaking voice] Look at the car's headlights.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
   }
 ]
