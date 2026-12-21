@@ -14,7 +14,7 @@ export function expressoes(m, c) { return [{ t: 0, expr: "el_seco", transicao: 0
 function placaTex(THREE, txt) {
   const c = document.createElement("canvas"); c.width = 1024; c.height = 256; const g = c.getContext("2d");
   g.fillStyle = "#6a4426"; g.fillRect(0, 0, 1024, 256); g.fillStyle = "#7d5230"; for (let y = 0; y < 256; y += 64) g.fillRect(0, y + 4, 1024, 54);
-  g.fillStyle = "#fff2d0"; g.font = "bold 120px 'Comic Sans MS', sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(txt, 512, 136);
+  g.fillStyle = "#fff2d0"; g.font = "bold 104px 'Comic Sans MS', sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(txt, 512, 136, 900); // cabe inteiro na madeira
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
 }
 
@@ -67,9 +67,9 @@ function acampamento(THREE, kit) {
   const chama2 = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.7, 10), new THREE.MeshBasicMaterial({ color: 0xfff08a })); chama2.position.y = 0.42; fogo.add(chama2);
   const luzFogo = new THREE.PointLight(0xff9a3a, 12, 9, 1.6); luzFogo.position.y = 1.2; fogo.add(luzFogo);
   // placa "CAMP PINE LAKE"
-  const placa = new THREE.Group(); placa.position.set(1.5, 0, 6); placa.rotation.y = 0.25; g.add(placa);
-  for (const s of [-1.6, 1.6]) placa.add(em(cil(0.12, 0.12, 2.8, 0x5a3a20), s, 1.4, 0));
-  const tab = new THREE.Mesh(new THREE.BoxGeometry(3.8, 0.95, 0.12), [0, 0, 0, 0, 0, 0].map((_, i) => i === 4 ? new THREE.MeshStandardMaterial({ map: placaTex(THREE, "CAMP PINE LAKE"), roughness: 0.8 }) : new THREE.MeshStandardMaterial({ color: 0x5a3a20 })));
+  const placa = new THREE.Group(); placa.position.set(0.3, 0, 3.4); placa.rotation.y = 0.46; g.add(placa); // (v3) inteira no quadro, virada pra câmera
+  for (const s of [-1.85, 1.85]) placa.add(em(cil(0.12, 0.12, 2.8, 0x5a3a20), s, 1.4, -0.2)); // postes atrás e fora do texto
+  const tab = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.9, 0.12), [0, 0, 0, 0, 0, 0].map((_, i) => i === 4 ? new THREE.MeshStandardMaterial({ map: placaTex(THREE, "CAMP PINE LAKE"), roughness: 0.8 }) : new THREE.MeshStandardMaterial({ color: 0x5a3a20 })));
   tab.position.y = 2.3; placa.add(tab);
   const luzPlaca = new THREE.PointLight(0xffd8a0, 4, 5, 1.5); luzPlaca.position.set(0, 2.4, 1.4); placa.add(luzPlaca);
   // pinheiros ao redor (fora do lago)
@@ -118,7 +118,7 @@ export function construir(THREE, kit) {
     const m = Math.max(inicio + 0.6, fim - T_SECO), L = A.LAGO;
     return [
       // o acampamento à noite e o lago ao lado: a câmera chega no LAGO (o foco da piada)
-      { inicio, fim: m, fn: (tt, u) => ({ pos: v3(7 - 3 * u, 10 - 2.5 * u, 15 - 5 * u), alvo: v3(L.x + 1 - 1 * u, 0, L.z + 1), fov: 48 - 6 * u }) },
+      { inicio, fim: m, fn: (tt, u) => ({ pos: v3(7 - 1.2 * u, 10 - 1.4 * u, 15 - 1.8 * u), alvo: v3(L.x + 1 - 1 * u, 1.8, L.z + 1), fov: 48 - 3 * u }) },
       // corte seco: o Elam 😑 já de perto, zoom curtinho
       { inicio: m, fim, fn: (tt, u) => ({ pos: ROSTO.clone().add(v3(0.12, -0.35, 4.9 - 0.5 * u)), alvo: ROSTO.clone().add(v3(0, -0.3, 0)), fov: 38 }) },
     ];
