@@ -276,6 +276,19 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
     ~15 s a pessoa já precisa saber qual é a dor/o assunto do vídeo e qual é a pergunta que ele vai responder (sem preparação,
     sem cena longa antes da 2ª fala de Deus).
 
+- **Vídeo 2 "O farol" — números de 22/dez**: saída no início **19%** (meta < 20% ✅, primeira vez); **24% na metade** (meta ≥ 35–40%);
+  **9% até o último segundo**; salvamentos **> 2%** (bom); **compartilhamentos baixos** (meta ≥ 3%); **0 comentários**, mesmo com
+  comentário fixado pedindo relatos.
+- 🔴 Leitura e regras (usuário, 22/dez): o vídeo prende quem fica, mas não dá à pessoa um MOTIVO PRÓPRIO para mandar a alguém.
+  Nos vídeos do Nilo, sem nenhum CTA, sempre existe um elemento que a pessoa sente que OUTRA pessoa precisa ver. Em todo roteiro:
+  - **Frase de alívio** que dá permissão / tira culpa de algo que muita gente sente e ninguém diz ("isso não é falta de fé"):
+    a pessoa manda para quem ela sabe que está passando por isso.
+  - **Frase-retrato de terceiros** ("os sorrisos maiores da foto às vezes são os mais cansados"): a pessoa lembra de ALGUÉM.
+  - **O espectador vira o ajudante**: Deus mostra que Ele usa pessoas ("é por isso que Eu mando gente bater na porta"), e quem
+    assiste quer ser essa pessoa → manda o vídeo / chama alguém.
+  - **Humor curto** a cada ~20 s (retém o meio) e **um mistério plantado cedo** que só se resolve no fim (mantém ≥ 40% na metade).
+  - Nada de pedir compartilhamento ou comentário. O motivo nasce do conteúdo.
+
 ## Proof I can use
 
 The skills never invent numbers. The Instagram account is brand new: no posts, no
