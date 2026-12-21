@@ -9,12 +9,13 @@ export function sons(m, c) { return [{ som: "carro-dentro", t: c.inicio, vol: 0.
 export function expressoes() { return [{ t: 0, expr: "curioso" }]; }
 
 export function construir(THREE, kit) {
+  const PAI = !!globalThis.POV_PAI; // (22/dez) visão do PAI no volante (elam-povpai)
   const root = new THREE.Group();
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const mundo = noite(THREE, kit, root, { semente: 7 });
   const C = carro(THREE, kit, {});
   const carroG = new THREE.Group(); carroG.add(C.root); root.add(carroG);
-  const pai = criar(THREE, kit, "papaiElam"); pai.root.position.set(...MOTORISTA); carroG.add(pai.root);
+  const pai = criar(THREE, kit, "papaiElam"); pai.root.position.set(...MOTORISTA); carroG.add(pai.root); if (PAI) pai.root.visible = false;
   // pouca luz no resto: o que aparece da estrada é só o que os faróis alcançam
   root.add(new THREE.HemisphereLight(0x4a5a90, 0x101018, 0.35));
   const luar = new THREE.DirectionalLight(0x8aa0e8, 0.35); luar.position.set(-30, 40, 40); root.add(luar);
@@ -40,6 +41,7 @@ export function construir(THREE, kit) {
     // olhos do Elam (banco de trás, um pouco à esquerda do pai), olhando pelo para-brisa; chega um pouquinho pra frente
     return [{ inicio, fim, fn: (tt, u) => {
       const b = Math.sin(tt * 7.3) * 0.015;
+      if (PAI) return { pos: v3(1.75, 3.5 + b, 1.35 + 0.2 * u), alvo: v3(1.2, 1.2, 40), fov: 52 }; // olhos do pai: o farol mostra um pedaço, lá na frente é breu
       return { pos: v3(-0.35, 3.55 + b, -1.55 + 0.35 * u), alvo: v3(-0.2, 1.4, 30), fov: 50 };
     } }];
   }

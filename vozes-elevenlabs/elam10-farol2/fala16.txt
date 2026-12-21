@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] [curious] But wouldn't it be better to tell him about the ram before he started climbing?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

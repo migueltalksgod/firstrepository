@@ -1,0 +1,126 @@
+titulo: Why do I only expect bad things?
+idioma: en
+cenario: elam-partida2
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why do I only expect *bad* things?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+planos: frAproxima, frFixo
+carro: prata
+expressao_inicial: preocupacao
+expressao_final: sorriso
+cauda: 6
+
+# (v2 do farol, 22/dez) outro carro (prata), outro ronco de motor; mesma história com falas novas e o Abraão de Gênesis 22
+[pausa: 1.2]
+[cena: elam-carro]
+[camera: frAbre]
+Elam (preocupacao): Dad, why can't I stop thinking about everything that could go wrong?
+
+[cena2: elam-lista @twelve]
+Deus: That's twelve things so far. All written in your notebook. {Elam: el_nervoso @notebook}
+
+[cena: elam-lista]
+[acao: abre]
+[acao: escreve @camp]
+Elam (el_nervoso): Thirteen. I forgot "What if the camp catches on fire?"
+
+# a piada: o acampamento com o lago e depois o 😑
+[cena: elam-carro @Well]
+[camera: frPiada]
+[acao: guarda @Well]
+[cena2: elam-piada @theres]
+Deus: (risos) Well, if anything happens, there's a lake right next to the camp.
+
+[pausa: 0.9]
+[cena: elam-carro]
+[camera: frAproxima]
+Elam (curioso): But what if the lake dries up?
+
+[cena2: elam-pov @headlights]
+Deus: (risos) Son. Look at the car's headlights.
+
+[pausa: 0.6]
+[cena: elam-carro]
+Elam (curioso): What about them?
+
+# de cima: o farol ilumina só um pedaço; depois a visão do pai olhando a estrada (lá na frente é escuro)
+[cena: elam-estrada]
+[cena2: elam-povpai @Your]
+Deus: They only show a little piece of the road. Your father can't see the end of it, and still, he gets you home every single night.
+
+[cena: elam-carro]
+Elam (pensativo): Wouldn't it be better to see the whole road?
+
+# da janela do Elam a câmera se afasta: o percurso inteiro na floresta, a pista toda brilhando amarela
+[cena: elam-percurso]
+Deus: I see all of it. The piece you can see, and every mile you can't.
+
+[cena: elam-carro]
+Elam (preocupacao): But how do I know nothing's going to go wrong?
+
+# Abraão (Gn 22): o filho com a lenha, o altar lá em cima, três dias de caminhada, a pergunta do cordeiro
+[cena: elam-abraao3]
+[acao: altar @altar; dias @walked; pergunta @Father; responde @said]
+Deus: I asked Abraham for the one he loved most: his son. To offer him to Me on an altar. They walked three days to the mountain, and his son asked: "Father, where's the lamb?" Abraham said: "God will provide."
+
+[cena: elam-carro]
+Elam (curioso): Wasn't he scared?
+
+# o rosto preocupado do Abraão; em "trusted" ele segura a mão do filho
+[cena: elam-abraao-medo]
+[acao: confia @trusted]
+Deus: He was. And he still trusted Me.
+
+# o altar: Isaque deitado, Abraão com a faca erguida, o anjo de luz segura as mãos dele; o carneiro no arbusto
+[cena: elam-altar]
+[acao: segura @stopped; carneiro @ram]
+Deus: At the top, I stopped his hand. And I showed him a ram I had already prepared, to take his son's place.
+
+[cena: elam-carro]
+Elam (pensativo): But wouldn't it be better to tell him about the ram before he started climbing?
+
+Deus: Then he would've trusted the ram. I wanted him to trust Me. Faith that gets tested grows stronger.
+
+Elam (curioso): Like a muscle?
+
+# os discípulos no barco (maior) na tempestade, Jesus no barco o tempo todo
+[cena2: elam-barco2 @Once]
+Deus: (risos) Like a muscle. Once, My disciples were in a boat in a terrible storm. They were terrified… and I was in that boat with them the whole time.
+
+[cena: elam-carro]
+Elam (surpresa): They were scared with You right there?!
+
+[cena: elam-barco2]
+[acao: calma @After]
+Deus: They were looking at the size of the waves, not at who was in the boat. After that night, they trusted Me more and worried less.
+
+[cena: elam-carro]
+Elam (preocupacao): But what if one day I'm in the storm… and You forget about me?
+
+[cena2: elam-cruz @hill]
+[cena3: elam-carro @looking]
+[cena4: elam-cosmos @looked]
+Deus: I will never forget you, son. On a hill near that same mountain, I didn't stop. I gave My own Son, two thousand years before you were born. You're looking at camp. I looked at everything you'd ever need before the world began. {Elam: comovido}
+
+[pausa: 1.0]
+[cena: elam-carro]
+[cena2: elam-onibus @seat]
+Deus: Even the bus. The seat next to yours already has a name.
+
+[cena: elam-carro]
+Elam (curioso): Whose?
+
+[cena: elam-kai]
+Deus: Kai's. Your teacher picked the names this afternoon. He's in the back of a car right now, writing his own list.
+
+[cena: elam-carro]
+Elam (sorriso): …Thirteen things?
+
+[cena: elam-kai]
+[acao: catorze]
+Deus: (risos) Fourteen.
+
+[cena: elam-final]

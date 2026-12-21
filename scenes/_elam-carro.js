@@ -72,7 +72,10 @@ export function noite(THREE, kit, root, { arvores = 120, semente = 7 } = {}) {
 // Frente do carro em +z. Assento traseiro (o Elam) em z ≈ -1.7; bancos da frente em z ≈ +1.7 (motorista em +x).
 export const ASSENTO_ELAM = [0, 1.0, -1.7];
 export const MOTORISTA = [1.75, 1.05, 1.55];
-export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente = false } = {}) {
+export function carro(THREE, kit, { cor, interior = true, semFrente = false } = {}) {
+  // (22/dez) `carro: prata` no roteiro: o carro do Elam vira OUTRO modelo (prata, bancos bege, bagageiro no teto, lanterna em barra)
+  const PRATA = cor === undefined && typeof window !== "undefined" && window.ELAM_CARRO === "prata";
+  if (cor === undefined) cor = PRATA ? 0xd3d8df : 0xb8302a;
   // semFrente: esconde capô, para-choque, rodas e colunas da frente (as câmeras de frente do Elam ficam ali fora e veem através)
   const { rb, bola, cil, capsula, em } = pecas(THREE, kit);
   const g = new THREE.Group();
@@ -94,6 +97,10 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
     for (const [z, inc] of [[3.15, -0.55], [0.0, 0], [-3.4, 0.45]]) { const p = em(rb(0.22, 2.5, 0.3, pil, 0.08), s * 2.95, 3.25, z); p.rotation.x = inc; g.add(p); }
   }
   lata(6.0, 0.28, 7.0, 0, 4.55, -0.15, cor, 0.25); // teto
+  if (PRATA) {
+    for (const sx of [-1, 1]) lata(0.14, 0.14, 6.2, sx * 2.55, 4.82, -0.15, 0x26282e, 0.06);       // bagageiro no teto
+    for (const z of [-2.2, 0.0, 2.2]) lata(5.2, 0.1, 0.14, 0, 4.86, z, 0x26282e, 0.04);
+  }
   // vidros (transparentes)
   const vidro = new THREE.MeshStandardMaterial({ color: 0x9ab8d8, transparent: true, opacity: 0.12, roughness: 0.05, metalness: 0.2, depthWrite: false, side: THREE.DoubleSide });
   const pb = (w, h, x, y, z, rx = 0, ry = 0) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), vidro); m.position.set(x, y, z); m.rotation.set(rx, ry, 0); g.add(m); return m; };
@@ -107,7 +114,8 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   const farolMat = new THREE.MeshStandardMaterial({ color: 0xfff6dc, emissive: 0xfff2c8, emissiveIntensity: 2.2 });
   for (const s of [-1, 1]) { const f = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.45, 0.1), farolMat); f.position.set(s * 2.2, 1.7, 6.06); g.add(f); }
   const lanternaMat = new THREE.MeshStandardMaterial({ color: 0xff3a3a, emissive: 0xff2020, emissiveIntensity: 1.6 });
-  for (const s of [-1, 1]) { const f = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.4, 0.1), lanternaMat); f.position.set(s * 2.3, 1.75, -5.66); g.add(f); }
+  if (PRATA) { const f = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.22, 0.1), lanternaMat); f.position.set(0, 1.85, -5.66); g.add(f); }
+  else for (const s of [-1, 1]) { const f = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.4, 0.1), lanternaMat); f.position.set(s * 2.3, 1.75, -5.66); g.add(f); }
   // cones de luz dos faróis (SpotLights) — iluminam só um pedaço da estrada
   const farois = [];
   for (const s of [-1, 1]) {
@@ -119,7 +127,7 @@ export function carro(THREE, kit, { cor = 0xb8302a, interior = true, semFrente =
   const escap = em(cil(0.16, 0.16, 0.6, 0x6a6a72), 1.9, 0.55, -5.9); escap.rotation.x = Math.PI / 2; g.add(escap);
   let painel = null, volante = null, tela = null;
   if (interior) {
-    const tecido = 0x3a3e4a, tecido2 = 0x464a58;
+    const tecido = PRATA ? 0x9c876a : 0x3a3e4a, tecido2 = PRATA ? 0xb09a7c : 0x464a58;
     // banco traseiro (o Elam) e bancos da frente
     g.add(em(rb(5.4, 0.55, 2.0, tecido, 0.22), 0, 0.75, -1.9));
     const enc = em(rb(5.4, 2.3, 0.5, tecido2, 0.22), 0, 2.0, -3.0); enc.rotation.x = -0.12; g.add(enc);

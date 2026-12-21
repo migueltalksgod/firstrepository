@@ -69,7 +69,7 @@ function acampamento(THREE, kit) {
   // placa "CAMP PINE LAKE"
   const placa = new THREE.Group(); placa.position.set(0.3, 0, 3.4); placa.rotation.y = 0.46; g.add(placa); // (v3) inteira no quadro, virada pra câmera
   for (const s of [-1.85, 1.85]) placa.add(em(cil(0.12, 0.12, 2.8, 0x5a3a20), s, 1.4, -0.2)); // postes atrás e fora do texto
-  const tab = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.9, 0.12), [0, 0, 0, 0, 0, 0].map((_, i) => i === 4 ? new THREE.MeshStandardMaterial({ map: placaTex(THREE, "CAMP PINE LAKE"), roughness: 0.8 }) : new THREE.MeshStandardMaterial({ color: 0x5a3a20 })));
+  const tab = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.9, 0.12), [0, 0, 0, 0, 0, 0].map((_, i) => i === 4 ? new THREE.MeshStandardMaterial({ map: placaTex(THREE, "CAMP"), roughness: 0.8 }) : new THREE.MeshStandardMaterial({ color: 0x5a3a20 })));
   tab.position.y = 2.3; placa.add(tab);
   const luzPlaca = new THREE.PointLight(0xffd8a0, 4, 5, 1.5); luzPlaca.position.set(0, 2.4, 1.4); placa.add(luzPlaca);
   // pinheiros ao redor (fora do lago)

@@ -85,6 +85,9 @@ export function construir(THREE, kit) {
   const luzLamp = new THREE.PointLight(0xffb868, 4, 7, 1.5); luzLamp.position.set(0.2, 2.3, 1.6); barco.add(luzLamp);
 
   // ---- personagens ----
+  // (22/dez) barco maior quando pedido (elam-barco2): só o casco cresce, as pessoas ficam do mesmo tamanho
+  const ESB = globalThis.BARCO_ESCALA || 1;
+  if (ESB !== 1) { const cg = new THREE.Group(); [...barco.children].forEach((c) => cg.add(c)); cg.scale.set(ESB, 1 + (ESB - 1) * 0.45, ESB); barco.add(cg); }
   const jesus = criar(THREE, kit, "jesusElam"); barco.add(jesus.root);
   const disc = ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const d = criar(THREE, kit, n); barco.add(d.root); return d; });
   const baldes = disc.map((d) => { const b = em(cil(0.2, 0.15, 0.32, 0x8a6a4a), 0, -0.05, 0.12); d.bracos.find((x) => x.lado === -1).segura.add(b); return b; });
