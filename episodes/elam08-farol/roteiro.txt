@@ -30,9 +30,10 @@ Elam (el_nervoso): Thirteen. I already have "throw up on the bus," "nobody sits 
 
 # (v2) a piada: a câmera recua um pouco e vem num zoom constante até o rosto; no "camp" corta pro céu (a estrela-Deus + prato),
 # depois o Elam 😑 de perto por ~1 s; e volta pro Elam na distância normal, com o caderno no colo
-[cena: elam-carro]
+# (v4) a lista fica na tela até o "If" (o item 13 inteiro por ~2 s); o carro entra no "If"
+[cena: elam-carro @If]
 [camera: frPiada]
-[acao: guarda]
+[acao: guarda @If]
 [cena2: elam-piada @theres]
 Deus: (risos) If anything happens, there's a lake right next to the camp.
 

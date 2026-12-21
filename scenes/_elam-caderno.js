@@ -123,7 +123,7 @@ export function cadernoCena(THREE, kit, modo) {
       aba.rotation.y = Math.PI * (1 - ab);
       cad.position.x = -0.77 * (1 - ab);                                                           // fechado: centralizado no colo
       const tE = M.escreve ?? C0.inicio + 3.5;
-      escreveK = kit.clamp01((t - tE) / 2.0);
+      escreveK = kit.clamp01((t - tE) / 1.3); // (v4) termina junto com a fala ("…on fire")
       L.pagina(escreveK, 13);
       // mãos: fora da tela (embaixo) -> pegam as bordas do caderno -> a esquerda segura o canto e a direita vai escrever
       segura.updateMatrixWorld(true);

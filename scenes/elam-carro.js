@@ -73,7 +73,7 @@ export function construir(THREE, kit) {
     // (v3) o caderninho: no colo; em [acao: guarda] o Elam PEGA (a mão encosta nele), leva e DEITA o livro no banco ao lado
     cad.visible = true;
     if (globalThis.BRTEST) return { miguel: { pose: { bracos: globalThis.BRTEST, lean: 0.04 } } };
-    const tG = M.guarda ?? 1e9, tPega = tG + 0.6, tSolta = tG + 1.5, tFim = tG + 2.1;
+    const tG = M.guarda ?? 1e9, tPega = tG + 0.45, tSolta = tG + 1.1, tFim = tG + 1.45; // (v4) cabe antes do corte pro acampamento
     tAtual = t; segurando = t >= tPega && t < tSolta;
     if (t < tPega) { cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2, 0, 0); } // (v4) deitado e encostado nas coxas (topo das coxas medido: y 1,37 no ponto mais alto do balanço dos pés)
     else if (t >= tSolta) { cad.position.set(...LIVRO_BANCO); cad.rotation.set(-Math.PI / 2, 0, 0.25); }
@@ -92,7 +92,7 @@ export function construir(THREE, kit) {
   function depois(t, atores) {
     if (!segurando) return;
     const mao = atores?.miguel?.ancoras?.mao?.(-1); if (!mao) return;
-    const tG = M.guarda, k = kit.smooth(tG + 0.6, tG + 1.5, t);
+    const tG = M.guarda, k = kit.smooth(tG + 0.45, tG + 1.1, t);
     const off = OFF_PEGA.clone().lerp(OFF_SOLTA, k);
     const local = root.worldToLocal(mao.clone()).add(off);
     cad.position.copy(local);
