@@ -19,7 +19,7 @@ const BR_REPOUSO = { lx: -0.12, lz: 0.12, le: 0, rx: -0.12, rz: -0.12, re: 0, so
 const BR_PEGA = { lx: -0.12, lz: 0.12, le: 0, rx: -0.8, rz: 0.35, re: 0.25, soUm: 1 };
 const BR_SOLTA = { lx: -0.12, lz: 0.12, le: 0, rx: -0.3, rz: -0.5, re: 0, soUm: 1 };
 const LIVRO_BANCO = [-1.35, 1.06, -1.3];
-const LIVRO_COLO = [0, Number(globalThis.LIVRO_Y ?? 1.6), Number(globalThis.LIVRO_Z ?? -0.6)];
+const LIVRO_COLO = [0, Number(globalThis.LIVRO_Y ?? 1.41), Number(globalThis.LIVRO_Z ?? -0.65)];
 
 export function construir(THREE, kit) {
   const { rb, em } = pecas(THREE, kit);
@@ -73,7 +73,7 @@ export function construir(THREE, kit) {
     if (globalThis.BRTEST) return { miguel: { pose: { bracos: globalThis.BRTEST, lean: 0.04 } } };
     const tG = M.guarda ?? 1e9, tPega = tG + 0.6, tSolta = tG + 1.5, tFim = tG + 2.1;
     tAtual = t; segurando = t >= tPega && t < tSolta;
-    if (t < tPega) { cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2 + 0.08, 0, 0); }
+    if (t < tPega) { cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2, 0, 0); } // (v4) deitado e encostado nas coxas (topo das coxas medido: y 1,37 no ponto mais alto do balanço dos pés)
     else if (t >= tSolta) { cad.position.set(...LIVRO_BANCO); cad.rotation.set(-Math.PI / 2, 0, 0.25); }
     if (t < tG || t > tFim + 0.2) return null;
     // braço direito: repouso -> pega (mão no livro) -> leva até o banco -> solta -> volta
@@ -94,9 +94,9 @@ export function construir(THREE, kit) {
     const off = OFF_PEGA.clone().lerp(OFF_SOLTA, k);
     const local = root.worldToLocal(mao.clone()).add(off);
     cad.position.copy(local);
-    cad.rotation.set(-Math.PI / 2 + 0.08 - 0.08 * k + 0.25 * Math.sin(k * Math.PI), 0, 0.25 * k);
+    cad.rotation.set(-Math.PI / 2 + 0.25 * Math.sin(k * Math.PI), 0, 0.25 * k);
   }
-  const OFF_PEGA = new THREE.Vector3(0.33, 0.0, 0.4), OFF_SOLTA = new THREE.Vector3(-0.24, -0.26, 0.14);
+  const OFF_PEGA = new THREE.Vector3(0.33, -0.19, 0.35), OFF_SOLTA = new THREE.Vector3(-0.24, -0.26, 0.14);
   atualizar(0);
 
   const V = (x, y, z) => () => v3(x, y, z);
