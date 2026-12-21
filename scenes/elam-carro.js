@@ -14,6 +14,11 @@ export function sons(m, c) { const l = []; for (let t = c.inicio; t < c.fim; t +
 // mãos do Elam segurando o caderno (pose medida com tools/elam-maos.mjs)
 const BR_LIVRO = { lx: -0.95, lz: -0.3, le: 0.25, rx: -0.95, rz: 0.3, re: 0.25, soUm: 1 };
 const LIVRO_POS = [0, 2.05, -0.62];
+// (21/dez) poses medidas com tools/elam-maos.mjs: mão direita (mao(-1)) no livro do colo ≈ (-0.33, 1.60, -1.0); no banco ≈ (-1.11, 1.32, -1.44)
+const BR_REPOUSO = { lx: -0.12, lz: 0.12, le: 0, rx: -0.12, rz: -0.12, re: 0, soUm: 1 };
+const BR_PEGA = { lx: -0.12, lz: 0.12, le: 0, rx: -0.8, rz: 0.35, re: 0.25, soUm: 1 };
+const BR_SOLTA = { lx: -0.12, lz: 0.12, le: 0, rx: -0.3, rz: -0.5, re: 0, soUm: 1 };
+const LIVRO_BANCO = [-1.35, 1.06, -1.3];
 const LIVRO_COLO = [0, Number(globalThis.LIVRO_Y ?? 1.6), Number(globalThis.LIVRO_Z ?? -0.6)];
 
 export function construir(THREE, kit) {
@@ -63,16 +68,40 @@ export function construir(THREE, kit) {
     passa.intensity = ciclo > 0.8 ? 14 * Math.sin(((ciclo - 0.8) / 0.2) * Math.PI) : 0;
     passa.position.set(-6, 2.2, 40 - (ciclo - 0.8) * 5 * 60);
     painelLuz.intensity = 2.0 + Math.sin(t * 3.1) * 0.15;
-    // (v2) o caderninho fica SEMPRE no colo do Elam (ele só pega na cena da lista)
+    // (v3) o caderninho: no colo; em [acao: guarda] o Elam PEGA (a mão encosta nele), leva e DEITA o livro no banco ao lado
     cad.visible = true;
-    cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2 + 0.08, 0, 0);
-    return null;
+    if (globalThis.BRTEST) return { miguel: { pose: { bracos: globalThis.BRTEST, lean: 0.04 } } };
+    const tG = M.guarda ?? 1e9, tPega = tG + 0.6, tSolta = tG + 1.5, tFim = tG + 2.1;
+    tAtual = t; segurando = t >= tPega && t < tSolta;
+    if (t < tPega) { cad.position.set(...LIVRO_COLO); cad.rotation.set(-Math.PI / 2 + 0.08, 0, 0); }
+    else if (t >= tSolta) { cad.position.set(...LIVRO_BANCO); cad.rotation.set(-Math.PI / 2, 0, 0.25); }
+    if (t < tG || t > tFim + 0.2) return null;
+    // braço direito: repouso -> pega (mão no livro) -> leva até o banco -> solta -> volta
+    const mix = (A, B, k) => Object.fromEntries(Object.keys(A).map((c) => [c, c === "soUm" ? 1 : A[c] + (B[c] - A[c]) * k]));
+    let br;
+    if (t < tPega) br = mix(BR_REPOUSO, BR_PEGA, kit.smooth(tG, tPega, t));
+    else if (t < tSolta) br = mix(BR_PEGA, BR_SOLTA, kit.smooth(tPega + 0.05, tSolta - 0.05, t));
+    else br = mix(BR_SOLTA, BR_REPOUSO, kit.smooth(tSolta + 0.05, tFim, t));
+    const olhaK = kit.smooth(tG - 0.2, tG + 0.3, t) * (1 - kit.smooth(tSolta, tFim + 0.2, t));
+    return { miguel: { pose: { bracos: br, lean: 0.06 * olhaK }, olhar: { yaw: 0.25, pitch: 0.35 }, olharPeso: 0.7 * olhaK } };
   }
+  // depois da pose do Elam: enquanto ele segura, o livro vai PRESO à mão dele (encostando), deitando no banco no fim
+  let tAtual = 0, segurando = false;
+  function depois(t, atores) {
+    if (!segurando) return;
+    const mao = atores?.miguel?.ancoras?.mao?.(-1); if (!mao) return;
+    const tG = M.guarda, k = kit.smooth(tG + 0.6, tG + 1.5, t);
+    const off = OFF_PEGA.clone().lerp(OFF_SOLTA, k);
+    const local = carroG.worldToLocal(mao.clone()).add(off);
+    cad.position.copy(local);
+    cad.rotation.set(-Math.PI / 2 + 0.08 - 0.08 * k + 0.25 * Math.sin(k * Math.PI), 0, 0.25 * k);
+  }
+  const OFF_PEGA = new THREE.Vector3(0.33, 0.0, 0.4), OFF_SOLTA = new THREE.Vector3(-0.24, -0.26, 0.14);
   atualizar(0);
 
   const V = (x, y, z) => () => v3(x, y, z);
   return {
-    root, atualizar,
+    root, atualizar, depois,
     ancoras: { assento: V(...ASSENTO_ELAM), ceu: V(-3, 9, 12), centro: V(0, 2, 0), estrela: V(0, 2.6, 3), lanterna: V(0, 2.6, 3) },
     lugares: { principal: { pos: ASSENTO_ELAM, rotY: 0 } },
     nevoa: { cor: 0x0c1226, densidade: 0.012 },

@@ -444,6 +444,8 @@ export async function iniciar(ep, canvas, base) {
       if (pp && pp.olhar) { const w = pp.olharPeso ?? 1; olhar = { ...olhar, yaw: (olhar.yaw || 0) * (1 - w) + pp.olhar.yaw * w, pitch: (olhar.pitch || 0) * (1 - w) + pp.olhar.pitch * w }; }
       ator.atualizar(t, { e, g, fala, piscada: pisc, olhar, risada, pose: pz?.pose || (pp && pp.pose) || null, pulso });
     }
+    // (21/dez) a cena pode reagir DEPOIS da pose dos atores (ex.: o livro preso na mão do Elam)
+    if (m.cena.depois) { m.scene.updateMatrixWorld(true); m.cena.depois(t, m.atores); }
 
     // câmera
     let p = tr.planos[0];

@@ -1,1 +1,1 @@
-{"texto":"[surprised] [excited] Whose?!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[curious] [puzzled, really wants to know] Whose?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

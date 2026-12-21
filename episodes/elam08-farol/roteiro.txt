@@ -14,6 +14,7 @@ cauda: 6
 # 2,2 s: o carro do pai do Elam liga à noite, sai fumaça do escapamento (som do motor ligando)
 [pausa: 1.2]
 [cena: elam-carro]
+[camera: frAbre]
 Elam (preocupacao): Dad, how do I stop thinking about everything that could go wrong?
 
 # (v2) no "twelve": o caderno FECHADO no colo do Elam ("WHAT COULD GO WRONG"); ele pega e abre
@@ -30,10 +31,11 @@ Elam (el_nervoso): Thirteen. I already have "throw up on the bus," "nobody sits 
 # depois o Elam 😑 de perto por ~1 s; e volta pro Elam na distância normal, com o caderno no colo
 [cena: elam-carro]
 [camera: frPiada]
-[cena2: elam-piada @camp]
+[acao: guarda]
+[cena2: elam-piada @theres]
 Deus: (risos) If anything happens, there's a lake right next to the camp.
 
-[pausa: 0.3]
+[pausa: 0.9]
 [cena: elam-carro]
 [camera: frAproxima]
 Elam (curioso): But what if the lake dries up?
@@ -85,7 +87,7 @@ Deus: I never forget, son. I took care of your soul, the thing I cared about mos
 Deus: Even on the bus. The seat next to you already has a name.
 
 [cena: elam-carro]
-Elam (surpresa): Whose?!
+Elam (curioso): Whose?
 
 [cena: elam-kai]
 Deus: Kai's. Your teacher drew the names this afternoon. He's in the back seat of a car right now too, making his own list.

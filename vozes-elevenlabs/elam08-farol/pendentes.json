@@ -1,14 +1,14 @@
 [
   {
-    "id": "fala16",
-    "personagem": "deus",
-    "texto": "[seriously] [with gentle, confident strength] I never forget, son. [short pause] [seriously] I took care of your soul, the thing I cared about most, on the cross, two thousand years before you were born. [short pause] [calmly] [seriously] You're looking at what could go wrong at camp. I looked at everything you would ever need before the world existed.",
-    "voice_id": "GCgFky6Q3DxI6fjURGvx",
+    "id": "fala18",
+    "personagem": "miguel",
+    "texto": "[curious] [puzzled, really wants to know] Whose?",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
     "modelo": "eleven_v4",
     "idioma": "en",
-    "estabilidade": 0.55,
-    "similaridade": 0.9,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam08-farol/fala16.mp3",
-    "assinatura": "{\"texto\":\"[seriously] [with gentle, confident strength] I never forget, son. [short pause] [seriously] I took care of your soul, the thing I cared about most, on the cross, two thousand years before you were born. [short pause] [calmly] [seriously] You're looking at what could go wrong at camp. I looked at everything you would ever need before the world existed.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam08-farol/fala18.mp3",
+    "assinatura": "{\"texto\":\"[curious] [puzzled, really wants to know] Whose?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   }
 ]

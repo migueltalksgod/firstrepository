@@ -10,7 +10,7 @@ const K_CAM = 1.45;
 const afasta = (p, a) => p.map((v, i) => a[i] + (v - a[i]) * K_CAM);
 const plano = (T, p0, p1, a0, a1, fov) => plano0(T, afasta(p0, a0), afasta(p1, a1), a0, a1, fov);
 
-export const perfil = { id: "elam-jovem-rico", nome: "O jovem rico (Elam)", tipo: "acao" };
+export const perfil = { id: "elam-jovem-rico", nome: "O jovem rico (Elam)", tipo: "acao", biblica: true };
 export function sons(m, c) { return [{ som: "brilho", t: c.inicio + 0.4, vol: 0.12 }]; }
 export function expressoes() { return [{ t: 0, expr: "neutro" }]; }
 export function construir(THREE, kit) {

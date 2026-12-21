@@ -224,13 +224,15 @@ for (const c of cenas) {
   modsCena[c.id] ??= await import(pathToFileURL(arq).href);
   if ((modsCena[c.id].perfil.tipo || "dialogo") === "acao" && marcos.inicio === undefined) marcos.inicio = c.inicio;
 }
+const ehElam = /ELAM/i.test(meta.marca || "");
+const transBranca = (c) => !ehElam || !!modsCena[c.id]?.perfil?.biblica;
 log("Cenas: " + cenas.map((c) => `${c.id} [${c.inicio.toFixed(1)}–${c.fim.toFixed(1)}s]`).join(" → "));
 
 // ---------- 4c. efeitos sonoros ----------
 const durSons = garantirSons(path.join(RAIZ, "assets", "sfx"));
 const sons = [];
 cenas.forEach((c, i) => {
-  if (i > 0) sons.push({ som: "transicao", t: Math.max(0, c.inicio - 0.42), vol: 0.5 });
+  if (i > 0 && transBranca(c)) sons.push({ som: "transicao", t: Math.max(0, c.inicio - 0.42), vol: 0.5 });
   const mod = modsCena[c.id];
   if (mod.sons) for (const s of mod.sons(marcos, c)) if (s.t < c.fim + 2 && s.t > c.inicio - 1.5) sons.push({ ...s });
 });
@@ -496,7 +498,8 @@ const letreirosHtml = letreiros.map((l, i) =>
 ).join("\n    ");
 
 // clarão rápido nas trocas de cena (entrada/saída do flashback)
-const flashes = cenas.slice(1).map((c, i) =>
+// (21/dez) no ELAM: clarão branco + som SÓ ao cortar para um exemplo BÍBLICO (perfil.biblica); as outras trocas são corte seco
+const flashes = cenas.slice(1).map((c, i) => !transBranca(c) ? "" :
   `<div id="flash${i}" class="clip flash" data-start="${Math.max(0, c.inicio - 0.06).toFixed(2)}" data-duration="0.4" data-track-index="6"><div class="luz"></div></div>`
 ).join("\n    ");
 
@@ -523,14 +526,19 @@ function estiloLegenda() {
 }
 // (13/dez) GANCHO mais legível no céu escuro do Elam: `gancho_estilo:` no roteiro ou GANCHO= (contorno | caixa | tarja)
 // ✅ (13/dez) padrão do ELAM = "contorno" (estilo A aprovado); vídeos do Miguel ficam como eram
-const GAN = (meta.gancho_estilo || process.env.GANCHO || (/ELAM/i.test(meta.marca || "") ? "puro" : "")).toLowerCase();
+const GAN = (meta.gancho_estilo || process.env.GANCHO || (/ELAM/i.test(meta.marca || "") ? "fino" : "")).toLowerCase();
 function estiloGancho() {
   const base = `#gancho { top: 235px; padding: 0 70px; }
     #gancho .t { display: inline-block; font-size: 84px; line-height: 1.06; letter-spacing: 0.005em; }`;
-  // (14/dez) padrão do ELAM = "puro": só a letra (branca, palavra-chave vermelha), SEM contorno e sem sombra
+  // (14/dez; desde 21/dez o padrão é "fino") estilo "puro": só a letra (branca, palavra-chave vermelha), SEM contorno e sem sombra
   if (GAN === "puro") return base + `
     #gancho .t { color: #fff; -webkit-text-stroke: 0; text-shadow: none; background: none; box-shadow: none; }
     #gancho em { color: #ff2d24; -webkit-text-stroke: 0; text-shadow: none; }`;
+  // (21/dez) padrão do ELAM = "fino": a letra do "puro" (mesmo tamanho) com um CONTORNO preto fino + sombra suave, pra ler em qualquer fundo
+  if (GAN === "fino") return base + `
+    #gancho .t { color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill;
+      text-shadow: 0 4px 0 #000, 0 0 18px rgba(0,0,0,0.85); background: none; box-shadow: none; }
+    #gancho em { color: #ff2d24; }`;
   if (GAN === "contorno") return base + `
     #gancho .t { color: #fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill;
       text-shadow: 0 7px 0 #000, 0 0 30px rgba(0,0,0,0.95), 0 0 70px rgba(0,0,0,0.7); }
@@ -562,7 +570,7 @@ if (gancho) {
   tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFim - 0.27).toFixed(3)});`);
 }
 cenas.slice(1).forEach((c, i) => {
-  tweens.push(`tl.fromTo("#flash${i} .luz",{opacity:0.85},{opacity:0,duration:0.36,ease:"power2.out"},${Math.max(0, c.inicio - 0.06).toFixed(3)});`);
+  if (transBranca(c)) tweens.push(`tl.fromTo("#flash${i} .luz",{opacity:0.85},{opacity:0,duration:0.36,ease:"power2.out"},${Math.max(0, c.inicio - 0.06).toFixed(3)});`);
 });
 versos.forEach((v, i) => {
   tweens.push(`tl.fromTo("#verso${i} .caixa",{opacity:0,y:-8},{opacity:1,y:0,duration:0.35,ease:"power2.out"},${v.inicio.toFixed(3)});`);

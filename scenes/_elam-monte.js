@@ -131,9 +131,8 @@ export function monte(THREE, kit, modo) {
     let s = 0, sIs = 0, noite = 0, senta = 0;
     if (modo === "subida") {
       const tP = M.pergunta ?? C0.inicio + D * 0.4, tT = M.topo ?? C0.inicio + D * 0.85;
-      // "três dias": nos primeiros ~6 s o céu passa por dia -> noite -> dia -> noite -> dia
-      const ciclos = kit.clamp01(tl / 6.0);
-      noite = ciclos < 1 ? Math.max(0, Math.sin(ciclos * Math.PI * 4 - Math.PI / 2) * 0.5 + 0.5) * Math.sin(ciclos * Math.PI) : 0;
+      // (v3) 1ª subida (devagar): DIA o tempo todo
+      noite = 0;
       s = 0.05 + 0.55 * kit.clamp01(tl / (tT - C0.inicio));
       sIs = s - 0.025;
     } else {
@@ -144,13 +143,31 @@ export function monte(THREE, kit, modo) {
       senta = sm(tD - 0.6, tD + 0.4, t);
       noite = 0.0;
     }
-    ceuEm(noite * 0.95);
-    // sol/lua
-    const angS = modo === "subida" ? kit.clamp01(tl / 6.0) * Math.PI * 4 : 0.9;
-    sol.position.set(Math.cos(angS) * 300, 60 + Math.sin(angS) * 140, -260); sol.visible = noite < 0.5;
-    lua.position.set(-Math.cos(angS) * 300, 60 - Math.sin(angS) * 140, -250); lua.visible = noite > 0.3;
-    sun.position.set(-40, 70, 40); sun.target.position.set(0, 8, -6);
-    if (modo === "topo") { sun.position.set(-60, 30, 30); sun.color.setRGB(1, 0.8, 0.6); U.baixo.value.setRGB(0.98, 0.72, 0.5); U.alto.value.setRGB(0.42, 0.52, 0.82); }
+    if (modo === "subida") {
+      ceuEm(0);
+      sol.position.set(Math.cos(0.9) * 300, 60 + Math.sin(0.9) * 140, -260); sol.visible = true; lua.visible = false;
+      sun.position.set(-40, 70, 40); sun.target.position.set(0, 8, -6);
+    } else {
+      // (v3) 2ª subida (acelerada): TRÊS DIAS passam no céu e na luz do cenário inteiro — manhã, meio-dia, entardecer, noite,
+      // amanhecer... — no ritmo da subida; quando eles chegam no topo é a MANHÃ do quarto dia
+      const tD = M.descansa ?? C0.fim - 3;
+      const prog = kit.clamp01((t - C0.inicio) / Math.max(1, tD - 0.6 - C0.inicio));
+      const h = 0.31 + 3 * prog;                                    // hora do dia (0,25 = nascer do sol; 0,75 = pôr do sol)
+      const a = 2 * Math.PI * (h - 0.25), e = Math.sin(a);         // altura do sol (-1..1)
+      noite = kit.clamp01((0.12 - e) / 0.42);
+      const dusk = Math.exp(-((e / 0.2) ** 2));                     // entardecer / amanhecer: tons alaranjados
+      ceuEm(noite * 0.97);
+      U.baixo.value.r += 0.35 * dusk; U.baixo.value.g += 0.02 * dusk; U.baixo.value.b -= 0.12 * dusk;
+      U.alto.value.r += 0.12 * dusk; U.alto.value.g -= 0.08 * dusk; U.alto.value.b -= 0.1 * dusk;
+      sun.color.setRGB(1, 0.92 - 0.35 * dusk, 0.8 - 0.45 * dusk);
+      // o sol cruza o céu (sombras andando); de noite a luz vem da lua, fria e fraca
+      const sx = -Math.cos(a) * 80, sy = Math.sin(a) * 90;
+      if (e > -0.05) { sun.position.set(sx, Math.max(6, sy), 30); sun.intensity = 0.3 + 2.4 * Math.sqrt(Math.max(0, e + 0.05)); }
+      else { sun.position.set(-sx, -sy, 30); sun.color.setRGB(0.6, 0.7, 1); sun.intensity = 0.45; }
+      sun.target.position.set(0, 8, -6);
+      sol.position.set(-Math.cos(a) * 300, 20 + Math.sin(a) * 220, -260); sol.visible = e > -0.15;
+      lua.position.set(Math.cos(a) * 300, 20 - Math.sin(a) * 220, -250); lua.visible = e < 0.1;
+    }
     // personagens andando
     const A = noCaminho(THREE, s), I = noCaminho(THREE, sIs);
     const anda = (modo === "subida" ? 1 : 1 - senta);
@@ -203,7 +220,7 @@ export function monte(THREE, kit, modo) {
     const tD = M.descansa ?? fim - 3;
     return [
       { inicio, fim: inicio + (tD - inicio) * 0.5, fn: P([-6, 20, -10], [-5, 21, -8], [6, 2, 30], [5, 3, 26], 44) },          // do topo (carneiro em primeiro plano) vendo os dois lá embaixo
-      { inicio: inicio + (tD - inicio) * 0.5, fim: tD - 0.7, fn: seguir([8, 3, 7], [7, 3, 5], [0, 2.5, 0], 42) },                // subindo
+      { inicio: inicio + (tD - inicio) * 0.5, fim: tD - 0.7, fn: seguir([16, 10, 6], [14, 9, 4], [0, 2.0, 0], 42) },                // subindo
       { inicio: tD - 0.7, fim, fn: P([TOPO[0] - 3, 18.2, TOPO[2] + 10], [TOPO[0] - 2.4, 18.0, TOPO[2] + 8.6], [TOPO[0] + 0.6, 16.8, TOPO[2] + 2.4], [TOPO[0] + 0.6, 16.9, TOPO[2] + 2.4], 40) }, // ele senta e descansa
     ].filter((p) => p.fim > p.inicio + 0.2);
   }

@@ -70,7 +70,7 @@ export function cadernoCena(THREE, kit, modo) {
   const segura = new THREE.Group(); segura.add(cad); carroG.add(segura);       // transformação do caderno inteiro
   const ref = new THREE.Object3D(); carroG.add(ref);                            // pose FINAL (aberto no colo) p/ as contas
   ref.position.set(...CP); ref.rotation.set(...ROTE); ref.scale.setScalar(S);
-  const mao = maoLapis(THREE, kit, ehKai ? 0x3aa87a : 0x8a6ad0, ehKai ? 0xc8946a : 0xf6c49e, { pontaFrente: !ehKai });
+  const mao = maoLapis(THREE, kit, ehKai ? 0x3aa87a : 0x8a6ad0, ehKai ? 0xc8946a : 0xf6c49e, { pontaFrente: true });
   const maoE = maoLapis(THREE, kit, 0x8a6ad0, 0xf6c49e, { lapis: false });
   // pernas no colo (calça), embaixo do caderno
   const colo = new THREE.Group();
@@ -82,7 +82,7 @@ export function cadernoCena(THREE, kit, modo) {
     kai = criar(THREE, kit, "kai"); kai.root.position.set(0, 1.0, -1.7); carroG.add(kai.root);
     maeKai = criar(THREE, kit, "mamaeElam", { semente: 401 }); maeKai.root.position.set(1.75, 1.05, 1.55); carroG.add(maeKai.root);
     segura.position.set(...CP); segura.rotation.set(...ROTE); segura.scale.setScalar(S); aba.rotation.y = 0;
-    mao.scale.setScalar(S * 0.6); carroG.add(mao);
+    mao.scale.setScalar(S * 0.9); carroG.add(mao); // (v3) braço de escrita maior; só aparece na hora de escrever
   } else {
     colo.position.set(0, 1.55, -0.75); carroG.add(colo); carroG.add(barriga);
     mao.scale.setScalar(0.3); carroG.add(mao);
@@ -90,7 +90,8 @@ export function cadernoCena(THREE, kit, modo) {
   }
   root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a2a34, 1.1));
   const luar = new THREE.DirectionalLight(0x9ab0ff, 0.8); luar.position.set(-30, 40, 30); root.add(luar);
-  const leitura = new THREE.PointLight(0xffe2b8, ehKai ? 5 : 8, 8, 1.4); leitura.position.set(ehKai ? 0.4 : -0.3, ehKai ? 3.6 : 4.0, ehKai ? 0.8 : -0.2); carroG.add(leitura); // luz de teto acesa
+  const leitura = new THREE.PointLight(0xffe2b8, ehKai ? 5 : 3.2, 10, 1.2); leitura.position.set(ehKai ? 0.4 : -0.8, ehKai ? 3.6 : 4.4, ehKai ? 0.8 : -1.6); carroG.add(leitura); // luz de teto acesa (v3: mais suave e atrás, sem ofuscar o topo da lista)
+  if (!ehKai) { const pre = new THREE.DirectionalLight(0xfff0dc, 0.9); pre.position.set(-2, 8, -6); pre.target.position.set(0, 2, -0.5); carroG.add(pre, pre.target); }
   const painel = new THREE.PointLight(0x5ab0ff, 1.6, 7, 1.5); painel.position.set(0, 2.9, 2.3); carroG.add(painel);
 
   let C0 = { inicio: 0, fim: 4 }, M = {};
@@ -149,8 +150,12 @@ export function cadernoCena(THREE, kit, modo) {
     const u = escreveK > 0 && escreveK < 1 ? escreveK : escreveK >= 1 ? 1 : 0;
     const p = ptPagina(Math.min(0.92, u * 0.95), linha);
     const ond = escreveK > 0 && escreveK < 1 ? Math.sin(t * 38) * 0.02 : 0;
-    const sai = kit.smooth(tC + 1.7, tC + 2.3, t); // (v2) terminou de escrever: a mão sai de cima do texto
-    mao.position.set(p.x + (0.16 + 1.6 * sai) * mao.scale.x, p.y + (0.2 + ond + 0.6 * sai) * mao.scale.x, p.z + (0.25 + 0.8 * sai) * mao.scale.x);
+    mao.visible = t > tC - 0.5 && t < tC + 2.4;
+    // (v3) a mão do Kai vem DE BAIXO (lado da câmera), igual à do Elam: o braço sai pela parte de baixo da tela à direita
+    const sai = kit.smooth(tC + 1.7, tC + 2.3, t), entra = 1 - kit.smooth(tC - 0.5, tC - 0.1, t);
+    const nrmK = v3(0, 0, 1).applyEuler(new THREE.Euler(...ROTE));
+    mao.rotation.set(0, Math.PI + 0.65, 0);
+    poeMao(THREE, mao, p.clone().add(nrmK.multiplyScalar(0.015 + ond * 0.3)).add(v3(0.25, -0.1, 0.45).multiplyScalar(Math.max(sai, entra))));
     return { miguel: { visivel: false } };
   }
   const P = (p0, p1, a0, a1, fov) => (tt, u) => ({ pos: v3(...p0).lerp(v3(...p1), u), alvo: v3(...a0).lerp(v3(...a1), u), fov });
@@ -161,9 +166,9 @@ export function cadernoCena(THREE, kit, modo) {
       // por cima do ombro do Elam: 1) o caderno FECHADO no colo; 2) ele pega e abre; 3) a câmera chega na lista e desce até o 13
       const T = tempos(), tE = M.escreve ?? inicio + 3.5;
       const centroF = v3(CP[0], CP[1], CP[2]);
-      const camF = { pos: centroF.clone().add(v3(0.2, 1.75, -1.35)), alvo: centroF.clone().add(v3(0, 0, 0.1)) };
+      const camF = { pos: centroF.clone().add(v3(0.25, 2.25, -1.75)), alvo: centroF.clone().add(v3(0, 0, 0.1)) }; // (v3) mais longe: o caderno fechado no colo + as pernas
       const topo = ptPagina(0.5, 4), l13 = ptPagina(0.5, 9.5);
-      const vista = (a, k) => ({ pos: a.clone().add(v3(0.02, 1.7 - 0.1 * k, -0.6)), alvo: a.clone().add(v3(0, 0, 0.05)) });
+      const vista = (a, k) => ({ pos: a.clone().add(v3(0.02, 2.2 - 0.35 * k, -0.78 + 0.1 * k)), alvo: a.clone().add(v3(0, 0, 0.05)) }); // (v3) mais longe ao abrir, aproxima devagar
       return [{ inicio, fim, fn: (tt) => {
         const kA = kit.smooth(T.abre0, T.pousa + 0.3, tt);                 // vai do fechado para a página
         const kD = kit.smooth(T.pousa + 0.3, tE + 1.2, tt);                 // desce pela lista até o 13

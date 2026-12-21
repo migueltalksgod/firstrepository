@@ -28,6 +28,8 @@ export const PLANOS_FRENTE = {
   frAproxima: (THREE, a, u) => ({ pos: R(THREE, a, 0.1, -0.7, 8.2 - 2.6 * u), alvo: R(THREE, a, 0, -0.55 + 0.1 * u, 0), fov: 40 }),
   frFixo: (THREE, a, u) => ({ pos: R(THREE, a, 0.15, -0.45, 4.9), alvo: R(THREE, a, 0, -0.3, 0), fov: 38 }),
   // a piada: começa um pouco mais longe e chega no rosto num zoom constante e mais rápido
+  // (21/dez) abertura do Elam 08: começa um pouco mais longe e vem aproximando durante a 1ª fala inteira
+  frAbre: (THREE,a,u)=>({ pos: R(THREE,a,0.1,-0.8,10.2-4.6*u), alvo: R(THREE,a,0,-0.6+0.25*u,0), fov:40 }),
   frPiada: (THREE, a, u) => ({ pos: R(THREE, a, 0.1, -0.75, 9.5 - 6.0 * u), alvo: R(THREE, a, 0, -0.55 + 0.3 * u, 0), fov: 40 }),
   // retrato frontal (da barriga pra cima), quase na altura dos olhos
   frRetrato: (THREE, a, u) => ({ pos: R(THREE, a, 0.05 + 0.8 * u, 0.1, 5.3 - u * 0.7), alvo: R(THREE, a, 0, -0.4, 0), fov: 38 }),
