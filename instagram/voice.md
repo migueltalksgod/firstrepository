@@ -74,6 +74,22 @@ O poder dEle não aparece como imposição: aparece como **segurança e cuidado*
   - NÃO usar: `[with quiet authority]`, `[firmly]`, `[sternly]`, `[commanding]`, `[softly]`/`[whispers]` (sussurro).
 - Ajustes: estabilidade 0.55, similaridade 0.9. Voz (20/dez): **"Voz de Deus" `GCgFky6Q3DxI6fjURGvx`**, criada pelo usuário (a Will ficou só para os vídeos do Miguel).
 
+## 🔴🔴 DEUS GUIA QUEM ASSISTE: "COMO EU TE VEJO" (21/dez/2026 — regra fixa do usuário, vale para TODOS os vídeos)
+Não basta a pessoa se IDENTIFICAR com o Elam. Ela tem que sentir que DEUS está guiando ELA através do vídeo e mostrando
+quem ela é para Ele, como Ele a vê. (Experiência do usuário com outro vídeo: "eu me sentia sendo guiado, sendo mostrado o que eu
+era para Deus" — foi uma das experiências mais profundas que ele teve.)
+Como fazer em todo roteiro (junto com todas as outras regras e o nosso padrão):
+- **2 a 3 momentos "como Eu te vejo"**: Deus diz o que Ele pensa e vê no Elam, por baixo do que o Elam mostra ou sente
+  ("Eu não vejo um menino que falhou em ser feliz. Eu vejo um filho por quem Eu acordaria com pão quente, quantas vezes precisar").
+  Concreto, específico do vídeo, nunca genérico ("você é especial").
+- **Escrito para servir em quem assiste**: frases que funcionam se a pessoa trocar "Elam" por ela mesma (o "you" fala com os dois);
+  sem detalhe que só valha para criança.
+- **Deus GUIA passo a passo**: nomeia o que a pessoa sente → tira a culpa/mentira → mostra o que Ele já estava fazendo → mostra
+  como Ele a vê → um passo pequeno e possível. Quem assiste sente que está sendo conduzido, não ensinado.
+- **O ponto alto (perto do fim)**: a frase em que Deus revela quem o Elam é para Ele, ligada à imagem/detalhe do vídeo. É a frase
+  que bate no adulto ("isso é o que Deus pensa de mim").
+- Nunca sermão, nunca "você precisa". É o olhar do Pai, com a firmeza de quem é Deus.
+
 ## GUIA DE ESSÊNCIA (19/dez/2026 — v2: SÓ o que aparece nos 22 vídeos de referência)
 Tirado APENAS da leitura dos 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Nada aqui é
 regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada conversa usa o que couber nela.
