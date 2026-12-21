@@ -231,10 +231,17 @@ export function monte(THREE, kit, modo) {
       ab.pose(t, { andar: 1 - 0.6 * rs, fase: s * 60, lean: 0.06, bracos: { ...abBr, lx: -0.3 - 0.5 * rs, lz: 0.15 - 0.55 * rs, le: 0.2 + 0.4 * rs }, cabeca: { pitch: 0.15 * rs, yaw: 0.55 * rs + 0.3 * pg }, expr: { smile: 0.15 + 0.2 * rs, triste: 0.25 * (1 - rs) } });
     }
     if (modo === "medo") {
-      // o rosto preocupado de Abraão; em "trusted" ele respira, segura a mão do filho e segue
+      // (23/dez) o rosto preocupado de Abraão; em "trusted" ele respira, segura a mão do filho e segue. Os dois ANDAM de verdade
+      // (posição pela distância, o passo acompanha o chão): devagar e preocupados antes, passo normal depois de "trusted"
       const tC = M.confia ?? C0.inicio + D * 0.5, k = sm(tC - 0.2, tC + 0.6, t);
-      ab.pose(t, { andar: 0.25 + 0.6 * k, fase: s * 60 + t * 2, lean: 0.04, bracos: { lx: -0.3, lz: 0.15, le: 0.2, rx: -0.55 - 0.25 * k, rz: -0.12 - 0.5 * k, re: 0.5 - 0.3 * k }, cabeca: { pitch: 0.25 * (1 - k) - 0.1 * k, yaw: 0.35 * k }, expr: { smile: 0.1 + 0.25 * k, triste: 0.55 * (1 - k) } });
-      is.pose(t, { andar: 0.25 + 0.6 * k, fase: sIs * 62 + t * 2, lean: 0.1, bracos: { ...isBr, lx: -0.6 + 0.3 * k, lz: 0.2 + 0.45 * k }, cabeca: { pitch: -0.3, yaw: -0.5 }, expr: { smile: 0.2 } });
+      const vel = (x) => 1.3 + 1.2 * sm(tC - 0.2, tC + 0.6, x);
+      let d = SEGS[4].d0; for (let x = C0.inicio; x < t; x += 0.05) d += vel(Math.min(t, x + 0.025)) * 0.05;
+      const ang = rumo(d), Pa = naDistancia(d), dir = v3(Math.cos(ang), 0, -Math.sin(ang));
+      ab.root.position.set(Pa.x, alturaMonte(Pa.x, Pa.z) + 0.02, Pa.z); ab.root.rotation.set(0, ang, 0);
+      const Pi = naDistancia(d + 0.25), ip = v3(Pi.x, 0, Pi.z).addScaledVector(dir, 1.25);
+      is.root.position.set(ip.x, alturaMonte(ip.x, ip.z) + 0.02, ip.z); is.root.rotation.set(0, ang, 0);
+      ab.pose(t, { andar: 1, fase: d / 2.4, lean: 0.05, bracos: { lx: -0.15 - 0.55 * k, lz: 0.12 - 0.62 * k, le: 0.15 + 0.45 * k, rx: -0.5, rz: -0.12, re: 0.55 }, cabeca: { pitch: 0.25 * (1 - k) - 0.05 * k, yaw: 0.45 * k }, expr: { smile: 0.1 + 0.25 * k, triste: 0.55 * (1 - k) } });
+      is.pose(t, { andar: 1, fase: d / 1.9 + 0.35, lean: 0.1, bracos: isBr, cabeca: { pitch: -0.3, yaw: -0.5 }, expr: { smile: 0.2 } });
     }
     if (modo === "altar") {
       // o filho deitado no altar; Abraão com a faca erguida; o anjo de luz segura as mãos dele; depois ele abaixa e vê o carneiro
@@ -260,21 +267,21 @@ export function monte(THREE, kit, modo) {
     }
     if (modo === "jornada") {
       // passada NORMAL: 1,9 m/s de cena (o Abraão ≈ 0,75 ciclo/s; o filho, de perna mais curta, ≈ 0,95 ciclo/s)
-      const V = 1.9, D0 = 3;
+      const V = 2.5, D0 = 3;
       const tP = M.pergunta ?? 1e9, tR = M.responde ?? 1e9;
-      const fator = (x) => 1 - sm(tP - 0.5, tP + 0.3, x) * (1 - sm(tR + 0.5, tR + 1.3, x));   // param na pergunta e voltam a andar depois da resposta
+      const fator = (x) => 1 - sm(tP - 0.5, tP + 0.3, x);   // param na pergunta (o pai responde parado, com a mão no ombro do filho)
       let d = D0; for (let x = C0.inicio; x < t; x += 0.05) d += V * 0.05 * fator(Math.min(t, x + 0.025));
       const k = fator(t);
       const ang = rumo(d), Pa = naDistancia(d), dir = v3(Math.cos(ang), 0, -Math.sin(ang));
       ab.root.position.set(Pa.x, alturaMonte(Pa.x, Pa.z) + 0.02, Pa.z); ab.root.rotation.set(0, ang, 0);
       const Pi = naDistancia(d + 0.25), ip = v3(Pi.x, 0, Pi.z).addScaledVector(dir, 1.25);
       is.root.position.set(ip.x, alturaMonte(ip.x, ip.z) + 0.02, ip.z); is.root.rotation.set(0, ang, 0);
-      const pg = sm(tP - 0.5, tP + 0.1, t) * (1 - sm(tR + 1.0, tR + 1.8, t)), rs = sm(tR - 0.3, tR + 0.5, t);
+      const pg = sm(tP - 0.5, tP + 0.1, t), rs = sm(tR - 0.3, tR + 0.5, t);
       const olhaLonge = sm((M.altar ?? 1e9) - 0.3, (M.altar ?? 1e9) + 0.4, t) * (1 - sm((M.dias ?? 1e9) - 0.2, (M.dias ?? 1e9) + 0.6, t));
-      ab.pose(t, { andar: k, fase: d / 2.6, lean: 0.05 * k,
+      ab.pose(t, { andar: k, fase: d / 2.4, lean: 0.05 * k,
         bracos: { lx: -0.15 - 0.55 * rs, lz: 0.12 - 0.62 * rs, le: 0.15 + 0.45 * rs, rx: -0.5, rz: -0.12, re: 0.55 },
         cabeca: { pitch: 0.06 - 0.2 * olhaLonge + 0.18 * rs, yaw: 0.6 * rs + 0.25 * pg }, expr: { smile: 0.1 + 0.25 * rs, triste: 0.3 * (1 - rs) } });
-      is.pose(t, { andar: k, fase: d / 2.0 + 0.35, lean: 0.1 * k,
+      is.pose(t, { andar: k, fase: d / 1.9 + 0.35, lean: 0.1 * k,
         bracos: { lx: -0.6, lz: 0.2, le: 1.0, rx: -0.6, rz: -0.2, re: 1.0 },
         cabeca: { pitch: -0.45 * pg - 0.12 * olhaLonge + Math.sin(t * 0.7) * 0.03, yaw: -0.75 * pg + Math.sin(t * 0.45) * 0.2 * (1 - pg) }, expr: { smile: 0.25 - 0.2 * pg + 0.15 * rs, triste: 0.15 * pg } });
       cajado.visible = true; faca.visible = false; anjo.visible = false;
@@ -305,8 +312,10 @@ export function monte(THREE, kit, modo) {
     if (modo === "jornada") {
       const tA = M.altar ?? inicio + 3, tDi = M.dias ?? inicio + 5, tP = M.pergunta ?? inicio + (fim - inicio) * 0.6, tR = M.responde ?? inicio + (fim - inicio) * 0.8;
       // câmera e alvo no referencial do Abraão (z+ = pra onde ele anda, x+ = o lado do filho)
-      const parL = (offA, offB, alvoL, fov, alvoMundo) => (tt, u) => {
-        atualizar(tt); const ro = ab.root, q = new THREE.Quaternion().setFromAxisAngle(v3(0, 1, 0), ro.rotation.y);
+      // fixoEm: o ângulo da câmera fica preso ao rumo daquele instante (não gira quando a trilha faz a curva)
+      const parL = (offA, offB, alvoL, fov, alvoMundo, fixoEm) => (tt, u) => {
+        let rumoF = null; if (fixoEm != null) { atualizar(fixoEm); rumoF = ab.root.rotation.y; }
+        atualizar(tt); const ro = ab.root, q = new THREE.Quaternion().setFromAxisAngle(v3(0, 1, 0), rumoF ?? ro.rotation.y);
         const pos = ro.position.clone().add(v3(...offA).lerp(v3(...offB), u).applyQuaternion(q)); pos.y = Math.max(pos.y, alturaMonte(pos.x, pos.z) + 2.2);
         const alvo = alvoMundo ? alvoMundo.clone() : ro.position.clone().add(v3(...alvoL).applyQuaternion(q));
         return { pos, alvo, fov };
@@ -315,8 +324,8 @@ export function monte(THREE, kit, modo) {
         { inicio, fim: tA - 0.1, fn: parL([-6.6, 3.2, 8.2], [-6.0, 3.1, 7.2], [0.6, 2.5, 0.6], 40) },                    // 3/4 de frente: os dois andando lado a lado, passada calma
         { inicio: tA - 0.1, fim: tDi - 0.1, fn: parL([-1.8, 9.0, -9.0], [-1.6, 9.4, -10.0], null, 30, v3(TOPO[0] + 1.2, 16.2, TOPO[2] + 0.8)) }, // por trás deles: o monte lá longe
         { inicio: tDi - 0.1, fim: tP - 0.4, fn: parL([-17, 7.5, 7], [-16, 7, 4], [0.6, 2.8, 0], 46) },                    // três dias: o céu girando, eles seguindo
-        { inicio: tP - 0.4, fim: tR - 0.3, fn: parL([3.9, 2.7, 7.8], [3.6, 2.7, 7.2], [0.9, 2.9, 0.2], 42) },            // o filho pergunta, olhando pro pai
-        { inicio: tR - 0.3, fim, fn: parL([3.2, 3.8, 7.4], [3.0, 3.8, 8.2], [0.3, 3.3, 0], 42) },                       // "God will provide." (e voltam a andar)
+        { inicio: tP - 0.4, fim: tR - 0.3, fn: parL([6.0, 2.6, 3.4], [5.4, 2.6, 3.0], [0.9, 2.8, 0.3], 42) },            // o filho pergunta, olhando pro pai
+        { inicio: tR - 0.3, fim, fn: parL([7.2, 5.4, 5.4], [6.8, 5.3, 6.0], [0.5, 2.9, 0.3], 42, null, tR) },                       // "God will provide." (e voltam a andar)
       ].filter((p) => p.fim > p.inicio + 0.2);
     }
     if (modo === "caminho3") {
