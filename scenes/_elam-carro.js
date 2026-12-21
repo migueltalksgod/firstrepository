@@ -172,7 +172,7 @@ export function livro(THREE, { itens = ITENS, autor = "Elam", capa1 = "#c8452e",
   let ultimo = -1;
   function pagina(k13, ate = 13, n14 = 0) {
     // k13: 0..1 quanto do item 13 já foi escrito
-    const chave = Math.round(k13 * 40) + ate * 100 + Math.round(n14 * 10) * 10000;
+    const chave = Math.round(itens[12].length * k13) + ate * 100 + Math.round(item14.length * n14) * 10000; // (v4) redesenha a cada LETRA (antes a última letra podia ficar de fora)
     if (chave === ultimo) return; ultimo = chave;
     pg.fillStyle = "#fffaf0"; pg.fillRect(0, 0, 512, 680);
     pg.strokeStyle = "#a8c8e8"; pg.lineWidth = 2;
