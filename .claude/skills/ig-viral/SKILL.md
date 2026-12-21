@@ -171,7 +171,7 @@ YOUR VERSION
   ...
 ```
 
-Write the swipe file to `instagram/swipe.md` (na raiz do projeto; `instagram/` é só um atalho para ela). `/ig-reel` and
+Write the swipe file to `instagram/swipe.md` (pasta `instagram/` na raiz do projeto). `/ig-reel` and
 `/ig-plan` both read it, which is the point: after this runs once, the rest of
 the pack is working from the user's own evidence instead of from defaults.
 
