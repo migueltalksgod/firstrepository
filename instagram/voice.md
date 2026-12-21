@@ -245,6 +245,17 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
   opinião; algo no vídeo que faça a pessoa querer RESPONDER (a pergunta do Elam é a pergunta dela); vídeos ≤ 2 min; falas de Deus
   curtas no meio (≤ ~8 s cada); a 1ª frase e o 1º quadro precisam prender (meta < 20% de saída).
 
+- **Vídeo 2 "O farol"** (ansiedade, lista "What could go wrong"; 2min18; postado 21/dez): a MAIOR queda depois do início é entre
+  **14 e 16 s**, quando o Elam abre a lista e começa a ler os itens. Leitura do usuário: o subconsciente pensa "ele vai ler um por
+  um? São 13! Vai demorar" e a pessoa pula. Na tela, a lista inteira (13 linhas) ficou ~12 s num só plano, o que reforça "vai demorar".
+- 🔴 Regras que saem daqui (usuário, 21/dez — valem para TODOS os roteiros e cenas):
+  - **Nada que PAREÇA longo.** Nunca começar uma enumeração (lista, passos, motivos) que dê a sensação de que vai ser lida inteira.
+    No máximo 1 ou 2 itens, ditos rápido, e já pular para o item absurdo/engraçado ou para a virada ("…e agora: o acampamento pega fogo").
+  - Se aparecer uma lista/texto na tela, mostrar só um pedaço (3–4 linhas, com o NÚMERO grande do item atual em destaque) e a câmera
+    andando; nunca a página inteira parada por muitos segundos.
+  - Nenhum plano de texto/objeto parado > ~4 s; nada no começo do vídeo (até ~20 s) que soe como "preparação" antes da graça.
+  - A pergunta mental do público precisa ser "e aí, o que acontece?", nunca "quanto falta?".
+
 ## Proof I can use
 
 The skills never invent numbers. The Instagram account is brand new: no posts, no
