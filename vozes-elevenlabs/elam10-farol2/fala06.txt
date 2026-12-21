@@ -1,1 +1,1 @@
-{"texto":"[short, deep, low laugh, calm and unexcited] Hah hah hah. [warmly] Son. [short pause] [clear, normal speaking voice] Look at the car's headlights.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[chuckles softly] [tenderly] Son. [short pause] Look at the car's headlights.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
