@@ -289,6 +289,12 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
   - **Humor curto** a cada ~20 s (retém o meio) e **um mistério plantado cedo** que só se resolve no fim (mantém ≥ 40% na metade).
   - Nada de pedir compartilhamento ou comentário. O motivo nasce do conteúdo.
 
+- 🔴 **PREMISSA NO 1º SEGUNDO (22/dez, princípio do usuário tirado de um canal viral de Roblox, fora do nicho)**: o vídeo viraliza
+  quando quem chega entende em 1–2 s O QUE vai assistir e tem motivo para querer ver o final ("uma criança se achando a protagonista"
+  → quero ver o que acontece). O vídeo dela que NÃO viralizou demorou 6–8 s comentando coisas soltas antes de dizer a premissa.
+  Regra para o Elam: a 1ª fala entrega a premissa inteira (quem ele é naquele momento + o que está acontecendo + a tensão), em
+  forma de pergunta a Deus; a dúvida que fica é "o que vai acontecer?", resolvida só no final. Nada de preparação antes.
+
 ## Proof I can use
 
 The skills never invent numbers. The Instagram account is brand new: no posts, no

@@ -1,4 +1,4 @@
-# Elam 09 — Depressão: "Ninguém percebe que eu não tô bem" (v3, 22/dez/2026)
+# Elam 09 — Depressão: "Ninguém percebe que eu não tô bem" (v4, 22/dez/2026: premissa inteira na 1ª fala)
 Metas (usuário): saída no início < 20%, ≥ 40% na metade, compartilhamento ≥ 3% (sem CTA).
 Modelo: fórmula "plantar e colher" do Nilo (pedido de criança que esconde a dor → Deus entra na brincadeira → verdade dita pelo
 nome → história bíblica curta → objeto plantado no começo que volta no fim). Nenhuma frase, objeto ou personagem do Nilo.
@@ -9,10 +9,12 @@ Sons: toc-toc-toc (abre o vídeo), cliques de câmera nas fotos, cobertor, grilo
 
 ## Roteiro (EN)
 [toc-toc-toc]
-Elam: Dad, if I pretend I'm asleep, she'll give up, right?
-God: Three knocks. Three fake snores. And she's not leaving. She brought something.
+Elam: Dad… I smiled in all fourteen photos today. So how does she know I'm not okay?
+God: Mothers don't look at the smile. They look at the eyes. And she brought something.
+Elam: If I pretend I'm asleep, she'll give up, right?
+God: Three knocks. Three fake snores. Real snoring doesn't sound like "zzz."
 Elam: I just don't want her to see me like this.
-God: Like the boy who smiled in all fourteen photos today?
+God: Like the boy who smiled for every camera at the party?
 Elam: That was so nobody would ask. I sleep, I wake up tired… and I don't even have a reason.
 God: It's not a reason. It's weight. It's not laziness, and it's not weak faith. Sometimes the heart gets sick, just like the body.
 Elam: Did anyone who loved You ever feel like this?
