@@ -209,7 +209,8 @@ falas.forEach((f) => {
     let [nomeM, palM] = marcoTx.split("@").map((x) => x.trim()); let tM = f.inicio;
     if (palM) {
       const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palM));
+      const [palMB, nOcM] = palM.split("#"); let ocM = parseInt(nOcM || "1"); // "@Palavra#2" = 2ª ocorrência
+      const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palMB) && --ocM === 0);
       if (w) tM = f.inicio + w.inicio - f.corte - 0.04; else log(`⚠ palavra "${palM}" não encontrada na ${f.id}; o marco fica no começo da fala`);
     }
     marcos[nomeM] = +tM.toFixed(3);

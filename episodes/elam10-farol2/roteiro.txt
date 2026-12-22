@@ -90,15 +90,15 @@ Elam (curioso): Like a muscle?
 
 # os discípulos no barco (maior) na tempestade, Jesus no barco o tempo todo
 [cena2: elam-barco2 @Once]
-[acao: jesus @I]
-Deus: (risos) Like a muscle. Once, My disciples were in a boat in a terrible storm. They were terrified… and I was in that boat with them the whole time.
+[acao: jesus @Jesus#2]
+Deus: (risos) Like a muscle. Once, Jesus' disciples were in a boat in a terrible storm. They were terrified… and Jesus was in that boat with them the whole time.
 
 [cena: elam-carro]
-Elam (surpresa): They were scared with You right there?!
+Elam (surpresa): They were scared with Jesus right there?!
 
 [cena: elam-barco2]
 [acao: jesus2 @who; calma @After]
-Deus: They were looking at the size of the waves, not at who was in the boat. After that night, they trusted Me more and worried less.
+Deus: They were looking at the size of the waves, not at who was in the boat. After that night, they trusted Him more and worried less.
 
 [cena: elam-carro]
 Elam (preocupacao): But what if one day I'm in the storm… and You forget about me?

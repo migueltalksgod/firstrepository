@@ -1,1 +1,1 @@
-{"texto":"[surprised] They were scared with You right there?!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[surprised] They were scared with Jesus right there?!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

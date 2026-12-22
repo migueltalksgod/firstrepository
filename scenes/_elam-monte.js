@@ -235,7 +235,7 @@ export function monte(THREE, kit, modo) {
       // (posição pela distância, o passo acompanha o chão): devagar e preocupados antes, passo normal depois de "trusted"
       const tC = M.confia ?? C0.inicio + D * 0.5, k = sm(tC - 0.2, tC + 0.6, t);
       const vel = (x) => 1.3 + 1.2 * sm(tC - 0.2, tC + 0.6, x);
-      let d = SEGS[4].d0; for (let x = C0.inicio; x < t; x += 0.05) d += vel(Math.min(t, x + 0.025)) * 0.05;
+      let d = SEGS[4].d0; for (let x = C0.inicio; x < t; x += 0.05) { const h = Math.min(0.05, t - x); d += vel(x + h / 2) * h; }
       const ang = rumo(d), Pa = naDistancia(d), dir = v3(Math.cos(ang), 0, -Math.sin(ang));
       ab.root.position.set(Pa.x, alturaMonte(Pa.x, Pa.z) + 0.02, Pa.z); ab.root.rotation.set(0, ang, 0);
       const Pi = naDistancia(d + 0.25), ip = v3(Pi.x, 0, Pi.z).addScaledVector(dir, 1.25);
@@ -270,7 +270,7 @@ export function monte(THREE, kit, modo) {
       const V = 2.5, D0 = 3;
       const tP = M.pergunta ?? 1e9, tR = M.responde ?? 1e9;
       const fator = (x) => 1 - sm(tP - 0.5, tP + 0.3, x);   // param na pergunta (o pai responde parado, com a mão no ombro do filho)
-      let d = D0; for (let x = C0.inicio; x < t; x += 0.05) d += V * 0.05 * fator(Math.min(t, x + 0.025));
+      let d = D0; for (let x = C0.inicio; x < t; x += 0.05) { const h = Math.min(0.05, t - x); d += V * h * fator(x + h / 2); } // (passo parcial no fim: movimento contínuo, sem solavanco)
       const k = fator(t);
       const ang = rumo(d), Pa = naDistancia(d), dir = v3(Math.cos(ang), 0, -Math.sin(ang));
       ab.root.position.set(Pa.x, alturaMonte(Pa.x, Pa.z) + 0.02, Pa.z); ab.root.rotation.set(0, ang, 0);

@@ -1,1 +1,1 @@
-{"texto":"[calmly] [reassuring] They were looking at the size of the waves, not at who was in the boat. [short pause] [warmly] After that night, they trusted Me more and worried less.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[calmly] [reassuring] They were looking at the size of the waves, not at who was in the boat. [short pause] [warmly] After that night, they trusted Him more and worried less.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
