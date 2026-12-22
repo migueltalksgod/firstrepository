@@ -211,6 +211,7 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     destruiria todo mundo junto (todos têm algo ruim no coração); por isso vai chamando as pessoas: "tem muita gente que Eu ainda
     estou esperando voltar". Ele é próximo, fala simples como qualquer pessoa conversaria, mas em toda fala Se posiciona como Deus.
     O Elam pergunta; Deus responde.
+    🔴🔴 **(23/dez, PREVALECE) Exemplos com Jesus**: Deus (a voz do Pai, que o Elam chama de "Dad") fala de Jesus na 3ª pessoa: "Jesus" ou "Meu Filho". NUNCA "Eu estava no barco" (o Pai e o Filho não podem soar como a mesma pessoa; americanos notam). A regra abaixo fica só como histórico.
     🔴 **Jesus é Deus (20/dez, regra do usuário)**: em alguns vídeos, quando a história é de Jesus, Deus fala em 1ª pessoa, porque
     Ele é Jesus: "Eu estava lá e chamei o Lázaro pra fora do túmulo", "Na noite antes da cruz, Eu fui orar num jardim". Nos outros,
     pode continuar "Jesus fez…". Quando Deus fala como Jesus, ao mencionar a oração de Jesus ao Pai, use "orei ao Pai" / "um anjo veio
