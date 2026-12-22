@@ -1,0 +1,41 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    },
+    "deus": {
+      "estabilidade": 0.55,
+      "similaridade": 0.9,
+      "voice_id": "GCgFky6Q3DxI6fjURGvx"
+    }
+  },
+  "fala01": "[thoughtful] [a little tired] Dad… why do I keep reliving something that's already over?",
+  "fala02": "[warmly] [like a merciful, loving father] The lunch lady said, \"Enjoy your lunch.\" And you said… \"You too.\"",
+  "fala03": "[embarrassed] [a little frustrated] She wasn't even eating, Dad! She works there!",
+  "fala04": "[chuckles softly] I know. You've gone back to that lunch line forty-one times in your head, each time with a better answer. [short pause] In one of them, you did finger guns.",
+  "fala05": "[sheepishly] That was the worst one. [short pause] But why can't my mind get out of there?",
+  "fala06": "[warmly] Because you look at that moment with your eyes. [short pause] I look at it with Mine.",
+  "fala07": "[curious] And what do You see?",
+  "fala08": "[tenderly] You see something embarrassing. [short pause] I see a boy who was kind to someone almost nobody notices.",
+  "fala09": "[hesitant] But it didn't go the way I wanted.",
+  "fala10": "[with gentle, confident strength] I didn't give you yesterday to fix, son. [short pause] Yesterday, you hand over to Me, just like you do with tomorrow. [short pause] Today, you live.",
+  "fala11": "[a little worried] But what if everyone in line remembers it?",
+  "fala12": "[chuckles softly] Everyone in that line was busy reliving a moment of their own. [short pause] Just like you.",
+  "fala13": "[surprised] So everybody does this?",
+  "fala14": "[warmly] They do. Even one of Jesus' disciples. [short pause] Peter had a moment he could have relived his whole life. The night Jesus was arrested, by a fire, he said three times, \"I don't know the man.\" [short pause] And when he realized what he'd said… he went out and wept bitterly.",
+  "fala15": "[curious] And then?",
+  "fala16": "[warmly] Days later, early in the morning, Jesus, alive, was on the beach with fish and bread on a fire… just like the one Peter had stood by that night. [short pause] And He called His disciples: \"Come and eat.\"",
+  "fala17": "[amazed] Just like it?!",
+  "fala18": "[chuckles softly] Yes. And He asked Peter three times, \"Do you love Me?\" [short pause] One for each sentence from that night. [short pause] And He ended with, \"Follow Me.\"",
+  "fala19": "[tenderly] Peter could have stayed stuck at that fire forever. [short pause] Jesus lit another one just to get him out.",
+  "fala20": "[thoughtful] [honest] He didn't want Peter looking back. He wanted Peter walking with Him.",
+  "fala21": "[warmly] [like a merciful, loving father] That's what I want for you, Elam. [short pause] I don't know you by the most awkward moment of your day. [with gentle, confident strength] I know you as the son I call by name.",
+  "fala22": "[curious] What about the lunch lady?",
+  "fala23": "[chuckles softly] She went to the back of the kitchen and laughed by herself. It was her first smile today. [short pause] [tenderly] This morning, she had cried in her car before walking in.",
+  "fala24": "[surprised] Because of my \"you too\"?!",
+  "fala25": "[tenderly] Nobody had wished her anything today. You did. [short pause] [with gentle, confident strength] I just made sure it reached her.",
+  "fala26": "[warmly] [like a merciful, loving father] You keep going back to what happened. [short pause] I keep going back to what I said about you the day I made you: [with gentle, confident strength] \"You are Mine.\""
+}

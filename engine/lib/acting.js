@@ -36,6 +36,8 @@ export const EXPRESSOES = {
   determinacao: { bLr: -0.25, bRr: -0.25, bLy: -0.02, bRy: -0.02, smile: -0.1 },
   paz: { happy: 1, smile: 0.6, bLy: 0.01, bRy: 0.01 },
   // (23/dez) Elam 11, final: olhos fechados em paz (sem sorriso) e depois o sorriso de olhos fechados
+  // (23/dez) Elam 12: careta 😬 de olhos fechados (vergonha do "you too")
+  el_careta: { eye: 0.0, smile: 0.15, open: 0.3, bocaQuad: 1, bLr: 0.25, bRr: 0.25, bLy: 0.03, bRy: 0.03, blush: 0.35 },
   el_olhos_fechados: { eye: 0.0, smile: 0.05, bLy: 0.0, bRy: 0.0 },
   el_fechados_sorri: { eye: 0.0, smile: 0.7, bLy: 0.02, bRy: 0.02 },
   vergonha: { bLr: 0.2, bRr: 0.2, blush: 1, smile: 0.2, eye: 0.85, nod: 0.06 },

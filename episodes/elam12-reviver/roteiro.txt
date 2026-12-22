@@ -1,0 +1,64 @@
+titulo: Why do I keep reliving it?
+idioma: en
+cenario: elam-balanco
+musica: assets/musica/musica-tema-suave.mp3
+gancho: I can't stop *reliving* it
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressao_inicial: pensativo
+expressao_final: comovido
+cauda: 4
+# Elam 12 (23/dez/2026): no balanço do quintal, fim de tarde, revivendo o "you too" que disse pra moça da cantina
+
+[camera: frGancho]
+Elam (pensativo): Dad, why do I keep reliving something that's already over?
+[cena: elam-cantina]
+[acao: careta @too]
+[som: prato @too +0.35]
+Deus: The lunch lady said, "Enjoy your lunch." And you said… "You too."
+[cena: elam-balanco]
+Elam (vergonha): She wasn't even eating, Dad! She works there!
+[cena: elam-cantina-replay]
+[acao: r1 @forty; r2 @better; r3 @finger]
+Deus: (risos) I know. You've gone back to that lunch line forty-one times in your head, each time with a better answer. In one of them, you did finger guns.
+[cena: elam-balanco]
+Elam (preocupacao): That was the worst one. But why can't my mind get out of there?
+Deus: Because you look at that moment with your eyes. I look at it with Mine.
+Elam (curioso): And what do You see?
+Deus: You see something embarrassing. I see a boy who was kind to someone almost nobody notices.
+Elam (tristeza): But it didn't go the way I wanted.
+Deus: I didn't give you yesterday to fix, son. Yesterday, you hand over to Me, just like you do with tomorrow. Today, you live.
+Elam (preocupacao): But what if everyone in line remembers it?
+Deus: (risos) Everyone in that line was busy reliving a moment of their own. Just like you.
+Elam (surpresa): So everybody does this?
+[cena: elam-fogueira]
+[acao: nega @three; chora @wept]
+[versiculo: Luke 22:62 | And Peter went out, and wept bitterly @wept]
+Deus: They do. Even one of Jesus' disciples. Peter had a moment he could have relived his whole life. The night Jesus was arrested, by a fire, he said three times, "I don't know the man." And when he realized what he'd said, he went out and wept bitterly.
+[cena: elam-balanco]
+Elam (curioso): And then?
+[cena: elam-praia]
+[acao: chama @Come]
+[versiculo: John 21:12 | Come and dine @Come]
+Deus: Days later, early in the morning, Jesus, alive, was on the beach with fish and bread on a fire just like the one Peter had stood by that night. And He called His disciples: "Come and eat."
+[cena: elam-balanco]
+Elam (surpresa): Just like it?!
+[cena: elam-praia2]
+[acao: pergunta @asked; segue @Follow]
+Deus: (risos) Yes. And He asked Peter three times, "Do you love Me?" One for each sentence from that night. And He ended with, "Follow Me."
+[acao: fogo @lit]
+Deus: Peter could have stayed stuck at that fire forever. Jesus lit another one just to get him out.
+[cena: elam-balanco]
+Elam (pensativo): He didn't want Peter looking back. He wanted Peter walking with Him.
+Deus: That's what I want for you, Elam. I don't know you by the most awkward moment of your day. I know you as the son I call by name.
+Elam (curioso): What about the lunch lady?
+[cena: elam-cozinha]
+Deus: (risos) She went to the back of the kitchen and laughed by herself. It was her first smile today. This morning, she had cried in her car before walking in.
+[cena: elam-balanco]
+Elam (surpresa): Because of my "you too"?!
+Deus: Nobody had wished her anything today. You did. I just made sure it reached her.
+[camera: frAfastar]
+[versiculo: Isaiah 43:1 | thou art mine @Mine]
+Deus: You keep going back to what happened. I keep going back to what I said about you the day I made you: "You are Mine."
