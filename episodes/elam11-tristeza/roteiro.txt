@@ -17,7 +17,6 @@ Elam (el_triste_seco): Dad, why do I get sad every time I lie down, when my day 
 [cena: elam-dia]
 [cena2: elam-apaga @When]
 [acao: apaga @lights; triste @sadness]
-[cena3: elam-quarto-azul @up]
 Deus: During the day there's noise, school, people. When the lights go out, the quiet comes, and the sadness that waited all day shows up.
 
 [cena2: elam-feed @look]

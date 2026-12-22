@@ -172,7 +172,7 @@ export function quartoLuz(THREE, kit, modo) {
     if (modo === "apaga") {
       const tA = (M.apaga ?? C0.inicio + 1.5), tS = (M.triste ?? C0.inicio + 3.5);
       const on = 1 - kit.smooth(tA, tA + 0.12, t); lampTeto.intensity = 9 * on; lampM.material.emissiveIntensity = 1.4 * on;
-      const nv = kit.smooth(tS - 0.3, tS + 1.6, t);
+      const nv = kit.smooth(tS - 0.3, tS + 1.6, t) * (1 - kit.smooth(tS + 2.6, tS + 4.6, t));   // a névoa chega e depois se desfaz devagar (sem corte brusco)
       nevoaT.forEach((sp, i) => { const u = sp.userData; sp.position.set(Math.cos(u.a + t * 0.15) * u.rr, u.y + Math.sin(t * 0.5 + i) * 0.15, -0.3 + Math.sin(u.a + t * 0.15) * u.rr * 0.8); sp.material.opacity = 0.55 * nv; });
       return { miguel: { visivel: true, pos: v3(...ELAM_QUARTO.pos), rot: ELAM_QUARTO.rot, pose: { bracos: V_TRISTE, lean: 0.12 + 0.06 * nv }, olhar: { yaw: 0, pitch: 0.15 * nv } } };
     }
@@ -190,7 +190,11 @@ export function quartoLuz(THREE, kit, modo) {
     return { miguel: { visivel: true, pos: v3(...ELAM_QUARTO.pos), rot: ELAM_QUARTO.rot, pose: { bracos: V_TRISTE, lean: 0.12 }, olhar: { yaw: 0, pitch: modo === "acorda" ? -0.35 * sorri : -0.1 } } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim };
-    if (modo === "apaga") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(3.0 - 1.0 * u, 4.4 - 0.4 * u, 5.2 - 0.6 * u), alvo: v3(0, 2.1, -0.3), fov: 46 }) }];   // do alto e de lado: a luz apaga, a tristeza chega
+    if (modo === "apaga") { const a = Math.max(inicio + 1, fim - 3.2); return [
+      { inicio, fim: a, fn: (tt, u) => ({ pos: v3(3.0 - 1.0 * u, 4.4 - 0.4 * u, 5.2 - 0.6 * u), alvo: v3(0, 2.1, -0.3), fov: 46 }) },   // do alto e de lado: a luz apaga, a tristeza chega
+      // contínuo: a câmera vem pela frente e DESCE até o tablet no colo dele, emendando na tela do feed
+      { inicio: a, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(0.6 - 0.6 * e, 3.6 + 1.8 * e, 5.4 - 3.3 * e), alvo: v3(0, 2.2 - 0.62 * e, -0.1 + 0.45 * e), fov: 46 - 25 * e }; } },
+    ]; }
     if (modo === "acorda") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.1, 2.6 + 0.5 * u, 5.6 - 0.9 * u), alvo: v3(0, 2.3 + 0.2 * u, -0.3), fov: 46 }) }];
     return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2 - 0.4 * u, 3.1, 8.6 - 1.2 * u), alvo: v3(0, 2.7, -0.2), fov: 50 }) }];
   }
