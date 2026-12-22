@@ -329,7 +329,7 @@ export function carroManha(THREE, kit) {
   // bancos
   car.add(em(rb(0.7, 0.18, 0.75, 0x4a3a34, 0.06), 0.05, 1.3, 0.45)); car.add(em(rb(0.15, 0.85, 0.75, 0x4a3a34, 0.06), -0.35, 1.7, 0.45));
   car.add(em(rb(0.7, 0.18, 0.75, 0x4a3a34, 0.06), 0.05, 1.3, -0.45)); car.add(em(rb(0.15, 0.85, 0.75, 0x4a3a34, 0.06), -0.35, 1.7, -0.45));
-  const volante = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.035, 8, 20), new THREE.MeshStandardMaterial({ color: 0x222222 })); volante.position.set(0.7, 1.5, 0.45); volante.rotation.y = Math.PI / 2; volante.rotation.x = 0; car.add(volante);
+  const volante = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.035, 8, 20), new THREE.MeshStandardMaterial({ color: 0x222222 })); volante.position.set(0.72, 1.3, 0.45); volante.rotation.z = 0; volante.rotation.y = Math.PI / 2; volante.rotation.x = 0.5; car.add(volante);
   const moca = criar(THREE, kit, "cantinaElam"); moca.root.scale.setScalar(0.5); car.add(moca.root);
   root.add(new THREE.HemisphereLight(0xe8eef8, 0x5a5a60, 1.1)); const l = new THREE.DirectionalLight(0xfff0dc, 1.6); l.position.set(6, 8, 8); l.castShadow = true; root.add(l);
   const dentro = new THREE.PointLight(0xffe8d0, 1.5, 3, 1.5); dentro.position.set(0, 2.2, 0.6); car.add(dentro);
