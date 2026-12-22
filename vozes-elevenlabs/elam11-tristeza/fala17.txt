@@ -1,0 +1,1 @@
+{"texto":"[sad] [honest] Like today. I smiled in the picture… and nobody noticed.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

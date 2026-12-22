@@ -1,0 +1,1 @@
+{"texto":"[a little confused] But nothing bad happened. And look, everyone here is happy… I should be too.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

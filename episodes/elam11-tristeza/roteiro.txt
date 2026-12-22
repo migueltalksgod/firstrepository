@@ -1,0 +1,66 @@
+titulo: Why am I sad if nothing happened?
+idioma: en
+cenario: elam-quarto-azul
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Why am I *sad* if nothing happened?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressao_inicial: tristeza
+expressao_final: comovido
+cauda: 4
+
+# Elam 11 (23/dez/2026): no quarto escuro e azul, sentado na cama com as pernas debaixo do cobertor, o tablet acendendo o rosto
+[camera: frGancho]
+Elam (el_triste_seco): Dad, why do I get sad every time I lie down, when my day was normal?
+Deus: During the day there's noise, school, people. When the lights go out, the quiet comes, and the sadness that waited all day shows up.
+
+[cena2: elam-feed @look]
+Elam (preocupacao): But nothing bad happened. And look, everyone here is happy… I should be too.
+Deus: You're comparing everyone's best photo of the day with your darkness. A lot of people smiling in those photos are lying in the dark right now, just like you.
+
+[cena: elam-quarto-azul]
+Elam (surpresa): Really?
+Deus: Really.
+Elam (tristeza): I feel ungrateful.
+Deus: Ungrateful is someone who doesn't see what they receive. You see all of it, and it still hurts.
+Elam (pensativo): But people who have You shouldn't be sad.
+Deus: Jesus was.
+[pausa: 0.9]
+Elam (surpresa): Jesus?!
+
+[cena: elam-jardim]
+[versiculo: Matthew 26:38 (KJV) | My soul is exceeding sorrowful @soul]
+Deus: One night, in a garden, He said: "My soul is exceeding sorrowful, even unto death." And He asked three disciples to stay awake with Him.
+Elam (curioso): Did they?
+[acao: dormem @asleep]
+Deus: (risos) They fell asleep. Three times.
+Elam (surpresa): Three times?!
+Deus: Three. They were right next to Him, and didn't notice how sad He was.
+
+[cena: elam-quarto-azul]
+Elam (tristeza): Like today. I smiled in the picture, and nobody noticed.
+[cena2: elam-jardim @angel]
+[acao: anjo @angel]
+Deus: Sometimes the people next to you are asleep too. But when no one stays awake, I send an angel. Jesus wasn't alone. And I won't leave you alone.
+
+[cena: elam-quarto-azul]
+Elam (pensativo): But Jesus had a reason to be sad. I don't have any.
+[cena: elam-lazaro]
+[acao: chora @wept]
+Deus: At a friend's tomb, Jesus knew He'd bring him back in just a few minutes. And He wept anyway. Sadness doesn't wait for a good reason.
+[cena: elam-jantar]
+[cena2: elam-bilhete @note]
+Deus: I keep waking people up to take care of you. At dinner, your mom asked twice if you were okay. Your dad left a note in your lunchbox.
+
+[cena: elam-quarto-azul]
+Deus: And sometimes, the one I wake up is you.
+Elam (surpresa): Me?
+Deus: Yes. Tomorrow, text Lily. She smiles too much in photos too.
+[cena: elam-feed-lily]
+Elam (pensativo): I never noticed.
+Deus: Because you were looking at the screen. But I see your heart. And Lily's.
+[cena: elam-jardim-final]
+[acao: chega @screens]
+Deus: Now go to sleep, both of you. Turn off the screens. From here on, I've got it. I stay awake for both of you, and I never sleep.

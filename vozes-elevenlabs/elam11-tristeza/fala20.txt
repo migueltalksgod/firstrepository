@@ -1,0 +1,1 @@
+{"texto":"[warmly] At a friend's tomb, Jesus knew He'd bring him back in just a few minutes. [short pause] And He wept anyway. [tenderly] Sadness doesn't wait for a good reason.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

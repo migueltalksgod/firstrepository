@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] But people who have You shouldn't be sad.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

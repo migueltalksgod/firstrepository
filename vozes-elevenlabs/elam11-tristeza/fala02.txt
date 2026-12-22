@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] During the day there's noise, school, people. [short pause] When the lights go out, the quiet comes… and the sadness that waited all day shows up.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

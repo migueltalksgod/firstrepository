@@ -74,6 +74,8 @@ export const EXPRESSOES = {
   // pose em "V" (braços pra frente, mãos juntas no colo) olhando pra baixo — referência enviada pelo usuário
   el_baixo: { nod: 0.28, eye: 0.82, bLr: 0.08, bRr: 0.08, smile: -0.05, mouthW: 0.75, olhoY: -0.03 },
   // triste do Elam: olhos lacrimejados, cabeça baixa (os braços em V e ombros pra frente vêm do gesto)
+  // (23/dez, Elam 11) triste SEM lágrimas: sobrancelhas e rosto tristes, braços em V
+  el_triste_seco: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, nod: 0.2, onda: 0.4, olhoY: -0.02 },
   el_triste: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, tear: 0.45, shine: 0.5, nod: 0.24, onda: 0.4, olhoY: -0.02 },
   // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
@@ -213,7 +215,7 @@ export const GESTO_DA_EXPRESSAO = {
   curioso: "explicar", surpresa: "surpresa", espanto: "surpresa", esperto: "esperto",
   pensativo: "queixo", lembrando: "queixo", risada: "rir", medo: "medo", assustado: "medo",
   confuso: "encolher", vergonha: "peito",
-  emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", el_baixo: "el_v", el_triste: "el_v_triste", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
+  emburrado: "cruzados", desconfiado: "cruzados", el_vantagem: "cruzados", el_vergonha: "encolher", el_baixo: "el_v", el_triste: "el_v_triste", el_triste_seco: "el_v_triste", indignado: "protesto", duvida: "cocar", admirado: "surpresa",
 };
 // (14/dez) o Elam nunca levanta os DOIS braços lá em cima: espanto/uau = um braço + corpo pra trás
 export const ELAM_GESTO = { surpresa: "el_espanto", medo: "el_espanto", el_vitoria: "el_vitoria1", el_cabeca: "el_espanto", el_preguica: "repouso", abrir: "el_espanto", cocar: "el_pergunta" }; // coçar a cabeça some atrás da cabeça grande

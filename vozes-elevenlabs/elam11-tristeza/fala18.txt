@@ -1,0 +1,1 @@
+{"texto":"[tenderly] Sometimes the people next to you are asleep too. [short pause] [with gentle, confident strength] But when no one stays awake, I send an angel. Jesus wasn't alone. [short pause] And I won't leave you alone.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

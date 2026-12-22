@@ -1,0 +1,1 @@
+{"texto":"[warmly] Yes. [short pause] Tomorrow, text Lily. She smiles too much in photos too.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
