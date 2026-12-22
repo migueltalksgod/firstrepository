@@ -1,4 +1,4 @@
-# Elam 12: "Dad, why do I keep reliving something that's already over?" (ansiedade / ruminação) — roteiro v3 em PORTUGUÊS
+# Elam 12: "Dad, why do I keep reliving something that's already over?" (ansiedade / ruminação) — roteiro v4 em PORTUGUÊS
 
 (23/dez) O nº 3 "cérebro que não desliga" foi ADIADO pelo usuário. Este é o nº 6 da fila.
 v2 (pedidos do usuário): o foco é REVIVER na cabeça algo que JÁ ACONTECEU (não "repetir o que falei"); mais falas de Deus
@@ -16,14 +16,14 @@ Final: Isaías 43:1 (KJV) "thou art mine".
 **Elam (balançando devagar, olhando o nada):** Pai, por que eu fico revivendo na cabeça uma coisa que já passou?
 
 **Deus:** A moça da cantina disse "bom lanche". E você respondeu: "pra você também".
-*(replay no balão: ela entrega a bandeja; ele sorri "pra você também!"; ela pisca, confusa)*
+*(replay no balão: ela entrega a bandeja; ele sorri "pra você também!"; ela pisca, confusa. No fim da fala de Deus: o Elam faz a careta 😬 de olhos fechados, com o som de prato)*
 
 **Elam:** Ela nem ia lanchar, Pai! Ela trabalha lá!
 
 **Deus (risinho):** Eu sei. Você já voltou naquela cantina quarenta e uma vezes na sua cabeça, cada vez com uma resposta diferente que teria sido melhor. Numa delas você fez arminha de dedo.
 *(rebobina: "obrigado!"… rebobina: joinha… rebobina: arminha de dedo)*
 
-**Elam (morrendo de vergonha):** Essa foi a pior. E por que a minha cabeça não consegue sair de lá?
+**Elam (morrendo de vergonha):** Essa foi a pior. Mas por que a minha cabeça não consegue sair de lá?
 
 **Deus:** Porque você olha pra essa cena com os seus olhos. Eu olho com os Meus.
 
@@ -31,29 +31,27 @@ Final: Isaías 43:1 (KJV) "thou art mine".
 
 **Deus:** Você vê um vexame. Eu vejo um menino que tratou bem alguém que quase ninguém nota.
 
-**Elam:** Mas eu continuo voltando lá pra ver se dá pra arrumar.
+**Elam:** Mas aquilo não saiu como eu queria.
 
 **Deus (com autoridade):** Eu não te dei o ontem pra você consertar, filho. O ontem você entrega pra Mim, assim como faz com o amanhã. O hoje, você vive.
 
 **Elam:** Mas e se todo mundo da fila lembrar disso?
 
-**Deus (risinho):** Filho, cada um naquela fila estava ocupado revivendo a própria cena.
+**Deus (risinho):** Cada um naquela fila estava ocupado revivendo uma cena própria, igual você.
 
 **Elam:** Então todo mundo faz isso?
 
-**Deus:** Faz. Até um dos discípulos de Jesus. Pedro tinha uma cena pra reviver a vida inteira: na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem."
+**Deus:** Faz. Até um dos discípulos de Jesus. Pedro tinha uma cena pra reviver a vida inteira: na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem." E, quando percebeu o que tinha dito, saiu de lá e chorou amargamente.
 *(cena: noite, pátio, Pedro de capuz perto da fogueira de brasas, uma serva aponta; ele nega com a mão)*
 
 **Elam:** E aí?
-
-**Deus:** Ele chorou.
 
 **Deus:** Dias depois, de manhã cedo, Jesus, vivo, estava na praia com peixe e pão assando numa fogueira igualzinha àquela em que Pedro estava naquela noite. E chamou os discípulos: "Venham comer."
 *(cena: amanhecer na praia, peixe e pão na brasa, Jesus chamando; Pedro chega molhado do mar)*
 
 **Elam:** Igualzinha?!
 
-**Deus:** E perguntou três vezes pro Pedro: "Você Me ama?" Uma pra cada frase daquela noite. E terminou com: "Segue-Me."
+**Deus (risinho):** Sim. E ele perguntou três vezes pro Pedro: "Você Me ama?" Uma pra cada frase daquela noite. E terminou com: "Segue-Me."
 
 **Deus:** Pedro poderia ter ficado preso naquela fogueira pra sempre. Jesus acendeu outra só pra tirar ele de lá.
 
