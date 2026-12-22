@@ -20,7 +20,7 @@ Final: Isaías 43:1 (KJV) "thou art mine".
 
 **Elam:** Ela nem ia lanchar, Pai! Ela trabalha lá!
 
-**Deus (risinho):** Eu sei. Você já voltou nessa cena quarenta e uma vezes. Numa delas você fez arminha de dedo.
+**Deus (risinho):** Eu sei. Você já voltou naquela cantina quarenta e uma vezes na sua cabeça, cada vez com uma resposta diferente que teria sido melhor. Numa delas você fez arminha de dedo.
 *(rebobina: "obrigado!"… rebobina: joinha… rebobina: arminha de dedo)*
 
 **Elam:** Essa foi a pior. Mas por que a minha cabeça não sai de lá?
