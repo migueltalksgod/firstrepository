@@ -11,7 +11,7 @@ Bíblia (conferida): Mt 26:38 e 26:40-45; Lc 22:43; Jo 11:11 e 11:35; Sl 121:4 (
 Pesquisa v5: 39% dos jovens adultos dos EUA dizem se sentir tristes/deprimidos com frequência (Barna/World Vision, o maior índice entre os países); em algumas igrejas a depressão é vista como falta de fé; as pessoas compartilham conteúdo de saúde mental por comunidade ("você não está sozinho") e para combater o estigma.
 Deus fala de Jesus em 3ª pessoa ("Meu Filho, Jesus").
 
-## Roteiro em PT (para aprovar) — v11 (ajustes finais do usuário)
+## Roteiro em PT (para aprovar) — v12 (aprovação final)
 Elam: Pai, por que eu fico triste toda vez que eu deito, sendo que meu dia foi normal?
 Deus: De dia tem barulho, escola, gente. Quando a luz apaga, chega o silêncio, e a tristeza que esperou o dia inteiro aparece.
 Elam: Mas não aconteceu nada de ruim. E olha, todo mundo aqui tá feliz… eu devia estar também.
@@ -36,10 +36,10 @@ Deus: No túmulo de um amigo, Jesus sabia que em poucos minutos ia trazer ele de
 [cena: o bilhete na lancheira, só escrito: "I'm proud of you, son." (em PT: "Tenho orgulho de você, filho.")]
 Deus: E às vezes quem Eu acordo é você.
 Elam: Eu?
-Deus: Amanhã, manda uma mensagem pra Lily. Ela também sorri demais nas fotos.
+Deus: É. Amanhã, manda uma mensagem pra Lily. Ela também sorri demais nas fotos.
 Elam: Eu nunca reparei.
 [cena: no feed do tablet, a foto da Lily sorrindo]
-Deus: Porque você tava olhando pra tela. Eu vejo o seu coração, Elam. E o da Lily. Não o sorriso da foto.
+Deus: Porque você tava olhando pra tela. Eu vejo o seu coração, Elam. E o da Lily.
 [sem fala: ele desliga o tablet; o quarto fica no escuro calmo, só a respiração dele]
 
 ~330 palavras ≈ 2 min.
