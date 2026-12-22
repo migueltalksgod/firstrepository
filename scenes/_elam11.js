@@ -120,7 +120,7 @@ export function outros(THREE, kit) {
       const m1 = p.bracos[0].segura.getWorldPosition(new THREE.Vector3()), m2 = p.bracos[1].segura.getWorldPosition(new THREE.Vector3());
       const larg = m1.distanceTo(m2); const meio = m1.clone().add(m2).multiplyScalar(0.5); tela.position.copy(meio).add(new THREE.Vector3(0, 0.06, 0));
       tela.scale.setScalar(Math.max(0.3, larg * 0.98));   // a largura do tablet = a distância entre as mãos (as duas mãos encostam nas bordas)
-      tela.rotation.set(-0.95, 0.15, 0); // deitado nas mãos, tela virada pra cima, igual ao tablet do Elam 
+      const cab = p.cabeca.getWorldPosition(new THREE.Vector3()); tela.lookAt(cab); // a tela virada SÓ pra pessoa (de fora vemos as costas e o brilho), igual ao tablet do Elam 
       luz.position.copy(tela.position).add(new THREE.Vector3(0, 0.3, 0.35)); luz.intensity = 4 + Math.sin(t * 3 + i) * 0.4;
     });
     return { miguel: { visivel: false } };

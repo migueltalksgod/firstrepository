@@ -82,9 +82,19 @@ export function jardim(THREE, kit, modo) {
       jesus.root.position.set(0, -0.55, -1.0); jesus.root.rotation.set(0, 0, 0);
       // Jesus orando VIVO: alterna entre a cabeça baixa com as mãos na pedra e o rosto erguido ao céu com um braço estendido,
       // o corpo balança na angústia; quando o anjo chega, Ele olha pra ele e se fortalece
-      const fase = (t * 0.22) % 1, ergue = (1 - chega) * kit.smooth(0.35, 0.5, fase) * (1 - kit.smooth(0.8, 0.95, fase));
-      const balanco = Math.sin(t * 1.3) * 0.06 + Math.sin(t * 7) * 0.008 * (1 - chega);
-      jesus.pose(t, { lean: 0.32 - 0.22 * ergue + balanco, bracos: { lx: -1.25 - 0.9 * ergue, lz: 0.25 + 0.25 * ergue, le: 0.5 - 0.3 * ergue, rx: -1.25 + 0.3 * chega, rz: -0.25, re: 0.5 }, cabeca: { pitch: 0.2 - 0.25 * chega - 0.75 * ergue + Math.sin(t * 0.8) * 0.03, yaw: -0.4 * chega + 0.15 * ergue }, expr: { triste: 0.85 - 0.3 * chega, smile: 0, fechados: 0.3 * (1 - chega) * (1 - ergue), lagrima: 0.5 * (1 - chega) } });
+      // (23/dez) coreografia em sequência, acompanhando a narração (nada de repetir o mesmo gesto):
+      //  0–3 s cabeça baixa, mãos na pedra · 3–7.4 mão no peito ("my soul is exceeding sorrowful") · 7.4–10.5 vira pros
+      //  discípulos e estende o braço ("stay awake with Me") · 10.5–13.9 ergue o rosto ao céu uma vez · depois curva-se
+      //  fundo, os ombros tremendo no choro. Com o anjo (outra entrada da cena) Ele olha pro anjo e se fortalece.
+      const tt = t - C0.inicio, temAnjo = tAnjo != null && tAnjo > C0.inicio - 0.01 && tAnjo < C0.fim;
+      const w = (a, b) => (temAnjo ? 0 : kit.smooth(a - 0.5, a + 0.3, tt) * (1 - kit.smooth(b - 0.3, b + 0.5, tt)));
+      const peito = w(3.0, 7.4), olha = w(7.4, 10.5), ceuK = w(10.5, 13.9), fundo = temAnjo ? (1 - chega) : kit.smooth(13.4, 14.4, tt);
+      const treme = Math.sin(t * 8) * 0.012 * fundo, resp = Math.sin(t * 1.1) * 0.025;
+      jesus.pose(t, { lean: 0.16 - 0.12 * ceuK - 0.06 * olha + 0.14 * fundo + resp + treme,
+        bracos: { lx: -1.25 - 0.85 * ceuK * 0 - 0.5 * olha * 0, lz: 0.25 + 0.5 * olha, le: 0.5 - 0.35 * olha, ly: -0.6 * olha,
+                  rx: -1.25 + 0.3 * chega - 0.35 * peito, rz: -0.25 + 0.75 * peito, re: 0.5 + 1.2 * peito },
+        cabeca: { pitch: 0.05 - 0.1 * peito - 0.6 * ceuK + 0.3 * fundo - 0.25 * chega + Math.sin(t * 0.6) * 0.025, yaw: 0.85 * olha - 0.4 * chega },
+        expr: { triste: 0.85 - 0.3 * chega, smile: 0, fechados: 0.45 * fundo * (1 - chega), lagrima: 0.3 + 0.5 * fundo * (1 - chega) } });
       arvores.forEach((g, k) => { g.rotation.z = Math.sin(t * 0.9 + k) * 0.025; g.rotation.x = Math.sin(t * 0.7 + k * 1.7) * 0.015; });
       folhas.forEach((f, k) => { const u = (t * 0.25 + k * 0.137) % 1; f.position.set(-6 + (k * 1.9) % 12 + Math.sin(t + k) * 0.6, 6.5 - u * 6.5, -5 + (k * 2.3) % 6); f.rotation.set(t * 2 + k, t * 1.5, 0); f.visible = true; });
       return { miguel: { visivel: false } };
@@ -92,26 +102,26 @@ export function jardim(THREE, kit, modo) {
     // final: Elam e Lily ajoelhados atrás da pedra; Jesus chega por trás e põe as mãos nos ombros de fora
     const tC = M.chega ?? C0.inicio + 0.5, k = sm(tC - 0.4, tC + 1.2, t);
     // os dois AJOELHADOS atrás da pedra, mãos sobre ela (a mesma pose de Jesus), olhos fechados; sorriem quando Ele toca
-    const sorri = sm(Math.max(C0.inicio + 3.4, tC) + 0.1, Math.max(C0.inicio + 3.4, tC) + 0.9, t);
+    const sorri = sm(C0.inicio + 6.3, C0.inicio + 7.1, t);
     pedraG[0].scale.set(1.75, 0.72, 1); pedraG[0].position.y = 0.45;
     const ajoelha = { lx: -1.0, lz: 0.1, le: 0.35, rx: -1.0, rz: -0.1, re: 0.35 };
     lily.root.visible = true;
     lily.root.position.set(1.2, -0.2, -0.95); lily.root.rotation.set(0, 0, 0); lily.root.scale.setScalar(1);
     lily.pose(t, { lean: 0.08, bracos: ajoelha, cabeca: { pitch: -0.05 + Math.sin(t * 0.7) * 0.02, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } });
     // Jesus: primeiro uma LUZ desce do céu, Ele aparece brilhando, solta partículas brancas, depois ANDA e põe as mãos nos ombros
-    const t0 = C0.inicio, tLuz = t0 + 0.2, tAparece = t0 + 0.9, tAnda = t0 + 2.0, tChega = Math.max(t0 + 3.4, tC);
-    const luzK = sm(tLuz, tLuz + 0.7, t) * (1 - sm(tAparece + 0.7, tAnda + 0.6, t)); // a luz do céu some junto com o brilho
-    const apar = sm(tAparece, tAparece + 0.5, t), brilhoJ = apar * (1 - sm(tAparece + 0.7, tAnda + 0.5, t)); // brilha só no momento de aparecer e volta devagar às cores normais
+    const t0 = C0.inicio, tLuz = t0 + 0.3, tAparece = t0 + 1.1, tAnda = t0 + 2.6, tChega = t0 + 6.3;   // (23/dez) chega mais tarde
+    const luzK = sm(tLuz, tLuz + 0.7, t) * (1 - sm(tAparece + 0.8, tAnda + 0.9, t)); // a luz do céu some junto com o brilho
+    const apar = sm(tAparece, tAparece + 0.5, t), brilhoJ = apar * (1 - sm(tAparece + 0.8, tAnda + 0.9, t)); // brilha só no momento de aparecer e volta devagar às cores normais
     const andaK = sm(tAnda, tChega - 0.5, t), maos = sm(tChega - 0.6, tChega + 0.2, t);
-    feixeF.visible = t > tLuz - 0.1; feixeF.material.opacity = 0.16 * luzK; feixeF.position.set(0, 7, -2.75 + 0.55 * andaK);
-    luzCeu.intensity = 6 * luzK; luzCeu.position.set(0, 6.5, -2.2 + 0.55 * andaK);
+    feixeF.visible = t > tLuz - 0.1; feixeF.material.opacity = 0.16 * luzK; feixeF.position.set(0, 7, -4.35 + 2.15 * andaK);
+    luzCeu.intensity = 6 * luzK; luzCeu.position.set(0, 6.5, -3.80 + 2.15 * andaK);
     partF.atualizar(t, apar * (1 - 0.8 * sm(tAparece + 0.9, tAparece + 2.4, t))); // a explosão de partículas mágicas quando Ele aparece
-    partF.mover && partF.mover(0, 2.6, -2.6 + 0.55 * andaK);
+    partF.mover && partF.mover(0, 2.6, -4.20 + 2.15 * andaK);
     jesus.root.scale.setScalar(1.4); if (jesus.cabeca) jesus.cabeca.visible = true;
     jesus.root.visible = t > tAparece - 0.05;
-    jesus.root.position.set(0, -0.35, -2.75 + 0.55 * andaK); jesus.root.rotation.set(0, 0, 0);
+    jesus.root.position.set(0, -0.35, -4.35 + 2.15 * andaK); jesus.root.rotation.set(0, 0, 0);
     jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.emissive) { if (o.userData.e0 === undefined) { o.userData.e0 = o.material.emissive.getHex(); o.userData.ei0 = o.material.emissiveIntensity || 0; } o.material.emissive.setHex(brilhoJ > 0.02 ? 0xfff4dc : o.userData.e0); o.material.emissiveIntensity = o.userData.ei0 + 0.8 * brilhoJ; } });
-    jesus.pose(t, { andar: andaK > 0.02 && andaK < 0.98 ? 1 : 0, fase: (t - tAnda) * 2, lean: 0.06 * maos, bracos: { lx: -0.15 - 0.45 * maos, lz: 0.12 + 0.78 * maos, le: 0.35 * maos, rx: -0.15 - 0.45 * maos, rz: -0.12 - 0.78 * maos, re: 0.35 * maos }, cabeca: { pitch: 0.3, yaw: 0 }, expr: { smile: 0.55 } });
+    jesus.pose(t, { andar: andaK > 0.02 && andaK < 0.98 ? 1 : 0, fase: (t - tAnda) * 2, lean: 0.06 * maos, bracos: { lx: -0.15 - 0.45 * maos, lz: 0.12 + 0.78 * maos, le: 0.35 * maos, rx: -0.15 - 0.45 * maos, rz: -0.12 - 0.78 * maos, re: 0.35 * maos }, cabeca: { pitch: 0.3 + 0.1 * maos, yaw: -0.35 * sm(t0 + 7.3, t0 + 7.9, t) * (1 - sm(t0 + 9.0, t0 + 9.6, t)) + 0.35 * sm(t0 + 9.0, t0 + 9.6, t) * (1 - sm(t0 + 10.8, t0 + 11.4, t)) }, expr: { smile: 0.55 + 0.2 * maos } });
     return { miguel: { visivel: true, pos: v3(-1.2, -0.1, -0.95), rot: [0, 0, 0], pose: { sentado: false, andar: 0, bracos: ajoelha, lean: 0.08, cabeca: { pitch: -0.05, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } }, olhar: { yaw: 0, pitch: -0.05 } } };
   }
   function planos(marcos, fim, inicio) {
@@ -119,17 +129,22 @@ export function jardim(THREE, kit, modo) {
     const D = fim - inicio;
     if (modo === "final") { const a = inicio + 2.4; return [
       { inicio, fim: a, fn: (tt, u) => ({ pos: v3(0.05, 3.0, 13.0 - 0.8 * u), alvo: v3(0, 3.6 + 0.4 * u, -1.8), fov: 44 }) },   // a luz descendo do céu atrás dos dois
-      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(0.05, 3.3, 10.6 - 0.9 * u), alvo: v3(0, 2.75, -1.2), fov: 40 }) },
+      { inicio: a, fim: inicio + 7.8, fn: (tt, u) => ({ pos: v3(0.05, 3.3, 10.6 - 0.9 * u), alvo: v3(0, 2.75, -1.2), fov: 40 }) },   // Jesus andando até eles e tocando
+      { inicio: inicio + 7.8, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(0.05, 3.0 + 3.0 * e, 9.6 + 5.0 * e), alvo: v3(0, 2.8 + 1.6 * e, -1.2), fov: 40 }; } },   // a câmera se afasta e sobe devagar: os três sob o céu
     ]; }
     const tAnjo = [M.anjo].find(dentro), tDorm = [M.dormem].find(dentro);
     if (tAnjo != null) return [
       { inicio, fim: tAnjo + 0.6, fn: (tt, u) => ({ pos: v3(-6.5 + 0.6 * u, 3.2, 7.5 - 0.6 * u), alvo: v3(0.2, 1.6, -1), fov: 42 }) },          // o jardim, Jesus sozinho na pedra
       { inicio: tAnjo + 0.6, fim, fn: (tt, u) => ({ pos: v3(5.0 - 0.3 * u, 3.4, 8.0 - 0.5 * u), alvo: v3(0.7, 2.4, -1.1), fov: 44 }) },          // o anjo chegando e ficando com Ele
     ].filter((p) => p.fim > p.inicio + 0.2);
+    const fimJ = tDorm ? tDorm - 0.1 : fim, cs = (a, b) => [inicio + a, Math.min(fimJ, inicio + b)];
+    const [a1, b1] = cs(0, 3.0), [a2, b2] = cs(3.0, 7.4), [a3, b3] = cs(7.4, 10.5), [a4, b4] = cs(10.5, 99);
     const L = [
-      { inicio, fim: inicio + D * 0.22, fn: (tt, u) => ({ pos: v3(-7.5 + 1.0 * u, 4.2, 10 - 1.2 * u), alvo: v3(0, 1.6, -1.5), fov: 44 }) },       // o jardim à noite, a lua, Jesus na pedra
-      { inicio: inicio + D * 0.22, fim: tDorm ? tDorm - 0.1 : inicio + D * 0.6, fn: (tt, u) => ({ pos: v3(3.8 - 0.3 * u, 3.0, 7.0 - 0.6 * u), alvo: v3(0, 2.2, -1.0), fov: 42 }) }, // o rosto triste de Jesus (plano médio)
-    ];
+      { inicio: a1, fim: b1, fn: (tt, u) => ({ pos: v3(-7.5 + 1.2 * u, 5.2 - 1.0 * u, 10.5 - 1.4 * u), alvo: v3(0, 1.8, -1.5), fov: 44 }) },   // o jardim à noite: a câmera desce até Jesus na pedra
+      { inicio: a2, fim: b2, fn: (tt, u) => ({ pos: v3(2.4 - 0.4 * u, 3.1, 10.4 - 1.0 * u), alvo: v3(0, 2.5, -1.0), fov: 40 }) },               // de frente: a mão no peito, "my soul is exceeding sorrowful"
+      { inicio: a3, fim: b3, fn: (tt, u) => ({ pos: v3(5.6 - 0.4 * u, 4.4, 6.4 - 0.4 * u), alvo: v3(-2.2, 1.6, -2.4), fov: 46 }) },            // por trás dEle, olhando os três discípulos
+      { inicio: a4, fim: fimJ, fn: (tt, u) => ({ pos: v3(-9.4 + 0.7 * u, 3.3, 3.6 - 0.5 * u), alvo: v3(0, 2.6, -1.0), fov: 40 }) },             // de perfil: o rosto erguido ao céu, depois curvado
+    ].filter((p) => p.fim > p.inicio + 0.2);
     if (tDorm) {
       L.push({ inicio: tDorm - 0.1, fim: Math.min(fim, tDorm + D * 0.32), fn: (tt, u) => ({ pos: v3(-0.6 - 0.4 * u, 3.0, 4.6 - 0.4 * u), alvo: v3(-3.2, 1.3, -3.5), fov: 46 }) }); // os três dormindo
       L.push({ inicio: Math.min(fim, tDorm + D * 0.32), fim, fn: (tt, u) => ({ pos: v3(-3.0 + 0.3 * u, 3.2, 7.4 - 0.4 * u), alvo: v3(-0.8, 1.9, -1.6), fov: 44 }) });             // Jesus triste com os três dormindo ao fundo
