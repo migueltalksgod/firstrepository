@@ -34,6 +34,30 @@ God: You already did. You didn't say it out loud, but I heard it.
 Elam: What did I wish for?
 God: To feel like yourself again. And I'm already working on it.
 
+## Roteiro em PT (para aprovar)
+Elam: Pai, todo mundo cantou parabéns pra mim hoje… então por que eu tô triste?
+Deus: Doze velas. E um pedido que você não fez. Você só soprou e sorriu.
+Elam: Não aconteceu nada de ruim. Família boa, amigos bons… eu devia estar feliz.
+Deus: "Devia" é uma palavra pesada. Você tá carregando ela em cima da tristeza.
+Elam: Então o que tem de errado comigo?
+Deus: Nada que faça Eu te amar menos. Às vezes o coração cansa mesmo quando a vida tá boa. Não é ingratidão. E não é fé fraca.
+Elam: Isso já aconteceu com alguém da Bíblia?
+Deus: Com uma mulher chamada Ana. Ela era amada. O marido perguntou: "Por que você tá triste? Eu não sou melhor pra você do que dez filhos?"
+Elam: Dez filhos? Isso ajudou?
+Deus: (risada curta) Nem um pouco. Então ela foi até a Minha casa e chorou tanto que o sacerdote achou que ela tava bêbada.
+Elam: Bêbada?!
+Deus: As pessoas leem errado um coração triste. Eu não. Eu ouvi cada palavra que ela não conseguia dizer.
+Elam: Mas eu nem sei o que dizer.
+Deus: Então não explica. Só vem. Eu nunca preciso de um motivo pra ficar do seu lado.
+Elam: E o que eu faço com a tristeza?
+Deus: Conta pra alguém que te ama. Sua mãe guardou o maior pedaço de bolo pra você por um motivo. E se a tristeza ficar, existem médicos. Eu também trabalho através deles.
+Elam: O Senhor me mandaria num médico?
+Deus: Eu fiz os médicos. (pausa) Eu vejo você, Elam. Não o sorriso na mesa. Você.
+Elam: …Eu ainda posso fazer meu pedido?
+Deus: Você já fez. Não falou em voz alta, mas Eu ouvi.
+Elam: E o que eu pedi?
+Deus: Pra se sentir você de novo. E Eu já tô trabalhando nisso.
+
 ## Resumo em PT (para aprovar)
 Elam, na noite do aniversário, pergunta por que está triste se todo mundo cantou pra ele. Deus já sabe: ele soprou a vela
 sem fazer pedido. Elam sente culpa ("eu devia estar feliz") e Deus tira o peso do "devia": não é ingratidão nem fé fraca.

@@ -84,6 +84,8 @@ Antes de propor qualquer tema ou escrever qualquer texto, passar por TODOS os it
 8. **Premissa no 1º segundo**: a 1ª fala do Elam já entrega quem ele é ali + o que está acontecendo + a tensão.
 9. **Nada que pareça longo**: tudo rápido nos primeiros 15–20 s; listas nunca lidas inteiras; vídeo ≤ 2 min.
 
+Fluxo de ROTEIRO (23/dez, regra do usuário): mostrar o roteiro SÓ EM PORTUGUÊS para aprovação; depois de aprovado (com os ajustes do usuário), passar para o inglês e produzir o vídeo.
+
 Formato para PROPOR temas: tabela com dor · 1ª fala do Elam · imagem-símbolo · por que vão comentar (com dado/fonte) + top 3.
 
 ## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
