@@ -60,10 +60,12 @@ export function dia(THREE, kit) {
     const anda = (c, x, z0, v, ph, ry) => { c.root.position.set(x, 0, z0 + v * tt); c.root.rotation.y = ry; c.pose(t + ph, { andar: 1, fase: t * 2 + ph, cabeca: { yaw: Math.sin(t * 1.3 + ph) * 0.35, pitch: 0 }, expr: { smile: 0.6 } }); };
     anda(turma[0], -1.6, -3.0, 0.9, 0.3, 0); anda(turma[1], 1.5, -6.0, 1.0, 1.1, 0); anda(turma[2], -2.3, 2.0, -0.8, 2.0, Math.PI);
     anda(extras[0], 2.4, 3.0, -0.9, 0.7, Math.PI); anda(extras[1], 0.9, -9, 1.1, 1.6, 0);
-    return { miguel: { visivel: true, pos: v3(0, 0, -1.2 + 0.85 * tt), rot: [0, 0, 0], pose: { sentado: false, andar: 1, fase: t * 2, lean: 0.02, cabeca: { yaw: Math.sin(t * 1.1) * 0.25, pitch: 0 } }, olhar: { yaw: Math.sin(t * 1.1) * 0.3, pitch: 0 } } };
+    const passo = Math.abs(Math.sin(t * Math.PI * 1.6)) * 0.09;   // sobe e desce do passo
+    const ba = Math.sin(t * Math.PI * 1.6) * 0.35;                 // braços balançando
+    return { miguel: { visivel: true, pos: v3(0, 1.25 + passo, -1.2 + 0.85 * tt), rot: [0, Math.sin(t * Math.PI * 0.8) * 0.04, 0], pose: { lean: 0.03, bracos: { lx: ba, lz: 0.08, le: 0.25, rx: -ba, rz: -0.08, re: 0.25 } }, olhar: { yaw: Math.sin(t * 1.1) * 0.35, pitch: 0.05 } } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim };
-    return [{ inicio, fim, fn: (tt, u) => { const z = -1.2 + 0.85 * (tt - inicio); return { pos: v3(0.4, 3.2, z + 7.0 + 0.4 * u), alvo: v3(0, 2.4, z - 1), fov: 46 }; } }]; }
+    return [{ inicio, fim, fn: (tt, u) => { const z = -1.2 + 0.85 * (tt - inicio); return { pos: v3(0.4, 4.3, z + 5.6 + 0.3 * u), alvo: v3(0, 3.95, z - 1), fov: 46 }; } }]; }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf4eee0, densidade: 0.01 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
 
@@ -94,7 +96,9 @@ export function outros(THREE, kit) {
   const gente = pessoas.map(([n, xtra, c, a]) => {
     const q = quartos.find((k) => k.c === c && k.a === a); const p = criar(THREE, kit, n, xtra); p.root.scale.setScalar(0.62); root.add(p.root);
     root.add(em(rb(2.2, 0.35, 1.4, 0x3a4a7a, 0.1), q.x, q.y + 0.85, -1.6));   // cama
-    const tela = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.3, 0.03), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); root.add(tela);
+    const tela = new THREE.Group(); root.add(tela);
+    tela.add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.5, 0.04), new THREE.MeshStandardMaterial({ color: 0x1a1e2a, roughness: 0.4 })));
+    const tl = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.45), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); tl.position.z = 0.025; tela.add(tl);
     const luz = new THREE.PointLight(0x9ab8ff, 4, 3, 1.4); root.add(luz);
     return { p, q, tela, luz };
   });
@@ -106,9 +110,12 @@ export function outros(THREE, kit) {
   function atualizar(t) {
     gente.forEach(({ p, q, tela, luz }, i) => {
       p.root.position.set(q.x - 0.3, q.y + 1.0, -1.5); p.root.rotation.y = 0.15;
-      p.pose(t + i, { sentado: true, lean: 0.18, bracos: { lx: -1.0, lz: 0.08, le: 0.9, rx: -1.0, rz: -0.08, re: 0.9 }, cabeca: { pitch: 0.38 + Math.sin(t * 0.5 + i) * 0.03, yaw: 0 }, expr: { triste: 0.75, smile: 0 } });
-      tela.position.set(q.x - 0.27, q.y + 1.78, -1.08); tela.rotation.x = -0.6;
-      luz.position.set(q.x - 0.25, q.y + 2.0, -0.9); luz.intensity = 4 + Math.sin(t * 3 + i) * 0.4;
+      p.pose(t + i, { sentado: true, lean: 0.18, bracos: { lx: -0.55, lz: 0.12, le: 1.0, rx: -0.55, rz: -0.12, re: 1.0 }, cabeca: { pitch: 0.38 + Math.sin(t * 0.5 + i) * 0.03, yaw: 0 }, expr: { triste: 0.75, smile: 0 } });
+      p.root.updateMatrixWorld(true);
+      const m1 = p.bracos[0].segura.getWorldPosition(new THREE.Vector3()), m2 = p.bracos[1].segura.getWorldPosition(new THREE.Vector3());
+      const meio = m1.add(m2).multiplyScalar(0.5); tela.position.copy(meio).add(new THREE.Vector3(0, 0.05, 0.08));
+      const cab = p.cabeca.getWorldPosition(new THREE.Vector3()); tela.lookAt(cab); 
+      luz.position.copy(tela.position).add(new THREE.Vector3(0, 0.3, 0.35)); luz.intensity = 4 + Math.sin(t * 3 + i) * 0.4;
     });
     return { miguel: { visivel: false } };
   }
@@ -139,17 +146,30 @@ export function quartoLuz(THREE, kit, modo) {
     mk(new THREE.SphereGeometry(0.22, 20, 14), [1.45, 1.65, 0.9]);
     const cor = new THREE.Mesh(coracaoGeo(THREE, 0.32, 0.5).geo, ouro()); cor.position.set(0, 4.35, 0.2); root.add(cor); itens.push(cor);
   }
+  // (apaga) luz do teto acesa que apaga em "lights", e a névoa escura da tristeza em "sadness"
+  const lampTeto = new THREE.PointLight(0xffe2b0, modo === "apaga" ? 9 : 0, 14, 1.3); lampTeto.position.set(0.4, 6.2, 0.4); root.add(lampTeto);
+  const lampM = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.9, 0.25, 24), new THREE.MeshStandardMaterial({ color: 0xfff0d0, emissive: 0xffe0a0, emissiveIntensity: 0 })); lampM.position.set(0.4, 6.5, 0.4); lampM.visible = modo === "apaga"; root.add(lampM);
+  const nevoaT = []; if (modo === "apaga") { const tx = textoGlow(THREE, "rgba(18,22,60,1)", "rgba(18,22,60,0.45)"); const r = kit.rng(91);
+    for (let i = 0; i < 26; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0 })); sp.userData = { a: r() * 6.28, rr: 1.2 + r() * 1.4, y: 0.6 + r() * 1.6, k: 1.2 + r() * 1.4 }; sp.scale.setScalar(sp.userData.k); root.add(sp); nevoaT.push(sp); } }
   const brilho = new THREE.PointLight(0xffd890, 0, 6, 1.4); brilho.position.set(0, 3.2, 0.8); root.add(brilho);
   // feixe de luz (acorda): cone aditivo descendo do teto sobre o Elam
   const feixe = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 1.4, 6, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe8b0, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
   feixe.position.set(0, 4.0, -0.3); root.add(feixe);
   const part = particulas(THREE, kit, root, { n: modo === "acorda" ? 70 : 40, centro: [0, 2.4, -0.2], raio: [1.4, 1.6, 1.0], tam: 0.1, semente: modo === "acorda" ? 22 : 23 });
   let C0 = { inicio: 0, fim: 6 };
-  function atualizar(t, { inicio } = {}) {
-    if (inicio !== undefined) C0 = { ...C0, inicio };
+  let M = {};
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     q.atualizar(t, { deusFala: true });
     const tt = t - C0.inicio, D = Math.max(1, C0.fim - C0.inicio);
     let forca = 0, sorri = 0;
+    if (modo === "apaga") {
+      const tA = (M.apaga ?? C0.inicio + 1.5), tS = (M.triste ?? C0.inicio + 3.5);
+      const on = 1 - kit.smooth(tA, tA + 0.12, t); lampTeto.intensity = 9 * on; lampM.material.emissiveIntensity = 1.4 * on;
+      const nv = kit.smooth(tS - 0.3, tS + 1.6, t);
+      nevoaT.forEach((sp, i) => { const u = sp.userData; sp.position.set(Math.cos(u.a + t * 0.15) * u.rr, u.y + Math.sin(t * 0.5 + i) * 0.15, -0.3 + Math.sin(u.a + t * 0.15) * u.rr * 0.8); sp.material.opacity = 0.55 * nv; });
+      return { miguel: { visivel: true, pos: v3(...ELAM_QUARTO.pos), rot: ELAM_QUARTO.rot, pose: { bracos: V_TRISTE, lean: 0.12 + 0.06 * nv }, olhar: { yaw: 0, pitch: 0.15 * nv } } };
+    }
     if (modo === "recebe") {
       const dimm = 1 - 0.55 * kit.smooth(D * 0.72, D * 0.86, tt);            // "and it still hurts": as luzes ficam suaves
       itens.forEach((it, i) => { const k = kit.smooth(0.35 + i * 0.55, 0.85 + i * 0.55, tt);
@@ -164,6 +184,7 @@ export function quartoLuz(THREE, kit, modo) {
     return { miguel: { visivel: true, pos: v3(...ELAM_QUARTO.pos), rot: ELAM_QUARTO.rot, pose: { bracos: V_TRISTE, lean: 0.12 }, olhar: { yaw: 0, pitch: modo === "acorda" ? -0.35 * sorri : -0.1 } } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim };
+    if (modo === "apaga") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(3.0 - 1.0 * u, 4.4 - 0.4 * u, 5.2 - 0.6 * u), alvo: v3(0, 2.1, -0.3), fov: 46 }) }];   // do alto e de lado: a luz apaga, a tristeza chega
     if (modo === "acorda") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.1, 2.6 + 0.5 * u, 5.6 - 0.9 * u), alvo: v3(0, 2.3 + 0.2 * u, -0.3), fov: 46 }) }];
     return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2 - 0.4 * u, 3.1, 8.6 - 1.2 * u), alvo: v3(0, 2.7, -0.2), fov: 50 }) }];
   }

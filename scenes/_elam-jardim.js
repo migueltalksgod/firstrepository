@@ -22,9 +22,11 @@ export function jardim(THREE, kit, modo) {
   const lua = new THREE.Mesh(new THREE.SphereGeometry(6, 24, 16), new THREE.MeshBasicMaterial({ color: 0xf4f0dc })); lua.position.set(-60, 70, -150); root.add(lua);
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "grama", [40, 40], { corTex: "#3e5a3a" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
   // oliveiras (troncos retorcidos + copas cinza-esverdeadas)
+  const arvores = [];
+  const folhas = []; for (let k = 0; k < (modo === "jesus" ? 10 : 0); k++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(0.18, 0.1), new THREE.MeshStandardMaterial({ color: 0x8a9a6a, side: THREE.DoubleSide })); f.visible = false; root.add(f); folhas.push(f); }
   const oliveira = (x, z, e = 1) => { const g = new THREE.Group(); for (let k = 0; k < 3; k++) { const t = em(cil(0.22 * e, 0.32 * e, 2.4 * e, 0x5a4a3a), (k - 1) * 0.18 * e, 1.1 * e, 0); t.rotation.z = (k - 1) * 0.25; g.add(t); }
     for (let k = 0; k < 6; k++) g.add(em(bola((1.1 + r() * 0.5) * e, (0.8 + r() * 0.3) * e, (1.0 + r() * 0.4) * e, [0x6a7a5a, 0x5e6e50, 0x748464][k % 3]), (r() - 0.5) * 2.2 * e, (2.6 + r() * 0.8) * e, (r() - 0.5) * 1.6 * e));
-    g.position.set(x, 0, z); root.add(g); return g; };
+    g.position.set(x, 0, z); root.add(g); arvores.push(g); return g; };
   for (const [x, z, e] of [[-5.2, -3.6, 1.1], [4.8, -4.5, 1.2], [-8.5, -9, 1.3], [7.5, -10, 1.4], [0.5, -12, 1.5], [-2.5, -7, 1.0], [10, -3, 1.2], [-11, -2, 1.2]]) oliveira(x, z, e);
   for (let i = 0; i < 26; i++) root.add(em(bola(0.3 + r() * 0.5, 0.2 + r() * 0.3, 0.3 + r() * 0.5, [0x8a8070, 0x7a7262][i % 2]), (r() - 0.5) * 30, 0.1, -2 - r() * 18));
   // a PEDRA onde Jesus orou
@@ -65,7 +67,11 @@ export function jardim(THREE, kit, modo) {
     // discípulos dormindo, sentados encostados nas oliveiras
     [[-4.6, -3.0, 0.5], [-3.2, -3.9, 0.2], [4.2, -3.8, -0.5]].forEach(([x, z, ry], i) => {
       const d = disc[i]; d.root.position.set(x, 0, z); d.root.rotation.y = ry; d.root.visible = modo === "jesus";
-      d.pose(t + i, { sentado: true, lean: -0.25, bracos: { lx: -0.4, lz: 0.2, le: 0.6, rx: -0.4, rz: -0.2, re: 0.6 }, cabeca: { pitch: 0.35 + Math.sin(t * 0.6 + i) * 0.04, yaw: (i - 1) * 0.4 }, expr: { fechados: 1, smile: 0.05 } });
+      // dormindo VIVOS: respiram, a cabeça vai caindo devagar e dá um tranco pra cima (cochilando), um se ajeita
+      const ciclo = (t * 0.45 + i * 0.37) % 1, cai = ciclo < 0.85 ? ciclo / 0.85 : 1 - (ciclo - 0.85) / 0.15;
+      const resp = Math.sin(t * 1.8 + i * 2) * 0.03;
+      d.root.scale.set(1, 1 + resp * 0.4, 1 + resp * 0.6);
+      d.pose(t + i, { sentado: true, lean: -0.25 + 0.08 * cai, bracos: { lx: -0.4 + resp, lz: 0.2, le: 0.6, rx: -0.4 + (i === 1 ? 0.25 * Math.max(0, Math.sin(t * 0.7)) : 0), rz: -0.2, re: 0.6 }, cabeca: { pitch: 0.15 + 0.5 * cai, yaw: (i - 1) * 0.4 + Math.sin(t * 0.3 + i) * 0.1 }, expr: { fechados: 1, smile: 0.05 } });
     });
     const tAnjo = M.anjo;
     const chega = tAnjo != null ? sm(tAnjo - 0.2, tAnjo + 1.4, t) : 0;
@@ -74,7 +80,13 @@ export function jardim(THREE, kit, modo) {
     if (modo === "jesus") {
       lily.root.visible = false;
       jesus.root.position.set(0, -0.55, -1.0); jesus.root.rotation.set(0, 0, 0);
-      jesus.pose(t, { lean: 0.32, bracos: { lx: -1.25, lz: 0.25, le: 0.5, rx: -1.25 + 0.3 * chega, rz: -0.25, re: 0.5 }, cabeca: { pitch: 0.2 - 0.25 * chega + Math.sin(t * 0.8) * 0.03, yaw: -0.4 * chega }, expr: { triste: 0.85 - 0.3 * chega, smile: 0, fechados: 0.3 * (1 - chega) } });
+      // Jesus orando VIVO: alterna entre a cabeça baixa com as mãos na pedra e o rosto erguido ao céu com um braço estendido,
+      // o corpo balança na angústia; quando o anjo chega, Ele olha pra ele e se fortalece
+      const fase = (t * 0.22) % 1, ergue = (1 - chega) * kit.smooth(0.35, 0.5, fase) * (1 - kit.smooth(0.8, 0.95, fase));
+      const balanco = Math.sin(t * 1.3) * 0.06 + Math.sin(t * 7) * 0.008 * (1 - chega);
+      jesus.pose(t, { lean: 0.32 - 0.22 * ergue + balanco, bracos: { lx: -1.25 - 0.9 * ergue, lz: 0.25 + 0.25 * ergue, le: 0.5 - 0.3 * ergue, rx: -1.25 + 0.3 * chega, rz: -0.25, re: 0.5 }, cabeca: { pitch: 0.2 - 0.25 * chega - 0.75 * ergue + Math.sin(t * 0.8) * 0.03, yaw: -0.4 * chega + 0.15 * ergue }, expr: { triste: 0.85 - 0.3 * chega, smile: 0, fechados: 0.3 * (1 - chega) * (1 - ergue), lagrima: 0.5 * (1 - chega) } });
+      arvores.forEach((g, k) => { g.rotation.z = Math.sin(t * 0.9 + k) * 0.025; g.rotation.x = Math.sin(t * 0.7 + k * 1.7) * 0.015; });
+      folhas.forEach((f, k) => { const u = (t * 0.25 + k * 0.137) % 1; f.position.set(-6 + (k * 1.9) % 12 + Math.sin(t + k) * 0.6, 6.5 - u * 6.5, -5 + (k * 2.3) % 6); f.rotation.set(t * 2 + k, t * 1.5, 0); f.visible = true; });
       return { miguel: { visivel: false } };
     }
     // final: Elam e Lily ajoelhados atrás da pedra; Jesus chega por trás e põe as mãos nos ombros de fora
