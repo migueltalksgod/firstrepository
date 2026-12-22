@@ -67,7 +67,7 @@ export function cantina(THREE, kit, modo) {
   // (gentil) brilho dourado e partículas quando Deus diz como Ele vê
   const ouro = new THREE.PointLight(0xffd890, 0, 9, 1.4); ouro.position.set(0.2, 4, 1.5); root.add(ouro);
   const tg = textoGlow(THREE, "rgba(255,240,200,1)", "rgba(255,210,120,0.5)"); const faisca = [];
-  if (modo === "gentil") for (let i = 0; i < 40; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0 })); sp.userData = { a: Math.random() * 6.28, r: 0.8 + Math.random() * 1.6, y: Math.random() * 3, v: 0.3 + Math.random() * 0.5 }; sp.scale.setScalar(0.08 + Math.random() * 0.08); root.add(sp); faisca.push(sp); }
+  if ((modo === "gentil" || modo === "chegou")) for (let i = 0; i < 40; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0 })); sp.userData = { a: Math.random() * 6.28, r: 0.8 + Math.random() * 1.6, y: Math.random() * 3, v: 0.3 + Math.random() * 0.5 }; sp.scale.setScalar(0.08 + Math.random() * 0.08); root.add(sp); faisca.push(sp); }
   Object.values(baloes).forEach((b) => { b.visible = false; root.add(b); });
   let C0 = { inicio: 0, fim: 5 }, M = {}, camAtual = null;
   const ELAM = v3(0.2, 1.3, 2.2);
@@ -81,9 +81,9 @@ export function cantina(THREE, kit, modo) {
     moca.root.position.set(1.6, 0, -1.3); moca.root.lookAt(0.2, 0, 2.2); moca.root.visible = modo !== "fila";
     // o momento: ela entrega a bandeja e deseja bom almoço; o Elam pega e responde
     let ent = sm(kit, 0, 1.4, tt), confusa = 0, variante = null, expMoca = { smile: 0.6 };
-    if (modo === "gentil" || modo === "fila") {
+    if ((modo === "gentil" || modo === "chegou") || modo === "fila") {
       ent = 1; confusa = 0;
-      if (modo === "gentil") { const tv = M.ver ?? C0.inicio + 2.5, k = sm(kit, tv - 0.2, tv + 1.0, t);
+      if ((modo === "gentil" || modo === "chegou")) { const tv = M.ver ?? C0.inicio + 2.5, k = sm(kit, tv - 0.2, tv + 1.0, t);
         ouro.intensity = 5 * k; expMoca = { smile: 0.9 * k }; faisca.forEach((sp, i) => { const u = sp.userData, y = (u.y + t * u.v) % 3; sp.position.set(0.2 + Math.cos(u.a + t * 0.3) * u.r, 1.8 + y, 1.0 + Math.sin(u.a + t * 0.3) * u.r * 0.6); sp.material.opacity = k * (1 - y / 3); });
         Object.values(baloes).forEach((b) => (b.visible = false)); baloes.too.visible = t < tv - 0.3; }
       else { Object.values(baloes).forEach((b) => (b.visible = false));
@@ -117,6 +117,7 @@ export function cantina(THREE, kit, modo) {
     const cam = camR;   // por trás da moça, olhando o Elam do outro lado do balcão
     const lado = (tt, u) => ({ pos: v3(-9.0 + 0.8 * u, 3.9, 0.6 + 0.3 * u), alvo: v3(0.8, 2.9, 0.5), fov: 46 });   // de lado: os dois e o balcão
     if (modo === "original") return [{ inicio, fim: inicio + (fim - inicio) * 0.5, fn: lado }, { inicio: inicio + (fim - inicio) * 0.5, fim, fn: cam }];
+    if (modo === "chegou") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(4.6 - 0.4 * u, 4.0, 4.6 - 0.8 * u), alvo: v3(1.5, 3.0, -1.3), fov: 42 }) }];
     if (modo === "gentil") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-1.6 + 0.6 * u, 4.4, -5.2 + 1.2 * u), alvo: v3(0.6, 3.0, 2.0), fov: 44 - 4 * u }) }];
     if (modo === "fila") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2, 4.4, -7.2 + 0.8 * u), alvo: v3(0.2, 4.6, 2.4), fov: 54 }) }];
     return [{ inicio, fim, fn: cam }];
@@ -145,13 +146,13 @@ export function cozinha(THREE, kit) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; const tt = t - C0.inicio;
     vap.forEach((s) => { const u = (t * 0.25 + s.userData.f) % 1; s.position.set(s.userData.x + Math.sin(t + s.userData.f * 9) * 0.2, 2.4 + u * 2.5, -2.6); s.scale.setScalar(0.5 + u * 0.8); s.material.opacity = 0.35 * (1 - u); });
     // ela entra no fundo da cozinha, encosta, ri sozinha (ombros sacudindo) e enxuga o olho
-    const anda = kit.clamp01(tt / 1.6), ri = sm(kit, 1.6, 2.2, tt), enx = sm(kit, 3.4, 3.9, tt) * (1 - sm(kit, 5.0, 5.5, tt));
+    const anda = kit.clamp01(tt / 1.6), ri = sm(kit, 1.4, 1.9, tt), enx = sm(kit, 2.8, 3.3, tt) * (1 - sm(kit, 4.0, 4.5, tt));
     moca.root.position.set(2.6 - 2.2 * (anda * anda * (3 - 2 * anda)), 0, -1.2); moca.root.rotation.y = anda < 1 ? -1.2 : -0.2;
     const sac = Math.max(0, Math.sin(t * 11)) * 0.05 * ri;
     moca.pose(t, { andar: anda < 1 ? 1 : 0, fase: t * 2, lean: 0.08 * ri + sac, bracos: { lx: -0.3 - 2.0 * enx, lz: 0.1, le: 1.9 * enx, rx: -0.6 * ri, rz: -0.1, re: 1.2 * ri }, cabeca: { pitch: 0.12 * ri - 0.1 * enx + sac, yaw: 0 }, expr: { smile: 0.4 + 0.6 * ri, fechados: 0.6 * ri, lagrima: 0.4 * enx } });
     return { miguel: { visivel: false } };
   }
-  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.4 - 0.3 * u, 3.6, 7.2 - 1.0 * u), alvo: v3(0.4, 2.8, -1.2), fov: 44 }) }]; }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; const a = inicio + Math.min(2.6, (fim - inicio) * 0.55); return [{ inicio, fim: a, fn: (tt, u) => ({ pos: v3(2.6 - 1.4 * u, 3.6, 8.0 - 1.0 * u), alvo: v3(0.8, 2.6, -1.2), fov: 46 }) }, { inicio: a, fim, fn: (tt, u) => ({ pos: v3(-1.4 + 0.4 * u, 3.4, 5.2 - 0.6 * u), alvo: v3(0.4, 3.2, -1.2), fov: 42 }) }]; }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8e0cc, densidade: 0.003 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
 
@@ -163,7 +164,7 @@ export function fogueiraNoite(THREE, kit) {
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), matTex(THREE, "pedra", [12, 12], { corTex: "#8a8070" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
   const muro = matTex(THREE, "pedra", [6, 2], { corTex: "#a89a80" });
   for (const [x, z, ry, w] of [[0, -6, 0, 24], [-9, 2, Math.PI / 2, 16], [9, 2, -Math.PI / 2, 16]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, 5, 0.6), muro); m.position.set(x, 2.5, z); m.rotation.y = ry; root.add(m); }
-  root.add(em(rb(2.2, 3.4, 0.3, 0x2a1a10, 0.05), 6.5, 1.7, -5.65));  // portão (por onde ele sai)
+  root.add(em(rb(2.2, 3.4, 0.3, 0x2a1a10, 0.05), -6.5, 1.7, -5.65));  // portão (por onde ele sai)
   for (const x of [-6, 4]) { root.add(em(cil(0.1, 0.12, 2.4, 0x5a4030), x, 3.6, -5.6)); root.add(em(bola(0.25, 0.3, 0.25, 0xffb050, { emissive: 0xff8a20, emissiveIntensity: 1.5 }), x, 4.9, -5.5)); }
   const fogo = fogueira(THREE, kit, root, 0, 0, { esc: 1.1 });
   const pedro = criar(THREE, kit, "discipuloA"); root.add(pedro.root);
@@ -186,7 +187,7 @@ export function fogueiraNoite(THREE, kit) {
     const aponta = sm(kit, tN - 1.2, tN - 0.6, t) * (1 - sm(kit, tN + 1.8, tN + 2.4, t));
     serva.pose(t, { lean: 0.05, bracos: { lx: -0.2, lz: 0.05, le: 0.2, rx: -1.5 * aponta, rz: -0.1, re: 0.1 }, cabeca: { pitch: 0.05, yaw: 0 }, expr: { smile: 0.2, surpresa: 0.5 * aponta } });
     // Pedro: aquecendo as mãos, nega (mão balançando, cabeça "não"), depois sai pelo portão chorando
-    const p0 = v3(-2.3, 0, 1.4), p1 = v3(6.5, 0, -5.2);
+    const p0 = v3(-2.3, 0, 1.4), p1 = v3(-6.5, 0, -5.2);
     pedro.root.position.copy(p0.clone().lerp(p1, saiE));
     if (sai > 0) pedro.root.lookAt(p1.x, 0, p1.z); else pedro.root.lookAt(0, 0, 0);
     const chora = sm(kit, tC - 0.3, tC + 0.4, t);
@@ -199,7 +200,7 @@ export function fogueiraNoite(THREE, kit) {
     const L = [
       { inicio, fim: tN - 0.8, fn: (tt, u) => ({ pos: v3(-5.5 + 1.0 * u, 4.4, 10.5 - 1.0 * u), alvo: v3(0, 2.0, 0), fov: 44 }) },          // o pátio à noite, a fogueira, os guardas
       { inicio: tN - 0.8, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(0.0 - 0.3 * u, 3.8, 11.4 - 0.5 * u), alvo: v3(0.0, 2.4, 1.2), fov: 46 }) },   // a serva aponta, Pedro nega (rosto iluminado pelo fogo)
-      { inicio: tC - 2.6, fim, fn: (tt, u) => ({ pos: v3(-2.0 + 0.5 * u, 4.0, 9.0 - 0.4 * u), alvo: v3(2.5 + 2.5 * u, 2.2, -2.0 - 2.5 * u), fov: 46 }) }, // ele sai pelo portão chorando
+      { inicio: tC - 2.6, fim, fn: (tt, u) => ({ pos: v3(1.5 - 0.5 * u, 4.0, 8.5 - 0.4 * u), alvo: v3(-2.8 - 2.5 * u, 2.2, -1.0 - 2.8 * u), fov: 46 }) }, // ele sai pelo portão chorando
     ];
     return L.filter((p) => p.fim > p.inicio + 0.3);
   }
@@ -235,10 +236,13 @@ export function praia(THREE, kit, modo) {
       jesus.root.position.set(1.4, 0, 0.6); jesus.root.lookAt(-4, 0, -5);
       jesus.pose(t, { lean: 0.15 * (1 - cham), bracos: { lx: -1.0 * (1 - cham), lz: 0.1, le: 0.5, rx: -1.0 - 1.3 * cham, rz: -0.1 - 0.3 * cham, re: 0.4 + 0.5 * Math.max(0, Math.sin(t * 9)) * cham }, cabeca: { pitch: 0.1 * (1 - cham), yaw: 0 }, expr: { smile: 0.6 } });
       // Pedro sai da água molhado e vem andando; os outros perto do barco
-      const an = kit.clamp01(tt / Math.max(2, C0.fim - C0.inicio - 0.5)), anE = an * an * (3 - 2 * an);
-      pedro.root.position.set(-5 + 3.4 * anE, 0, -4.5 + 3.6 * anE); pedro.root.lookAt(0, 0, 0);
-      pedro.pose(t, { andar: an < 1 ? 1 : 0, fase: t * 2.2, lean: 0.08, bracos: {}, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.4, surpresa: 0.4 } });
-      outros.forEach((d, i) => { d.root.position.set(-7 + i * 1.6, 0, -4.5); d.root.lookAt(0, 0, 0); d.pose(t + i, { andar: 0, bracos: { lx: -0.6, lz: 0.1, le: 0.8, rx: -0.6, rz: -0.1, re: 0.8 }, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.5 } }); });
+      // Pedro se joga do barco e vem andando pela água até a praia (~5 s), depois fica perto do fogo
+      const an = kit.clamp01((tt - 0.6) / 5.0), anE = an * an * (3 - 2 * an);
+      const naAgua = 1 - kit.smooth(0.55, 0.8, an);
+      pedro.root.position.set(-5.4 + 4.0 * anE, -0.55 * naAgua, -6.2 + 6.0 * anE); pedro.root.lookAt(0.6, 0, 0.4);
+      pedro.pose(t, { andar: an > 0 && an < 1 ? 1 : 0, fase: (t - C0.inicio) * 2.4, lean: 0.12 * (an > 0 && an < 1 ? 1 : 0), bracos: { lx: 0, lz: 0.2 + 0.2 * naAgua, le: 0.2, rx: 0, rz: -0.2 - 0.2 * naAgua, re: 0.2 }, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.5, surpresa: 0.3 } });
+      // os outros puxando a rede cheia junto ao barco
+      outros.forEach((d, i) => { d.root.position.set(-7.4 + i * 1.5, 0, -5.4); d.root.lookAt(-4, 0, -8); const pux = Math.sin(t * 2.2 + i) * 0.5 + 0.5; d.pose(t + i, { andar: 0, lean: -0.15 * pux, bracos: { lx: -1.3 + 0.5 * pux, lz: 0.1, le: 0.4 + 0.4 * pux, rx: -1.3 + 0.5 * pux, rz: -0.1, re: 0.4 + 0.4 * pux }, cabeca: { pitch: 0.1, yaw: 0 }, expr: { smile: 0.6 } }); });
     } else {
       // perto do fogo: Jesus pergunta ("Você Me ama?"), Pedro com a mão no peito; em "Follow Me" Jesus anda pela praia e Pedro vai atrás
       const tP = M.pergunta ?? C0.inicio + 1, tS = M.segue ?? C0.inicio + 4, tF = M.fogo ?? C0.fim + 99;
@@ -259,7 +263,8 @@ export function praia(THREE, kit, modo) {
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) };
     if (modo === "chegada") return [
-      { inicio, fim: inicio + (fim - inicio) * 0.45, fn: (tt, u) => ({ pos: v3(4.5 - 1.0 * u, 4.2 - 0.6 * u, 9.5 - 1.5 * u), alvo: v3(-1.5, 1.4, -2), fov: 46 }) },   // a praia ao amanhecer, o barco, o fogo
+      { inicio, fim: inicio + 3.0, fn: (tt, u) => ({ pos: v3(4.5 - 1.0 * u, 4.6 - 0.6 * u, 10.5 - 1.5 * u), alvo: v3(-3.0, 1.4, -4), fov: 46 }) },   // a praia ao amanhecer, o barco, a rede, Pedro na água
+      { inicio: inicio + 3.0, fim: inicio + (fim - inicio) * 0.55, fn: (tt, u) => { const an = kit.clamp01((tt - inicio - 0.6) / 5.0), e = an * an * (3 - 2 * an); const px = -5.4 + 4.0 * e, pz = -6.2 + 6.0 * e; return { pos: v3(px - 6.5, 3.8, pz + 5.5), alvo: v3(px, 2.0, pz), fov: 44 }; } },   // de lado, acompanhando Pedro saindo da água
       { inicio: inicio + (fim - inicio) * 0.45, fim, fn: (tt, u) => ({ pos: v3(-4.6 + 0.6 * u, 3.4, 8.6 - 0.8 * u), alvo: v3(0.4, 1.8, 0.2), fov: 44 }) },          // o peixe e o pão na brasa, Jesus chamando
     ];
     const tS = M.segue ?? inicio + 4, tF = M.fogo;
@@ -296,4 +301,38 @@ export function entrega(THREE, kit) {
   function planos(m, fim, inicio) { C0 = { inicio, fim }; M = { ...(m || {}) };
     return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-1.2 + 0.4 * u, 2.8 + 1.0 * u, 7.0 - 0.6 * u), alvo: v3(0.3, 2.8 + 2.2 * u, 0), fov: 48 }) }]; }
   return { root, atualizar, planos, estilo: q.estilo, nevoa: q.nevoa, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------------- CARRO: de manhã, no estacionamento da escola, ela chora no carro antes de entrar ----------------
+export function carroManha(THREE, kit) {
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuSol(THREE, root, { baixo: [0.86, 0.82, 0.8], alto: [0.55, 0.64, 0.8], sol: [0.6, 0.15, -0.78], corSol: [0.9, 0.8, 0.65] });
+  const asf = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), matTex(THREE, "pedra", [16, 16], { corTex: "#6a6a70" })); asf.rotation.x = -Math.PI / 2; asf.receiveShadow = true; root.add(asf);
+  for (let i = -3; i <= 3; i++) root.add(em(rb(0.12, 0.02, 3.2, 0xf4f4f4, 0.01), i * 3.2 + 1.6, 0.02, -0.5));
+  // a escola ao fundo
+  root.add(em(rb(22, 6, 4, 0xc87a5a, 0.1), 0, 3, -14)); for (let i = 0; i < 6; i++) root.add(em(rb(1.6, 1.4, 0.1, 0xbfe0f0, 0.03), -8 + i * 3.2, 3.6, -11.95));
+  // o carro dela (prata), com vidros
+  const car = new THREE.Group(); root.add(car);
+  car.add(em(rb(4.6, 1.2, 2.2, 0xa8b0b8, 0.35, { metalness: 0.5, roughness: 0.35 }), 0, 0.95, 0));
+  const cab = new THREE.Mesh(new THREE.BoxGeometry(2.8, 1.0, 2.0), new THREE.MeshStandardMaterial({ color: 0xb8d0e0, transparent: true, opacity: 0.18, roughness: 0.05 })); cab.position.set(-0.2, 1.95, 0); car.add(cab);
+  car.add(em(rb(2.9, 0.12, 2.1, 0xa8b0b8, 0.05, { metalness: 0.5, roughness: 0.35 }), -0.2, 2.5, 0));
+  for (const x of [-1.55, 1.15]) car.add(em(rb(0.12, 1.0, 2.0, 0xa8b0b8, 0.03, { metalness: 0.5 }), x, 1.95, 0));
+  const vidro = new THREE.MeshStandardMaterial({ color: 0x9ab8d0, transparent: true, opacity: 0.35, roughness: 0.05 });
+
+  for (const x of [-1.6, 1.4]) for (const z of [-1.1, 1.1]) { const r = em(cil(0.45, 0.45, 0.35, 0x1a1a1a), x, 0.45, z); r.rotation.x = Math.PI / 2; car.add(r); }
+  const moca = criar(THREE, kit, "cantinaElam"); moca.root.scale.setScalar(0.52); car.add(moca.root);
+  car.add(em(rb(0.4, 0.4, 0.06, 0x2a2a2a, 0.02), 0.55, 1.9, 0.2));   // volante
+  root.add(new THREE.HemisphereLight(0xe8eef8, 0x5a5a60, 1.1)); const l = new THREE.DirectionalLight(0xfff0dc, 1.6); l.position.set(6, 8, 8); l.castShadow = true; root.add(l);
+  const dentro = new THREE.PointLight(0xffe8d0, 1.5, 3, 1.5); dentro.position.set(0, 2.2, 0.6); car.add(dentro);
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    const solu = Math.max(0, Math.sin(t * 7)) * 0.04;
+    moca.root.position.set(0.15, 0.86, 0.15); moca.root.rotation.y = Math.PI / 2 - 0.5;
+    moca.pose(t, { sentado: true, lean: 0.08 + solu, bracos: { lx: -0.6, lz: 0.15, le: 1.0, rx: -1.9, rz: -0.3, re: 2.0 }, cabeca: { pitch: 0.18 + solu, yaw: 0 }, expr: { triste: 1, lagrima: 1, fechados: 0.6 } });
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.9 + 0.2 * u, 2.3, 7.4 - 1.0 * u), alvo: v3(0.1, 1.85, 0.1), fov: 32 }) }]; }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xd8dce4, densidade: 0.006 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }

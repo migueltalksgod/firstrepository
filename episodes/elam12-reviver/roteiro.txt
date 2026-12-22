@@ -63,10 +63,13 @@ Elam (pensativo): He didn't want Peter looking back. He wanted Peter walking wit
 Deus: That's what I want for you, Elam. I don't know you by the most awkward moment of your day. I know you as the son I call by name.
 Elam (curioso): What about the lunch lady?
 [cena: elam-cozinha]
+[cena2: elam-carro-manha @This]
 Deus: (risos) She went to the back of the kitchen and laughed by herself. It was her first smile today. This morning, she had cried in her car before walking in.
 [cena: elam-balanco]
 Elam (surpresa): Because of my "you too"?!
+[cena: elam-cantina-chegou]
 Deus: Nobody had wished her anything today. You did. I just made sure it reached her.
+[cena: elam-balanco]
 [camera: frAfastar]
 [versiculo: Isaiah 43:1 | thou art mine @Mine]
 Deus: You keep going back to what happened. I keep going back to what I said about you the day I made you: "You are Mine."

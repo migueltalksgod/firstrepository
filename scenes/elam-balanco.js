@@ -29,8 +29,8 @@ export function construir(THREE, kit) {
   for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const p = em(cil(0.11, 0.13, 4.4, madeira), sx * 1.75, 2.1, sz * 0.6); p.rotation.x = -sz * 0.27; p.rotation.z = sx * 0.06; gB.add(p); }
   const barra = em(cil(0.12, 0.12, 3.9, madeira), 0, 4.25, 0); barra.rotation.z = Math.PI / 2; gB.add(barra);
   const pend = new THREE.Group(); pend.position.set(0, 4.2, 0); gB.add(pend);
-  for (const x of [-0.62, 0.62]) { const c = em(cil(0.025, 0.025, 3.5, 0x6a5040), x, -1.75, 0); pend.add(c); }
-  pend.add(em(rb(1.5, 0.12, 0.55, 0x7a4a2a, 0.04), 0, -3.55, 0.05));   // assento (topo ≈ 0.72)
+  for (const x of [-1.05, 1.05]) { const c = em(cil(0.025, 0.025, 3.5, 0x6a5040), x, -1.75, 0.02); pend.add(c); }
+  pend.add(em(rb(2.25, 0.12, 0.6, 0x7a4a2a, 0.04), 0, -3.55, 0.05));   // assento (topo ≈ 0.72)
   const ps = passaros(THREE, kit, root, { n: 5, y: 10, z: -22, dur: 16, cor: 0x3a3040 });
   const fol = folhasCaindo(THREE, kit, root, { centro: [-5.5, 5, -3.5], n: 8, cor: 0xd8a040, raio: 2.5, altura: 5, semente: 13 });
   luzCinema(THREE, root, { sol: 2.4, pos: [-9, 6, 9], hemi: 0.9, contra: 1.3, corSol: 0xffc890 });
