@@ -35,6 +35,9 @@ export const EXPRESSOES = {
   confuso: { bLy: 0.08, bRy: -0.02, bLr: 0.15, bRr: -0.15, smile: -0.2, tilt: -0.1, onda: 0.7, mouthW: 0.75 },
   determinacao: { bLr: -0.25, bRr: -0.25, bLy: -0.02, bRy: -0.02, smile: -0.1 },
   paz: { happy: 1, smile: 0.6, bLy: 0.01, bRy: 0.01 },
+  // (23/dez) Elam 11, final: olhos fechados em paz (sem sorriso) e depois o sorriso de olhos fechados
+  el_olhos_fechados: { eye: 0.0, smile: 0.05, bLy: 0.0, bRy: 0.0 },
+  el_fechados_sorri: { eye: 0.0, smile: 0.7, bLy: 0.02, bRy: 0.02 },
   vergonha: { bLr: 0.2, bRr: 0.2, blush: 1, smile: 0.2, eye: 0.85, nod: 0.06 },
   lembrando: { bLr: 0.12, bRr: 0.18, bLy: 0.03, bRy: 0.05, eye: 0.9, smile: -0.15, turn: 0.12, nod: -0.06 },
   choro: { bLr: 0.38, bRr: 0.38, bLy: 0.02, bRy: 0.02, smile: -0.7, eye: 0.6, tear: 1, mouthW: 0.8, open: 0.12 },

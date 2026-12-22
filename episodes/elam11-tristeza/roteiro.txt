@@ -31,7 +31,7 @@ Deus: Jesus was.
 Elam (surpresa): Jesus?!
 
 [cena: elam-jardim]
-[versiculo: Matthew 26:38 (KJV) | My soul is exceeding sorrowful @soul]
+[versiculo: Matthew 26:38 | My soul is exceeding sorrowful @soul]
 Deus: One night, in a garden, He said: "My soul is exceeding sorrowful, even unto death." And He asked three disciples to stay awake with Him.
 Elam (curioso): Did they?
 [acao: dormem @asleep]

@@ -601,6 +601,7 @@ export function construir(THREE, kit) {
       const PS = typeof window !== "undefined" && window.ELAM_SENTADO === "joelhos" ? PERNA_JOELHOS : PERNA_ESTICADA;
       p.coxa.rotation.x = pp ? pp.coxa : PS.coxa + Math.sin(t * 0.9 + p.lado) * 0.015;
       p.joelho.rotation.x = pp ? pp.joelho : PS.joelho;
+      p.coxa.visible = !(typeof window !== "undefined" && window.ELAM_SEM_PERNAS); // (23/dez) pernas debaixo do cobertor (o cobertor modela as pernas)
       if ((olhar.elamMov || VAR) && !pp) { // (15/dez) o Elam mantém SÓ este movimento próprio: pés alternando
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)

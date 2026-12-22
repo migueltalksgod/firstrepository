@@ -179,6 +179,8 @@ Object.assign(FIGURINOS, {
   // (20/dez) Elam 08 "O farol": o PAI do Elam (pele clara e cabelo mel como o filho, barba curta, jaqueta azul), o Kai (colega do
   // ônibus) e, na história, Abraão (idoso, barba grisalha longa, manto) e o filho Isaque (menino de túnica)
   papaiElam: { arred: 1.5, adulto: true, pele: "clara", semente: 312, cabelo: { estilo: "curto", cor: [0x9a6a3a, 0xa8784a, 0x8a5e32] }, barba: [0x8a5e32, 0x9a6a3a], roupa: { tronco: 0x2f4f7f, calca: 0x4a5a7a, sapato: 0x3a2a22 }, expr: { smile: 0.35 } },
+  // (23/dez) Elam 11: a LILY, colega do Elam que sorri demais nas fotos (cabelo castanho longo, moletom verde-água)
+  lilyElam: { arred: 1.5, escala: 0.98, pele: "clara", semente: 314, cabelo: { estilo: "longo", cor: [0x5a3a24, 0x6a4430, 0x4e321e] }, roupa: { tronco: 0x7fcab4, capuz: true, calca: 0x4a5a8a, sapato: 0xffffff }, expr: { smile: 0.2 } },
   kai: { arred: 1.5, escala: 0.95, pele: "media", semente: 313, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x3a2618] }, roupa: { tronco: 0x3aa87a, capuz: true, calca: 0x3a4a6a, sapato: 0xffffff }, expr: { smile: 0.3 } },
   abraao: { arred: 1.5, adulto: true, pele: "media", semente: 314, cabelo: { estilo: "volumoso", cor: [0xd8d4cc, 0xc8c4bc, 0xe4e0d8] }, barba: [0xdcd8d0, 0xc8c4bc], sobrancelha: 0xc0b8b0, roupa: { tunica: true, tronco: 0xd8c8a4, colete: 0x7a5a3a, cinto: 0x4a3420, sandalia: 0x6a4a2a } },
   isaque: { arred: 1.5, escala: 0.85, pele: "media", semente: 315, cabelo: { estilo: "cacheado", cor: [0x3a2618, 0x4a3020] }, roupa: { tunica: true, tronco: 0xe8dcc0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.3 } },
