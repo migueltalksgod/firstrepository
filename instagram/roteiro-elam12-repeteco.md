@@ -1,4 +1,4 @@
-# Elam 12: "Dad, why do I keep reliving something that's already over?" (ansiedade / ruminação) — roteiro v2 em PORTUGUÊS
+# Elam 12: "Dad, why do I keep reliving something that's already over?" (ansiedade / ruminação) — roteiro v3 em PORTUGUÊS
 
 (23/dez) O nº 3 "cérebro que não desliga" foi ADIADO pelo usuário. Este é o nº 6 da fila.
 v2 (pedidos do usuário): o foco é REVIVER na cabeça algo que JÁ ACONTECEU (não "repetir o que falei"); mais falas de Deus
@@ -23,50 +23,52 @@ Final: Isaías 43:1 (KJV) "thou art mine".
 **Deus (risinho):** Eu sei. Você já voltou naquela cantina quarenta e uma vezes na sua cabeça, cada vez com uma resposta diferente que teria sido melhor. Numa delas você fez arminha de dedo.
 *(rebobina: "obrigado!"… rebobina: joinha… rebobina: arminha de dedo)*
 
-**Elam:** Essa foi a pior. Mas por que a minha cabeça não sai de lá?
+**Elam (morrendo de vergonha):** Essa foi a pior. E por que a minha cabeça não consegue sair de lá?
 
-**Deus:** Porque quando Eu te criei, Eu te fiz atento. Você percebe o olhar das pessoas, o tom da voz, o silêncio depois de uma frase. É por isso que você é um bom amigo.
+**Deus:** Porque você olha pra essa cena com os seus olhos. Eu olho com os Meus.
 
-**Deus:** Só que esse mesmo presente, quando você fica sozinho, vira replay.
+**Elam:** E o que o Senhor vê?
 
-**Elam:** E por que ela fica voltando?
+**Deus:** Você vê um vexame. Eu vejo um menino que tratou bem alguém que quase ninguém nota.
 
-**Deus:** Porque a sua cabeça acha que, se pensar bastante, vai conseguir mudar o que já aconteceu. Ela volta pra consertar.
+**Elam:** Mas eu continuo voltando lá pra ver se dá pra arrumar.
 
-**Deus (com autoridade):** Mas o passado não muda. Eu não te dei o ontem pra você consertar. Eu te dei o ontem pra você entregar pra Mim. E o hoje, pra você viver.
+**Deus (com autoridade):** Eu não te dei o ontem pra você consertar, filho. O ontem você entrega pra Mim, assim como faz com o amanhã. O hoje, você vive.
 
-**Elam:** E se todo mundo lembrar disso pra sempre?
+**Elam:** Mas e se todo mundo da fila lembrar disso?
 
-**Deus (risinho):** Filho, todo mundo naquela fila estava revivendo a própria cena. Ninguém teve tempo de reparar na sua.
+**Deus (risinho):** Filho, cada um naquela fila estava ocupado revivendo a própria cena.
 
-**Elam:** Então dá pra parar?
+**Elam:** Então todo mundo faz isso?
 
-**Deus:** Pedro, um dos discípulos de Jesus, tinha uma cena pra reviver a vida inteira. Na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem."
+**Deus:** Faz. Até um dos discípulos de Jesus. Pedro tinha uma cena pra reviver a vida inteira: na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem."
 *(cena: noite, pátio, Pedro de capuz perto da fogueira de brasas, uma serva aponta; ele nega com a mão)*
 
 **Elam:** E aí?
 
-**Deus:** Ele chorou. E poderia ter ficado preso naquela fogueira pra sempre.
+**Deus:** Ele chorou.
 
-**Deus:** Mas, dias depois, de manhã cedo, Jesus, vivo, estava na praia com peixe e pão assando numa fogueira igualzinha. E chamou: "Venham comer."
+**Deus:** Dias depois, de manhã cedo, Jesus, vivo, estava na praia com peixe e pão assando numa fogueira igualzinha àquela em que Pedro estava naquela noite. E chamou os discípulos: "Venham comer."
 *(cena: amanhecer na praia, peixe e pão na brasa, Jesus chamando; Pedro chega molhado do mar)*
 
 **Elam:** Igualzinha?!
 
-**Deus:** E perguntou três vezes: "Você Me ama?" Uma pra cada frase daquela noite. E terminou com: "Segue-Me."
+**Deus:** E perguntou três vezes pro Pedro: "Você Me ama?" Uma pra cada frase daquela noite. E terminou com: "Segue-Me."
+
+**Deus:** Pedro poderia ter ficado preso naquela fogueira pra sempre. Jesus acendeu outra só pra tirar ele de lá.
 
 **Elam (baixinho):** Ele não queria o Pedro olhando pra trás. Queria o Pedro andando com Ele.
 
-**Deus:** E é isso que Eu quero de você. Eu não te conheço pela cena mais esquisita do seu dia.
+**Deus:** É isso que Eu quero de você, Elam. Eu não te conheço pela cena mais esquisita do seu dia. Eu te conheço como o filho que Eu chamo pelo nome.
 
 **Elam:** E a moça da cantina?
 
 **Deus (risinho):** Ela foi pro fundo da cozinha e riu sozinha. Foi o primeiro sorriso dela hoje. De manhã, ela tinha chorado no carro antes de entrar.
 *(cena: a moça na cozinha, rindo sozinha, enxugando o olho)*
 
-**Elam:** Por causa do meu "pra você também"?
+**Elam (surpreso):** Por causa do meu "pra você também"?!
 
-**Deus:** Eu usei o seu "pra você também".
+**Deus:** Ninguém tinha desejado nada pra ela hoje. Você desejou. Eu só garanti que chegasse até ela.
 
 **Deus (final, o Elam sorrindo no balanço, o céu laranja, a câmera se afasta):** Você vive voltando pro que aconteceu. Eu vivo voltando pro que Eu disse de você no dia em que te criei: "Você é Meu."
 
