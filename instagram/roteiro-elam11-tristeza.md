@@ -1,8 +1,9 @@
-# Elam 11 — Depressão: "Por que estou triste se nada aconteceu?" (v10, 23/dez/2026 — ajustes finais do usuário)
+# Elam 11 — Depressão: "Por que estou triste se nada aconteceu?" (v11, 23/dez/2026 — ajustes finais do usuário)
 v1/v2 com aniversário reprovadas (contexto pouco amplo). v3: contexto AMPLO = deitar no fim de um dia normal, luz apagada,
 rolando fotos de todo mundo feliz na tela. Mantém a profundidade aprovada da v2.
 
 Gancho na tela: Why am I *sad* if nothing happened?
+Visual pedido (v11): abre com o Elam TRISTE sem lágrimas (sobrancelhas de tristeza, rosto todo triste, braços em V), sentado na cama com as pernas debaixo do cobertor (cuidado: o volume das pernas tem que aparecer, nada de parecer sem pernas); quarto de luz apagada em tons ESCUROS e AZUIS, a cama no mesmo tom.
 Lugar: quarto do Elam à noite, luz apagada, rosto iluminado pela tela do tablet; fresta de luz do corredor por baixo da porta.
 Imagem-símbolo: a LUZ — a tela ilumina a vida dos outros; a luz do corredor (que a mãe deixa acesa todo dia) estava lá o tempo todo.
 Sons: silêncio da casa, grilos, toque na tela (deslizar), tablet desligando.
@@ -10,7 +11,7 @@ Bíblia (conferida): Mt 26:38 e 26:40-45; Lc 22:43; Jo 11:11 e 11:35; Sl 121:4 (
 Pesquisa v5: 39% dos jovens adultos dos EUA dizem se sentir tristes/deprimidos com frequência (Barna/World Vision, o maior índice entre os países); em algumas igrejas a depressão é vista como falta de fé; as pessoas compartilham conteúdo de saúde mental por comunidade ("você não está sozinho") e para combater o estigma.
 Deus fala de Jesus em 3ª pessoa ("Meu Filho, Jesus").
 
-## Roteiro em PT (para aprovar) — v10 (ajustes finais do usuário)
+## Roteiro em PT (para aprovar) — v11 (ajustes finais do usuário)
 Elam: Pai, por que eu fico triste toda vez que eu deito, sendo que meu dia foi normal?
 Deus: De dia tem barulho, escola, gente. Quando a luz apaga, chega o silêncio, e a tristeza que esperou o dia inteiro aparece.
 Elam: Mas não aconteceu nada de ruim. E olha, todo mundo aqui tá feliz… eu devia estar também.
@@ -29,13 +30,16 @@ Deus: (risada curta) Dormiram. Três vezes.
 Elam: Três vezes?!
 Deus: Três. Estavam do lado dEle e não perceberam o quanto Ele tava triste.
 Elam: Igual hoje. Eu sorri na foto e ninguém percebeu.
-Deus: Às vezes quem tá do seu lado também tá dormindo. Mas quando ninguém fica acordado, Eu mando um anjo. Eu não deixei Ele sozinho. E não vou deixar você.
-Elam: Mas Jesus tinha motivo. Eu não tenho motivo nenhum.
-Deus: No túmulo de um amigo, Jesus sabia que em poucos minutos ia trazer ele de volta. E chorou mesmo assim. A tristeza não espera um bom motivo. E Eu não espero ela passar pra te amar.
-Deus: Eu continuo acordando gente pra cuidar de você. No jantar, sua mãe perguntou duas vezes se você tava bem. Seu pai deixou um bilhete na sua lancheira. E às vezes quem Eu acordo é você: amanhã, manda uma mensagem pra alguém que sorri demais nas fotos.
+Deus: Às vezes quem tá do seu lado também tá dormindo. Mas quando ninguém fica acordado, Eu mando um anjo. Jesus não ficou sozinho. E Eu não vou deixar você.
+Elam: Mas Jesus tinha motivo pra ficar triste. Eu não tenho nenhum.
+Deus: No túmulo de um amigo, Jesus sabia que em poucos minutos ia trazer ele de volta. E chorou mesmo assim. A tristeza não espera um bom motivo. Eu continuo acordando gente pra cuidar de você. No jantar, sua mãe perguntou duas vezes se você tava bem. Seu pai deixou um bilhete na sua lancheira.
+[cena: o bilhete na lancheira, só escrito: "I'm proud of you, son." (em PT: "Tenho orgulho de você, filho.")]
+Deus: E às vezes quem Eu acordo é você.
+Elam: Eu?
+Deus: Amanhã, manda uma mensagem pra Lily. Ela também sorri demais nas fotos.
 Elam: Eu nunca reparei.
-[cena: ele ainda rolando as fotos das pessoas no feed do tablet]
-Deus: Porque você tava olhando pra tela. Eu vejo o seu coração, Elam. Não o sorriso da foto.
+[cena: no feed do tablet, a foto da Lily sorrindo]
+Deus: Porque você tava olhando pra tela. Eu vejo o seu coração, Elam. E o da Lily. Não o sorriso da foto.
 [sem fala: ele desliga o tablet; o quarto fica no escuro calmo, só a respiração dele]
 
 ~330 palavras ≈ 2 min.
