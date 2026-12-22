@@ -312,27 +312,35 @@ export function carroManha(THREE, kit) {
   for (let i = -3; i <= 3; i++) root.add(em(rb(0.12, 0.02, 3.2, 0xf4f4f4, 0.01), i * 3.2 + 1.6, 0.02, -0.5));
   // a escola ao fundo
   root.add(em(rb(22, 6, 4, 0xc87a5a, 0.1), 0, 3, -14)); for (let i = 0; i < 6; i++) root.add(em(rb(1.6, 1.4, 0.1, 0xbfe0f0, 0.03), -8 + i * 3.2, 3.6, -11.95));
-  // o carro dela (prata), com vidros
+  // o carro dela: carroceria arredondada, colunas finas, teto, vidros transparentes, rodas e faróis
   const car = new THREE.Group(); root.add(car);
-  car.add(em(rb(4.6, 1.2, 2.2, 0xa8b0b8, 0.35, { metalness: 0.5, roughness: 0.35 }), 0, 0.95, 0));
-  const cab = new THREE.Mesh(new THREE.BoxGeometry(2.8, 1.0, 2.0), new THREE.MeshStandardMaterial({ color: 0xb8d0e0, transparent: true, opacity: 0.18, roughness: 0.05 })); cab.position.set(-0.2, 1.95, 0); car.add(cab);
-  car.add(em(rb(2.9, 0.12, 2.1, 0xa8b0b8, 0.05, { metalness: 0.5, roughness: 0.35 }), -0.2, 2.5, 0));
-  for (const x of [-1.55, 1.15]) car.add(em(rb(0.12, 1.0, 2.0, 0xa8b0b8, 0.03, { metalness: 0.5 }), x, 1.95, 0));
-  const vidro = new THREE.MeshStandardMaterial({ color: 0x9ab8d0, transparent: true, opacity: 0.35, roughness: 0.05 });
-
-  for (const x of [-1.6, 1.4]) for (const z of [-1.1, 1.1]) { const r = em(cil(0.45, 0.45, 0.35, 0x1a1a1a), x, 0.45, z); r.rotation.x = Math.PI / 2; car.add(r); }
-  const moca = criar(THREE, kit, "cantinaElam"); moca.root.scale.setScalar(0.52); car.add(moca.root);
-  car.add(em(rb(0.4, 0.4, 0.06, 0x2a2a2a, 0.02), 0.55, 1.9, 0.2));   // volante
+  const pint = { metalness: 0.35, roughness: 0.4 };
+  car.add(em(rb(4.4, 0.85, 2.0, 0x8fa6c0, 0.38, pint), 0, 0.85, 0));                 // carroceria
+  car.add(em(rb(1.2, 0.35, 1.9, 0x8fa6c0, 0.15, pint), 1.75, 1.35, 0));              // capô
+  car.add(em(rb(0.7, 0.3, 1.9, 0x8fa6c0, 0.12, pint), -1.95, 1.33, 0));              // porta-malas
+  car.add(em(rb(2.5, 0.1, 1.9, 0x8fa6c0, 0.05, pint), -0.25, 2.42, 0));              // teto
+  for (const [x, z] of [[1.0, 0.9], [1.0, -0.9], [-1.45, 0.9], [-1.45, -0.9]]) { const c = em(rb(0.09, 0.95, 0.09, 0x8fa6c0, 0.03, pint), x, 1.92, z); if (x > 0) c.rotation.z = 0.35; car.add(c); }
+  const vid = new THREE.MeshStandardMaterial({ color: 0xcfe2f0, transparent: true, opacity: 0.12, roughness: 0.05, metalness: 0.1, depthWrite: false });
+  const pb = new THREE.Mesh(new THREE.PlaneGeometry(1.85, 1.0), vid); pb.position.set(1.18, 1.9, 0); pb.rotation.y = Math.PI / 2; pb.rotation.x = 0; pb.rotation.z = 0; car.add(pb);
+  for (const z of [1.0, -1.0]) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 0.9), vid); pl.position.set(-0.25, 1.9, z); car.add(pl); }
+  for (const x of [-1.35, 1.35]) for (const z of [-1.0, 1.0]) { const r = em(cil(0.42, 0.42, 0.3, 0x1c1c1e), x, 0.42, z); r.rotation.x = Math.PI / 2; car.add(r); const ca = em(cil(0.22, 0.22, 0.32, 0xc8c8cc), x, 0.42, z); ca.rotation.x = Math.PI / 2; car.add(ca); }
+  for (const z of [0.65, -0.65]) car.add(em(bola(0.06, 0.12, 0.2, 0xfff6d8, { emissive: 0xfff0c0, emissiveIntensity: 0.6 }), 2.22, 1.0, z));
+  car.add(em(rb(0.12, 0.2, 1.4, 0x3a3a40, 0.04), 2.2, 0.72, 0));                     // grade
+  // bancos
+  car.add(em(rb(0.7, 0.18, 0.75, 0x4a3a34, 0.06), 0.05, 1.3, 0.45)); car.add(em(rb(0.15, 0.85, 0.75, 0x4a3a34, 0.06), -0.35, 1.7, 0.45));
+  car.add(em(rb(0.7, 0.18, 0.75, 0x4a3a34, 0.06), 0.05, 1.3, -0.45)); car.add(em(rb(0.15, 0.85, 0.75, 0x4a3a34, 0.06), -0.35, 1.7, -0.45));
+  const volante = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.035, 8, 20), new THREE.MeshStandardMaterial({ color: 0x222222 })); volante.position.set(0.7, 1.5, 0.45); volante.rotation.y = Math.PI / 2; volante.rotation.x = 0; car.add(volante);
+  const moca = criar(THREE, kit, "cantinaElam"); moca.root.scale.setScalar(0.5); car.add(moca.root);
   root.add(new THREE.HemisphereLight(0xe8eef8, 0x5a5a60, 1.1)); const l = new THREE.DirectionalLight(0xfff0dc, 1.6); l.position.set(6, 8, 8); l.castShadow = true; root.add(l);
   const dentro = new THREE.PointLight(0xffe8d0, 1.5, 3, 1.5); dentro.position.set(0, 2.2, 0.6); car.add(dentro);
   let C0 = { inicio: 0, fim: 4 };
   function atualizar(t, { inicio } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     const solu = Math.max(0, Math.sin(t * 7)) * 0.04;
-    moca.root.position.set(0.15, 0.86, 0.15); moca.root.rotation.y = Math.PI / 2 - 0.5;
+    moca.root.position.set(0.0, 0.92, 0.45); moca.root.rotation.y = Math.PI / 2;
     moca.pose(t, { sentado: true, lean: 0.08 + solu, bracos: { lx: -0.6, lz: 0.15, le: 1.0, rx: -1.9, rz: -0.3, re: 2.0 }, cabeca: { pitch: 0.18 + solu, yaw: 0 }, expr: { triste: 1, lagrima: 1, fechados: 0.6 } });
     return { miguel: { visivel: false } };
   }
-  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.9 + 0.2 * u, 2.3, 7.4 - 1.0 * u), alvo: v3(0.1, 1.85, 0.1), fov: 32 }) }]; }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(7.2 - 0.8 * u, 2.4, 0.55), alvo: v3(0.1, 1.8, 0.45), fov: 30 }) }]; }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xd8dce4, densidade: 0.006 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
