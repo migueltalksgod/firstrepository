@@ -93,12 +93,17 @@ export function outros(THREE, kit) {
     const piso = new THREE.Mesh(new THREE.BoxGeometry(W - 1.4, 0.1, 2.6), new THREE.MeshStandardMaterial({ color: 0x4a5070 })); piso.position.set(x, y + 0.6, -1.3); root.add(piso);
     quartos.push({ c, a, x, y });
   }
+  // o que aparece na tela do tablet: o feed (fotos coloridas de gente feliz), para ler como tela e não como papel branco
+  const cf = document.createElement("canvas"); cf.width = 360; cf.height = 250; const gf = cf.getContext("2d");
+  gf.fillStyle = "#f4f6fb"; gf.fillRect(0, 0, 360, 250);
+  [["#cfe8f6", "#f7b8c8"], ["#ffb880", "#5a5a6a"], ["#ffe8c8", "#e85a5a"]].forEach(([f, d], i) => { const x = 12 + i * 116; gf.fillStyle = f; gf.fillRect(x, 14, 104, 150); gf.fillStyle = d; gf.fillRect(x + 30, 60, 44, 44); gf.fillStyle = "#f2c8a0"; gf.fillRect(x + 38, 40, 28, 28); gf.fillStyle = "#e0245e"; gf.font = "bold 26px Arial"; gf.fillText("♥", x + 4, 196); gf.fillStyle = "#999"; gf.fillRect(x + 34, 180, 60, 10); });
+  const texFeed = new THREE.CanvasTexture(cf); texFeed.colorSpace = THREE.SRGBColorSpace;
   const gente = pessoas.map(([n, xtra, c, a]) => {
     const q = quartos.find((k) => k.c === c && k.a === a); const p = criar(THREE, kit, n, xtra); p.root.scale.setScalar(0.62); root.add(p.root);
     root.add(em(rb(2.2, 0.35, 1.4, 0x3a4a7a, 0.1), q.x, q.y + 0.85, -1.6));   // cama
     const tela = new THREE.Group(); root.add(tela);
     tela.add(new THREE.Mesh(new THREE.BoxGeometry(1, 0.72, 0.05), new THREE.MeshStandardMaterial({ color: 0x1a1e2a, roughness: 0.4 })));
-    const tl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.62), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); tl.position.z = 0.03; tela.add(tl);
+    const tl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.62), new THREE.MeshBasicMaterial({ map: texFeed, color: 0xb8c4dc })); tl.position.z = 0.03; tela.add(tl);
     const luz = new THREE.PointLight(0x9ab8ff, 4, 3, 1.4); root.add(luz);
     return { p, q, tela, luz };
   });
