@@ -201,7 +201,7 @@ export function mensagem(THREE, kit) {
   function desenha(n, enviado) {
     g.fillStyle = "#f4f6fb"; g.fillRect(0, 0, W, H);
     g.fillStyle = "#ffffff"; g.fillRect(0, 0, W, 130); g.fillStyle = "#7fcab4"; g.beginPath(); g.arc(70, 65, 38, 0, 7); g.fill();
-    g.fillStyle = "#222"; g.font = "bold 40px Arial"; g.fillText("lily.rose", 130, 80);
+    g.fillStyle = "#222"; g.font = "bold 40px Arial"; g.fillText("lily-rose", 130, 80);
     g.fillStyle = "#e4e8f0"; g.beginPath(); g.roundRect(40, 200, 360, 90, 40); g.fill(); g.fillStyle = "#333"; g.font = "34px Arial"; g.fillText("see you tomorrow!", 70, 258);
     g.fillStyle = "#999"; g.font = "26px Arial"; g.fillText("last week", 50, 330);
     const s = TXT.slice(0, n);

@@ -39,7 +39,7 @@ export function feed(THREE, kit, modo) {
   posts.forEach((p, i) => {
     const y0 = i * POST, fy = y0 + 90, FH = 660;
     if (p === "casamento" || p === "casamento2") {
-      cabecalho(g, y0, p === "casamento" ? "jake.and.emily" : "noah_and_grace", "#f2a6b8");
+      cabecalho(g, y0, p === "casamento" ? "jake-and-emily" : "noah-and-grace", "#f2a6b8");
       g.fillStyle = "#cfe8f6"; g.fillRect(0, fy, W, FH); g.fillStyle = "#9ed08a"; g.fillRect(0, fy + FH * 0.7, W, FH * 0.3);
       g.fillStyle = "#ffffff"; for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(120 + k * 160, fy + 140, 36, 0, Math.PI * 2); g.fill(); }   // arco de flores
       g.fillStyle = "#f7b8c8"; for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(200 + k * 120, fy + 120, 24, 0, Math.PI * 2); g.fill(); }
@@ -47,28 +47,28 @@ export function feed(THREE, kit, modo) {
       pessoa(g, 450, fy + 330, 120, { roupa: "#ffffff", cabelo: "#c8904a", longo: true });
       rodape(g, fy + FH, p === "casamento" ? "Best day of our lives 💍" : "Forever starts today ✨", p === "casamento" ? "1,284" : "962");
     } else if (p === "paris") {
-      cabecalho(g, y0, "sophie.travels", "#a6c8f2");
+      cabecalho(g, y0, "sophie-travels", "#a6c8f2");
       const gr = g.createLinearGradient(0, fy, 0, fy + FH); gr.addColorStop(0, "#ffb880"); gr.addColorStop(1, "#ffe2b8"); g.fillStyle = gr; g.fillRect(0, fy, W, FH);
       g.fillStyle = "#5a5a6a"; g.beginPath(); g.moveTo(560, fy + 40); g.lineTo(640, fy + FH * 0.85); g.lineTo(480, fy + FH * 0.85); g.closePath(); g.fill(); // torre
       g.fillStyle = "#ffe2b8"; g.beginPath(); g.moveTo(560, fy + 300); g.lineTo(600, fy + FH * 0.85); g.lineTo(520, fy + FH * 0.85); g.closePath(); g.fill();
       pessoa(g, 230, fy + 360, 130, { roupa: "#e85a5a", cabelo: "#2a1d16", longo: true });
       rodape(g, fy + FH, "Paris, you have my heart 🗼❤️", "2,031");
     } else if (p === "festa") {
-      cabecalho(g, y0, "the.millers", "#f2d6a6");
+      cabecalho(g, y0, "the-millers", "#f2d6a6");
       g.fillStyle = "#ffe8c8"; g.fillRect(0, fy, W, FH);
       for (let k = 0; k < 7; k++) { g.fillStyle = ["#e85a5a", "#5aa0e8", "#f2c94a", "#7fcab4"][k % 4]; g.beginPath(); g.ellipse(60 + k * 100, fy + 90 + (k % 2) * 30, 34, 42, 0, 0, Math.PI * 2); g.fill(); }
       g.fillStyle = "#b07a4a"; g.fillRect(40, fy + 470, W - 80, 60);                                                      // mesa
       [[150, "#5aa0e8", "#3a2618"], [290, "#e8a04a", "#c8904a"], [430, "#7fcab4", "#2a1d16"], [570, "#b89ae0", "#e8e4e0"]].forEach(([x, r, h]) => pessoa(g, x, fy + 300, 100, { roupa: r, cabelo: h, olhosFechados: true, sorriso: 1.3 }));
       rodape(g, fy + FH, "Family is everything 🎉", "547");
     } else if (p === "foto") {
-      cabecalho(g, y0, "mrs.parker.class", "#f2c94a");
+      cabecalho(g, y0, "mrs-parker-class", "#f2c94a");
       g.fillStyle = "#cfe8f6"; g.fillRect(0, fy, W, FH); g.fillStyle = "#9ed08a"; g.fillRect(0, fy + FH * 0.62, W, FH * 0.38);
       g.fillStyle = "#c8a87a"; g.fillRect(60, fy + 60, 600, 160); g.fillStyle = "#fff"; g.font = "bold 44px Arial"; g.textAlign = "center"; g.fillText("CLASS PHOTO DAY", W / 2, fy + 160); g.textAlign = "left";
       [[110, "#f4a582", "#5a3420", true], [230, "#3aa87a", "#2a1d16", false], [490, "#7fcab4", "#5a3a24", true], [610, "#e86a5a", "#1a120c", false]].forEach(([x, r, h, l]) => pessoa(g, x, fy + 400, 82, { roupa: r, cabelo: h, longo: l }));
       pessoa(g, 360, fy + 380, 104, { roupa: "#8a6ad0", cabelo: "#c8a040", sorriso: 1.4 });   // o Elam, sorrindo
       rodape(g, fy + FH, "best class ever!! 📸", "23");
     } else if (p === "lily") {
-      cabecalho(g, y0, "lily.rose", "#7fcab4");
+      cabecalho(g, y0, "lily-rose", "#7fcab4");
       g.fillStyle = "#ffd8e0"; g.fillRect(0, fy, W, FH);
       for (let k = 0; k < 18; k++) { g.fillStyle = "rgba(255,255,255,0.6)"; g.beginPath(); g.arc((k * 97) % W, fy + ((k * 53) % FH), 10, 0, Math.PI * 2); g.fill(); }
       pessoa(g, W / 2, fy + 320, 230, { roupa: "#7fcab4", cabelo: "#5a3a24", longo: true, sorriso: 1.35 });
