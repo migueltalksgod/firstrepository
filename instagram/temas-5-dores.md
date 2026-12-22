@@ -12,6 +12,14 @@ tempestade, mar-calmo, buzina, motor-aproxima, pedal, transicao. Sons novos (bip
 no ElevenLabs quando o vídeo precisar.
 
 
+## 📋 FILA DE PRODUÇÃO (23/dez/2026 — aprovados pelo usuário; LEMBRAR o próximo sempre que um for aprovado)
+1. ▶ #2 "Dad, why am I sad if nothing bad happened?" (depressão) — roteiro v1 em `roteiro-elam11-tristeza.md`
+2. #3 "Dad, why can't my brain turn off at night?" (ansiedade, 2h da manhã)
+3. #6 (versão adulta) "Dad, why do I replay everything I said?" (ansiedade social — revive cada frase da conversa)
+4. #7 "Dad, why do I feel alone even at the party?" (solidão no meio de gente)
+5. #8 "Dad, why can't I get out of bed?" (depressão, sem energia)
+6. #9 "Dad, do they only like me when I help?" (autoestima, só tem valor quando é útil)
+
 ## 🆕 TOP 10 (23/dez/2026, filtrados pelo FILTRO DE TEMAS do voice.md; pesquisa com fontes na conversa)
 | # | Dor | 1ª fala do Elam | Imagem-símbolo | Por que comentam |
 |---|---|---|---|---|
