@@ -86,6 +86,8 @@ Antes de propor qualquer tema ou escrever qualquer texto, passar por TODOS os it
 
 Fluxo de ROTEIRO (23/dez, regra do usuário): mostrar o roteiro SÓ EM PORTUGUÊS para aprovação; depois de aprovado (com os ajustes do usuário), passar para o inglês e produzir o vídeo.
 
+10. **CONTEXTO BEM AMPLO (23/dez, regra do usuário)**: o contexto tem que ser do DIA A DIA do público (EUA, 18–40 anos), algo que qualquer pessoa vive amanhã (ex.: deitar no fim de um dia normal e pegar o celular). Evitar situações específicas (aniversário, medalha, igreja, festa) que só parte do público vive.
+
 Formato para PROPOR temas: tabela com dor · 1ª fala do Elam · imagem-símbolo · por que vão comentar (com dado/fonte) + top 3.
 
 ## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
