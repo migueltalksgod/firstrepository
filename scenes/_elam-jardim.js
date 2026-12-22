@@ -88,17 +88,17 @@ export function jardim(THREE, kit, modo) {
     lily.pose(t, { lean: 0.08, bracos: ajoelha, cabeca: { pitch: -0.05 + Math.sin(t * 0.7) * 0.02, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } });
     // Jesus: primeiro uma LUZ desce do céu, Ele aparece brilhando, solta partículas brancas, depois ANDA e põe as mãos nos ombros
     const t0 = C0.inicio, tLuz = t0 + 0.2, tAparece = t0 + 0.9, tAnda = t0 + 2.0, tChega = Math.max(t0 + 3.4, tC);
-    const luzK = sm(tLuz, tLuz + 0.7, t) * (1 - 0.65 * sm(tChega, tChega + 1.5, t));
-    const apar = sm(tAparece, tAparece + 0.8, t), brilhoJ = apar * (1 - sm(tAnda + 0.3, tChega - 0.3, t));
+    const luzK = sm(tLuz, tLuz + 0.7, t) * (1 - sm(tAparece + 0.7, tAnda + 0.6, t)); // a luz do céu some junto com o brilho
+    const apar = sm(tAparece, tAparece + 0.5, t), brilhoJ = apar * (1 - sm(tAparece + 0.7, tAnda + 0.5, t)); // brilha só no momento de aparecer e volta devagar às cores normais
     const andaK = sm(tAnda, tChega - 0.5, t), maos = sm(tChega - 0.6, tChega + 0.2, t);
     feixeF.visible = t > tLuz - 0.1; feixeF.material.opacity = 0.16 * luzK; feixeF.position.set(0, 7, -2.75 + 0.55 * andaK);
     luzCeu.intensity = 6 * luzK; luzCeu.position.set(0, 6.5, -2.2 + 0.55 * andaK);
-    partF.atualizar(t, apar * (1 - 0.5 * sm(tChega, tChega + 2, t)));
+    partF.atualizar(t, apar * (1 - 0.8 * sm(tAparece + 0.9, tAparece + 2.4, t))); // a explosão de partículas mágicas quando Ele aparece
     partF.mover && partF.mover(0, 2.6, -2.6 + 0.55 * andaK);
     jesus.root.scale.setScalar(1.4); if (jesus.cabeca) jesus.cabeca.visible = true;
     jesus.root.visible = t > tAparece - 0.05;
     jesus.root.position.set(0, -0.35, -2.75 + 0.55 * andaK); jesus.root.rotation.set(0, 0, 0);
-    jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.emissive) { if (o.userData.e0 === undefined) { o.userData.e0 = o.material.emissive.getHex(); o.userData.ei0 = o.material.emissiveIntensity || 0; } o.material.emissive.setHex(brilhoJ > 0.02 ? 0xfff4dc : o.userData.e0); o.material.emissiveIntensity = o.userData.ei0 + 0.45 * brilhoJ; } });
+    jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.emissive) { if (o.userData.e0 === undefined) { o.userData.e0 = o.material.emissive.getHex(); o.userData.ei0 = o.material.emissiveIntensity || 0; } o.material.emissive.setHex(brilhoJ > 0.02 ? 0xfff4dc : o.userData.e0); o.material.emissiveIntensity = o.userData.ei0 + 0.8 * brilhoJ; } });
     jesus.pose(t, { andar: andaK > 0.02 && andaK < 0.98 ? 1 : 0, fase: (t - tAnda) * 2, lean: 0.06 * maos, bracos: { lx: -0.15 - 0.45 * maos, lz: 0.12 + 0.78 * maos, le: 0.35 * maos, rx: -0.15 - 0.45 * maos, rz: -0.12 - 0.78 * maos, re: 0.35 * maos }, cabeca: { pitch: 0.3, yaw: 0 }, expr: { smile: 0.55 } });
     return { miguel: { visivel: true, pos: v3(-1.2, -0.1, -0.95), rot: [0, 0, 0], pose: { sentado: false, andar: 0, bracos: ajoelha, lean: 0.08, cabeca: { pitch: -0.05, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } }, olhar: { yaw: 0, pitch: -0.05 } } };
   }
