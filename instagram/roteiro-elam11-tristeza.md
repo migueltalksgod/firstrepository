@@ -11,7 +11,7 @@ Bíblia (conferida): Mt 26:38 e 26:40-45; Lc 22:43; Jo 11:11 e 11:35; Sl 121:4 (
 Pesquisa v5: 39% dos jovens adultos dos EUA dizem se sentir tristes/deprimidos com frequência (Barna/World Vision, o maior índice entre os países); em algumas igrejas a depressão é vista como falta de fé; as pessoas compartilham conteúdo de saúde mental por comunidade ("você não está sozinho") e para combater o estigma.
 Deus fala de Jesus em 3ª pessoa ("Meu Filho, Jesus").
 
-## Roteiro em PT (para aprovar) — v13 (fala final + cena do jardim)
+## Roteiro em PT (para aprovar) — v14 (final ajustado)
 Elam: Pai, por que eu fico triste toda vez que eu deito, sendo que meu dia foi normal?
 Deus: De dia tem barulho, escola, gente. Quando a luz apaga, chega o silêncio, e a tristeza que esperou o dia inteiro aparece.
 Elam: Mas não aconteceu nada de ruim. E olha, todo mundo aqui tá feliz… eu devia estar também.
@@ -39,9 +39,9 @@ Elam: Eu?
 Deus: É. Amanhã, manda uma mensagem pra Lily. Ela também sorri demais nas fotos.
 Elam: Eu nunca reparei.
 [cena: no feed do tablet, a foto da Lily sorrindo]
-Deus: Porque você tava olhando pra tela. Eu vejo o seu coração, Elam. E o da Lily.
-Deus: Agora dorme. Desliga a tela. Daqui pra frente, Eu cuido do resto da noite. Eu fico acordado pelos dois, e nunca durmo.
-[cena final: o MESMO jardim onde Jesus ficou triste e o anjo chegou. Agora o Elam e a Lily estão juntos, na mesma posição em que Jesus estava (ajoelhados, tristes). Quem chega desta vez é o próprio Jesus, que se aproxima e fica com os dois. Jesus em plano médio, nunca em close apertado.]
+Deus: Porque você tava olhando pra tela. Já Eu vejo o seu coração, e o da Lily.
+[cena final, durante TODA a próxima fala: o MESMO jardim onde Jesus ficou triste. O Elam (à esquerda) e a Lily (à direita) ajoelhados no chão, no lugar exato onde Jesus estava, tristes. Jesus chega no lugar do anjo, por trás deles, e coloca uma mão no ombro esquerdo do Elam e a outra no ombro direito da Lily (os ombros de fora, então Ele só abre um pouco os braços). Câmera bem pertinho dos dois, mas com uma distância saudável: de Jesus aparecem só o corpo e os braços, SEM o rosto; dá pra reconhecer pela túnica e pelos furos nas mãos (um ponto vermelho bem escuro no meio de cada mão quadrada).]
+Deus: Agora durmam. Desliguem as telas. Daqui pra frente, Eu cuido. Eu fico acordado pelos dois, e nunca durmo.
 [sem fala: ele desliga o tablet; o quarto fica no escuro calmo, só a respiração dele]
 
 ~330 palavras ≈ 2 min.
