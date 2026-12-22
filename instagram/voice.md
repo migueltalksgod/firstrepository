@@ -58,6 +58,34 @@ ou reticências no começo da 1ª resposta).
 > universal (Deus explica para todos); o Elam cita alguém que conhece só como EXEMPLO de como aquilo acontece (não é história dele nem da família);
 > o detalhe plantado nesse exemplo é colhido na frase final que arrepia.
 
+## 🔴🔴🔴 FILTRO DE TEMAS E ROTEIROS DO ELAM (23/dez/2026 — regra fixa do usuário; ATIVAR SEMPRE ao escolher temas e ao escrever roteiros)
+Antes de propor qualquer tema ou escrever qualquer texto, passar por TODOS os itens abaixo. Se um tema falha em um, troca.
+
+1. **Uma das 5 DORES dos produtos**: ansiedade, depressão, autoestima (se sentir bem consigo mesmo), solidão e luto.
+   Cada dor = um produto futuro; cada SUBTEMA = um vídeo. Lista viva dos subtemas: `instagram/temas-5-dores.md`.
+2. **Contexto que quase todo mundo já viveu**: uma situação concreta de criança que é a versão de uma dor ADULTA (público 18–35).
+   O contexto é o mais importante do vídeo; é ele que gera a identificação.
+3. **Assunto que as pessoas COMENTAM e COMPARTILHAM entre si** (aprendizado do 1º vídeo: boa retenção, ZERO comentários,
+   porque era uma dor que a pessoa sente mas não conta). Escolher dores que viram conversa: "sou eu", "eu toda noite",
+   relato da própria história, marcar alguém.
+4. **Volume de busca/relatos de jovens americanos**: priorizar o que eles mais pesquisam e relatam (pesquisar na internet
+   antes de escolher; citar as fontes). Ex. de sinais: solidão (~67–80% da Gen Z se diz sozinha), ansiedade social
+   (buscas +2000% em 4 anos), "triste sem motivo", pensar demais à noite, comparação, medo de doença.
+5. **MAIS QUE IDENTIFICAÇÃO**: a pessoa tem que sentir que DEUS ESTÁ GUIANDO ELA e mostrando COMO ELE A VÊ
+   (2–3 momentos "como Eu te vejo"; ver a seção "DEUS GUIA QUEM ASSISTE").
+6. **NADA DOUTRINÁRIO**: não fazer vídeo explicando doutrina (pecado imperdoável, teologia, debates). A dor do dia a dia é o
+   centro; a Bíblia entra como história que ilumina a dor.
+7. **Padrão dos vencedores (Nilo + nossos 2 vídeos: "What if I lose the one I love most?" e "Why do I only expect bad things?")**:
+   situação concreta e simples + uma IMAGEM-SÍMBOLO que volta o vídeo todo (pote d'água, farol, pão do céu) + uma pessoa
+   querida no universo do Elam + humor quando couber + história bíblica contada simples + final que volta ao começo com uma
+   virada (ex.: "Hoje, quando você ficou triste, eu mandei a Maju"; "Fourteen").
+   Temas do Nilo que viralizaram (referência de TIPO, nunca copiar): sofrer antes de acontecer, não consigo parar (recaída),
+   meu amigo vai pro inferno?, Deus tem senso de humor?, a amiga com depressão (pote de água).
+8. **Premissa no 1º segundo**: a 1ª fala do Elam já entrega quem ele é ali + o que está acontecendo + a tensão.
+9. **Nada que pareça longo**: tudo rápido nos primeiros 15–20 s; listas nunca lidas inteiras; vídeo ≤ 2 min.
+
+Formato para PROPOR temas: tabela com dor · 1ª fala do Elam · imagem-símbolo · por que vão comentar (com dado/fonte) + top 3.
+
 ## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
 
 Deus fala como **Pai misericordioso** e, ao mesmo tempo, como o **Deus forte e único que pode tudo** — mas **nunca autoritário**.

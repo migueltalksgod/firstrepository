@@ -11,6 +11,22 @@ Sons prontos: tosse, cocar, paginas, gole, passos, porta, toctoc, bola, telefone
 tempestade, mar-calmo, buzina, motor-aproxima, pedal, transicao. Sons novos (bipe de detector, câmera, notificação…) são gerados
 no ElevenLabs quando o vídeo precisar.
 
+
+## 🆕 TOP 10 (23/dez/2026, filtrados pelo FILTRO DE TEMAS do voice.md; pesquisa com fontes na conversa)
+| # | Dor | 1ª fala do Elam | Imagem-símbolo | Por que comentam |
+|---|---|---|---|---|
+| 1 | Solidão | "Dad, why does nobody text me first?" (ficou fora do grupo) | celular que não acende | 67–80% da Gen Z se diz sozinha; "sempre sou eu que chamo" |
+| 2 | Depressão | "Dad, why am I sad if nothing bad happened?" | nuvem só em cima dele | "triste sem motivo" = relato nº 1 |
+| 3 | Ansiedade | "Dad, why can't my brain turn off at night?" (2h da manhã) | a luz do quarto acesa | "eu toda noite" |
+| 4 | Luto | "Dad, what if I forget Grandma's voice?" | áudio antigo no celular | as pessoas contam a própria perda |
+| 5 | Autoestima | "Dad, why can't I be like Noah?" (o amigo é melhor em tudo) | foto do amigo / espelho | comparação, dor mais falada da Gen Z |
+| 6 | Ansiedade | "Dad, what if the new kids don't like me?" | crachá com o nome | buscas por ansiedade social +2000% |
+| 7 | Solidão | "Dad, why do I feel alone even at the party?" | ele no canto com o copo | "sozinho no meio de gente" |
+| 8 | Depressão | "Dad, why can't I get out of bed?" | despertador tocando | a parte da depressão que ninguém vê |
+| 9 | Autoestima | "Dad, do they only like me when I help?" | mochila cheia das coisas dos outros | quem agrada todo mundo: "sou eu" |
+| 10 | Ansiedade | "Dad, am I going to die?" (pesquisou um sintoma) | tela do celular com a busca | 38% da Gen Z já teve medo de morrer por vídeo de saúde |
+Top 3 recomendados: 1, 2 e 4. Já feitos: "What if I lose the one I love most?" (Elam 07, postado), "Why do I only expect bad things?" (Elam 10, 23/dez).
+
 ## 1. ANSIEDADE
 **1.1 Ansiedade é pecado?** — "Pai, ansiedade é pecado?"
 - Mensagem: medo não é pecado; é um alarme que Deus colocou em você. Fé não é não sentir, é pra onde você corre quando sente.
