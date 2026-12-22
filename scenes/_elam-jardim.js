@@ -6,6 +6,7 @@
 import { pecas } from "./_redondo.js";
 import { criar } from "../engine/lib/cenario.js";
 import { matTex, vagalumes, ESTILO_NOITE } from "./_elam-mundos.js";
+import { particulas } from "./_elam11.js";
 
 export function jardim(THREE, kit, modo) {
   const { rb, bola, cil, em } = pecas(THREE, kit);
@@ -42,6 +43,13 @@ export function jardim(THREE, kit, modo) {
   const cabA = new THREE.Mesh(new THREE.SphereGeometry(0.45, 20, 14), luzBranca); cabA.position.y = 3.5; anjo.add(cabA);
   for (const sx of [-1, 1]) { const asa = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfffaf0, emissiveIntensity: 0.45, transparent: true, opacity: 0.8 })); asa.scale.set(0.22, 1.5, 0.85); asa.position.set(sx * 0.85, 2.7, -0.45); asa.rotation.z = sx * 0.35; anjo.add(asa); }
   const luzAnjo = new THREE.PointLight(0xfff2d8, 0, 9, 1.4); luzAnjo.position.y = 2.4; anjo.add(luzAnjo);
+  // (final) a luz do céu onde Jesus aparece + partículas brancas
+  const feixeF = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 2.0, 14, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff4d8, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
+  feixeF.visible = false; root.add(feixeF);
+  const luzCeu = new THREE.PointLight(0xfff0d0, 0, 12, 1.2); root.add(luzCeu);
+  const partG = new THREE.Group(); root.add(partG);
+  const partF0 = particulas(THREE, kit, partG, { n: 90, centro: [0, 0, 0], raio: [1.6, 2.6, 1.0], tam: 0.13, semente: 77 });
+  const partF = { atualizar: (t, f) => partF0.atualizar(t, f), mover: (x, y, z) => partG.position.set(x, y, z) };
 
   root.add(new THREE.HemisphereLight(0xa8b4e8, 0x3a4a3a, 1.7));
   const luar = new THREE.DirectionalLight(0xc0d0ff, 2.3); luar.position.set(-20, 30, 15); luar.castShadow = true; luar.shadow.mapSize.set(2048, 2048); Object.assign(luar.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12 }); root.add(luar);
@@ -72,23 +80,35 @@ export function jardim(THREE, kit, modo) {
     // final: Elam e Lily ajoelhados atrás da pedra; Jesus chega por trás e põe as mãos nos ombros de fora
     const tC = M.chega ?? C0.inicio + 0.5, k = sm(tC - 0.4, tC + 1.2, t);
     // os dois AJOELHADOS atrás da pedra, mãos sobre ela (a mesma pose de Jesus), olhos fechados; sorriem quando Ele toca
-    const sorri = sm(tC + 0.6, tC + 1.4, t);
+    const sorri = sm(Math.max(C0.inicio + 3.4, tC) + 0.1, Math.max(C0.inicio + 3.4, tC) + 0.9, t);
     pedraG[0].scale.set(1.75, 0.72, 1); pedraG[0].position.y = 0.45;
     const ajoelha = { lx: -1.0, lz: 0.1, le: 0.35, rx: -1.0, rz: -0.1, re: 0.35 };
     lily.root.visible = true;
     lily.root.position.set(1.2, -0.2, -0.95); lily.root.rotation.set(0, 0, 0); lily.root.scale.setScalar(1);
     lily.pose(t, { lean: 0.08, bracos: ajoelha, cabeca: { pitch: -0.05 + Math.sin(t * 0.7) * 0.02, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } });
-    // Jesus chega por trás, em pé, e põe as mãos nos ombros de fora dos dois (rosto à mostra)
+    // Jesus: primeiro uma LUZ desce do céu, Ele aparece brilhando, solta partículas brancas, depois ANDA e põe as mãos nos ombros
+    const t0 = C0.inicio, tLuz = t0 + 0.2, tAparece = t0 + 0.9, tAnda = t0 + 2.0, tChega = Math.max(t0 + 3.4, tC);
+    const luzK = sm(tLuz, tLuz + 0.7, t) * (1 - 0.65 * sm(tChega, tChega + 1.5, t));
+    const apar = sm(tAparece, tAparece + 0.8, t), brilhoJ = apar * (1 - sm(tAnda + 0.3, tChega - 0.3, t));
+    const andaK = sm(tAnda, tChega - 0.5, t), maos = sm(tChega - 0.6, tChega + 0.2, t);
+    feixeF.visible = t > tLuz - 0.1; feixeF.material.opacity = 0.16 * luzK; feixeF.position.set(0, 7, -2.75 + 0.55 * andaK);
+    luzCeu.intensity = 6 * luzK; luzCeu.position.set(0, 6.5, -2.2 + 0.55 * andaK);
+    partF.atualizar(t, apar * (1 - 0.5 * sm(tChega, tChega + 2, t)));
+    partF.mover && partF.mover(0, 2.6, -2.6 + 0.55 * andaK);
     jesus.root.scale.setScalar(1.4); if (jesus.cabeca) jesus.cabeca.visible = true;
-    jesus.root.visible = t > tC - 0.6;
-    jesus.root.position.set(0, -0.35, -2.7 + 0.6 * k); jesus.root.rotation.set(0, 0, 0);
-    jesus.pose(t, { andar: k < 1 ? 0.5 * (1 - k) : 0, fase: t * 2, lean: 0.06 * k, bracos: { lx: -0.15 - 0.45 * k, lz: 0.12 + 0.78 * k, le: 0.35 * k, rx: -0.15 - 0.45 * k, rz: -0.12 - 0.78 * k, re: 0.35 * k }, cabeca: { pitch: 0.3, yaw: 0 }, expr: { smile: 0.55 } });
+    jesus.root.visible = t > tAparece - 0.05;
+    jesus.root.position.set(0, -0.35, -2.75 + 0.55 * andaK); jesus.root.rotation.set(0, 0, 0);
+    jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.emissive) { if (o.userData.e0 === undefined) { o.userData.e0 = o.material.emissive.getHex(); o.userData.ei0 = o.material.emissiveIntensity || 0; } o.material.emissive.setHex(brilhoJ > 0.02 ? 0xfff4dc : o.userData.e0); o.material.emissiveIntensity = o.userData.ei0 + 0.45 * brilhoJ; } });
+    jesus.pose(t, { andar: andaK > 0.02 && andaK < 0.98 ? 1 : 0, fase: (t - tAnda) * 2, lean: 0.06 * maos, bracos: { lx: -0.15 - 0.45 * maos, lz: 0.12 + 0.78 * maos, le: 0.35 * maos, rx: -0.15 - 0.45 * maos, rz: -0.12 - 0.78 * maos, re: 0.35 * maos }, cabeca: { pitch: 0.3, yaw: 0 }, expr: { smile: 0.55 } });
     return { miguel: { visivel: true, pos: v3(-1.2, -0.1, -0.95), rot: [0, 0, 0], pose: { sentado: false, andar: 0, bracos: ajoelha, lean: 0.08, cabeca: { pitch: -0.05, yaw: 0 }, expr: { fechados: 1, smile: 0.05 + 0.6 * sorri } }, olhar: { yaw: 0, pitch: -0.05 } } };
   }
   function planos(marcos, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(marcos || {}) };
     const D = fim - inicio;
-    if (modo === "final") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.05, 3.3, 10.4 - 0.8 * u), alvo: v3(0, 2.75, -1.2), fov: 40 }) }];
+    if (modo === "final") { const a = inicio + 2.4; return [
+      { inicio, fim: a, fn: (tt, u) => ({ pos: v3(0.05, 3.0, 13.0 - 0.8 * u), alvo: v3(0, 3.6 + 0.4 * u, -1.8), fov: 44 }) },   // a luz descendo do céu atrás dos dois
+      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(0.05, 3.3, 10.6 - 0.9 * u), alvo: v3(0, 2.75, -1.2), fov: 40 }) },
+    ]; }
     const tAnjo = [M.anjo].find(dentro), tDorm = [M.dormem].find(dentro);
     if (tAnjo != null) return [
       { inicio, fim: tAnjo + 0.6, fn: (tt, u) => ({ pos: v3(-6.5 + 0.6 * u, 3.2, 7.5 - 0.6 * u), alvo: v3(0.2, 1.6, -1), fov: 42 }) },          // o jardim, Jesus sozinho na pedra

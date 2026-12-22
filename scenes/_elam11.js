@@ -1,0 +1,210 @@
+// ELAM 11 (23/dez): cenas extras para mostrar o que está sendo dito (pedido do usuário: mais animações, cada uma com seu tempo).
+//  dia      — "During the day there's noise, school, people": corredor da escola cheio, claro, Elam andando no meio da turma
+//  outros   — "A lot of people smiling in those photos are lying in the dark right now": prédio à noite, janelas com gente
+//             sozinha na cama, o rosto aceso só pela tela do celular
+//  recebe   — "Ungrateful is someone who doesn't see what they receive": no quarto, presentes de luz dourada aparecem um a um em
+//             volta do Elam (família, casa, comida, amigos, coração) — Deus usando elementos; em "still hurts" eles ficam suaves
+//  acorda   — "And sometimes, the one I wake up is you": uma luz dourada desce do alto sobre o Elam, com partículas brancas
+//  mensagem — "Tomorrow, text Lily": a tela do tablet, conversa com a Lily, a mensagem é digitada e enviada
+import { pecas } from "./_redondo.js";
+import { criar } from "../engine/lib/cenario.js";
+import { matTex, ESTILO_DIA, ESTILO_NOITE, coracaoGeo } from "./_elam-mundos.js";
+import { textoGlow } from "./_luz.js";
+import { construir as quarto } from "./elam-quarto-azul.js";
+
+const V_TRISTE = { lx: -0.62, lz: -0.28, le: 0.55, ly: -0.78, rx: -0.62, rz: 0.28, re: 0.55, ry: 0.78 };
+const ELAM_QUARTO = { pos: [0, 0.62, -0.42], rot: [0, 0, 0] };
+
+// partículas brancas/douradas (sprites) que sobem e somem
+function particulas(THREE, kit, root, { n = 60, cor = "rgba(255,255,255,1)", centro = [0, 2, 0], raio = [1.5, 2, 1.5], tam = 0.12, semente = 7 } = {}) {
+  const tex = textoGlow(THREE, cor, "rgba(255,240,200,0.5)"); const r = kit.rng(semente); const L = [];
+  for (let i = 0; i < n; i++) {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, toneMapped: false, opacity: 0 }));
+    s.userData = { x: (r() - 0.5) * 2 * raio[0], y: (r() - 0.5) * 2 * raio[1], z: (r() - 0.5) * 2 * raio[2], v: 0.3 + r() * 0.6, f: r() * 6.28, k: 0.5 + r() };
+    s.scale.setScalar(tam * s.userData.k); root.add(s); L.push(s);
+  }
+  return { atualizar(t, forca = 1) {
+    L.forEach((s) => { const u = s.userData; const yy = ((u.y + raio[1] + t * u.v) % (2 * raio[1])) - raio[1];
+      s.position.set(centro[0] + u.x + Math.sin(t * 0.8 + u.f) * 0.15, centro[1] + yy, centro[2] + u.z + Math.cos(t * 0.7 + u.f) * 0.15);
+      const borda = 1 - Math.pow(Math.abs(yy / raio[1]), 3); s.material.opacity = Math.max(0, forca * borda * (0.6 + 0.4 * Math.sin(t * 3 + u.f))); s.visible = s.material.opacity > 0.01; }); } };
+}
+export { particulas };
+
+// ---------------- DIA: o corredor da escola, barulho e gente ----------------
+export function dia(THREE, kit) {
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(14, 60), matTex(THREE, "madeira", [4, 16], { corTex: "#d8c8a8" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
+  const parede = matTex(THREE, "reboco", [6, 2], { corTex: "#f0ead8" });
+  for (const sx of [-1, 1]) {
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(60, 7), parede); p.rotation.y = -sx * Math.PI / 2; p.position.set(sx * 4.2, 3.5, -10); root.add(p);
+    for (let i = 0; i < 22; i++) { const z = 6 - i * 1.1; const cor = [0x4a8ad8, 0xe86a5a, 0xf2c94a, 0x5ac08a][i % 4];
+      root.add(em(rb(0.5, 2.6, 1.0, cor, 0.06), sx * 3.9, 1.3, z)); root.add(em(rb(0.04, 0.3, 0.5, 0x333333, 0.02), sx * 3.63, 1.9, z)); }
+  }
+  const fimC = new THREE.Mesh(new THREE.PlaneGeometry(9, 7), new THREE.MeshStandardMaterial({ color: 0xbfe0f4, emissive: 0x9ad0f0, emissiveIntensity: 0.6 })); fimC.position.set(0, 3.5, -38); root.add(fimC); // janela clara no fim do corredor
+  const teto = new THREE.Mesh(new THREE.PlaneGeometry(14, 60), new THREE.MeshStandardMaterial({ color: 0xf4f0e6 })); teto.rotation.x = Math.PI / 2; teto.position.set(0, 7, -10); root.add(teto);
+  for (let i = 0; i < 8; i++) root.add(em(rb(1.6, 0.08, 0.5, 0xffffff, 0.02, { emissive: 0xffffff, emissiveIntensity: 1.2 }), 0, 6.95, 4 - i * 3.5));
+  // cartazes coloridos
+  for (let i = 0; i < 6; i++) root.add(em(rb(0.05, 1.0, 1.4, [0xff9ac8, 0x9ad8ff, 0xffe08a][i % 3], 0.03), (i % 2 ? 1 : -1) * 4.12, 4.0, 3 - i * 3.2));
+  const turma = ["ava", "kai", "lilyElam"].map((n) => { const c = criar(THREE, kit, n); root.add(c.root); return c; });
+  const extras = [["mamaeElam", { escala: 0.8, cabelo: { estilo: "rabo", cor: [0x2a1d16] }, roupa: { tronco: 0xe8a04a, calca: 0x3a4a6a, sapato: 0xffffff } }],
+    ["papaiElam", { escala: 0.78, barba: null, cabelo: { estilo: "curto", cor: [0x1a120c] }, roupa: { tronco: 0x5aa0e8, calca: 0x2a2a3a, sapato: 0xffffff } }]]
+    .map(([n, x]) => { const c = criar(THREE, kit, n, x); root.add(c.root); return c; });
+  root.add(new THREE.HemisphereLight(0xffffff, 0xd8c8a8, 1.5));
+  const sol = new THREE.DirectionalLight(0xfff2d8, 1.6); sol.position.set(3, 10, 8); sol.castShadow = true; root.add(sol);
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    const tt = t - C0.inicio;
+    // a turma andando nos dois sentidos, conversando
+    const anda = (c, x, z0, v, ph, ry) => { c.root.position.set(x, 0, z0 + v * tt); c.root.rotation.y = ry; c.pose(t + ph, { andar: 1, fase: t * 2 + ph, cabeca: { yaw: Math.sin(t * 1.3 + ph) * 0.35, pitch: 0 }, expr: { smile: 0.6 } }); };
+    anda(turma[0], -1.6, -3.0, 0.9, 0.3, 0); anda(turma[1], 1.5, -6.0, 1.0, 1.1, 0); anda(turma[2], -2.3, 2.0, -0.8, 2.0, Math.PI);
+    anda(extras[0], 2.4, 3.0, -0.9, 0.7, Math.PI); anda(extras[1], 0.9, -9, 1.1, 1.6, 0);
+    return { miguel: { visivel: true, pos: v3(0, 0, -1.2 + 0.85 * tt), rot: [0, 0, 0], pose: { sentado: false, andar: 1, fase: t * 2, lean: 0.02, cabeca: { yaw: Math.sin(t * 1.1) * 0.25, pitch: 0 } }, olhar: { yaw: Math.sin(t * 1.1) * 0.3, pitch: 0 } } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim };
+    return [{ inicio, fim, fn: (tt, u) => { const z = -1.2 + 0.85 * (tt - inicio); return { pos: v3(0.4, 3.2, z + 7.0 + 0.4 * u), alvo: v3(0, 2.4, z - 1), fov: 46 }; } }]; }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf4eee0, densidade: 0.01 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------------- OUTROS: o prédio à noite, gente sozinha no escuro com o celular ----------------
+export function outros(THREE, kit) {
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const ceu = new THREE.Mesh(new THREE.PlaneGeometry(200, 120), new THREE.MeshBasicMaterial({ color: 0x18204a })); ceu.position.set(0, 30, -30); root.add(ceu);
+  const lua = new THREE.Mesh(new THREE.SphereGeometry(1.6, 24, 16), new THREE.MeshBasicMaterial({ color: 0xf4f0dc })); lua.position.set(-9, 22, -25); root.add(lua);
+  const tijolo = matTex(THREE, "reboco", [3, 3], { corTex: "#8a8aac" });
+  // fachada: 3 colunas x 3 andares; cada janela tem um quartinho atrás
+  const W = 4.2, H = 3.6, quartos = [];
+  const pessoas = [
+    ["mamaeElam", { cabelo: { estilo: "longo", cor: [0xc8904a] }, roupa: { tronco: 0xffffff, calca: 0x2a2a3a, sapato: 0xffffff } }, 1, 1],   // a noiva do casamento
+    ["papaiElam", { barba: null, cabelo: { estilo: "curto", cor: [0x3a2618] }, roupa: { tronco: 0x2a2a3a, calca: 0x2a2a3a, sapato: 0x111111 } }, 0, 2],
+    ["mamaeElam", { cabelo: { estilo: "longo", cor: [0x2a1d16] }, roupa: { tronco: 0xe85a5a, calca: 0x3a3a5a, sapato: 0xffffff } }, 2, 0],    // a moça de Paris
+    ["voElam", {}, 2, 2],
+  ];
+  for (let c = 0; c < 3; c++) for (let a = 0; a < 3; a++) {
+    const x = (c - 1) * W, y = 1 + a * H;
+    // moldura da janela na parede
+    root.add(em(rb(W, 0.6, 0.6, 0x7a7aa0, 0.05), x, y + H - 0.3, 0)); root.add(em(rb(W, 0.6, 0.6, 0x7a7aa0, 0.05), x, y + 0.3, 0));
+    root.add(em(rb(0.7, H, 0.6, 0x7a7aa0, 0.05), x - W / 2 + 0.35, y + H / 2, 0)); root.add(em(rb(0.7, H, 0.6, 0x7a7aa0, 0.05), x + W / 2 - 0.35, y + H / 2, 0));
+    const fundo = new THREE.Mesh(new THREE.BoxGeometry(W - 1.4, H - 1.2, 0.1), new THREE.MeshStandardMaterial({ color: 0x3a4678 })); fundo.position.set(x, y + H / 2, -2.6); root.add(fundo);
+    const piso = new THREE.Mesh(new THREE.BoxGeometry(W - 1.4, 0.1, 2.6), new THREE.MeshStandardMaterial({ color: 0x4a5070 })); piso.position.set(x, y + 0.6, -1.3); root.add(piso);
+    quartos.push({ c, a, x, y });
+  }
+  const gente = pessoas.map(([n, xtra, c, a]) => {
+    const q = quartos.find((k) => k.c === c && k.a === a); const p = criar(THREE, kit, n, xtra); p.root.scale.setScalar(0.62); root.add(p.root);
+    root.add(em(rb(2.2, 0.35, 1.4, 0x3a4a7a, 0.1), q.x, q.y + 0.85, -1.6));   // cama
+    const tela = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.3, 0.03), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); root.add(tela);
+    const luz = new THREE.PointLight(0x9ab8ff, 4, 3, 1.4); root.add(luz);
+    return { p, q, tela, luz };
+  });
+  // as outras janelas: apagadas ou com luz quente de outra casa
+  root.add(new THREE.HemisphereLight(0x8a9ad8, 0x2a2a4a, 1.3));
+  quartos.forEach((q) => { const l = new THREE.PointLight(0x5a6ab8, 1.2, 4, 1.5); l.position.set(q.x + 0.8, q.y + 2.6, -0.8); root.add(l); });
+  const luar = new THREE.DirectionalLight(0x9ab0ff, 0.6); luar.position.set(-6, 10, 10); root.add(luar);
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t) {
+    gente.forEach(({ p, q, tela, luz }, i) => {
+      p.root.position.set(q.x - 0.3, q.y + 1.0, -1.5); p.root.rotation.y = 0.15;
+      p.pose(t + i, { sentado: true, lean: 0.18, bracos: { lx: -1.0, lz: 0.08, le: 0.9, rx: -1.0, rz: -0.08, re: 0.9 }, cabeca: { pitch: 0.38 + Math.sin(t * 0.5 + i) * 0.03, yaw: 0 }, expr: { triste: 0.75, smile: 0 } });
+      tela.position.set(q.x - 0.27, q.y + 1.78, -1.08); tela.rotation.x = -0.6;
+      luz.position.set(q.x - 0.25, q.y + 2.0, -0.9); luz.intensity = 4 + Math.sin(t * 3 + i) * 0.4;
+    });
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) {
+    const D = fim - inicio, a = inicio + D * 0.45;
+    return [
+      { inicio, fim: a, fn: (tt, u) => ({ pos: v3(-0.6 + 0.8 * u, 6.0, 21 - 2.0 * u), alvo: v3(0, 5.8, -1), fov: 46 }) },        // o prédio inteiro, janelas acesas por telas
+      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(4.0 - 0.3 * u, 2.9, 4.8 - 0.6 * u), alvo: v3(3.9, 2.4, -1.4), fov: 42 }) },   // perto: a moça sozinha com o celular
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x18204a, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------------- RECEBE / ACORDA: o quarto com elementos de luz de Deus ----------------
+export function quartoLuz(THREE, kit, modo) {
+  const q = quarto(THREE, kit); const root = q.root; const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const ouro = (extra = {}) => new THREE.MeshStandardMaterial({ color: 0xffe4a0, emissive: 0xffc860, emissiveIntensity: 1.1, transparent: true, opacity: 0, roughness: 0.4, ...extra });
+  const itens = [];
+  if (modo === "recebe") {
+    const mk = (geo, pos, s = 1) => { const m = new THREE.Mesh(geo, ouro()); m.position.set(...pos); m.scale.setScalar(s); root.add(m); itens.push(m); return m; };
+    // família (3 bonequinhos), casa, prato, bola (amigos), coração
+    const fam = new THREE.Group(); [[-0.22, 0.34], [0, 0.42], [0.2, 0.26]].forEach(([x, h]) => { const c = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, h, 4, 10), ouro()); c.position.set(x, h / 2, 0); fam.add(c); const cb = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 10), ouro()); cb.position.set(x, h + 0.12, 0); fam.add(cb); });
+    fam.position.set(-1.75, 2.9, 0.3); root.add(fam); itens.push(fam);
+    const casa = new THREE.Group(); const cb = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.4, 0.4), ouro()); casa.add(cb); const tl = new THREE.Mesh(new THREE.ConeGeometry(0.42, 0.32, 4), ouro()); tl.position.y = 0.36; tl.rotation.y = Math.PI / 4; casa.add(tl);
+    casa.position.set(1.75, 3.0, 0.3); root.add(casa); itens.push(casa);
+    mk(new THREE.CylinderGeometry(0.3, 0.24, 0.07, 24), [-1.3, 1.6, 0.9]);
+    mk(new THREE.SphereGeometry(0.22, 20, 14), [1.45, 1.65, 0.9]);
+    const cor = new THREE.Mesh(coracaoGeo(THREE, 0.32, 0.5).geo, ouro()); cor.position.set(0, 4.35, 0.2); root.add(cor); itens.push(cor);
+  }
+  const brilho = new THREE.PointLight(0xffd890, 0, 6, 1.4); brilho.position.set(0, 3.2, 0.8); root.add(brilho);
+  // feixe de luz (acorda): cone aditivo descendo do teto sobre o Elam
+  const feixe = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 1.4, 6, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe8b0, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
+  feixe.position.set(0, 4.0, -0.3); root.add(feixe);
+  const part = particulas(THREE, kit, root, { n: modo === "acorda" ? 70 : 40, centro: [0, 2.4, -0.2], raio: [1.4, 1.6, 1.0], tam: 0.1, semente: modo === "acorda" ? 22 : 23 });
+  let C0 = { inicio: 0, fim: 6 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    q.atualizar(t, { deusFala: true });
+    const tt = t - C0.inicio, D = Math.max(1, C0.fim - C0.inicio);
+    let forca = 0, sorri = 0;
+    if (modo === "recebe") {
+      const dimm = 1 - 0.55 * kit.smooth(D * 0.72, D * 0.86, tt);            // "and it still hurts": as luzes ficam suaves
+      itens.forEach((it, i) => { const k = kit.smooth(0.35 + i * 0.55, 0.85 + i * 0.55, tt);
+        it.traverse((o) => { if (o.material) { o.material.opacity = k * 0.95 * dimm; o.material.emissiveIntensity = (0.6 + 0.6 * Math.sin(t * 2.4 + i)) * dimm; } });
+        it.position.y += Math.sin(t * 1.6 + i) * 0.002; it.rotation.y = t * 0.6 + i; it.scale.setScalar((0.6 + 0.4 * k) * (it === itens[4] ? 1 : 1)); });
+      forca = 0.5 * kit.smooth(0.2, 1.2, tt) * dimm; brilho.intensity = 3 * forca;
+    } else {
+      const k = kit.smooth(0.1, 1.0, tt); forca = k; feixe.material.opacity = 0.1 * k; brilho.intensity = 2.2 * k; brilho.position.set(0, 3.0, 0.2); sorri = kit.smooth(1.0, 2.0, tt);
+      feixe.scale.set(1 + 0.03 * Math.sin(t * 2), 1, 1 + 0.03 * Math.sin(t * 2));
+    }
+    part.atualizar(t, forca);
+    return { miguel: { visivel: true, pos: v3(...ELAM_QUARTO.pos), rot: ELAM_QUARTO.rot, pose: { bracos: V_TRISTE, lean: 0.12 }, olhar: { yaw: 0, pitch: modo === "acorda" ? -0.35 * sorri : -0.1 } } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim };
+    if (modo === "acorda") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.1, 2.6 + 0.5 * u, 5.6 - 0.9 * u), alvo: v3(0, 2.3 + 0.2 * u, -0.3), fov: 46 }) }];
+    return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2 - 0.4 * u, 3.1, 8.6 - 1.2 * u), alvo: v3(0, 2.7, -0.2), fov: 50 }) }];
+  }
+  return { root, atualizar, planos, estilo: q.estilo, nevoa: q.nevoa, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------------- MENSAGEM: a conversa com a Lily na tela ----------------
+export function mensagem(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const W = 720, H = 1100; const c = document.createElement("canvas"); c.width = W; c.height = H; const g = c.getContext("2d");
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const TXT = "hey Lily, are you ok? 🙂";
+  function desenha(n, enviado) {
+    g.fillStyle = "#f4f6fb"; g.fillRect(0, 0, W, H);
+    g.fillStyle = "#ffffff"; g.fillRect(0, 0, W, 130); g.fillStyle = "#7fcab4"; g.beginPath(); g.arc(70, 65, 38, 0, 7); g.fill();
+    g.fillStyle = "#222"; g.font = "bold 40px Arial"; g.fillText("lily.rose", 130, 80);
+    g.fillStyle = "#e4e8f0"; g.beginPath(); g.roundRect(40, 200, 360, 90, 40); g.fill(); g.fillStyle = "#333"; g.font = "34px Arial"; g.fillText("see you tomorrow!", 70, 258);
+    g.fillStyle = "#999"; g.font = "26px Arial"; g.fillText("last week", 50, 330);
+    const s = TXT.slice(0, n);
+    if (enviado) { g.font = "bold 40px Arial"; const w = Math.min(600, g.measureText(TXT).width + 70); g.fillStyle = "#3a86ff"; g.beginPath(); g.roundRect(W - 40 - w, 620, w, 100, 46); g.fill(); g.fillStyle = "#fff"; g.fillText(TXT, W - 40 - w + 35, 685); g.fillStyle = "#999"; g.font = "26px Arial"; g.fillText("Sent", W - 110, 760); }
+    g.fillStyle = "#ffffff"; g.fillRect(0, H - 170, W, 170); g.fillStyle = "#eef1f6"; g.beginPath(); g.roundRect(30, H - 140, W - 160, 96, 48); g.fill();
+    g.fillStyle = enviado ? "#aaa" : "#111"; g.font = "bold 40px Arial"; g.fillText(enviado ? "Message…" : s + (n < TXT.length ? "|" : ""), 64, H - 78);
+    g.fillStyle = "#3a86ff"; g.beginPath(); g.arc(W - 70, H - 92, 46, 0, 7); g.fill(); g.fillStyle = "#fff"; g.font = "bold 44px Arial"; g.fillText("➤", W - 90, H - 76);
+    tex.needsUpdate = true;
+  }
+  desenha(0, false);
+  const fundo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshBasicMaterial({ color: 0x141a30 })); fundo.position.z = -3; root.add(fundo);
+  const corpo = new THREE.Mesh(new THREE.BoxGeometry(3.3, 5.0, 0.18), new THREE.MeshStandardMaterial({ color: 0x1e2230, roughness: 0.4 })); root.add(corpo);
+  const tela = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 4.6), new THREE.MeshBasicMaterial({ map: tex, color: 0xdadada })); tela.position.z = 0.095; root.add(tela);
+  const pele = new THREE.MeshStandardMaterial({ color: 0xf6d2b0, roughness: 0.6 });
+  const pol = new THREE.Mesh(new THREE.CapsuleGeometry(0.17, 0.4, 4, 12), pele); root.add(pol);
+  root.add(new THREE.AmbientLight(0xffffff, 0.8));
+  let C0 = { inicio: 0, fim: 2 }, ult = -1;
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    const tt = t - C0.inicio, n = Math.min(TXT.length, Math.floor(tt / 0.6 * TXT.length)), env = tt > 0.85;
+    const chave = env ? 999 : n; if (chave !== ult) { desenha(n, env); ult = chave; }
+    // o polegar digitando e depois tocando em enviar
+    pol.position.set(env ? 1.05 : -0.6 + 0.9 * ((n % 6) / 6), env ? -1.75 : -1.9 - 0.06 * Math.abs(Math.sin(t * 22)), 0.4);
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0, -0.1, 6.9 - 0.4 * u), alvo: v3(0, 0, 0), fov: 46 }) }]; }
+  return { root, atualizar, planos, nevoa: { cor: 0x141a30, densidade: 0.001 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}

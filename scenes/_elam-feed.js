@@ -32,8 +32,8 @@ function rodape(g, y, legenda, curtidas) {
   g.font = "28px Arial"; g.fillText(legenda, 28, y + 138);
 }
 export function feed(THREE, kit, modo) {
-  const lily = modo === "lily";
-  const posts = lily ? ["festa", "lily"] : ["casamento", "paris", "festa", "casamento2"];
+  const lily = modo === "lily", foto = modo === "foto";
+  const posts = foto ? ["foto", "festa"] : lily ? ["festa", "lily"] : ["casamento", "paris", "festa", "casamento2"];
   const c = document.createElement("canvas"); c.width = W; c.height = POST * posts.length; const g = c.getContext("2d");
   g.fillStyle = "#f4f6fb"; g.fillRect(0, 0, W, c.height);
   posts.forEach((p, i) => {
@@ -60,6 +60,13 @@ export function feed(THREE, kit, modo) {
       g.fillStyle = "#b07a4a"; g.fillRect(40, fy + 470, W - 80, 60);                                                      // mesa
       [[150, "#5aa0e8", "#3a2618"], [290, "#e8a04a", "#c8904a"], [430, "#7fcab4", "#2a1d16"], [570, "#b89ae0", "#e8e4e0"]].forEach(([x, r, h]) => pessoa(g, x, fy + 300, 100, { roupa: r, cabelo: h, olhosFechados: true, sorriso: 1.3 }));
       rodape(g, fy + FH, "Family is everything 🎉", "547");
+    } else if (p === "foto") {
+      cabecalho(g, y0, "mrs.parker.class", "#f2c94a");
+      g.fillStyle = "#cfe8f6"; g.fillRect(0, fy, W, FH); g.fillStyle = "#9ed08a"; g.fillRect(0, fy + FH * 0.62, W, FH * 0.38);
+      g.fillStyle = "#c8a87a"; g.fillRect(60, fy + 60, 600, 160); g.fillStyle = "#fff"; g.font = "bold 44px Arial"; g.textAlign = "center"; g.fillText("CLASS PHOTO DAY", W / 2, fy + 160); g.textAlign = "left";
+      [[110, "#f4a582", "#5a3420", true], [230, "#3aa87a", "#2a1d16", false], [490, "#7fcab4", "#5a3a24", true], [610, "#e86a5a", "#1a120c", false]].forEach(([x, r, h, l]) => pessoa(g, x, fy + 400, 82, { roupa: r, cabelo: h, longo: l }));
+      pessoa(g, 360, fy + 380, 104, { roupa: "#8a6ad0", cabelo: "#c8a040", sorriso: 1.4 });   // o Elam, sorrindo
+      rodape(g, fy + FH, "best class ever!! 📸", "23");
     } else if (p === "lily") {
       cabecalho(g, y0, "lily.rose", "#7fcab4");
       g.fillStyle = "#ffd8e0"; g.fillRect(0, fy, W, FH);
@@ -77,7 +84,7 @@ export function feed(THREE, kit, modo) {
   const corpo = new THREE.Mesh(new THREE.BoxGeometry(3.3, 5.0, 0.18), new THREE.MeshStandardMaterial({ color: 0x1e2230, roughness: 0.4 })); root.add(corpo);
   const ASP = 3.0 / 4.6, vis = W / (POST * posts.length) * (4.6 / 3.0) * (3.0 / 3.0);
   tex.repeat.set(1, 4.6 / 3.0 * W / (POST * posts.length)); tex.wrapT = THREE.ClampToEdgeWrapping;
-  const tela = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 4.6), new THREE.MeshBasicMaterial({ map: tex, toneMapped: false })); tela.position.z = 0.095; root.add(tela);
+  const tela = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 4.6), new THREE.MeshBasicMaterial({ map: tex, color: 0xdadada })); tela.position.z = 0.095; root.add(tela);
   const pele = new THREE.MeshStandardMaterial({ color: 0xf2c8a0, roughness: 0.7 });
   for (const s of [-1, 1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.75, 0.4), pele); p.position.set(s * 1.55, -1.4, 0.2); p.rotation.z = s * 0.25; root.add(p); }
   const luz = new THREE.AmbientLight(0xffffff, 0.8); root.add(luz);
@@ -88,12 +95,16 @@ export function feed(THREE, kit, modo) {
     const D = Math.max(1, C0.fim - C0.inicio), u = kit.clamp01((t - C0.inicio) / D);
     // offset.y = 1 - fr mostra o topo; vai descendo. No modo lily, desce até a selfie e PARA.
     const max = 1 - fr, alvo = lily ? 0 + 0.02 : 0;
+    if (foto) { tex.offset.y = max; return { miguel: { visivel: false } }; }
     const k = lily ? kit.smooth(0.0, 0.45, u) : u * u * (3 - 2 * u);
     tex.offset.y = max - (max - alvo) * k;
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
     C0 = { inicio, fim };
+    if (foto) return [
+      { inicio, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(0.02 * e, 0.4 * e, 6.0 - 3.0 * e), alvo: v3(0.02 * e, 0.38 * e, 0), fov: 46 }; } },  // chega no sorriso do Elam na foto
+    ];
     if (lily) return [
       { inicio, fim: inicio + (fim - inicio) * 0.45, fn: () => ({ pos: v3(0, 0, 6.2), alvo: v3(0, 0, 0), fov: 46 }) },
       { inicio: inicio + (fim - inicio) * 0.45, fim, fn: (tt, u) => ({ pos: v3(0, 0.35 + 0.1 * u, 4.4 - 1.4 * u), alvo: v3(0, 0.3, 0), fov: 44 }) },  // chega perto do sorriso dela

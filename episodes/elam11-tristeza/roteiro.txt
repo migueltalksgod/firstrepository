@@ -14,17 +14,22 @@ cauda: 4
 # Elam 11 (23/dez/2026): no quarto escuro e azul, sentado na cama com as pernas debaixo do cobertor, o tablet acendendo o rosto
 [camera: frGancho]
 Elam (el_triste_seco): Dad, why do I get sad every time I lie down, when my day was normal?
+[cena: elam-dia]
+[cena2: elam-quarto-azul @When]
 Deus: During the day there's noise, school, people. When the lights go out, the quiet comes, and the sadness that waited all day shows up.
 
 [cena2: elam-feed @look]
 Elam (preocupacao): But nothing bad happened. And look, everyone here is happy… I should be too.
+[cena2: elam-outros @lot]
 Deus: You're comparing everyone's best photo of the day with your darkness. A lot of people smiling in those photos are lying in the dark right now, just like you.
 
 [cena: elam-quarto-azul]
 Elam (surpresa): Really?
 Deus: Really.
 Elam (tristeza): I feel ungrateful.
+[cena: elam-recebe]
 Deus: Ungrateful is someone who doesn't see what they receive. You see all of it, and it still hurts.
+[cena: elam-quarto-azul]
 Elam (pensativo): But people who have You shouldn't be sad.
 Deus: Jesus was.
 [pausa: 0.9]
@@ -40,7 +45,9 @@ Elam (surpresa): Three times?!
 Deus: Three. They were right next to Him, and didn't notice how sad He was.
 
 [cena: elam-quarto-azul]
+[cena2: elam-foto @smiled]
 Elam (tristeza): Like today. I smiled in the picture, and nobody noticed.
+[cena: elam-quarto-azul]
 [cena2: elam-jardim @angel]
 [acao: anjo @angel]
 Deus: Sometimes the people next to you are asleep too. But when no one stays awake, I send an angel. Jesus wasn't alone. And I won't leave you alone.
@@ -55,8 +62,12 @@ Deus: At a friend's tomb, Jesus knew He'd bring him back in just a few minutes. 
 Deus: I keep waking people up to take care of you. At dinner, your mom asked twice if you were okay. Your dad left a note in your lunchbox.
 
 [cena: elam-quarto-azul]
+[cena: elam-acorda]
 Deus: And sometimes, the one I wake up is you.
+[cena: elam-quarto-azul]
 Elam (surpresa): Me?
+[cena2: elam-mensagem @Tomorrow]
+[cena3: elam-feed-lily @She]
 Deus: Yes. Tomorrow, text Lily. She smiles too much in photos too.
 [cena: elam-feed-lily]
 Elam (pensativo): I never noticed.
