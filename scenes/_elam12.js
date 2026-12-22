@@ -180,13 +180,13 @@ export function fogueiraNoite(THREE, kit) {
     const nega = sm(kit, tN - 0.2, tN + 0.3, t) * (1 - sm(kit, tN + 2.2, tN + 2.8, t));
     const sai = kit.clamp01((t - (tC - 2.6)) / 2.4), saiE = sai * sai * (3 - 2 * sai);
     // guardas se aquecendo
-    guardas.forEach((g, i) => { const a = i ? -2.2 : -0.9; g.root.position.set(Math.cos(a) * 1.9, 0, Math.sin(a) * 1.9); g.root.lookAt(0, 0, 0); g.pose(t + i, { lean: 0.15, bracos: { lx: -1.2, lz: 0.1, le: 0.3, rx: -1.2, rz: -0.1, re: 0.3 }, cabeca: { pitch: 0.15, yaw: Math.sin(t * 0.5 + i) * 0.2 }, expr: { smile: 0.1 } }); });
+    guardas.forEach((g, i) => { const a = i ? -2.3 : -0.8; g.root.position.set(Math.cos(a) * 2.8, 0, Math.sin(a) * 2.8); g.root.lookAt(0, 0, 0); g.pose(t + i, { lean: 0.15, bracos: { lx: -1.2, lz: 0.1, le: 0.3, rx: -1.2, rz: -0.1, re: 0.3 }, cabeca: { pitch: 0.15, yaw: Math.sin(t * 0.5 + i) * 0.2 }, expr: { smile: 0.1 } }); });
     // a serva aponta pro Pedro
-    serva.root.position.set(1.6, 0, 1.8); serva.root.lookAt(-1.4, 0, 1.0);
+    serva.root.position.set(2.4, 0, 2.0); serva.root.lookAt(-2.3, 0, 1.4);
     const aponta = sm(kit, tN - 1.2, tN - 0.6, t) * (1 - sm(kit, tN + 1.8, tN + 2.4, t));
     serva.pose(t, { lean: 0.05, bracos: { lx: -0.2, lz: 0.05, le: 0.2, rx: -1.5 * aponta, rz: -0.1, re: 0.1 }, cabeca: { pitch: 0.05, yaw: 0 }, expr: { smile: 0.2, surpresa: 0.5 * aponta } });
     // Pedro: aquecendo as mãos, nega (mão balançando, cabeça "não"), depois sai pelo portão chorando
-    const p0 = v3(-1.5, 0, 1.0), p1 = v3(6.5, 0, -5.2);
+    const p0 = v3(-2.3, 0, 1.4), p1 = v3(6.5, 0, -5.2);
     pedro.root.position.copy(p0.clone().lerp(p1, saiE));
     if (sai > 0) pedro.root.lookAt(p1.x, 0, p1.z); else pedro.root.lookAt(0, 0, 0);
     const chora = sm(kit, tC - 0.3, tC + 0.4, t);
@@ -198,7 +198,7 @@ export function fogueiraNoite(THREE, kit) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const tN = M.nega ?? inicio + 3, tC = M.chora ?? fim - 2;
     const L = [
       { inicio, fim: tN - 0.8, fn: (tt, u) => ({ pos: v3(-5.5 + 1.0 * u, 4.4, 10.5 - 1.0 * u), alvo: v3(0, 2.0, 0), fov: 44 }) },          // o pátio à noite, a fogueira, os guardas
-      { inicio: tN - 0.8, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(1.2 - 0.3 * u, 3.4, 8.2 - 0.5 * u), alvo: v3(-1.0, 2.5, 1.0), fov: 42 }) },   // a serva aponta, Pedro nega (rosto iluminado pelo fogo)
+      { inicio: tN - 0.8, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(0.0 - 0.3 * u, 3.8, 11.4 - 0.5 * u), alvo: v3(0.0, 2.4, 1.2), fov: 46 }) },   // a serva aponta, Pedro nega (rosto iluminado pelo fogo)
       { inicio: tC - 2.6, fim, fn: (tt, u) => ({ pos: v3(-2.0 + 0.5 * u, 4.0, 9.0 - 0.4 * u), alvo: v3(2.5 + 2.5 * u, 2.2, -2.0 - 2.5 * u), fov: 46 }) }, // ele sai pelo portão chorando
     ];
     return L.filter((p) => p.fim > p.inicio + 0.3);
@@ -244,12 +244,12 @@ export function praia(THREE, kit, modo) {
       const tP = M.pergunta ?? C0.inicio + 1, tS = M.segue ?? C0.inicio + 4, tF = M.fogo ?? C0.fim + 99;
       const anda = kit.clamp01((t - tS) / 5.5), andaE = anda * anda * (3 - 2 * anda);
       const fala = sm(kit, tP - 0.2, tP + 0.3, t) * (1 - sm(kit, tS - 0.4, tS, t));
-      jesus.root.position.set(1.2 + 4.5 * andaE, 0, 0.4 - 1.0 * andaE);
-      if (anda > 0) { jesus.root.lookAt(8, 0, -1.5); } else jesus.root.lookAt(-1.2, 0, 0.6);
+      jesus.root.position.set(1.6 + 4.5 * andaE, 0, 0.4 - 1.0 * andaE);
+      if (anda > 0) { jesus.root.lookAt(8, 0, -1.5); } else jesus.root.lookAt(-1.6, 0, 0.6);
       jesus.pose(t, { andar: anda > 0 && anda < 1 ? 1 : 0, fase: t * 2, lean: 0.05, bracos: { lx: -0.2, lz: 0.05, le: 0.2, rx: -0.2 - 0.9 * fala, rz: -0.1, re: 0.3 + 0.6 * fala }, cabeca: { pitch: 0.05, yaw: anda > 0 ? 0.6 * (1 - sm(kit, tS + 1.5, tS + 2.5, t)) : 0 }, expr: { smile: 0.55 } });
       const pa = kit.clamp01((t - tS - 0.8) / 5.5), paE = pa * pa * (3 - 2 * pa);
-      pedro.root.position.set(-1.2 + 4.8 * paE, 0, 0.8 - 1.0 * paE);
-      if (pa > 0) pedro.root.lookAt(8, 0, -1.5); else pedro.root.lookAt(1.2, 0, 0.4);
+      pedro.root.position.set(-1.6 + 4.6 * paE, 0, 0.8 - 1.0 * paE);
+      if (pa > 0) pedro.root.lookAt(8, 0, -1.5); else pedro.root.lookAt(1.6, 0, 0.4);
       const peito = fala;
       pedro.pose(t, { andar: pa > 0 && pa < 1 ? 1 : 0, fase: t * 2, lean: 0.1 * (1 - pa), bracos: { lx: -0.3, lz: 0.05, le: 0.3, rx: -1.2 * peito, rz: 0.6 * peito, re: 1.6 * peito }, cabeca: { pitch: 0.15 * (1 - pa) - 0.05, yaw: 0 }, expr: { triste: 0.4 * (1 - pa), smile: 0.2 + 0.5 * pa, lagrima: 0.4 * fala } });
       outros.forEach((d, i) => { d.root.position.set(-3.6 + i * 1.4, 0, -2.2); d.root.lookAt(0, 0, 0); d.pose(t + i, { sentado: true, bracos: { lx: -0.9, lz: 0.1, le: 1.2, rx: -0.9, rz: -0.1, re: 1.2 }, cabeca: { pitch: 0.1, yaw: 0 }, expr: { smile: 0.5 } }); });
@@ -264,7 +264,7 @@ export function praia(THREE, kit, modo) {
     ];
     const tS = M.segue ?? inicio + 4, tF = M.fogo;
     const L = [
-      { inicio, fim: tS - 0.2, fn: (tt, u) => ({ pos: v3(-6.8 + 0.6 * u, 3.8, 8.8 - 0.6 * u), alvo: v3(0, 2.6, 0.5), fov: 42 }) },                   // Jesus e Pedro perto do fogo
+      { inicio, fim: tS - 0.2, fn: (tt, u) => ({ pos: v3(-0.4 + 0.4 * u, 3.8, 12.6 - 0.8 * u), alvo: v3(0, 2.6, 0.5), fov: 46 }) },                   // Jesus e Pedro perto do fogo
       { inicio: tS - 0.2, fim: tF != null && tF < fim ? tF - 0.1 : fim, fn: (tt, u) => ({ pos: v3(0.5 + 3.0 * u, 4.0, 11.0), alvo: v3(2.0 + 3.0 * u, 2.2, 0), fov: 46 }) }, // "Segue-Me": os dois andando pela praia
     ];
     if (tF != null && tF < fim) L.push({ inicio: tF - 0.1, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(-3.2 - 0.6 * e, 2.0 + 3.0 * e, 1.6 + 7.0 * e), alvo: v3(0 + 4.5 * e, 0.4 + 1.4 * e, 0 - 1.0 * e), fov: 42 + 4 * e }; } }); // o fogo da praia e os dois indo embora juntos
