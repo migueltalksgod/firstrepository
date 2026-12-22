@@ -39,7 +39,7 @@ export function construir(THREE, kit) {
   const corCob = 0x5a78b8;
   // cobertor grosso cobrindo as pernas esticadas: base lisa + duas pernas compridas e retas + os pés levantando o pano no fim
   root.add(em(rb(2.35, 0.46, 2.9, corCob, 0.2), 0, 0.92, 0.95));
-  for (const x of [-0.33, 0.33]) { root.add(em(rb(0.62, 0.16, 2.0, corCob, 0.08), x, 1.12, 1.1)); root.add(em(rb(0.5, 0.2, 0.26, corCob, 0.1), x, 1.2, 2.0)); }
+  for (const x of [-0.33, 0.33]) { root.add(em(rb(0.62, 0.16, 1.3, corCob, 0.08), x, 1.12, 0.85)); root.add(em(rb(0.5, 0.2, 0.26, corCob, 0.1), x, 1.2, 1.5)); }
   root.add(em(rb(0.16, 0.7, 2.0, corCob, 0.07), 1.25, 0.45, 0.8));                         // caindo pelo lado
   root.add(em(rb(2.0, 0.05, 0.25, 0x5a74b8, 0.02), 0, 1.0, -0.38));                       // dobra (barra) na cintura
   for (let i = 0; i < 0; i++) root.add(em(bola(0.045, 0.02, 0.045, 0xbfd0ff, { emissive: 0x8fa8ff, emissiveIntensity: 0.25 }), -0.9 + (i % 5) * 0.45, 1.01, 0.1 + Math.floor(i / 5) * 0.9));

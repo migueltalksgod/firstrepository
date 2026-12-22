@@ -46,10 +46,10 @@ export function dia(THREE, kit) {
   for (let i = 0; i < 8; i++) root.add(em(rb(1.6, 0.08, 0.5, 0xffffff, 0.02, { emissive: 0xffffff, emissiveIntensity: 1.2 }), 0, 6.95, 4 - i * 3.5));
   // cartazes coloridos
   for (let i = 0; i < 6; i++) root.add(em(rb(0.05, 1.0, 1.4, [0xff9ac8, 0x9ad8ff, 0xffe08a][i % 3], 0.03), (i % 2 ? 1 : -1) * 4.12, 4.0, 3 - i * 3.2));
-  const turma = ["ava", "kai", "lilyElam"].map((n) => { const c = criar(THREE, kit, n); root.add(c.root); return c; });
+  const turma = ["ava", "kai", "lilyElam"].map((n) => { const c = criar(THREE, kit, n); c.root.scale.setScalar(1.3); root.add(c.root); return c; });
   const extras = [["mamaeElam", { escala: 0.8, cabelo: { estilo: "rabo", cor: [0x2a1d16] }, roupa: { tronco: 0xe8a04a, calca: 0x3a4a6a, sapato: 0xffffff } }],
     ["papaiElam", { escala: 0.78, barba: null, cabelo: { estilo: "curto", cor: [0x1a120c] }, roupa: { tronco: 0x5aa0e8, calca: 0x2a2a3a, sapato: 0xffffff } }]]
-    .map(([n, x]) => { const c = criar(THREE, kit, n, x); root.add(c.root); return c; });
+    .map(([n, x]) => { const c = criar(THREE, kit, n, x); c.root.scale.setScalar(1.3); root.add(c.root); return c; });
   root.add(new THREE.HemisphereLight(0xffffff, 0xd8c8a8, 1.5));
   const sol = new THREE.DirectionalLight(0xfff2d8, 1.6); sol.position.set(3, 10, 8); sol.castShadow = true; root.add(sol);
   let C0 = { inicio: 0, fim: 4 };
@@ -97,8 +97,8 @@ export function outros(THREE, kit) {
     const q = quartos.find((k) => k.c === c && k.a === a); const p = criar(THREE, kit, n, xtra); p.root.scale.setScalar(0.62); root.add(p.root);
     root.add(em(rb(2.2, 0.35, 1.4, 0x3a4a7a, 0.1), q.x, q.y + 0.85, -1.6));   // cama
     const tela = new THREE.Group(); root.add(tela);
-    tela.add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.5, 0.04), new THREE.MeshStandardMaterial({ color: 0x1a1e2a, roughness: 0.4 })));
-    const tl = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.45), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); tl.position.z = 0.025; tela.add(tl);
+    tela.add(new THREE.Mesh(new THREE.BoxGeometry(1, 0.72, 0.05), new THREE.MeshStandardMaterial({ color: 0x1a1e2a, roughness: 0.4 })));
+    const tl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.62), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, toneMapped: false })); tl.position.z = 0.03; tela.add(tl);
     const luz = new THREE.PointLight(0x9ab8ff, 4, 3, 1.4); root.add(luz);
     return { p, q, tela, luz };
   });
@@ -113,8 +113,9 @@ export function outros(THREE, kit) {
       p.pose(t + i, { sentado: true, lean: 0.18, bracos: { lx: -0.55, lz: 0.12, le: 1.0, rx: -0.55, rz: -0.12, re: 1.0 }, cabeca: { pitch: 0.38 + Math.sin(t * 0.5 + i) * 0.03, yaw: 0 }, expr: { triste: 0.75, smile: 0 } });
       p.root.updateMatrixWorld(true);
       const m1 = p.bracos[0].segura.getWorldPosition(new THREE.Vector3()), m2 = p.bracos[1].segura.getWorldPosition(new THREE.Vector3());
-      const meio = m1.add(m2).multiplyScalar(0.5); tela.position.copy(meio).add(new THREE.Vector3(0, 0.05, 0.08));
-      const cab = p.cabeca.getWorldPosition(new THREE.Vector3()); tela.lookAt(cab); 
+      const larg = m1.distanceTo(m2); const meio = m1.clone().add(m2).multiplyScalar(0.5); tela.position.copy(meio).add(new THREE.Vector3(0, 0.06, 0));
+      tela.scale.setScalar(Math.max(0.3, larg * 0.98));   // a largura do tablet = a distância entre as mãos (as duas mãos encostam nas bordas)
+      tela.rotation.set(-0.95, 0.15, 0); // deitado nas mãos, tela virada pra cima, igual ao tablet do Elam 
       luz.position.copy(tela.position).add(new THREE.Vector3(0, 0.3, 0.35)); luz.intensity = 4 + Math.sin(t * 3 + i) * 0.4;
     });
     return { miguel: { visivel: false } };
