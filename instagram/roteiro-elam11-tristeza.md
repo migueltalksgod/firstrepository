@@ -1,4 +1,4 @@
-# Elam 11 — Depressão: "Por que estou triste se nada aconteceu?" (v3, 23/dez/2026)
+# Elam 11 — Depressão: "Por que estou triste se nada aconteceu?" (v4, 23/dez/2026 — ajustes do usuário na v3)
 v1/v2 com aniversário reprovadas (contexto pouco amplo). v3: contexto AMPLO = deitar no fim de um dia normal, luz apagada,
 rolando fotos de todo mundo feliz na tela. Mantém a profundidade aprovada da v2.
 
@@ -6,11 +6,11 @@ Gancho na tela: Why am I *sad* if nothing happened?
 Lugar: quarto do Elam à noite, luz apagada, rosto iluminado pela tela do tablet; fresta de luz do corredor por baixo da porta.
 Imagem-símbolo: a LUZ — a tela ilumina a vida dos outros; a luz do corredor (que a mãe deixa acesa todo dia) estava lá o tempo todo.
 Sons: silêncio da casa, grilos, toque na tela (deslizar), tablet desligando.
-Bíblia (conferida): Mt 26:38 e 26:40-45; Lc 22:43; Jo 11:11 e 11:35; Sl 121:4 ("quem te guarda não cochila nem dorme").
+Bíblia (conferida): Mt 26:38 e 26:40-45; Lc 22:43; Jo 11:11 e 11:35; Sl 121:4 ("quem te guarda não cochila nem dorme"); Is 53:4 ("tomou sobre si as nossas enfermidades e as nossas dores levou"); Jo 14:2 ("vou preparar-vos lugar").
 Deus fala de Jesus em 3ª pessoa ("Meu Filho, Jesus").
 
 ## Roteiro em PT (para aprovar)
-Elam: Pai, hoje foi um dia normal… por que eu fico triste toda vez que eu deito?
+Elam: Pai, por que eu fico triste toda vez que eu deito, sendo que meu dia foi normal?
 Deus: Eu sei. De dia tem barulho, escola, gente. Quando a luz apaga, chega o silêncio, e a tristeza que esperou o dia inteiro aparece.
 Elam: Mas não aconteceu nada de ruim. E olha, todo mundo aqui tá feliz… eu devia estar também.
 Deus: Você tá olhando a melhor foto do dia de cada um. E comparando com o seu escuro.
@@ -21,7 +21,7 @@ Deus: Meu Filho, Jesus, ficou. Numa noite, num jardim, Ele disse: "A minha alma 
 Elam: E eles ficaram?
 Deus: (risada curta) Dormiram. Três vezes.
 Elam: Sério?!
-Deus: Sério. Então Eu mandei um anjo pra ficar com Ele. Eu nunca deixei o Meu Filho triste sozinho no escuro. E não vou deixar você.
+Deus: Sério. Então Eu mandei um anjo pra ficar com Ele. Eu não deixei Ele sozinho. E não vou deixar você.
 Elam: Mas Jesus tinha motivo. Eu não tenho motivo nenhum.
 Deus: No túmulo de um amigo, Jesus sabia que em poucos minutos ia trazer ele de volta. E chorou mesmo assim. A tristeza não espera ter um bom motivo. E Eu não espero ela passar pra te amar.
 Elam: E o que eu faço quando ela vem?
@@ -29,12 +29,14 @@ Deus: Não guarda tudo pra noite. Conta pra alguém que te ama, de dia. E se nã
 Elam: Mas agora tá todo mundo dormindo.
 Deus: Nem todo mundo. Olha pra porta.
 Elam: A luz do corredor? Ela sempre fica acesa.
-Deus: Sua mãe deixa acesa toda noite, desde que você tinha medo do escuro. Ela nunca parou. E Eu nunca apaguei a Minha.
+Deus: Sua mãe deixa acesa toda noite, desde que você tinha medo do escuro. Ela nunca parou. Sua avó escreveu o seu nome na lista de oração dela hoje cedo. Fui Eu que coloquei essas pessoas perto de você.
 Elam: Eu nunca reparei.
-Deus: Porque você tava olhando pra tela. Eu vejo você, Elam. Não a foto. Você, aqui no escuro.
+Deus: Porque você tava olhando pra tela. Muita gente que sorri nessas fotos tá deitada no escuro agora, igual você. Eu vejo você, Elam. Não o sorriso da foto. Você.
+Elam: E se um dia ninguém cuidar de mim?
+Deus: Meu Filho já cuidou. Na cruz, Ele carregou as suas tristezas. E foi preparar um lugar pra você na Minha casa. Porque você é Meu filho.
 Elam: …Posso desligar o tablet?
 Deus: Pode. Tá escrito: quem te guarda não cochila nem dorme. Dorme. Eu fico acordado por você.
 
-~340 palavras ≈ 2 min. Cenas: o dia normal passando rápido (escola, jantar) · a cama com a tela no rosto e as fotos felizes
+~390 palavras ≈ 2 min 15 s. Cenas: o dia normal passando rápido (escola, jantar) · a cama com a tela no rosto e as fotos felizes
 dos outros · Jesus no jardim com os três discípulos dormindo e o anjo (clarão branco) · Jesus chorando no túmulo ·
-a mãe acendendo a luz do corredor (lembrança do Elam pequeno com medo do escuro) · o tablet apagando e a fresta de luz.
+a mãe acendendo a luz do corredor (lembrança do Elam pequeno com medo do escuro) · a avó escrevendo o nome dele na lista de oração · a cruz e a casa do Pai · o tablet apagando e a fresta de luz.
