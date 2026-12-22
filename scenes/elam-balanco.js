@@ -35,7 +35,7 @@ export function construir(THREE, kit) {
   const fol = folhasCaindo(THREE, kit, root, { centro: [-5.5, 5, -3.5], n: 8, cor: 0xd8a040, raio: 2.5, altura: 5, semente: 13 });
   luzCinema(THREE, root, { sol: 2.4, pos: [-9, 6, 9], hemi: 0.9, contra: 1.3, corSol: 0xffc890 });
   const rosto = new THREE.PointLight(0xffd8b0, 2.2, 10, 1.4); rosto.position.set(-1.5, 3.2, 4.5); root.add(rosto);
-  function atualizar(t) { pend.rotation.x = Math.sin(t * 1.1) * 0.025; ps.atualizar(t); fol.atualizar(t); }
+  function atualizar(t) { if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false; pend.rotation.x = Math.sin(t * 1.1) * 0.025; ps.atualizar(t); fol.atualizar(t); }
   atualizar(0);
   const V = (x, y, z) => () => v3(x, y, z);
   return { root, atualizar,

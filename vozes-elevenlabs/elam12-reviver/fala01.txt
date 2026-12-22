@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] [a little tired] Dad… why do I keep reliving something that's already over?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

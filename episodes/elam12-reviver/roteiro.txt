@@ -21,17 +21,25 @@ Deus: The lunch lady said, "Enjoy your lunch." And you said… "You too."
 [cena: elam-balanco]
 Elam (vergonha): She wasn't even eating, Dad! She works there!
 [cena: elam-cantina-replay]
-[acao: r1 @forty; r2 @better; r3 @finger]
+[acao: r1 @forty-one; r2 @better; r3 @finger]
 Deus: (risos) I know. You've gone back to that lunch line forty-one times in your head, each time with a better answer. In one of them, you did finger guns.
 [cena: elam-balanco]
 Elam (preocupacao): That was the worst one. But why can't my mind get out of there?
 Deus: Because you look at that moment with your eyes. I look at it with Mine.
 Elam (curioso): And what do You see?
+[cena: elam-cantina-gentil]
+[acao: ver @see#2]
 Deus: You see something embarrassing. I see a boy who was kind to someone almost nobody notices.
+[cena: elam-balanco]
 Elam (tristeza): But it didn't go the way I wanted.
+[cena: elam-entrega]
+[acao: entrega @hand; hoje @Today]
 Deus: I didn't give you yesterday to fix, son. Yesterday, you hand over to Me, just like you do with tomorrow. Today, you live.
+[cena: elam-balanco]
 Elam (preocupacao): But what if everyone in line remembers it?
+[cena: elam-cantina-fila]
 Deus: (risos) Everyone in that line was busy reliving a moment of their own. Just like you.
+[cena: elam-balanco]
 Elam (surpresa): So everybody does this?
 [cena: elam-fogueira]
 [acao: nega @three; chora @wept]

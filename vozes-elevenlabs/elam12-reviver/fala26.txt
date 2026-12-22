@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] You keep going back to what happened. [short pause] I keep going back to what I said about you the day I made you: [with gentle, confident strength] \"You are Mine.\"","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] I know. You've gone back to that lunch line forty-one times in your head, each time with a better answer. [short pause] In one of them, you did finger guns.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

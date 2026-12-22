@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] Everyone in that line was busy reliving a moment of their own. [short pause] Just like you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

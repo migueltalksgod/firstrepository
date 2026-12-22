@@ -1,0 +1,1 @@
+{"texto":"[sheepishly] That was the worst one. [short pause] But why can't my mind get out of there?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
