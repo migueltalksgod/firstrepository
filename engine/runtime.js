@@ -111,6 +111,14 @@ export async function iniciar(ep, canvas, base) {
           tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.9 });
         } else if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gestoE(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso", f.gesto ? null : e), transicao: 0.5 });
         if (elam && f.gesto) tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.7 }); // gesto marcado: abaixa ao terminar
+        // (24/dez) MODO EXPRESSIVO (expressivo: sim no roteiro): o rosto troca no meio das falas longas, como gente de verdade
+        if (window.ELAM_EXPRESSIVO && e && f.fim - f.inicio > 2.0) {
+          const VARX = { curioso: ["pensativo", "surpresa"], surpresa: ["curioso", "alegria"], sorriso: ["alegria", "vergonha"], alegria: ["sorriso", "risada"],
+            tristeza: ["preocupacao", "pensativo"], preocupacao: ["tristeza", "pensativo"], pensativo: ["curioso", "preocupacao"], comovido: ["sorriso", "comovido"] };
+          const lst = VARX[e] || ["pensativo", e], d = f.fim - f.inicio;
+          te.push({ t: f.inicio + d * 0.48, v: expressao(nomeExpressao(lst[0]) || lst[0]), transicao: 0.12 });
+          if (d > 4.5) te.push({ t: f.inicio + d * 0.78, v: expressao(nomeExpressao(lst[1]) || lst[1]), transicao: 0.12 });
+        }
         if (e === "risada") risos.push([f.inicio, f.fim]);
         if (elam && !prox) te.push({ t: f.fim + 0.7, v: expressao(nomeExpressao(ep.expressaoFinal) || "pensativo"), transicao: 0.9 });
         const fimSegurar = f.fim + 0.7;
@@ -126,7 +134,7 @@ export async function iniciar(ep, canvas, base) {
         const g = (ELAMB && ELAM_GESTO_EXPR[e]) || GESTO_DA_EXPRESSAO[e];
         if (g) tg.push({ t: tr + 0.1, v: gestoE(g, e), transicao: 0.6 });
         if (ELAMB && g) tg.push({ t: Math.min(f.fim, tr + 2.2), v: gesto("repouso"), transicao: 0.8 });
-      } else if (ELAMB && f.personagem !== id) {
+      } else if ((ELAMB || window.ELAM_EXPRESSIVO) && f.personagem !== id) {
         // (14/dez) REAÇÕES HUMANAS automáticas: enquanto Deus fala, o rosto do Elam reage ao que é dito
         // (quando o roteiro não marca {Elam: x}). Muda só quando a frase pede — nunca o tempo todo.
         for (const r of reacoesAuto(f, i === falas.length - 1 || !falas.slice(i + 1).some((x) => x.personagem !== id))) {
@@ -144,6 +152,8 @@ export async function iniciar(ep, canvas, base) {
       if (!te[i + 1] || te[i + 1].t > fimEmo) te.splice(i + 1, 0, { t: fimEmo, v: expressao("sorriso"), transicao: 0.8 });
     }
     tg.sort((a, b) => a.t - b.t);
+    // (24/dez) MODO EXPRESSIVO: braços sobem e descem RÁPIDO; o rosto troca quase de uma vez
+    if (window.ELAM_EXPRESSIVO) { tg.forEach((k) => { k.transicao = Math.min(k.transicao ?? 0.5, 0.2); }); te.forEach((k) => { k.transicao = Math.min(k.transicao ?? 0.3, 0.15); }); }
     // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
     // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
     // window.ELAM_RAPIDO = false volta ao ritmo antigo.

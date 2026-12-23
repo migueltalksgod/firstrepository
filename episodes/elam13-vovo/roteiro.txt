@@ -7,6 +7,7 @@ gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
+expressivo: sim
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 4
@@ -18,8 +19,8 @@ Elam (curioso): God, can the people up in heaven see us down here?
 Deus: Let Me guess… those binoculars were your grandpa's.
 Elam (surpresa): How did You know?
 [cena: elam-janela-vovo]
-[acao: grita @got]
 Deus: He used to stand at the window with them, waiting for you to walk home from school. And he'd shout from up there:
+[acao: grita @got]
 Vovo: I've got my eye on you, grandson!
 Elam (sorriso): The whole street could hear him.
 [acao: acena @wave]
@@ -44,7 +45,7 @@ Deus: I know. I saw you standing in front of it today.
 Elam (pensativo): Do You miss anyone too?
 [cena2: elam-pastor @Jesus]
 [cena3: elam-varanda @Not]
-[acao: vai @left; pega @That]
+[acao: vai @left; pega @That's]
 [versiculo: Luke 15:4 | leave the ninety and nine @shepherd]
 Deus: I do. Jesus told of a shepherd who had a hundred sheep, lost one, and left the ninety-nine to go after it. That's how I am with every child who's still far from home. Not with your grandpa. He already made it.
 Elam (curioso): And now?
