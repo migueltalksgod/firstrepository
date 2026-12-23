@@ -298,6 +298,15 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
 - Frase final que convida a voltar no vídeo (salvar): "sempre que a sua cabeça te puxar de volta praquele dia… volta pra esta conversa. Eu te digo tudo de novo."
 - Na cena, objetos de cena escondem o que não pode aparecer (ex.: carrinho de bandejas na frente das pernas do Elam no plano de lado).
 
+## 🔴🔴🔴 COMO DEUS EXPLICA — técnica dos vídeos do Nilo (24/dez, regra do usuário, vale para TODOS os vídeos)
+Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e repetida nos outros:
+1. Deus mostra que JÁ SABE, com um detalhe concreto do dia da criança ("a feira é amanhã", "o caderno tem o nome dela em todas as páginas").
+2. Deus explica PRIMEIRO com um ELEMENTO SIMPLES do mundo da criança (a semente no sol × na tempestade), antes de qualquer teologia.
+3. A PRÓPRIA CRIANÇA tira a conclusão e se reconhece nela ("A semente boiando... sou eu").
+4. Deus diz a verdade sem enfeite, mas sem tirar o socorro.
+5. No FINAL o mesmo elemento ganha o sentido maior, e é Deus quem já agia desde antes ("a minha nasceu, Eu plantei em você antes de você nascer").
+Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
+
 ## Aprendizados com números reais (Elam)
 - **Vídeo 1 "A mão no escuro"** (mãe, exame; 2min44; postado 20/dez): 1.100 views, likes > 10%, **21% saem logo no início**
   (meta < 20%; ruim > 30%), **15% chegam na metade** (meta ≥ 40%), **0 comentários, 1 compartilhamento, 6 reposts**.

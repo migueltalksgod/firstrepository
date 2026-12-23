@@ -123,3 +123,38 @@ Deus: Eu nunca tirei, campeão.
 
 Bíblia (verificado): Lucas 9:30-31 (Moisés e Elias falando da partida de Jesus em Jerusalém); Hebreus 12:1-2 (nuvem de testemunhas;
 "olhando para Jesus"); João 11:35, 43; Salmos 56:8 ("põe as minhas lágrimas no teu odre").
+
+---
+
+# v5 (24/dez) — com a técnica da semente (Nilo): elemento = a ARQUIBANCADA do jogo (o lugar do vovô, último degrau)
+
+Elam: Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Isso é por causa do jogo de hoje.
+Elam: Como o Senhor sabe?
+Deus: Você passou o jogo inteiro olhando pra arquibancada. Pro último degrau, do lado esquerdo.
+Elam: Era o lugar do vovô. Ele gritava "vai, campeão!" de lá.
+Deus: E no pênalti você olhou pra lá antes de chutar.
+Elam: E chutei pra fora.
+Deus: Você chutou procurando ele. Não a bola.
+Elam: Então eu errei porque fiquei olhando pra um lugar vazio…
+Deus: Você olhou pro lugar certo, filho. Só que achando que ele sumiu. Ele não sumiu da arquibancada. Ele mudou de arquibancada.
+Elam: Como assim?
+Deus: Tá escrito: quem já terminou a corrida fica em volta de quem ainda corre, como uma multidão de testemunhas.
+Elam: Tipo uma torcida?
+Deus: A maior que existe. E sabe pra onde ela olha? Pra Jesus, que corre do seu lado.
+Elam: Mas eles veem mesmo o que acontece aqui embaixo?
+Deus: Uma vez Jesus subiu num monte, e apareceram Moisés e Elias, que tinham morrido fazia séculos, conversando com Ele sobre o que ia acontecer em Jerusalém.
+Elam: Peraí. Eles sabiam?!
+Deus: Sabiam. A morte não apaga quem a pessoa é.
+Elam: Então por que ele não grita mais "vai, campeão"?
+Deus: Porque agora ele tá olhando pra Mim. E quem grita pra você agora sou Eu.
+Elam (tristeza): Mas dói, Pai. Eu queria ele lá.
+Deus: Eu sei. Jesus chorou no túmulo de um amigo, mesmo sabendo que ia chamar ele pra fora logo depois. Chorar não é falta de fé. É amor que ainda não sabe onde ficar.
+Elam: E onde fica?
+Deus: Comigo. Eu guardo cada lágrima. Nenhuma se perde.
+Elam: Pai… o Senhor conta pro vovô que eu errei o pênalti?
+Deus (risinho): Isso fica entre nós. Mas tem uma coisa que ele sabe: na última noite, ele Me pediu: "Fica de olho no meu campeão."
+Elam (olhos brilhando): E o Senhor ficou?
+Deus: Eu nunca tirei. Na arquibancada tinha um lugar vazio, campeão. Na marca do pênalti, não. Eu tava do seu lado.
+
+Bíblia: Hebreus 12:1-2; Lucas 9:30-31; João 11:35, 43; Salmos 56:8.
