@@ -155,7 +155,7 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
   }
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) };
-    if (modo === "grito") return [{ inicio, fim, fn: (tt, u) => { const e = 1 - Math.pow(1 - u, 3); return { pos: v3(1.6 + 0.6 * e, 4.2 + 1.2 * e, 9.5 - 5.5 * e), alvo: v3(2.6, 5.9, -3.3), fov: 42 }; } }];
+    if (modo === "grito") return [{ inicio, fim, fn: (tt, u) => { const e = 1 - Math.pow(1 - u, 3); const z = 1 - Math.pow(1 - Math.min(1, (tt - inicio) / 0.9), 3); return { pos: v3(1.8 + 0.5 * z, 4.6 + 1.0 * z, 11.0 - 7.2 * z), alvo: v3(2.6, 5.75, -3.3), fov: 40 }; } }];
     const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
     return [
       { inicio, fim: tg - 0.1, fn: (tt, u) => ({ pos: v3(-1.5 + 1.0 * u, 2.4, 11.5 - 1.5 * u), alvo: v3(2.6, 5.6, -3.4), fov: 42 }) },   // da rua: a janela de cima, o vovô de binóculo

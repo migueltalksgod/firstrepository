@@ -3,7 +3,7 @@ idioma: en
 cenario: elam-varanda
 musica: assets/musica/musica-tema-suave.mp3
 gancho: Can people in *heaven* see us down here?
-gancho_fim: 3
+grito_inicial: sim
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim

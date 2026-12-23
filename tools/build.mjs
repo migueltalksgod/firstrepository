@@ -156,7 +156,7 @@ if (jobs.length) {
 // teaser: <cena> <segundos> -> abre com uma cena rápida da história antes da conversa (formato dos reels que mais passaram da média)
 const TEASER = meta.teaser ? { id: meta.teaser.split(/\s+/)[0], dur: parseFloat(meta.teaser.split(/\s+/)[1] || "2") } : null;
 // (17/dez, regra do usuário) GAP_TROCA curto: depois da pergunta do Elam, ~1 s e já entra a voz de Deus — não aumentar
-const INICIO = 0.35 + (TEASER ? TEASER.dur : 0), GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
+const INICIO = (meta.grito_inicial === "sim" ? 0.08 : 0.35) + (TEASER ? TEASER.dur : 0), GAP_MESMO = 0.45, GAP_TROCA = 0.7, CAUDA = parseFloat(meta.cauda || "3.2");
 let t = INICIO;
 falas.forEach((f, i) => {
   const v = cache[f.id];
@@ -294,7 +294,10 @@ function alinhar(ws, tx, f) {
 
 // ---------- 5. legendas (frases curtas, até ~6 palavras / 2 linhas) ----------
 const legendas = [];
-falas.forEach((f) => {
+// (24/dez) grito_inicial: sim → a 1ª fala é só um grito de abertura (1 s), sem legenda e sem gancho por cima
+const GRITO = meta.grito_inicial === "sim";
+falas.forEach((f, fi) => {
+  if (GRITO && fi === 0) return;
   f.frasesLegenda.forEach((frase, j) => {
     const ini = f.frasesInicio[j] ?? f.inicio;
     const fimFrase = j + 1 < f.frasesInicio.length ? f.frasesInicio[j + 1] - 0.28 : f.fim;
@@ -451,8 +454,10 @@ const grupos = legendas.map((g, i) => {
 const gancho = meta.gancho || "";
 // (21/dez) Elam: o gancho fica na tela desde o 1º quadro até o fim da 1ª fala (+0,6 s) — tempo pra ler, até depois do zoom no Elam
 const ganchoFim = meta.gancho_fim ? +meta.gancho_fim : /ELAM/i.test(meta.marca || "") && falas[0] ? Math.min(falas[0].fim + 0.6, (falas[1]?.inicio ?? falas[0].fim + 1) - 0.1) : Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
+const ganchoIni = GRITO && falas[1] ? Math.max(0, falas[1].inicio - 0.15) : 0;
+const ganchoFimR = GRITO && falas[1] ? Math.min(falas[1].fim + 0.6, (falas[2]?.inicio ?? falas[1].fim + 1) - 0.1) : ganchoFim;
 const ganchoHtml = gancho
-  ? `<div id="gancho" class="clip" data-start="0" data-duration="${ganchoFim.toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
+  ? `<div id="gancho" class="clip" data-start="${ganchoIni.toFixed(2)}" data-duration="${(ganchoFimR - ganchoIni).toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";
 const marca = meta.marca || (IDIOMA === "pt" ? "ELAM & DEUS" : "ELAM & GOD");
 const marcaHtml = `<div id="marca" class="clip" data-start="0" data-duration="${duracao}" data-track-index="5"><span>${esc(marca)}</span></div>`;
@@ -568,8 +573,8 @@ legendas.forEach((g, i) => {
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.08,ease:"power2.in"},${(g.fim - 0.09).toFixed(3)});`);
 });
 if (gancho) {
-  tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:1,scale:1},{opacity:1,scale:1,duration:0.01},0);` : `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
-  tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFim - 0.27).toFixed(3)});`);
+  tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:1,scale:1},{opacity:1,scale:1,duration:0.01},${ganchoIni.toFixed(3)});` : `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
+  tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFimR - 0.27).toFixed(3)});`);
 }
 cenas.slice(1).forEach((c, i) => {
   if (transBranca(c)) tweens.push(`tl.fromTo("#flash${i} .luz",{opacity:0.85},{opacity:0,duration:0.36,ease:"power2.out"},${Math.max(0, c.inicio - 0.06).toFixed(3)});`);
