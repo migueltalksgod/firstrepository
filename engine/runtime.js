@@ -153,7 +153,7 @@ export async function iniciar(ep, canvas, base) {
     }
     tg.sort((a, b) => a.t - b.t);
     // (24/dez) MODO EXPRESSIVO: braços sobem e descem RÁPIDO; o rosto troca quase de uma vez
-    if (window.ELAM_EXPRESSIVO) { tg.forEach((k) => { k.transicao = Math.min(k.transicao ?? 0.5, 0.2); }); te.forEach((k) => { k.transicao = Math.min(k.transicao ?? 0.3, 0.15); }); }
+    if (window.ELAM_EXPRESSIVO) { tg.forEach((k) => { k.transicao = Math.min(k.transicao ?? 0.5, 0.2); }); te.forEach((k) => { k.transicao = 0.03; }); }   // rosto troca de uma vez (como o emoji)
     // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
     // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
     // window.ELAM_RAPIDO = false volta ao ritmo antigo.

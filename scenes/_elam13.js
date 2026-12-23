@@ -97,13 +97,22 @@ export function varanda(THREE, kit, modo = "dialogo") {
       // o Elam segura o binóculo nos olhos, apontado pro céu
       const tt = t - C0.inicio, mexe = Math.sin(tt * 1.3) * 0.05;
       bino.position.set(0 + mexe * 0.3, 2.62, 2.2); bino.rotation.set(-0.5 + mexe * 0.2, mexe, 0);
-      return { miguel: { visivel: true, pos: v3(0, 0.8, 1.15), rot: [0, 0, 0], pose: { lean: -0.08, bracos: { lx: -1.65, lz: 0.22, le: 1.45, rx: -1.65, rz: -0.22, re: 1.45 } }, olhar: { yaw: mexe, pitch: -0.45 } } };
+      return { miguel: { visivel: true, pos: v3(0, 0.8, 1.15), rot: [0, 0, 0], pose: { lean: -0.08, bracos: { lx: -1.8, lz: -0.05, le: 1.7, rx: -1.8, rz: 0.05, re: 1.7 } }, olhar: { yaw: mexe, pitch: -0.45 } } };
     }
     bino.position.set(1.0, 1.36, 1.25); bino.rotation.set(0, 0.4, 0);   // em cima do braço da cadeira
   }
   atualizar(0);
   const V = (x, y, z) => () => v3(x, y, z);
   const ret = { root, atualizar, nevoa: { cor: 0xd8a890, densidade: 0.007 }, estilo: ESTILO_DIA };
+  // (24/dez) as DUAS mãos do Elam encostam no binóculo: ele fica entre as mãos, do tamanho da distância entre elas
+  if (modo === "bino") ret.depois = (t, atores) => {
+    const an = atores?.miguel?.ancoras; if (!an?.mao) return;
+    const a = root.worldToLocal(an.mao(1).clone()), b = root.worldToLocal(an.mao(-1).clone());
+    const meio = a.clone().add(b).multiplyScalar(0.5), d = a.distanceTo(b);
+    bino.position.copy(meio).add(new THREE.Vector3(0, 0.05, 0.05));
+    bino.scale.setScalar(Math.min(1.8, Math.max(1.3, d / 0.5)));
+    bino.rotation.set(-0.5, Math.atan2(b.z - a.z, a.x - b.x), 0);
+  };
   if (modo === "bino") {
     ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.5 - 0.3 * u, 1.9 + 0.3 * u, 10.4 - 2.4 * u), alvo: v3(0, 2.9, 1.2), fov: 46 }) }]; };
     ret.lugares = { principal: { pos: [0, -50, 0], rotY: 0 } };
