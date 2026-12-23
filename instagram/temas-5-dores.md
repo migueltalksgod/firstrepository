@@ -15,8 +15,8 @@ no ElevenLabs quando o vídeo precisar.
 ## 📋 FILA DE PRODUÇÃO (23/dez/2026 — aprovados pelo usuário; LEMBRAR o próximo sempre que um for aprovado)
 1. ✅ #2 "Dad, why am I sad if nothing bad happened?" (depressão) — APROVADO 23/dez (Elam 11, `entregas/elam11-tristeza.mp4`)
 2. ⏸ #3 "Dad, why can't my brain turn off at night?" (ansiedade, 2h da manhã) — ADIADO 23/dez (parecido com o vídeo postado); roteiro v1 guardado em `roteiro-elam12-cerebro.md`
-3. ▶ #6 (versão adulta) "Dad, why do I replay everything I said?" (ansiedade social — revive cada frase da conversa)
-4. #7 "Dad, why do I feel alone even at the party?" (solidão no meio de gente)
+3. ✅ #6 "Dad, why won't my mind let me forget the past?" (reviver o que já passou) — APROVADO 24/dez (Elam 12 v6.2, `entregas/elam12-reviver.mp4`, roteiro em ciclos)
+4. ▶ #7 "Dad, why do I feel alone even at the party?" (solidão no meio de gente)
 5. #8 "Dad, why can't I get out of bed?" (depressão, sem energia)
 6. #9 "Dad, do they only like me when I help?" (autoestima, só tem valor quando é útil)
 

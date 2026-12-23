@@ -285,6 +285,19 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
   sorrir por fora e estar mal por dentro; sentir que é um peso para os outros; não ver sentido / vazio; dias em que não consegue nem
   orar; culpa por estar triste "sem motivo"; solidão no meio de gente; recaída depois de melhorar.
 
+## 🔴🔴🔴 ROTEIRO EM CICLOS (24/dez, regra do usuário, aprovado no Elam 12 — vale para TODOS os roteiros)
+- O vídeo é uma sequência de CICLOS. Cada ciclo ABRE com uma pergunta-gancho do Elam: algo que a pessoa ouve e PRECISA ouvir
+  Deus responder (como ouvir alguém perguntar algo a uma pessoa muito importante). O ciclo FECHA com uma resposta COMPLETA de Deus,
+  que satisfaz e não deixa espaço para debate ou crítica (Deus mostra a visão completa dEle, perfeita). Ao fechar, já abre outro
+  com informação nova e interessante. Cada pergunta é MAIS PROFUNDA que a anterior (ex.: por que não esqueço → e se todos lembrarem
+  → Deus lembra dos meus erros de verdade? → como paro de voltar lá).
+- O gancho na tela = a 1ª pergunta do Elam.
+- Um MISTÉRIO plantado cedo atravessa o vídeo e só fecha no fim ("aconteceu uma coisa depois que você saiu da fila… que você ainda
+  não sabe" / "Já te conto"), com uma pista visual sem explicação no começo.
+- O vexame/erro do Elam tem que ser uma frase claramente inadequada e universal (ex.: "Te amo, mãe!" pra moça da cantina), não só educação.
+- Frase final que convida a voltar no vídeo (salvar): "sempre que a sua cabeça te puxar de volta praquele dia… volta pra esta conversa. Eu te digo tudo de novo."
+- Na cena, objetos de cena escondem o que não pode aparecer (ex.: carrinho de bandejas na frente das pernas do Elam no plano de lado).
+
 ## Aprendizados com números reais (Elam)
 - **Vídeo 1 "A mão no escuro"** (mãe, exame; 2min44; postado 20/dez): 1.100 views, likes > 10%, **21% saem logo no início**
   (meta < 20%; ruim > 30%), **15% chegam na metade** (meta ≥ 40%), **0 comentários, 1 compartilhamento, 6 reposts**.
