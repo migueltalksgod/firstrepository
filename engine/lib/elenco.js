@@ -186,6 +186,12 @@ Object.assign(FIGURINOS, {
   kai: { arred: 1.5, escala: 0.95, pele: "media", semente: 313, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x3a2618] }, roupa: { tronco: 0x3aa87a, capuz: true, calca: 0x3a4a6a, sapato: 0xffffff }, expr: { smile: 0.3 } },
   abraao: { arred: 1.5, adulto: true, pele: "media", semente: 314, cabelo: { estilo: "volumoso", cor: [0xd8d4cc, 0xc8c4bc, 0xe4e0d8] }, barba: [0xdcd8d0, 0xc8c4bc], sobrancelha: 0xc0b8b0, roupa: { tunica: true, tronco: 0xd8c8a4, colete: 0x7a5a3a, cinto: 0x4a3420, sandalia: 0x6a4a2a } },
   isaque: { arred: 1.5, escala: 0.85, pele: "media", semente: 315, cabelo: { estilo: "cacheado", cor: [0x3a2618, 0x4a3020] }, roupa: { tunica: true, tronco: 0xe8dcc0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.3 } },
+  // (24/dez) Elam 13: o VOVÔ do Elam (cabelo branco, óculos, cardigã verde-oliva, calça cinza) e, na história, Moisés e Elias
+  // (no monte da transfiguração), um pastor com ovelhas
+  vovoElam: { arred: 1.5, adulto: true, pele: "clara", semente: 316, oculos: 0x5a4a3a, cabelo: { estilo: "curto", cor: [0xeeeeea, 0xdcdcd8] }, barba: [0xeeeeea, 0xdcdcd8], sobrancelha: 0xd8d4d0, roupa: { tronco: 0x6a7a4a, calca: 0x6a6a72, sapato: 0x5a3a22 }, expr: { smile: 0.6 } },
+  moisesElam: { arred: 1.5, adulto: true, pele: "media", semente: 317, cabelo: { estilo: "volumoso", cor: [0xe0dcd4, 0xccc8c0] }, barba: [0xe4e0d8, 0xd0ccc4], sobrancelha: 0xc8c0b8, roupa: { tunica: true, tronco: 0xa86a4a, colete: 0xd8c098, cinto: 0x4a3420, sandalia: 0x6a4a2a } },
+  eliasElam: { arred: 1.5, adulto: true, pele: "media", semente: 318, cabelo: { estilo: "cacheado", cor: [0x3a2618, 0x4a3020] }, barba: [0x3a2618, 0x4a3020], roupa: { tunica: true, tronco: 0x6a5a3a, colete: 0x3a3028, cinto: 0x2a2018, sandalia: 0x5a3a22 } },
+  pastorElam: { arred: 1.5, adulto: true, pele: "media", semente: 319, cabelo: { estilo: "veu" }, veu: 0xc8b088, barba: [0x4a3020], roupa: { tunica: true, tronco: 0xd8c8a4, colete: 0x8a6a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
   filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
 });
 

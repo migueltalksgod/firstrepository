@@ -1,0 +1,59 @@
+titulo: Can people in heaven see us down here?
+idioma: en
+cenario: elam-varanda
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Can people in *heaven* see us down here?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+# Elam 13 (24/dez/2026): na varanda de casa ao anoitecer, com o binóculo do vovô
+
+[cena: elam-varanda-bino]
+Elam (curioso): God, can the people up in heaven see us down here?
+[cena: elam-varanda]
+Deus: Let Me guess… those binoculars were your grandpa's.
+Elam (surpresa): How did You know?
+[cena: elam-janela-vovo]
+[acao: grita @got]
+Deus: He used to stand at the window with them, waiting for you to walk home from school. And he'd shout from up there:
+Vovo: I've got my eye on you, grandson!
+Elam (sorriso): The whole street could hear him.
+[acao: acena @wave]
+Deus: (risos) You'd pretend you didn't hear… and wave when no one was looking.
+[cena: elam-varanda]
+Elam (tristeza): …And now I look, and I can't find him.
+[cena: elam-transfig]
+[acao: aparece @Moses; jerusalem @Jerusalem]
+[versiculo: Luke 9:30 | there talked with him two men, which were Moses and Elias @Moses]
+Deus: Once, Jesus went up a mountain with three disciples. And two men appeared who had died centuries before: Moses and Elijah, talking with Him about what was going to happen in Jerusalem.
+[cena: elam-varanda]
+Elam (surpresa): Wait. They knew what was going to happen down here?!
+Deus: They did.
+Elam (curioso): So Grandpa could be watching me right now?
+Deus: He's looking at Me. And I'm looking at you.
+Elam (preocupacao): So he traded me for You?
+Deus: (risos) He didn't trade anyone, Elam. He just got home.
+[cena: elam-janela-vazia]
+Elam (tristeza): But it feels empty here, Dad. His window is empty.
+Deus: I know. I saw you standing in front of it today.
+[cena: elam-varanda]
+Elam (pensativo): Do You miss anyone too?
+[cena2: elam-pastor @Jesus]
+[cena3: elam-varanda @Not]
+[acao: vai @left; pega @That]
+[versiculo: Luke 15:4 | leave the ninety and nine @shepherd]
+Deus: I do. Jesus told of a shepherd who had a hundred sheep, lost one, and left the ninety-nine to go after it. That's how I am with every child who's still far from home. Not with your grandpa. He already made it.
+Elam (curioso): And now?
+[cena: elam-esquina]
+Deus: Now the window I keep watching is yours. Every afternoon, when you turn the corner from school, the One waiting for you is Me.
+[cena: elam-varanda]
+Elam (surpresa): Just like he did?
+Deus: (risos) He learned it from Me.
+Elam (preocupacao): Dad… will You tell Grandpa I'm okay?
+[cena: elam-vovo-ora]
+[cena2: elam-varanda @did]
+Deus: He asked Me first. On his last night, he prayed: "Keep an eye on my grandson." And I did. {Elam: comovido}

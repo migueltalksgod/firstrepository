@@ -1,0 +1,330 @@
+// ELAM 13 "Can people in heaven see us down here?" (24/dez/2026): a varanda de casa ao anoitecer, o BINÓCULO do vovô,
+// a janela de cima de onde ele gritava "I've got my eye on you, grandson!", o monte da transfiguração (Moisés e Elias),
+// a janela vazia, o pastor que deixa as 99, a esquina da escola com a janela acesa (Deus esperando) e o vovô orando.
+import { pecas } from "./_redondo.js";
+import { criar } from "../engine/lib/cenario.js";
+import { matTex, ceuSol, luzCinema, arvoreLisa, arbustos, florzinhas, passaros, vagalumes, poste, ESTILO_DIA, ESTILO_NOITE } from "./_elam-mundos.js";
+import { textoGlow } from "./_luz.js";
+
+const sm = (kit, a, b, t) => kit.smooth(a, b, t);
+
+// ---------- binóculo ----------
+export function binoculo(THREE, kit, esc = 1) {
+  const { cil, rb, em } = pecas(THREE, kit); const g = new THREE.Group();
+  for (const x of [-0.13, 0.13]) { const c = em(cil(0.085 * esc, 0.1 * esc, 0.36 * esc, 0x2a2a30), x * esc, 0, 0); c.rotation.x = Math.PI / 2; g.add(c);
+    const l = em(cil(0.07 * esc, 0.07 * esc, 0.02 * esc, 0x9ab8d8, { metalness: 0.6, roughness: 0.15 }), x * esc, 0, 0.19 * esc); l.rotation.x = Math.PI / 2; g.add(l); }
+  g.add(em(rb(0.16 * esc, 0.06 * esc, 0.14 * esc, 0x3a3a42, 0.02), 0, 0.02, 0));
+  return g;
+}
+
+// ---------- a casa de dois andares (a janela do vovô no andar de cima) ----------
+function casa(THREE, kit, root, { acesa = 0.2 } = {}) {
+  const { rb, cil, em } = pecas(THREE, kit); const g = new THREE.Group(); g.position.set(0, 0, -6.5); root.add(g);
+  g.add(em(rb(11, 8.2, 6, 0xe6d6bc, 0.12), 0, 4.1, 0));                                  // paredes (frente em z = -3.5 no mundo)
+  const tel = new THREE.Mesh(new THREE.ConeGeometry(8.4, 3.2, 4), matTex(THREE, "telha", [3, 2], { corTex: "#7a3e34" })); tel.rotation.y = Math.PI / 4; tel.scale.set(1, 1, 0.55); tel.position.set(0, 9.8, 0); g.add(tel);
+  // varanda: piso, colunas, telhadinho, porta e janelas de baixo acesas
+  g.add(em(rb(11.4, 0.4, 2.4, 0xb8a080, 0.05), 0, 0.92, 4.2)); for (const x of [-5.2, 5.2]) g.add(em(cil(0.12, 0.12, 2.9, 0xf2efe8), x, 2.5, 5.2));
+  g.add(em(rb(11.6, 0.18, 2.7, 0x8a4a3a, 0.04), 0, 3.95, 4.3));
+  g.add(em(rb(1.3, 2.4, 0.12, 0x7a4a2e, 0.05), 0, 2.3, 3.06)); g.add(em(rb(0.12, 0.12, 0.1, 0xe8c050, 0.02), 0.45, 2.2, 3.14));
+  for (const x of [-3.2, 3.2]) { g.add(em(rb(1.8, 1.5, 0.08, 0xffe2a0, 0.04, { emissive: 0xffc070, emissiveIntensity: 0.9 }), x, 2.4, 3.05)); g.add(em(rb(2.0, 1.7, 0.05, 0xffffff, 0.03), x, 2.4, 3.03)); }
+  // degraus (o Elam senta no de cima, topo ≈ 0.72)
+  g.add(em(rb(3.4, 0.36, 0.9, 0xcbb894, 0.04), 0, 0.18, 6.85)); g.add(em(rb(3.4, 0.72, 0.9, 0xd4c29e, 0.04), 0, 0.36, 6.05));
+  // lâmpada da varanda
+  const lamp = em(rb(0.28, 0.4, 0.28, 0xfff0c0, 0.08, { emissive: 0xffd890, emissiveIntensity: 1.6 }), -1.4, 3.2, 3.2); g.add(lamp);
+  const luzV = new THREE.PointLight(0xffc880, 2.4, 9, 1.5); luzV.position.set(-1.4, 3.0, 3.8); g.add(luzV);
+  // a JANELA DO VOVÔ (andar de cima): moldura, interior escuro, cortinas, parapeito
+  const jan = new THREE.Group(); jan.position.set(2.6, 6.0, 3.0); g.add(jan);
+  jan.add(em(rb(2.2, 2.0, 0.12, 0xf6f2ea, 0.03), 0, 0, 0.02));
+  const interior = em(rb(1.9, 1.7, 0.06, 0x2a2a3a, 0.02, { emissive: 0xffc070, emissiveIntensity: acesa }), 0, 0, 0.06); jan.add(interior);
+  const cortE = em(rb(0.5, 1.7, 0.05, 0xd8c8e0, 0.02), -0.7, 0, 0.12), cortD = em(rb(0.5, 1.7, 0.05, 0xd8c8e0, 0.02), 0.7, 0, 0.12); jan.add(cortE); jan.add(cortD);
+  jan.add(em(rb(2.5, 0.14, 0.4, 0xf6f2ea, 0.03), 0, -1.05, 0.2));
+  // outra janela de cima (apagada)
+  g.add(em(rb(2.2, 2.0, 0.1, 0xf6f2ea, 0.03), -2.8, 6.0, 3.03)); g.add(em(rb(1.9, 1.7, 0.06, 0x3a3a4c, 0.02), -2.8, 6.0, 3.08));
+  const JAN = new THREE.Vector3(2.6, 6.0, -3.4);   // centro da janela do vovô no mundo
+  return { g, jan, interior, cortE, cortD, JAN, luzV };
+}
+function quintalRua(THREE, kit, root) {
+  const { rb, em } = pecas(THREE, kit);
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(140, 140), matTex(THREE, "grama", [36, 36], { corTex: "#5e8a44" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
+  const calc = new THREE.Mesh(new THREE.PlaneGeometry(140, 2.6), matTex(THREE, "pedra", [40, 1], { corTex: "#c8c4bc" })); calc.rotation.x = -Math.PI / 2; calc.position.set(0, 0.02, 6.2); root.add(calc);
+  const rua = new THREE.Mesh(new THREE.PlaneGeometry(140, 7), new THREE.MeshStandardMaterial({ color: 0x4a4a52, roughness: 0.9 })); rua.rotation.x = -Math.PI / 2; rua.position.set(0, 0.015, 11); root.add(rua);
+  for (let i = -8; i <= 8; i++) root.add(em(rb(1.6, 0.02, 0.18, 0xf2e6a0, 0.01), i * 4, 0.03, 11));
+  const cam = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 6.2), matTex(THREE, "pedra", [1, 4], { corTex: "#d0ccc2" })); cam.rotation.x = -Math.PI / 2; cam.position.set(0, 0.025, 2.0); root.add(cam);
+  arvoreLisa(THREE, kit, root, -9, -2.5, 1.3); arvoreLisa(THREE, kit, root, 10, -1.5, 1.2);
+  arbustos(THREE, kit, root, [[-5, -3, 1], [5, -3, 1], [-7.5, 1, 0.9], [7.5, 1.5, 0.9]]);
+  florzinhas(THREE, kit, root, 30, { x0: -8, x1: 8, z0: -2.5, z1: 4.5, evitar: (x, z) => Math.abs(x) < 1.4, semente: 31 });
+  poste(THREE, kit, root, -6, 8, true); poste(THREE, kit, root, 9, 8, true);
+  // casas vizinhas ao fundo da rua
+  for (const [x, c] of [[-16, 0xc8d4e0], [16, 0xe0c8b8]]) { root.add(em(rb(8, 6, 5, c, 0.1), x, 3, -6)); root.add(em(rb(1.6, 1.3, 0.08, 0xffe2a0, 0.04, { emissive: 0xffc070, emissiveIntensity: 0.8 }), x - 1.5, 3.2, -3.45)); }
+}
+function ceuAnoitecer(THREE, root) { ceuSol(THREE, root, { baixo: [0.98, 0.66, 0.52], alto: [0.2, 0.24, 0.5], sol: [0.6, 0.06, -0.8], corSol: [1.0, 0.7, 0.5] }); }
+function estrelas(THREE, kit, root, n = 90) {
+  const r = kit.rng(77); const pos = []; for (let i = 0; i < n; i++) { const a = r() * Math.PI - Math.PI / 2, h = 0.35 + r() * 0.6; pos.push(Math.sin(a) * 70, 25 + h * 40, -60 + Math.cos(a) * 10); }
+  const gg = new THREE.BufferGeometry(); gg.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  root.add(new THREE.Points(gg, new THREE.PointsMaterial({ color: 0xffffff, size: 0.35, transparent: true, opacity: 0.8 })));
+}
+
+// ---------- VARANDA (diálogo) e o binóculo apontado pro céu ----------
+export function varanda(THREE, kit, modo = "dialogo") {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuAnoitecer(THREE, root); estrelas(THREE, kit, root);
+  quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 0.15 });
+  const bino = binoculo(THREE, kit, 1.15); root.add(bino);
+  const vg = vagalumes(THREE, kit, root, { n: 22, centro: [0, 1.6, 1.5], raio: [6, 1.2, 3], semente: 13 });
+  const ps = passaros(THREE, kit, root, { n: 3, y: 12, z: -26, dur: 18, cor: 0x2a2836 });
+  luzCinema(THREE, root, { sol: 1.6, pos: [8, 6, 9], hemi: 0.85, contra: 1.1, corSol: 0xffb888 });
+  const rosto = new THREE.PointLight(0xffd8b0, 2.0, 10, 1.4); rosto.position.set(-1.2, 3.2, 4.5); root.add(rosto);
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
+    vg.atualizar && vg.atualizar(t); ps.atualizar(t);
+    C.cortE.position.x = -0.7 + Math.sin(t * 0.9) * 0.03; C.cortD.position.x = 0.7 - Math.sin(t * 0.8 + 1) * 0.03;
+    if (modo === "bino") {
+      // o Elam segura o binóculo nos olhos, apontado pro céu
+      const tt = t - C0.inicio, mexe = Math.sin(tt * 1.3) * 0.05;
+      bino.position.set(0 + mexe * 0.3, 3.02, 0.62); bino.rotation.set(-0.62 + mexe * 0.2, mexe, 0);
+      return { miguel: { visivel: true, pos: v3(0, 0.72, -0.05), rot: [0, 0, 0], pose: { lean: -0.12, bracos: { lx: -2.45, lz: 0.42, le: 1.15, rx: -2.45, rz: -0.42, re: 1.15 } }, olhar: { yaw: mexe, pitch: -0.55 } } };
+    }
+    bino.position.set(1.05, 0.8, 0.1); bino.rotation.set(0, 0.4, 0);
+  }
+  atualizar(0);
+  const V = (x, y, z) => () => v3(x, y, z);
+  const ret = { root, atualizar, nevoa: { cor: 0xd8a890, densidade: 0.007 }, estilo: ESTILO_DIA };
+  if (modo === "bino") {
+    ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.5 - 0.3 * u, 1.9 + 0.3 * u, 9.2 - 2.4 * u), alvo: v3(0, 2.9, 0), fov: 46 }) }]; };
+    ret.lugares = { principal: { pos: [0, -50, 0], rotY: 0 } };
+  } else {
+    ret.ancoras = { assento: V(0, 0.72, 0), ceu: V(-3.2, 6.5, 2.5), centro: V(0, 0.6, 0), estrela: V(-3, 3, -3), lanterna: V(-3, 3, -3) };
+    ret.lugares = { principal: { pos: [0, 0.72, -0.05], rotY: 0 } };
+  }
+  return ret;
+}
+
+// ---------- A JANELA DO VOVÔ (lembrança): ele de binóculo, grita; o Elam passa na calçada e acena escondido ----------
+export function janelaVovo(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuSol(THREE, root, { baixo: [0.98, 0.86, 0.7], alto: [0.42, 0.62, 0.92], sol: [0.5, 0.35, -0.8], corSol: [1.0, 0.9, 0.72] });
+  quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 0.05 });
+  const vovo = criar(THREE, kit, "vovoElam"); root.add(vovo.root);
+  const bino = binoculo(THREE, kit, 1.1); root.add(bino);
+  const ps = passaros(THREE, kit, root, { n: 4, y: 12, z: -24, dur: 14, cor: 0x3a3440 });
+  luzCinema(THREE, root, { sol: 2.2, pos: [-6, 10, 10], hemi: 1.0, contra: 0.8, corSol: 0xfff0d8 });
+  const lv = new THREE.PointLight(0xfff0e0, 2.0, 7, 1.4); lv.position.set(2.6, 6.4, -1.5); root.add(lv);
+  let C0 = { inicio: 0, fim: 10 }, M = {};
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
+    ps.atualizar(t);
+    const tg = M.grita ?? C0.inicio + 3, ta = M.acena ?? C0.fim - 2.5;
+    const g = sm(kit, tg - 0.3, tg + 0.1, t) * (1 - sm(kit, tg + 2.6, tg + 3.2, t));
+    // vovô debruçado na janela (andar de cima); binóculo nos olhos, e no grito ele baixa o binóculo e acena
+    vovo.root.position.set(2.6, 3.55, -3.15); vovo.root.rotation.y = 0;
+    const ac = Math.sin(t * 9) * 0.35 * g;
+    vovo.pose(t, { lean: 0.22 + 0.06 * g, bracos: { lx: -2.4 + 1.0 * g, lz: 0.4, le: 1.2 - 0.4 * g, rx: -2.4 - 0.5 * g, rz: -0.4 - 0.4 * g + ac, re: 1.2 - 1.0 * g }, cabeca: { pitch: 0.25 - 0.1 * g, yaw: 0 }, expr: { smile: 0.5 + 0.5 * g, surpresa: 0.3 * g } });
+    bino.position.set(2.6 - 0.25 * g, 6.25 - 0.85 * g, -2.55 + 0.1 * g); bino.rotation.set(0.4 - 0.3 * g, 0, 0);
+    // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
+    const tt = t - C0.inicio, x = -9 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
+    const ace = sm(kit, ta - 0.2, ta + 0.2, t), aw = Math.sin(t * 10) * 0.3 * ace;
+    return { miguel: { visivel: true, pos: v3(x, 1.25 + passo, 6.2), rot: [0, Math.PI / 2 - 0.25, 0], pose: { lean: 0.03, bracos: { lx: ba * (1 - ace), lz: 0.08, le: 0.25, rx: -ba * (1 - ace) - 0.5 * ace, rz: -0.08 - 0.25 * ace + aw, re: 0.25 + 0.4 * ace } }, olhar: { yaw: -0.2, pitch: 0.25 + 0.15 * ace } } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(m || {}) }; const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
+    return [
+      { inicio, fim: tg - 0.1, fn: (tt, u) => ({ pos: v3(-1.5 + 1.0 * u, 2.4, 11.5 - 1.5 * u), alvo: v3(2.6, 5.6, -3.4), fov: 42 }) },   // da rua: a janela de cima, o vovô de binóculo
+      { inicio: tg - 0.1, fim: tE, fn: (tt, u) => ({ pos: v3(1.2 + 0.4 * u, 5.0, 4.2 - 0.6 * u), alvo: v3(2.6, 6.0, -3.2), fov: 40 }) },  // o vovô grita e acena
+      { inicio: tE, fim, fn: (tt, u) => { const x = -9 + 1.25 * (tt); return { pos: v3(x + 2.5, 3.4, 13.5), alvo: v3(x + 0.6, 2.4, 6.2), fov: 42 }; } },  // o Elam na calçada, acenando escondido
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8e0d0, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- JANELA VAZIA: o Elam parado na calçada olhando pra janela de cima ----------
+export function janelaVazia(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuAnoitecer(THREE, root); estrelas(THREE, kit, root, 60);
+  quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 0.0 });
+  luzCinema(THREE, root, { sol: 1.4, pos: [8, 6, 9], hemi: 0.8, contra: 1.0, corSol: 0xffb888 });
+  const rosto = new THREE.PointLight(0xffd8b0, 1.6, 8, 1.4); rosto.position.set(-0.5, 3.0, 9.5); root.add(rosto);
+  let C0 = { inicio: 0, fim: 5 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
+    C.cortE.position.x = -0.7 + Math.sin(t * 0.9) * 0.05; C.cortD.position.x = 0.7 - Math.sin(t * 0.7 + 1) * 0.05;
+    return { miguel: { visivel: true, pos: v3(1.2, 1.25, 5.6), rot: [0, Math.PI, 0], pose: { lean: -0.04, bracos: { lx: -0.2, lz: 0.1, le: 0.3, rx: -0.2, rz: -0.1, re: 0.3 } }, olhar: { yaw: 0.1, pitch: -0.5 } } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; const a = inicio + (fim - inicio) * 0.55;
+    return [
+      { inicio, fim: a, fn: (tt, u) => ({ pos: v3(0.4 + 0.3 * u, 2.6, 13.5 - 1.2 * u), alvo: v3(2.0, 4.6, -3.4), fov: 44 }) },     // de trás: o Elam pequeno e a janela vazia lá em cima
+      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(-2.8 + 0.4 * u, 2.6, 0.6 + 0.4 * u), alvo: v3(1.2, 3.2, 5.6), fov: 42 }) },      // de frente: o rosto dele olhando pra cima
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xd8a890, densidade: 0.007 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- ESQUINA: o Elam vira a esquina da escola e a janela de cima está acesa, dourada (Deus esperando) ----------
+export function esquina(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuSol(THREE, root, { baixo: [1.0, 0.78, 0.56], alto: [0.46, 0.55, 0.85], sol: [0.6, 0.18, -0.78], corSol: [1.0, 0.82, 0.55] });
+  quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 1.4 });
+  const ouro = new THREE.PointLight(0xffd890, 6, 10, 1.4); ouro.position.set(2.6, 6.0, -2.2); root.add(ouro);
+  const tg = textoGlow(THREE, "rgba(255,240,200,1)", "rgba(255,210,120,0.5)"); const fx = [];
+  for (let i = 0; i < 30; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false })); s.userData = { a: Math.random() * 6.28, r: 0.6 + Math.random() * 1.4, y: Math.random() * 2, v: 0.2 + Math.random() * 0.4 }; s.scale.setScalar(0.08 + Math.random() * 0.08); root.add(s); fx.push(s); }
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0.6 })); halo.scale.set(4.5, 4.5, 1); halo.position.set(2.6, 6.0, -3.0); root.add(halo);
+  luzCinema(THREE, root, { sol: 2.0, pos: [9, 6, 9], hemi: 0.95, contra: 1.0, corSol: 0xffc890 });
+  let C0 = { inicio: 0, fim: 6 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
+    fx.forEach((s) => { const u = s.userData, y = (u.y + t * u.v) % 2; s.position.set(2.6 + Math.cos(u.a + t * 0.3) * u.r, 5.0 + y, -2.9 + Math.sin(u.a + t * 0.3) * 0.4); s.material.opacity = 1 - y / 2; });
+    halo.material.opacity = 0.5 + Math.sin(t * 2) * 0.1;
+    // o Elam vira a esquina (vem pela calçada, da direita), de mochila, e olha pra janela
+    const tt = t - C0.inicio, x = 12 - 1.2 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5, olha = sm(kit, 2.0, 3.0, tt);
+    return { miguel: { visivel: true, pos: v3(x, 1.25 + passo, 6.2), rot: [0, -Math.PI / 2 + 0.7 * olha, 0], pose: { lean: 0.03, bracos: { lx: ba, lz: 0.08, le: 0.25, rx: -ba, rz: -0.08, re: 0.25 } }, olhar: { yaw: 0.3 * olha, pitch: -0.4 * olha } } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; const a = inicio + (fim - inicio) * 0.5;
+    return [
+      { inicio, fim: a, fn: (tt, u) => { const x = 12 - 1.2 * tt; return { pos: v3(x + 1.6, 2.8, 11.5), alvo: v3(x - 0.5, 2.4, 6.2), fov: 44 }; } },    // o Elam virando a esquina
+      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(5.5 - 1.0 * u, 3.2, 14 - 1.5 * u), alvo: v3(2.6, 5.0, -3.2), fov: 44 }) },                          // a janela acesa, dourada
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf0c8a0, densidade: 0.006 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- TRANSFIGURAÇÃO: Jesus brilhando no monte, com Moisés e Elias; três discípulos sentados, assombrados ----------
+export function transfig(THREE, kit) {
+  const { rb, bola, em } = pecas(THREE, kit);
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuSol(THREE, root, { baixo: [0.95, 0.9, 0.82], alto: [0.5, 0.66, 0.92], sol: [-0.3, 0.5, -0.8], corSol: [1.0, 0.97, 0.9] });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), matTex(THREE, "pedra", [30, 30], { corTex: "#a89a84" })); chao.rotation.x = -Math.PI / 2; root.add(chao);
+  for (const [x, z, s] of [[-28, -40, 14], [10, -50, 18], [36, -44, 12], [-50, -30, 10]]) { const m = new THREE.Mesh(new THREE.ConeGeometry(s, s * 1.1, 7), new THREE.MeshStandardMaterial({ color: 0x8a9aa8, roughness: 1 })); m.position.set(x, s * 0.5, z); root.add(m); }
+  for (const [x, z, s] of [[-3, -1.5, 1], [3.4, -1, 0.8], [-5, 3, 0.7], [5.5, 3.5, 0.9]]) root.add(em(bola(s, s * 0.6, s * 0.8, 0x9a8c78), x, s * 0.3, z));
+  root.add(em(rb(2.6, 0.6, 2.0, 0xa89a84, 0.3), 0, 0.3, -2));    // a pedra onde Jesus está
+  const jesus = criar(THREE, kit, "jesusElam"), moises = criar(THREE, kit, "moisesElam"), elias = criar(THREE, kit, "eliasElam");
+  [jesus, moises, elias].forEach((c) => root.add(c.root));
+  // Jesus com a roupa branca brilhando
+  jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.color) { o.material = o.material.clone(); o.material.emissive = new THREE.Color(0xffffff); o.material.emissiveIntensity = 0.55; } });
+  const tg = textoGlow(THREE, "rgba(255,255,255,1)", "rgba(255,250,220,0.5)");
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0.8 })); halo.scale.set(7, 7, 1); halo.position.set(0, 2.8, -2.4); root.add(halo);
+  const luzJ = new THREE.PointLight(0xffffff, 8, 14, 1.3); luzJ.position.set(0, 3.2, -1.0); root.add(luzJ);
+  const disc = ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const d = criar(THREE, kit, n); root.add(d.root); return d; });
+  const fx = []; for (let i = 0; i < 26; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false })); s.userData = { a: Math.random() * 6.28, r: 0.8 + Math.random() * 1.6, y: Math.random() * 3, v: 0.2 + Math.random() * 0.4 }; s.scale.setScalar(0.07 + Math.random() * 0.07); root.add(s); fx.push(s); }
+  root.add(new THREE.HemisphereLight(0xffffff, 0x9a8c78, 1.1)); const sol = new THREE.DirectionalLight(0xfff6e8, 1.4); sol.position.set(-6, 10, 8); root.add(sol);
+  let C0 = { inicio: 0, fim: 8 }, M = {};
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    const tm = M.aparece ?? C0.inicio + 2.5, ap = sm(kit, tm - 0.4, tm + 0.6, t);
+    jesus.root.position.set(0, 0.6, -2); jesus.root.rotation.y = 0;
+    jesus.pose(t, { bracos: { lx: -0.5, lz: 0.35, le: 0.2, rx: -0.5, rz: -0.35, re: 0.2 }, cabeca: { pitch: -0.05, yaw: Math.sin(t * 0.6) * 0.15 }, expr: { smile: 0.5 } });
+    // Moisés e Elias aparecem (surgem do brilho) e conversam com Jesus
+    moises.root.position.set(-2.4, 0, -1.6); moises.root.lookAt(0, 0, -2); elias.root.position.set(2.4, 0, -1.6); elias.root.lookAt(0, 0, -2);
+    [moises, elias].forEach((c, i) => { c.root.scale.setScalar(Math.max(0.001, ap)); const fala = Math.sin(t * 2.2 + i * 2) > 0.3 ? 1 : 0;
+      c.pose(t + i, { bracos: { lx: -0.6 - 0.6 * fala, lz: 0.15, le: 0.4, rx: -0.3, rz: -0.1, re: 0.3 }, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.4 } }); });
+    halo.material.opacity = 0.65 + Math.sin(t * 2.4) * 0.1;
+    fx.forEach((s) => { const u = s.userData, y = (u.y + t * u.v) % 3; s.position.set(Math.cos(u.a + t * 0.3) * u.r, 1.0 + y, -2 + Math.sin(u.a + t * 0.3) * u.r * 0.6); s.material.opacity = 1 - y / 3; });
+    // três discípulos sentados no chão, assombrados, protegendo os olhos do brilho
+    [[-2.6, 4.2, 0.3], [0, 4.8, 0], [2.6, 4.2, -0.3]].forEach(([x, z, ry], i) => { const d = disc[i]; d.root.position.set(x, 0, z); d.root.rotation.y = Math.PI + ry;
+      d.pose(t + i, { sentado: true, lean: -0.1, bracos: { lx: -2.2 + 0.2 * i, lz: 0.2, le: 1.3, rx: -0.4, rz: -0.15, re: 0.3 }, cabeca: { pitch: -0.25, yaw: 0 }, expr: { surpresa: 0.8, smile: 0.1 } }); });
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(m || {}) }; const tm = M.aparece ?? inicio + 2.5, tj = M.jerusalem ?? fim - 1.5;
+    return [
+      { inicio, fim: tm - 0.2, fn: (tt, u) => ({ pos: v3(1.5 - 1.0 * u, 3.4, 12.5 - 1.5 * u), alvo: v3(0, 2.6, -1.5), fov: 44 }) },          // de trás dos discípulos: Jesus brilhando no monte
+      { inicio: tm - 0.2, fim: Math.max(tm + 1.2, tj - 0.2), fn: (tt, u) => ({ pos: v3(-6.0 + 1.0 * u, 3.0, 5.5 - 0.5 * u), alvo: v3(0, 2.4, -1.8), fov: 46 }) },   // Moisés e Elias surgem e conversam com Ele
+      { inicio: Math.max(tm + 1.2, tj - 0.2), fim, fn: (tt, u) => ({ pos: v3(0.8, 1.5 + 0.4 * u, 6.5 - 0.6 * u), alvo: v3(0, 3.0, -2), fov: 44 }) },  // de baixo, Jesus no centro
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8ecf0, densidade: 0.006 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- PASTOR: deixa as 99 ovelhas e vai atrás da que se perdeu; volta com ela nos ombros ----------
+function ovelha(THREE, kit) {
+  const { bola, cil, em } = pecas(THREE, kit); const g = new THREE.Group();
+  g.add(em(bola(0.55, 0.42, 0.4, 0xf4f0e8), 0, 0.7, 0));
+  for (let i = 0; i < 5; i++) g.add(em(bola(0.22, 0.2, 0.2, 0xfaf6ee), -0.35 + i * 0.18, 0.95, (i % 2 ? 0.15 : -0.15)));
+  const cab = new THREE.Group(); cab.position.set(0.55, 0.85, 0); g.add(cab); cab.add(em(bola(0.2, 0.18, 0.16, 0x3a3030), 0.08, 0, 0));
+  for (const z of [-0.12, 0.12]) cab.add(em(bola(0.09, 0.04, 0.05, 0x3a3030), 0, 0.08, z * 1.4));
+  for (const [x, z] of [[-0.3, -0.18], [-0.3, 0.18], [0.3, -0.18], [0.3, 0.18]]) g.add(em(cil(0.05, 0.05, 0.5, 0x3a3030), x, 0.25, z));
+  g.userData.cab = cab; return g;
+}
+export function pastor(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  ceuSol(THREE, root, { baixo: [0.98, 0.9, 0.74], alto: [0.42, 0.64, 0.94], sol: [-0.4, 0.4, -0.82], corSol: [1.0, 0.94, 0.8] });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(160, 160), matTex(THREE, "grama", [40, 40], { corTex: "#7ab05a" })); chao.rotation.x = -Math.PI / 2; root.add(chao);
+  for (const [x, z, r] of [[-30, -45, 22], [20, -55, 28], [55, -35, 18]]) { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 12), new THREE.MeshStandardMaterial({ color: 0x6aa04a, roughness: 1 })); m.scale.y = 0.35; m.position.set(x, 0, z); root.add(m); }
+  const { bola, em } = pecas(THREE, kit);
+  for (const [x, z, s] of [[8, -7, 0.9], [9.5, -6, 0.6], [7, -8.5, 0.7], [10.5, -8, 0.8]]) root.add(em(bola(s, s * 0.7, s * 0.8, 0x9a9488), x, s * 0.35, z));
+  const r = kit.rng(5); const reb = [];
+  for (let i = 0; i < 22; i++) { const o = ovelha(THREE, kit); o.position.set(-6 + r() * 7, 0, -2 + r() * 6); o.rotation.y = r() * 6.28; o.userData.f = r() * 6; root.add(o); reb.push(o); }
+  const perdida = ovelha(THREE, kit); root.add(perdida);
+  const past = criar(THREE, kit, "pastorElam"); root.add(past.root);
+  const { cil } = pecas(THREE, kit); const cajado = em(cil(0.04, 0.04, 3.2, 0x7a5030), 0, 0, 0); root.add(cajado);
+  luzCinema(THREE, root, { sol: 2.2, pos: [-8, 10, 8], hemi: 1.0, contra: 0.8, corSol: 0xfff0d0 });
+  const ps = passaros(THREE, kit, root, { n: 4, y: 12, z: -26, dur: 15, cor: 0x3a3440 });
+  let C0 = { inicio: 0, fim: 10 }, M = {};
+  const P0 = v3(-2, 0, 3.8), P1 = v3(7.6, 0, -5.6);
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    ps.atualizar(t);
+    reb.forEach((o) => { o.userData.cab.rotation.z = -0.35 + Math.sin(t * 1.5 + o.userData.f) * 0.3; });
+    const tv = M.vai ?? C0.inicio + 2.0, tp = M.pega ?? C0.fim - 2.6;
+    const ida = kit.clamp01((t - tv) / Math.max(1, tp - tv - 0.4)), idaE = ida * ida * (3 - 2 * ida), pega = sm(kit, tp - 0.3, tp + 0.5, t);
+    const p = P0.clone().lerp(P1, idaE); past.root.position.copy(p);
+    if (ida < 1) past.root.lookAt(P1.x, 0, P1.z); else past.root.lookAt(0, 0, 10);
+    const andando = ida > 0 && ida < 1;
+    past.pose(t, { andar: andando ? 1 : 0, fase: t * 2, lean: 0.05 + 0.15 * pega, bracos: { lx: -0.6 - 1.8 * pega, lz: 0.3, le: 0.6 + 0.6 * pega, rx: -0.6 - 1.8 * pega, rz: -0.3, re: 0.6 + 0.6 * pega }, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.4 + 0.5 * pega } });
+    // a ovelha perdida entre as pedras; depois vai nos ombros do pastor
+    if (pega < 0.5) { perdida.position.set(P1.x + 0.6, 0, P1.z - 0.6); perdida.rotation.y = 2.4; perdida.userData.cab.rotation.z = Math.sin(t * 3) * 0.2; }
+    else { const fr = new THREE.Vector3(0, 3.3, -0.15).applyQuaternion(past.root.quaternion); perdida.position.copy(past.root.position).add(fr); perdida.rotation.set(0, past.root.rotation.y + Math.PI / 2, 0); }
+    cajado.position.copy(past.root.position).add(new THREE.Vector3(0.75, 1.6, 0.2).applyQuaternion(past.root.quaternion)); cajado.quaternion.copy(past.root.quaternion);
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(m || {}) }; const tv = M.vai ?? inicio + 2.0, tp = M.pega ?? fim - 2.6;
+    return [
+      { inicio, fim: tv + 0.4, fn: (tt, u) => ({ pos: v3(-6.5 + 1.2 * u, 4.2, 14 - 1.6 * u), alvo: v3(-2, 1.4, 1.5), fov: 44 }) },                 // o rebanho e o pastor
+      { inicio: tv + 0.4, fim: tp - 0.3, fn: (tt, u) => { const e = kit.clamp01(u); return { pos: v3(-4 + 7 * e, 4.0, 9 - 5 * e), alvo: v3(-2 + 9.6 * e, 1.6, 3.8 - 9.4 * e), fov: 44 }; } },   // ele vai atrás da que se perdeu
+      { inicio: tp - 0.3, fim, fn: (tt, u) => ({ pos: v3(3.6 + 0.6 * u, 3.4, 1.2 - 0.6 * u), alvo: v3(7.6, 2.6, -5.6), fov: 42 }) },               // pega a ovelha nos ombros
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8f0e0, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- O VOVÔ ORANDO (última noite): sentado na cama, mãos juntas, abajur; o binóculo no criado-mudo ----------
+export function vovoOra(THREE, kit) {
+  const { rb, bola, cil, em } = pecas(THREE, kit);
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const piso = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), matTex(THREE, "madeira", [8, 8], { corTex: "#8a6a4a" })); piso.rotation.x = -Math.PI / 2; root.add(piso);
+  const parede = new THREE.Mesh(new THREE.PlaneGeometry(30, 10), matTex(THREE, "reboco", [6, 2], { corTex: "#6a6a8a" })); parede.position.set(0, 5, -3); root.add(parede);
+  // cama
+  root.add(em(rb(3.6, 0.9, 5.2, 0x7a5030, 0.1), 0, 0.45, 0)); root.add(em(rb(3.4, 0.4, 5.0, 0xf2efe8, 0.15), 0, 1.1, 0));
+  root.add(em(rb(3.8, 2.4, 0.3, 0x6a4428, 0.1), 0, 1.2, -2.6)); root.add(em(rb(2.6, 0.7, 1.0, 0xffffff, 0.3), 0, 1.6, -1.9));
+  const cob = em(rb(3.5, 0.5, 3.0, 0x6a7ab0, 0.2), 0, 1.4, 0.9); root.add(cob);
+  // criado-mudo, abajur e o binóculo
+  root.add(em(rb(1.2, 1.4, 1.2, 0x7a5030, 0.08), 2.7, 0.7, -1.8)); root.add(em(cil(0.12, 0.2, 0.7, 0xd8c8a0), 2.7, 1.75, -1.9));
+  const cupula = em(cil(0.35, 0.5, 0.55, 0xffe8b0, { emissive: 0xffd080, emissiveIntensity: 1.2 }), 2.7, 2.35, -1.9); root.add(cupula);
+  const lamp = new THREE.PointLight(0xffc880, 3.2, 9, 1.4); lamp.position.set(2.5, 2.5, -1.4); root.add(lamp);
+  const bino = binoculo(THREE, kit, 1.1); bino.position.set(2.5, 1.48, -1.4); bino.rotation.y = 0.6; root.add(bino);
+  // janela com a lua
+  root.add(em(rb(2.2, 2.0, 0.1, 0xf2efe8, 0.03), -3.4, 3.8, -2.95)); root.add(em(rb(1.9, 1.7, 0.06, 0x1a2a4a, 0.02), -3.4, 3.8, -2.9));
+  root.add(em(bola(0.25, 0.25, 0.05, 0xfff6d8, { emissive: 0xfff2c0, emissiveIntensity: 1.2 }), -3.0, 4.2, -2.85));
+  root.add(new THREE.HemisphereLight(0x8a9ad8, 0x3a2a20, 0.6)); const lua = new THREE.DirectionalLight(0x9ab0f0, 0.6); lua.position.set(-6, 8, 4); root.add(lua);
+  const vovo = criar(THREE, kit, "vovoElam"); root.add(vovo.root);
+  function atualizar(t) {
+    const resp = Math.sin(t * 1.4) * 0.02;
+    vovo.root.position.set(0, 1.05, -1.1); vovo.root.rotation.y = 0;
+    vovo.pose(t, { sentado: true, lean: 0.12 + resp, bracos: { lx: -1.25, lz: -0.32, le: 1.25, rx: -1.25, rz: 0.32, re: 1.25 }, cabeca: { pitch: 0.22, yaw: 0 }, expr: { fechados: 1, smile: 0.35 } });
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) {
+    const a = inicio + (fim - inicio) * 0.55;
+    return [
+      { inicio, fim: a, fn: (tt, u) => ({ pos: v3(-1.8 + 0.6 * u, 3.6, 8.0 - 1.0 * u), alvo: v3(0.4, 2.6, -1.2), fov: 44 }) },
+      { inicio: a, fim, fn: (tt, u) => ({ pos: v3(3.6 - 0.4 * u, 3.2, 5.4 - 0.6 * u), alvo: v3(0, 3.0, -1.1), fov: 40 }) },
+    ];
+  }
+  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x2a2a40, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
