@@ -83,3 +83,43 @@ Deus: Eu nunca tirei, campeão.
 
 Bíblia (verificado): Moisés e Elias com Jesus no monte falando da partida dEle em Jerusalém (Lucas 9:30-31);
 "tão grande nuvem de testemunhas" ao redor de quem corre a carreira (Hebreus 12:1); Jesus chorou (João 11:35) e chamou Lázaro pra fora (João 11:43).
+
+---
+
+# v4 (24/dez) — v3 refinada: mesma essência do Nilo, menos infantil, com camadas para cristãos antigos e para quem não é da igreja.
+
+Elam: Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Por quê? Aprontou alguma?
+Elam: Não! Quer dizer… nada que o Senhor já não saiba.
+Deus (risinho): Justo. Então é o quê?
+Elam: É o vovô. Ele dizia que ia ficar de olho em mim. Lá de cima.
+Deus: E você tá sentindo falta desse olho.
+Elam: Tô. Ninguém mais me chama de campeão.
+Deus: Então escuta uma coisa que pouca gente repara. Jesus subiu num monte com três discípulos. E apareceram dois homens que tinham morrido fazia séculos: Moisés e Elias.
+Elam: Peraí. Tipo fantasma?
+Deus: Não. Vivos. Conversando com Jesus sobre a morte que Ele ia enfrentar em Jerusalém.
+Elam: Eles sabiam o que ia acontecer aqui embaixo?!
+Deus: Sabiam. A morte não apaga quem a pessoa é.
+Elam: Então o vovô vê tudo? Até quando eu choro escondido?
+Deus: Tá escrito que quem já terminou a corrida é uma multidão de testemunhas em volta de quem ainda corre. E sabe pra onde todos eles olham? Pra Jesus.
+Elam: Tipo uma arquibancada?
+Deus: Uma arquibancada que já sabe como a corrida termina.
+Elam: Mas se ele vê, por que não fala comigo?
+Deus: Porque agora quem fala com você sou Eu. Ele tá olhando pra Mim. E Eu tô olhando pra você.
+Elam: Então ele esqueceu de mim.
+Deus: Ninguém que Me vê de perto esquece de amar, filho. No céu o amor não diminui. Só para de doer.
+Elam (tristeza): Mas aqui dói, Pai. A cadeira dele ficou vazia no almoço.
+Deus: Eu sei. Eu vi você olhando pra ela.
+Elam: E o Senhor não fica triste?
+Deus: Fico. Jesus chorou no túmulo de um amigo, mesmo sabendo que ia chamar ele pra fora logo depois.
+Elam: Então pode chorar?
+Deus: Pode. Chorar não é falta de fé. É amor que ainda não sabe onde ficar.
+Elam: E onde fica?
+Deus: Comigo. Tá escrito que Eu guardo cada lágrima. Nenhuma se perde.
+Elam: Pai… o Senhor fala pro vovô que eu tô bem?
+Deus: Foi ele que Me pediu primeiro. Na última noite, ele orou: "Fica de olho no meu campeão."
+Elam (olhos brilhando): E o Senhor ficou?
+Deus: Eu nunca tirei, campeão.
+
+Bíblia (verificado): Lucas 9:30-31 (Moisés e Elias falando da partida de Jesus em Jerusalém); Hebreus 12:1-2 (nuvem de testemunhas;
+"olhando para Jesus"); João 11:35, 43; Salmos 56:8 ("põe as minhas lágrimas no teu odre").
