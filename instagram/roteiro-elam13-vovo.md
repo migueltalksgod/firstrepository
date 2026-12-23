@@ -1,6 +1,6 @@
-# Elam 13: "Dad, can Grandpa see me from heaven?" (luto) — roteiro v1 em PORTUGUÊS (formato em CICLOS)
+# Elam 13: "God, can people in heaven see us down here?" (luto) — roteiro v2 em PORTUGUÊS (formato em CICLOS)
 
-Gancho na tela = 1ª pergunta: **"Can Grandpa see me from *heaven*?"**
+Gancho na tela = 1ª pergunta: **"Can people in *heaven* see us down here?"**
 Lugar: o PÍER do lago, fim de tarde (pescaria = o que o avô ensinava). Símbolo: o NÓ de pesca que o vovô ensinou.
 Mistério: "Antes de ir, o vovô Me pediu uma coisa sobre você." → fecha no fim.
 Bíblia (verificado): face a face (1 Coríntios 13:12); sem dor nem lágrima no céu (Apocalipse 21:4); Jesus chorou no túmulo de
@@ -8,9 +8,9 @@ Lázaro sabendo que ia ressuscitá-lo (João 11:35, 43); as orações dos santos
 Cuidado teológico: Deus NÃO afirma que o avô fica assistindo a vida do Elam (a Bíblia não diz). A resposta completa é:
 o avô vê a Deus, e Deus vê o Elam.
 
-[CICLO 1 — o vovô me vê?]
-Elam (no píer, segurando a linha): Pai, o vovô consegue me ver do céu?
-Deus: Você fez o nó sozinho hoje.
+[CICLO 1 — quem tá no céu vê a gente?]
+Elam (no píer, segurando a linha, olhando pro céu): Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Você tá perguntando por causa do nó que fez hoje.
 Elam (orgulhoso e triste): De primeira! Do jeitinho que ele ensinou. Queria tanto que ele tivesse visto.
 → abre o MISTÉRIO:
 Deus: Antes de ir, o vovô Me pediu uma coisa sobre você.
