@@ -41,3 +41,45 @@ Deus: Eu sei. Eu vim.
 
 [FINAL]
 Deus: Toda vez que você amarrar esse nó, lembra: o vovô pediu… e Eu estou aqui.
+
+---
+
+# v3 (24/dez) — escrito SÓ a partir dos vídeos do Nilo (pedido do usuário): ping-pong curto de criança, Deus com resposta
+# curta e espirituosa, uma história bíblica que a criança interrompe, a criança aplica em si, verdade dita pelo nome,
+# e o final que volta ao começo com uma virada.
+
+Elam: Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Por quê? Aprontou alguma?
+Elam: Não! Quer dizer… o pudim de ontem não conta.
+Deus (risinho): Não conta. Que mais?
+Elam: É o vovô. Ele dizia que ia ficar de olho em mim. Lá de cima.
+Deus: E você tá sentindo falta desse olho.
+Elam: Tô. Ninguém mais me chama de campeão.
+Deus: Então escuta uma coisa que pouca gente sabe. Uma vez, Jesus subiu num monte com três discípulos. E apareceram dois homens que tinham morrido fazia séculos: Moisés e Elias.
+Elam: Peraí. Tipo fantasma?
+Deus: Não. Vivos. Conversando com Jesus sobre o que ia acontecer em Jerusalém.
+Elam: Eles sabiam das coisas daqui de baixo?!
+Deus: Sabiam direitinho.
+Elam: Então o vovô tá vendo tudo! Até o pudim!
+Deus (risinho): Calma. Tá escrito que quem já terminou a corrida forma uma multidão em volta de quem ainda tá correndo.
+Elam: Tipo uma torcida?
+Deus: Tipo uma arquibancada.
+Elam: Uau… Mas se ele vê, por que não fala comigo?
+Deus: Porque agora quem fala com você sou Eu. Ele tá olhando pra Mim. E Eu tô olhando pra você.
+Elam: Então ele esqueceu de mim.
+Deus: Quem Me vê de perto não esquece de amar, filho. Aprende a amar inteiro.
+Elam (tristeza): Mas dói, Pai. A cadeira dele ficou vazia no almoço.
+Deus: Eu sei. Eu vi você olhando pra ela.
+Elam: E o Senhor não fica triste?
+Deus: Fico. Jesus chorou no túmulo de um amigo, mesmo sabendo que ia chamar ele pra fora logo depois.
+Elam: Então pode chorar?
+Deus: Pode. Chorar não é falta de fé. É amor que ainda não sabe onde ficar.
+Elam: E onde fica?
+Deus: Aqui comigo. Eu guardo.
+Elam: Pai… o Senhor fala pro vovô que eu tô bem?
+Deus: Foi ele que Me pediu primeiro. Na última noite, ele orou: "Fica de olho no meu campeão."
+Elam (olhos brilhando): E o Senhor ficou?
+Deus: Eu nunca tirei, campeão.
+
+Bíblia (verificado): Moisés e Elias com Jesus no monte falando da partida dEle em Jerusalém (Lucas 9:30-31);
+"tão grande nuvem de testemunhas" ao redor de quem corre a carreira (Hebreus 12:1); Jesus chorou (João 11:35) e chamou Lázaro pra fora (João 11:43).
