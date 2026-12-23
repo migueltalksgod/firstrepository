@@ -12,6 +12,17 @@ tempestade, mar-calmo, buzina, motor-aproxima, pedal, transicao. Sons novos (bip
 no ElevenLabs quando o vídeo precisar.
 
 
+## 📋 FILA NOVA — PERGUNTAS GRANDES DE FÉ (24/dez, escolhidas pelo usuário; estilo do vídeo campeão "If God is love, why does hell exist?")
+Contar cada uma por uma situação concreta do Elam + uma das 5 dores, no formato de CICLOS.
+1. ▶ "Dad, can Grandpa see me from heaven?" (luto) — roteiro em `instagram/roteiro-elam13-vovo.md`
+2. "Dad, if You already know everything, why do I have to pray?" (solidão/ansiedade)
+3. "Dad, if You knew Adam would eat the fruit, why did You put the tree there?" (culpa/autoestima)
+4. "Dad, why did Jesus have to die if You could just forgive?" (culpa/autoestima)
+5. "Dad, why does God allow suffering?" — pergunta exatamente assim (depressão/sofrimento)
+6. "Dad, will I recognize Mom in heaven?" (luto)
+7. Noé/dilúvio com OUTRA pergunta (a definir com o usuário)
+(A nº 7 da fila antiga, "alone even at the party", fica depois desta lista.)
+
 ## 📋 FILA DE PRODUÇÃO (23/dez/2026 — aprovados pelo usuário; LEMBRAR o próximo sempre que um for aprovado)
 1. ✅ #2 "Dad, why am I sad if nothing bad happened?" (depressão) — APROVADO 23/dez (Elam 11, `entregas/elam11-tristeza.mp4`)
 2. ⏸ #3 "Dad, why can't my brain turn off at night?" (ansiedade, 2h da manhã) — ADIADO 23/dez (parecido com o vídeo postado); roteiro v1 guardado em `roteiro-elam12-cerebro.md`
