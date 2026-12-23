@@ -459,7 +459,8 @@ const ganchoFim = meta.gancho_fim ? +meta.gancho_fim : /ELAM/i.test(meta.marca |
 const ganchoIni = GRITO && falas[1] ? (cenas.find((c) => c.inicio > falas[0].inicio + 0.2)?.inicio ?? Math.max(0, falas[1].inicio - 0.15)) : 0; // (24/dez) o gancho entra junto com a cena do Elam
 const ganchoFimR = GRITO && falas[1] ? Math.min(falas[1].fim + 0.6, (falas[2]?.inicio ?? falas[1].fim + 1) - 0.1) : ganchoFim;
 // (24/dez) LEGENDA DE IMPACTO no grito de abertura: palavras grandes, amarelas com contorno preto, que "pulam" uma a uma
-const gritoW = GRITO && falas[0] ? (falas[0].palavrasTx || []).map((w) => ({ texto: w.texto.toUpperCase(), t: +(falas[0].inicio + w.inicio - (falas[0].corte || 0)).toFixed(3) })) : [];
+const gritoW = GRITO && meta.grito_legenda === "sim" && falas[0] ?  // (24/dez) o usuário preferiu SEM legenda no grito: só com grito_legenda: sim
+  (falas[0].palavrasTx || []).map((w) => ({ texto: w.texto.toUpperCase(), t: +(falas[0].inicio + w.inicio - (falas[0].corte || 0)).toFixed(3) })) : [];
 const gritoFim = GRITO ? (cenas.find((c) => c.inicio > (falas[0]?.inicio ?? 0) + 0.2)?.inicio ?? (falas[0]?.fim ?? 0)) : 0;
 const gritoHtml = gritoW.length ? `<div id="grito" class="clip" data-start="0" data-duration="${gritoFim.toFixed(2)}" data-track-index="7">${gritoW.map((w, k) => `<span class="gw" id="gw${k}">${esc(w.texto)}</span>`).join(" ")}</div>` : "";
 const ganchoHtml = gancho
