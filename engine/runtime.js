@@ -434,6 +434,7 @@ export async function iniciar(ep, canvas, base) {
         for (const k of td.tg) if (k.t <= t && k.t > 0.1) ult = Math.max(ult, k.t);
         const dt = t - ult;
         if (dt >= 0 && dt < 0.6) pulso = Math.sin((dt / 0.18) * Math.PI) * Math.exp(-dt * 8); // inchada bem rápida
+        if (window.ELAM_EXPRESSIVO) pulso = 0; // (24/dez) nada de "tremida" que parece começo de movimento
       }
       // (19/dez) ações com som marcadas no roteiro ([som: tosse @x], [som: cocar @x])
       for (const f of falas) if (f.personagem === id && f.eventos) for (const ev of f.eventos) {

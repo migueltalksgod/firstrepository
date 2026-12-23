@@ -458,6 +458,10 @@ const gancho = meta.gancho || "";
 const ganchoFim = meta.gancho_fim ? +meta.gancho_fim : /ELAM/i.test(meta.marca || "") && falas[0] ? Math.min(falas[0].fim + 0.6, (falas[1]?.inicio ?? falas[0].fim + 1) - 0.1) : Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
 const ganchoIni = GRITO && falas[1] ? (cenas.find((c) => c.inicio > falas[0].inicio + 0.2)?.inicio ?? Math.max(0, falas[1].inicio - 0.15)) : 0; // (24/dez) o gancho entra junto com a cena do Elam
 const ganchoFimR = GRITO && falas[1] ? Math.min(falas[1].fim + 0.6, (falas[2]?.inicio ?? falas[1].fim + 1) - 0.1) : ganchoFim;
+// (24/dez) LEGENDA DE IMPACTO no grito de abertura: palavras grandes, amarelas com contorno preto, que "pulam" uma a uma
+const gritoW = GRITO && falas[0] ? (falas[0].palavrasTx || []).map((w) => ({ texto: w.texto.toUpperCase(), t: +(falas[0].inicio + w.inicio - (falas[0].corte || 0)).toFixed(3) })) : [];
+const gritoFim = GRITO ? (cenas.find((c) => c.inicio > (falas[0]?.inicio ?? 0) + 0.2)?.inicio ?? (falas[0]?.fim ?? 0)) : 0;
+const gritoHtml = gritoW.length ? `<div id="grito" class="clip" data-start="0" data-duration="${gritoFim.toFixed(2)}" data-track-index="7">${gritoW.map((w, k) => `<span class="gw" id="gw${k}">${esc(w.texto)}</span>`).join(" ")}</div>` : "";
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="${ganchoIni.toFixed(2)}" data-duration="${(ganchoFimR - ganchoIni).toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
   : "";
@@ -574,6 +578,11 @@ legendas.forEach((g, i) => {
   });
   tweens.push(`tl.to("#leg${i} .caixa",{opacity:0,duration:0.08,ease:"power2.in"},${(g.fim - 0.09).toFixed(3)});`);
 });
+gritoW.forEach((w, k) => {
+  const rot = [-6, 4, -3][k % 3];
+  tweens.push(`tl.fromTo("#gw${k}",{opacity:0,scale:2.4,rotation:${rot * 2}},{opacity:1,scale:1,rotation:${rot},duration:0.12,ease:"back.out(3)"},${Math.max(0, w.t - 0.02).toFixed(3)});`);
+  tweens.push(`tl.to("#gw${k}",{x:"+=6",yoyo:true,repeat:5,duration:0.03},${(w.t + 0.12).toFixed(3)});`);
+});
 if (gancho) {
   tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:1,scale:1},{opacity:1,scale:1,duration:0.01},${ganchoIni.toFixed(3)});` : `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
   tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFimR - 0.27).toFixed(3)});`);
@@ -634,6 +643,10 @@ const html = `<!doctype html>
       text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
     .verso .vr { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 38px; letter-spacing: 0.06em; color: #ffffff;
       text-shadow: 0 2px 8px rgba(0,0,0,0.7); }
+    #grito { position: absolute; left: 0; top: 1180px; width: ${W}px; text-align: center; z-index: 8; font-family: 'Montserrat', 'Arial Black', sans-serif; font-weight: 900; }
+    #grito .gw { display: inline-block; font-size: 140px; line-height: 1; color: #FFD43B; -webkit-text-stroke: 14px #000; paint-order: stroke fill;
+      text-shadow: 0 10px 0 #000, 0 0 40px rgba(0,0,0,0.8); opacity: 0; margin: 0 10px; transform-origin: 50% 70%; }
+    #grito .gw:last-child { color: #FF3B30; }
     #gancho { position: absolute; left: 0; top: 250px; width: ${W}px; padding: 0 120px; box-sizing: border-box; text-align: center; z-index: 6; }
     #gancho .t { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.08; color: #fff; text-transform: uppercase;
       text-shadow: 0 5px 0 rgba(0,0,0,0.25), 0 10px 30px rgba(0,0,0,0.55); }
@@ -652,6 +665,7 @@ const html = `<!doctype html>
     ${audios}
     ${marcaHtml}
     ${ganchoHtml}
+    ${gritoHtml}
     ${versosHtml}
     ${letreirosHtml}
     ${grupos}

@@ -99,12 +99,21 @@ export function varanda(THREE, kit, modo = "dialogo") {
       bino.position.set(0 + mexe * 0.3, 2.62, 2.2); bino.rotation.set(-0.5 + mexe * 0.2, mexe, 0);
       return { miguel: { visivel: true, pos: v3(0, 0.8, 1.15), rot: [0, 0, 0], pose: { lean: -0.08, bracos: { lx: -1.8, lz: -0.05, le: 1.7, rx: -1.8, rz: 0.05, re: 1.7 } }, olhar: { yaw: mexe, pitch: -0.45 } } };
     }
-    bino.position.set(1.0, 1.36, 1.25); bino.rotation.set(0, 0.4, 0);   // em cima do braço da cadeira
+    // (24/dez) na conversa o Elam SEGURA o binóculo do vovô no colo, com as duas mãos (Deus fala do binóculo e ele está ali)
+    return { miguel: { pose: { bracos: { lx: -0.75, lz: -0.32, le: 0.85, rx: -0.75, rz: 0.32, re: 0.85 } } } };
   }
   atualizar(0);
   const V = (x, y, z) => () => v3(x, y, z);
   const ret = { root, atualizar, nevoa: { cor: 0xd8a890, densidade: 0.007 }, estilo: ESTILO_DIA };
   // (24/dez) as DUAS mãos do Elam encostam no binóculo: ele fica entre as mãos, do tamanho da distância entre elas
+  if (modo !== "bino") ret.depois = (t, atores) => {
+    const an = atores?.miguel?.ancoras; if (!an?.mao) return;
+    const a = root.worldToLocal(an.mao(1).clone()), b = root.worldToLocal(an.mao(-1).clone());
+    const meio = a.clone().add(b).multiplyScalar(0.5);
+    bino.position.copy(meio).add(new THREE.Vector3(0, 0.02, 0.02));
+    bino.scale.setScalar(Math.min(1.5, Math.max(1.1, a.distanceTo(b) / 0.5)));
+    bino.rotation.set(0.15, Math.atan2(b.z - a.z, a.x - b.x), 0);
+  };
   if (modo === "bino") ret.depois = (t, atores) => {
     const an = atores?.miguel?.ancoras; if (!an?.mao) return;
     const a = root.worldToLocal(an.mao(1).clone()), b = root.worldToLocal(an.mao(-1).clone());
@@ -145,7 +154,9 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     // vovô debruçado na janela (andar de cima); binóculo nos olhos, e no grito ele baixa o binóculo e acena
     vovo.root.position.set(2.6, 3.98, -3.65); vovo.root.scale.setScalar(0.78); vovo.root.rotation.y = 0;
     const ac = Math.sin(t * 9) * 0.35 * g;
-    vovo.pose(t, { lean: 0.22 + 0.06 * g, bracos: { lx: -2.4 + 1.0 * g, lz: 0.4, le: 1.2 - 0.4 * g, rx: -2.4 - 0.5 * g, rz: -0.4 - 0.4 * g + ac, re: 1.2 - 1.0 * g }, cabeca: { pitch: 0.25 - 0.1 * g, yaw: 0 }, expr: { smile: 0.5 + 0.5 * g, surpresa: 0.3 * g } });
+    if (modo === "grito") { // (24/dez) braços ABAIXADOS, apoiados no parapeito da janela, corpo debruçado
+      vovo.pose(t, { lean: 0.38, bracos: { lx: -0.8, lz: 0.22, le: 0.3, rx: -0.8, rz: -0.22, re: 0.3 }, cabeca: { pitch: 0.18, yaw: 0 }, expr: { smile: 1, surpresa: 0.3 } });
+    } else vovo.pose(t, { lean: 0.22 + 0.06 * g, bracos: { lx: -2.4 + 1.0 * g, lz: 0.4, le: 1.2 - 0.4 * g, rx: -2.4 - 0.5 * g, rz: -0.4 - 0.4 * g + ac, re: 1.2 - 1.0 * g }, cabeca: { pitch: 0.25 - 0.1 * g, yaw: 0 }, expr: { smile: 0.5 + 0.5 * g, surpresa: 0.3 * g } });
     bino.position.set(2.6 - 0.45 * g, 5.6 - 0.5 * g, -3.0 + 0.1 * g); bino.rotation.set(0.4 - 0.3 * g, 0, 0);
     // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
     const tE = Math.max((M.grita ?? C0.inicio + 3) + 2.4, C0.inicio + 5), tt = Math.max(0, t - tE), x = -4 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
