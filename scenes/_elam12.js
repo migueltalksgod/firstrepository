@@ -77,6 +77,7 @@ export function cantina(THREE, kit, modo) {
   const camR2 = (tt, u) => ({ pos: v3(-2.4 + 0.3 * u, 4.4, -3.8 + 0.6 * u), alvo: v3(0.3, 3.3, 2.2), fov: 40 });
   const camR3 = (tt, u) => ({ pos: v3(-0.3 + 0.2 * u, 4.8, -3.6 + 0.6 * u), alvo: v3(0.2, 3.3, 2.2), fov: 40 });
   const CAMS = [camR, camR2, camR3];
+  const camLado = (tt, u) => ({ pos: v3(-10.8 + 1.0 * u, 4.6, 0.5), alvo: v3(0.6, 3.7, 0.45), fov: 48 });
   function camRep(t) { const ks = marcasR(); let i = -1; ks.forEach(([, x], j) => { if (t >= x) i = j; }); const a = i >= 0 ? ks[i][1] : C0.inicio, b = i + 1 < ks.length ? ks[i + 1][1] : C0.fim; const u = kit.clamp01((t - a) / Math.max(0.5, b - a)); return CAMS[(i + 1) % 3](t - a, u); }
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
@@ -92,7 +93,7 @@ export function cantina(THREE, kit, modo) {
       if ((modo === "gentil" || modo === "chegou" || modo === "dourado")) { const tv = modo === "dourado" ? C0.inicio + 0.25 : (M.ver ?? C0.inicio + 2.5), k = sm(kit, tv - 0.2, tv + 1.0, t);
         ouro.intensity = 5 * k; expMoca = { smile: 0.9 * k }; faisca.forEach((sp, i) => { const u = sp.userData, y = (u.y + t * u.v) % 3; sp.position.set(0.2 + Math.cos(u.a + t * 0.3) * u.r, 1.8 + y, 1.0 + Math.sin(u.a + t * 0.3) * u.r * 0.6); sp.material.opacity = k * (1 - y / 3); });
         Object.values(baloes).forEach((b) => (b.visible = false)); baloes.too.visible = modo === "dourado" ? tt > 0.5 : t < tv - 0.3;
-        if (modo === "dourado") { rew.material.opacity = Math.max(0, 1 - tt / 0.35) * 0.95; const c = camR(tt, kit.clamp01(tt / Math.max(1, C0.fim - C0.inicio))); const d = c.alvo.clone().sub(c.pos).normalize(); rew.position.copy(c.pos).add(d); rew.lookAt(c.pos); rew.scale.set(0.62, 1.0, 1); } }
+        if (modo === "dourado") { rew.material.opacity = Math.max(0, 1 - tt / 0.35) * 0.95; const c = camLado(tt, kit.clamp01(tt / Math.max(1, C0.fim - C0.inicio))); const d = c.alvo.clone().sub(c.pos).normalize(); rew.position.copy(c.pos).add(d); rew.lookAt(c.pos); rew.scale.set(0.62, 1.0, 1); } }
       else { Object.values(baloes).forEach((b) => (b.visible = false));
         pensamentos.forEach((b, i) => { const ti = C0.inicio + 0.4 + i * 1.3; b.visible = t > ti; b.scale.set(2.0 * sm(kit, ti, ti + 0.25, t), 0.86 * sm(kit, ti, ti + 0.25, t), 1); }); }
     }
@@ -109,7 +110,7 @@ export function cantina(THREE, kit, modo) {
       confusa = variante === "r5" ? sm(kit, 0.6, 0.9, dt) : 0.3;
     }
     if (modo !== "gentil") expMoca = { smile: 0.6 - 0.7 * confusa, surpresa: confusa, olhoY: 0 };
-    let olho = 0; if (modo === "original") { const tc = M.careta ?? C0.inicio + 3; olho = sm(kit, tc + 0.5, tc + 0.8, t) * (1 - sm(kit, tc + 1.4, tc + 1.7, t)); }
+    let olho = 0; if (modo === "original") { const tc = M.careta ?? C0.inicio + 3; olho = sm(kit, tc + 0.25, tc + 0.5, t) * (1 - sm(kit, tc + 1.1, tc + 1.4, t)); }
     if (modo === "chegou" || modo === "dourado") expMoca = { smile: 1.0, olhoY: 0 };
     moca.pose(t, { lean: 0.05 + 0.1 * olho, bracos: { lx: -1.1 + 0.9 * ent, lz: 0.1, le: 0.3, rx: -1.1 + 0.9 * ent - 1.6 * olho, rz: -0.1 - 0.2 * olho, re: 0.3 + 1.6 * olho }, cabeca: { pitch: 0.05 + 0.08 * confusa + 0.25 * olho, yaw: 0.15 * confusa + 0.6 * olho }, expr: olho > 0.1 ? { smile: 0.2, triste: 0.6 * olho, olhoY: 0 } : expMoca });
     bandeja.position.set(1.2 - 1.0 * ent, 2.12 + 0.05 * ent, -0.6 + 1.6 * ent);
@@ -127,9 +128,9 @@ export function cantina(THREE, kit, modo) {
     C0 = { inicio, fim }; M = { ...(m || {}) };
     const cam = camR;   // por trás da moça, olhando o Elam do outro lado do balcão
     const lado = (tt, u) => ({ pos: v3(-9.0 + 0.8 * u, 3.9, 0.6 + 0.3 * u), alvo: v3(0.8, 2.9, 0.5), fov: 46 });   // de lado: os dois e o balcão
-    if (modo === "original") return [{ inicio, fim: inicio + (fim - inicio) * 0.5, fn: lado }, { inicio: inicio + (fim - inicio) * 0.5, fim, fn: cam }];
+    if (modo === "original") { const tc = M.careta ?? inicio + (fim - inicio) * 0.7; return [{ inicio, fim: inicio + (fim - inicio) * 0.45, fn: lado }, { inicio: inicio + (fim - inicio) * 0.45, fim: tc + 0.05, fn: cam }, { inicio: tc + 0.05, fim, fn: (tt, u) => ({ pos: v3(-6.0 + 0.6 * u, 3.9, 0.2), alvo: v3(1.0, 3.2, -0.6), fov: 40 }) }]; }
     if (modo === "chegou") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(4.6 - 0.4 * u, 4.0, 4.6 - 0.8 * u), alvo: v3(1.5, 3.0, -1.3), fov: 42 }) }];
-    if (modo === "dourado") return [{ inicio, fim, fn: camR }];
+    if (modo === "dourado") return [{ inicio, fim, fn: camLado }];
     if (modo === "gentil") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-1.6 + 0.6 * u, 4.4, -5.2 + 1.2 * u), alvo: v3(0.6, 3.0, 2.0), fov: 44 - 4 * u }) }];
     if (modo === "fila") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2, 4.4, -7.2 + 0.8 * u), alvo: v3(0.2, 4.6, 2.4), fov: 54 }) }];
     const ks = marcasR(); if (!ks.length) return [{ inicio, fim, fn: cam }];
@@ -216,10 +217,10 @@ export function fogueiraNoite(THREE, kit) {
       ...(() => {
         const t1 = Math.min(inicio + 2.2, tN - 1.6), t2 = tN - 0.8, t3 = Math.min(tN + 1.0, tC - 3.2), t4 = Math.max(t3 + 0.6, (t3 + tC - 2.6) / 2);
         return [
-          { inicio, fim: t1, fn: (tt, u) => ({ pos: v3(0.7 - 0.3 * u, 1.0 + 0.9 * u, 3.4 + 0.6 * u), alvo: v3(-1.1 * u, 0.5 + 1.9 * u, 0.7 * u), fov: 42 }) },      // as brasas, subindo até o Pedro
+          { inicio, fim: t1, fn: (tt, u) => ({ pos: v3(0.8 - 0.6 * u, 8.0 - 2.4 * u, 2.6 + 1.6 * u), alvo: v3(-0.8 * u, 0.4 + 1.0 * u, 0.5 * u), fov: 42 }) },      // as brasas, subindo até o Pedro
           { inicio: t1, fim: t2, fn: (tt, u) => ({ pos: v3(-6.0 + 2.2 * u, 4.4 - 0.3 * u, 10.0 - 1.4 * u), alvo: v3(-0.6, 2.0, 0.4), fov: 44 }) },            // o pátio, girando
-          { inicio: t2, fim: t3, fn: (tt, u) => ({ pos: v3(4.8 - 0.4 * u, 3.6, 4.6 - 0.5 * u), alvo: v3(-2.3, 2.6, 1.4), fov: 40 }) },                          // por cima do ombro da serva que aponta
-          { inicio: t3, fim: t4, fn: (tt, u) => ({ pos: v3(-1.2 + 0.3 * u, 3.1, 7.4 - 0.8 * u), alvo: v3(-2.3, 2.7, 1.4), fov: 40 }) },                         // Pedro de frente, negando
+          { inicio: t2, fim: t3, fn: (tt, u) => ({ pos: v3(6.6 - 0.4 * u, 3.8, 6.2 - 0.5 * u), alvo: v3(-2.3, 2.6, 1.4), fov: 36 }) },                          // por cima do ombro da serva que aponta
+          { inicio: t3, fim: t4, fn: (tt, u) => ({ pos: v3(1.3 - 0.2 * u, 4.2, 5.8 - 0.5 * u), alvo: v3(-2.3, 2.7, 1.4), fov: 44 }) },                         // Pedro de frente, negando
           { inicio: t4, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(1.9 - 0.3 * u, 1.3 + 0.2 * u, -0.6 + 0.4 * u), alvo: v3(-2.3, 2.4, 1.4), fov: 44 }) },        // através do fogo
         ];
       })(),
@@ -292,12 +293,13 @@ export function praia(THREE, kit, modo) {
       { inicio: inicio + 3.0, fim: inicio + (fim - inicio) * 0.55, fn: (tt, u) => { const an = kit.clamp01((tt - inicio - 0.6) / 5.0), e = an * an * (3 - 2 * an); const px = -5.4 + 4.0 * e, pz = -6.2 + 6.0 * e; return { pos: v3(px - 6.5, 3.8, pz + 5.5), alvo: v3(px, 2.0, pz), fov: 44 }; } },   // de lado, acompanhando Pedro saindo da água
       { inicio: inicio + (fim - inicio) * 0.45, fim, fn: (tt, u) => ({ pos: v3(-4.6 + 0.6 * u, 3.4, 8.6 - 0.8 * u), alvo: v3(0.4, 1.8, 0.2), fov: 44 }) },          // o peixe e o pão na brasa, Jesus chamando
     ];
-    const tS = M.segue ?? inicio + 4, tF = M.fogo;
+    const dentro = (x) => (x != null && x > inicio && x < fim ? x : null);
+    const tS0 = dentro(M.segue), tF = dentro(M.fogo), tS = tS0 ?? (tF ?? fim) + 0.2;
     const L = [
       { inicio, fim: tS - 0.2, fn: (tt, u) => ({ pos: v3(-0.4 + 0.4 * u, 3.8, 12.6 - 0.8 * u), alvo: v3(0, 2.6, 0.5), fov: 46 }) },                   // Jesus e Pedro perto do fogo
-      { inicio: tS - 0.2, fim: tF != null && tF < fim ? tF - 0.1 : fim, fn: (tt, u) => ({ pos: v3(0.5 + 3.0 * u, 4.0, 11.0), alvo: v3(2.0 + 3.0 * u, 2.2, 0), fov: 46 }) }, // "Segue-Me": os dois andando pela praia
+      { inicio: tS - 0.2, fim: tF != null && tF > tS ? tF - 0.1 : fim, fn: (tt, u) => ({ pos: v3(0.5 + 3.0 * u, 4.0, 11.0), alvo: v3(2.0 + 3.0 * u, 2.2, 0), fov: 46 }) }, // "Segue-Me": os dois andando pela praia
     ];
-    if (tF != null && tF < fim) L.push({ inicio: tF - 0.1, fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(-3.2 - 0.6 * e, 2.0 + 3.0 * e, 1.6 + 7.0 * e), alvo: v3(0 + 4.5 * e, 0.4 + 1.4 * e, 0 - 1.0 * e), fov: 42 + 4 * e }; } }); // o fogo da praia e os dois indo embora juntos
+    if (tF != null) L.push({ inicio: Math.max(tF - 0.1, tS0 != null ? tS - 0.2 : inicio), fim, fn: (tt, u) => { const e = u * u * (3 - 2 * u); return { pos: v3(-1.2 - 0.6 * e, 3.6 + 1.8 * e, 7.2 + 3.6 * e), alvo: v3(0 + 4.5 * e, 0.6 + 1.2 * e, 0 - 1.0 * e), fov: 44 + 2 * e }; } }); // o fogo da praia e os dois indo embora juntos
     return L.filter((p) => p.fim > p.inicio + 0.3);
   }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xd8b8a0, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
