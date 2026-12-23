@@ -150,7 +150,7 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
     const tE = Math.max((M.grita ?? C0.inicio + 3) + 2.4, C0.inicio + 5), tt = Math.max(0, t - tE), x = -4 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
     const ace = sm(kit, ta - 0.2, ta + 0.2, t), aw = Math.sin(t * 10) * 0.3 * ace;
-    if (modo === "grito") { const vazia = t > C0.fim - 0.62; vovo.root.visible = !vazia; bino.visible = !vazia; if (vazia) { const k = t - (C0.fim - 0.62); vovo.root.visible = false; } return { miguel: { visivel: false } }; }
+    if (modo === "grito") { const vazia = false; vovo.root.visible = !vazia; bino.visible = !vazia; if (vazia) { const k = t - (C0.fim - 0.62); vovo.root.visible = false; } return { miguel: { visivel: false } }; }
     vovo.root.visible = true; bino.visible = true;
     return { miguel: { visivel: true, pos: v3(x, 1.25 + passo, 6.2), rot: [0, Math.PI / 2 - 0.25, 0], pose: { lean: 0.03, bracos: { lx: ba * (1 - ace), lz: 0.08, le: 0.25, rx: -ba * (1 - ace) - 0.5 * ace, rz: -0.08 - 0.25 * ace + aw, re: 0.25 + 0.4 * ace } }, olhar: { yaw: -0.2, pitch: 0.25 + 0.15 * ace } } };
   }
@@ -158,12 +158,11 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     C0 = { inicio, fim }; M = { ...(m || {}) };
     // (24/dez) ZOOM BRUSCO no grito (≈0,2 s) e, depois do grito, corte seco: a MESMA janela, vazia
     if (modo === "grito") return [
-      { inicio, fim: fim - 0.62, fn: (tt) => { const d = tt - inicio, z = 1 - Math.pow(1 - Math.min(1, d / 0.2), 4);
+      { inicio, fim, fn: (tt) => { const d = tt - inicio, z = 1 - Math.pow(1 - Math.min(1, d / 0.2), 4);
         // TREMOR brusco e rápido junto com o grito (sacode a tela ~0,55 s e para)
         const tr = d > 0.12 && d < 0.75 ? 0.16 * (1 - (d - 0.12) / 0.63) : 0;
         const sx = tr * Math.sin(d * 71), sy = tr * Math.sin(d * 53 + 1.3);
         return { pos: v3(1.9 + 0.4 * z + sx, 4.6 + 1.0 * z + sy, 12.5 - 8.6 * z - 0.25 * d), alvo: v3(2.6 + sx * 0.6, 5.75 + sy * 0.6, -3.3), fov: 40 }; } },
-      { inicio: fim - 0.62, fim, fn: (tt, u) => ({ pos: v3(2.3, 5.5, 4.4 - 0.15 * u), alvo: v3(2.6, 5.75, -3.3), fov: 40 }) },
     ];
     const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
     return [

@@ -15,7 +15,6 @@ cauda: 4
 
 [cena: elam-janela-grito]
 Vovo: I see you!
-[pausa: 0.35]
 [cena: elam-varanda-bino]
 Elam (curioso): God, can the people up in heaven see us down here?
 [cena: elam-varanda]
