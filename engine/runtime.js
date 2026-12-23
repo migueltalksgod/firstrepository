@@ -154,7 +154,23 @@ export async function iniciar(ep, canvas, base) {
     }
     tg.sort((a, b) => a.t - b.t);
     // (24/dez) MODO EXPRESSIVO: braços sobem e descem RÁPIDO; o rosto troca quase de uma vez
-    if (window.ELAM_EXPRESSIVO) { tg.forEach((k) => { k.transicao = Math.max(0.5, Math.min(k.transicao ?? 0.6, 0.7)); }); te.forEach((k) => { k.transicao = 0.03; }); }   // rosto troca de uma vez (como o emoji)
+    // (24/dez, vídeo de referência do usuário) MODO EXPRESSIVO = corpo quase PARADO; gesto é RARO, curto e rápido
+    // (sobe ~0,25 s, segura ~1,5 s, desce ~0,25 s): só no gesto marcado no roteiro ou na 1ª pergunta do personagem.
+    // O rosto troca de uma vez e segura pelo menos ~1,5 s.
+    if (window.ELAM_EXPRESSIVO && id !== "vovo") {
+      const minhas = falas.filter((x) => x.personagem === id);
+      const novo = [{ t: 0, v: gesto("repouso") }];
+      minhas.forEach((f, j) => {
+        const g = f.gesto || (j === minhas.findIndex((x) => /\?/.test(x.texto || "")) ? "el_pergunta" : null);
+        if (!g) return;
+        const t0 = f.inicio + Math.min(0.35, (f.fim - f.inicio) * 0.15);
+        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.25 });
+        novo.push({ t: Math.min(f.fim + 0.2, t0 + 1.8), v: gesto("repouso"), transicao: 0.25 });
+      });
+      tg.length = 0; tg.push(...novo);
+      te.forEach((k) => { k.transicao = 0.03; });
+      for (let k = te.length - 1; k > 0; k--) if (te[k].t - te[k - 1].t < 1.4 && !te[k].corte) te.splice(k, 1);   // nada de rosto piscando entre expressões
+    }
     // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
     // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
     // window.ELAM_RAPIDO = false volta ao ritmo antigo.

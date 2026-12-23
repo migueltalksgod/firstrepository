@@ -562,7 +562,8 @@ export function construir(THREE, kit) {
     tronco.position.y = 0.05 + g.shrug * 0.4 + rindo * 0.015;
 
     // cabeça: olhar + expressão + leve balanço ao falar
-    const falaBob = fala * 0.035 * Math.sin(t * 8.3);
+    const EXP = typeof window !== "undefined" && window.ELAM_EXPRESSIVO; // (24/dez) referência: corpo e cabeça quase parados
+    const falaBob = EXP ? fala * 0.012 * Math.sin(t * 3.1) : fala * 0.035 * Math.sin(t * 8.3);
     cabeca.rotation.set(
       e.nod + olhar.pitch + falaBob + rindo * 0.04,
       // pedido do usuário: o pescoço NUNCA gira 360° (trava em ±65°)
@@ -573,10 +574,11 @@ export function construir(THREE, kit) {
     if (VAR && !olhar.elamMov) {
       // (16/dez) o Elam NUNCA fica parado: mesmo segurando uma reação (ex.: depois de uma surpresa, esperando a próxima fala)
       // o tronco balança de leve e a cabeça respira um pouquinho
-      tronco.rotation.z = Math.sin(t * 0.5) * 0.03;
-      tronco.rotation.y = Math.sin(t * 0.37 + 0.6) * 0.045;
-      cabeca.rotation.x += Math.sin(t * 0.9 + 0.4) * 0.025;
-      cabeca.rotation.y += Math.sin(t * 0.43 + 1.1) * 0.04;
+      const k = EXP ? 0.45 : 1;
+      tronco.rotation.z = Math.sin(t * 0.5) * 0.03 * k;
+      tronco.rotation.y = Math.sin(t * 0.37 + 0.6) * 0.045 * k;
+      cabeca.rotation.x += Math.sin(t * 0.9 + 0.4) * 0.025 * k;
+      cabeca.rotation.y += Math.sin(t * 0.43 + 1.1) * 0.04 * k;
     }
     if (olhar.elamMov) {
       cabeca.rotation.z += olhar.tilt || 0;
@@ -605,7 +607,7 @@ export function construir(THREE, kit) {
       if ((olhar.elamMov || VAR) && !pp) { // (15/dez) o Elam mantém SÓ este movimento próprio: pés alternando
         // pés balançando devagar (cada perna num ritmo), sem parar
         // (v2) os pés sobem e descem bem pouquinho e bem devagar, alternados (um desce, o outro sobe)
-        p.coxa.rotation.x += Math.sin(t * 2.3) * p.lado * 0.03; // (19/dez) o usuário achou os pés se mexendo DEMAIS: mais calmo e menor // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível
+        p.coxa.rotation.x += Math.sin(t * (EXP ? 1.2 : 2.3)) * p.lado * (EXP ? 0.015 : 0.03); // (19/dez) o usuário achou os pés se mexendo DEMAIS: mais calmo e menor // (14/dez) um sobe e o outro desce, alternando, MAIS rápido e mais visível
       }
     });
 
