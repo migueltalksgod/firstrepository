@@ -1,1 +1,1 @@
-{"texto":"[warmly] Once, Jesus went up a mountain with three disciples. [short pause] And two men appeared who had died centuries before: Moses and Elijah, talking with Him about what was going to happen in Jerusalem.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[sad] [gently] …And now I look, and I can't find him.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

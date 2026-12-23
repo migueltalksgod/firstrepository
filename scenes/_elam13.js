@@ -124,13 +124,13 @@ export function varanda(THREE, kit, modo = "dialogo") {
 }
 
 // ---------- A JANELA DO VOVÔ (lembrança): ele de binóculo, grita; o Elam passa na calçada e acena escondido ----------
-export function janelaVovo(THREE, kit) {
+export function janelaVovo(THREE, kit, modo = "lembranca") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   ceuSol(THREE, root, { baixo: [0.98, 0.86, 0.7], alto: [0.42, 0.62, 0.92], sol: [0.5, 0.35, -0.8], corSol: [1.0, 0.9, 0.72] });
   quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 0.05 });
   const vovo = criar(THREE, kit, "vovoElam"); root.add(vovo.root);
   const bino = binoculo(THREE, kit, 1.1); root.add(bino);
-  { const { rb, em } = pecas(THREE, kit); root.add(em(rb(2.5, 2.1, 0.5, 0xe6d6bc, 0.06), 2.6, 3.95, -3.2)); }
+  { const { rb, em } = pecas(THREE, kit); root.add(em(rb(2.5, 0.5, 0.55, 0x8a5a36, 0.06), 2.6, 4.75, -3.2)); root.add(em(rb(2.7, 0.62, 0.2, 0xe6d6bc, 0.03), 2.6, 4.28, -3.42)); for (let i = 0; i < 6; i++) root.add(em(pecas(THREE, kit).bola(0.18, 0.16, 0.16, [0xe85a8a, 0xf2c040, 0xffffff][i % 3]), 1.65 + i * 0.38, 5.08, -3.15)); }
   sebe(THREE, kit, root);   // parapeito sob a janela (esconde as pernas do vovô)
   const ps = passaros(THREE, kit, root, { n: 4, y: 12, z: -24, dur: 14, cor: 0x3a3440 });
   luzCinema(THREE, root, { sol: 2.2, pos: [-6, 10, 10], hemi: 1.0, contra: 0.8, corSol: 0xfff0d8 });
@@ -140,20 +140,23 @@ export function janelaVovo(THREE, kit) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = true;
     ps.atualizar(t);
-    const tg = M.grita ?? C0.inicio + 3, ta = M.acena ?? C0.fim - 2.5;
+    const tg = modo === "grito" ? C0.inicio + 0.1 : (M.grita ?? C0.inicio + 3), ta = modo === "grito" ? C0.fim + 99 : (M.acena ?? C0.fim - 2.5);
     const g = sm(kit, tg - 0.3, tg + 0.1, t) * (1 - sm(kit, tg + 2.6, tg + 3.2, t));
     // vovô debruçado na janela (andar de cima); binóculo nos olhos, e no grito ele baixa o binóculo e acena
-    vovo.root.position.set(2.6, 2.9, -3.65); vovo.root.rotation.y = 0;
+    vovo.root.position.set(2.6, 3.98, -3.65); vovo.root.scale.setScalar(0.78); vovo.root.rotation.y = 0;
     const ac = Math.sin(t * 9) * 0.35 * g;
     vovo.pose(t, { lean: 0.22 + 0.06 * g, bracos: { lx: -2.4 + 1.0 * g, lz: 0.4, le: 1.2 - 0.4 * g, rx: -2.4 - 0.5 * g, rz: -0.4 - 0.4 * g + ac, re: 1.2 - 1.0 * g }, cabeca: { pitch: 0.25 - 0.1 * g, yaw: 0 }, expr: { smile: 0.5 + 0.5 * g, surpresa: 0.3 * g } });
     bino.position.set(2.6 - 0.45 * g, 5.6 - 0.5 * g, -3.0 + 0.1 * g); bino.rotation.set(0.4 - 0.3 * g, 0, 0);
     // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
     const tE = Math.max((M.grita ?? C0.inicio + 3) + 2.4, C0.inicio + 5), tt = Math.max(0, t - tE), x = -4 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
     const ace = sm(kit, ta - 0.2, ta + 0.2, t), aw = Math.sin(t * 10) * 0.3 * ace;
+    if (modo === "grito") return { miguel: { visivel: false } };
     return { miguel: { visivel: true, pos: v3(x, 1.25 + passo, 6.2), rot: [0, Math.PI / 2 - 0.25, 0], pose: { lean: 0.03, bracos: { lx: ba * (1 - ace), lz: 0.08, le: 0.25, rx: -ba * (1 - ace) - 0.5 * ace, rz: -0.08 - 0.25 * ace + aw, re: 0.25 + 0.4 * ace } }, olhar: { yaw: -0.2, pitch: 0.25 + 0.15 * ace } } };
   }
   function planos(m, fim, inicio) {
-    C0 = { inicio, fim }; M = { ...(m || {}) }; const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
+    C0 = { inicio, fim }; M = { ...(m || {}) };
+    if (modo === "grito") return [{ inicio, fim, fn: (tt, u) => { const e = 1 - Math.pow(1 - u, 3); return { pos: v3(1.6 + 0.6 * e, 4.2 + 1.2 * e, 9.5 - 5.5 * e), alvo: v3(2.6, 5.9, -3.3), fov: 42 }; } }];
+    const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
     return [
       { inicio, fim: tg - 0.1, fn: (tt, u) => ({ pos: v3(-1.5 + 1.0 * u, 2.4, 11.5 - 1.5 * u), alvo: v3(2.6, 5.6, -3.4), fov: 42 }) },   // da rua: a janela de cima, o vovô de binóculo
       { inicio: tg - 0.1, fim: tE, fn: (tt, u) => ({ pos: v3(1.2 + 0.4 * u, 5.0, 4.2 - 0.6 * u), alvo: v3(2.6, 6.0, -3.2), fov: 40 }) },  // o vovô grita e acena

@@ -1,1 +1,1 @@
-{"texto":"[chuckles softly] You'd pretend you didn't hear… [short pause] and wave when no one was looking.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[smiling] [a little embarrassed] The whole street could hear him.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

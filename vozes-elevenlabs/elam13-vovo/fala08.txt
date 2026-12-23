@@ -1,1 +1,1 @@
-{"texto":"[sad] [gently] …And now I look, and I can't find him.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[chuckles softly] You'd pretend you didn't hear… [short pause] and wave when no one was looking.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

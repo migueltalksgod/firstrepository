@@ -13,6 +13,9 @@ expressao_final: comovido
 cauda: 4
 # Elam 13 (24/dez/2026): na varanda de casa ao anoitecer, com o binóculo do vovô
 
+[cena: elam-janela-grito]
+[som: porta +0.0]
+Vovo: I've got my eye on you, grandson!
 [cena: elam-varanda-bino]
 Elam (curioso): God, can the people up in heaven see us down here?
 [cena: elam-varanda]

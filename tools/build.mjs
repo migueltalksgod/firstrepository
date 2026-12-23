@@ -558,8 +558,9 @@ function estiloGancho() {
 const tweens = [];
 legendas.forEach((g, i) => {
   tweens.push(`tl.fromTo("#leg${i} .caixa",{opacity:0,y:10},{opacity:1,y:0,duration:0.1,ease:"power2.out"},${g.inicio.toFixed(3)});`);
-  // pedido do usuário: a palavra só APARECE quando é falada (antes fica invisível), com um pequeno "pulo"
-  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0,scale:0.85},{opacity:1,scale:1,duration:0.07,ease:"power2.out"},${Math.max(w.inicio - 0.03, g.inicio).toFixed(3)});`));
+  // (24/dez, pedido do usuário) a frase inteira aparece TRANSLÚCIDA (dá pra ler antes) e cada palavra fica BRANCA quando é falada,
+  // no mesmo tempo de antes, com o pequeno "pulo"
+  g.palavras.forEach((w, k) => tweens.push(`tl.fromTo("#l${i}w${k}",{opacity:0.42,scale:0.94},{opacity:1,scale:1,duration:0.07,ease:"power2.out"},${Math.max(w.inicio - 0.03, g.inicio).toFixed(3)});`));
   if (LEG === "vermelho") g.palavras.forEach((w, k) => {
     const ini = Math.max(w.inicio - 0.03, g.inicio), prox = g.palavras[k + 1] ? Math.max(g.palavras[k + 1].inicio - 0.03, g.inicio) : g.fim;
     tweens.push(`tl.set("#l${i}w${k}",{color:"#ff3b30"},${ini.toFixed(3)});`, `tl.set("#l${i}w${k}",{color:"#ffffff"},${prox.toFixed(3)});`);

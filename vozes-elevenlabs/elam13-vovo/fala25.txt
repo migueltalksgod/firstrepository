@@ -1,1 +1,1 @@
-{"texto":"[tenderly] [like a merciful, loving father] He asked Me first. On his last night, he prayed: \"Keep an eye on my grandson.\" [short pause] And I did.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[hesitant] [hopeful] Dad… will You tell Grandpa I'm okay?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

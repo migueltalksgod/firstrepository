@@ -1,1 +1,1 @@
-{"texto":"[surprised] [curious] Wait. They knew what was going to happen down here?!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[warmly] Once, Jesus went up a mountain with three disciples. [short pause] And two men appeared who had died centuries before: Moses and Elijah, talking with Him about what was going to happen in Jerusalem.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

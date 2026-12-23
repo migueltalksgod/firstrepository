@@ -1,1 +1,1 @@
-{"texto":"[curious] And now?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[warmly] I do. Jesus told of a shepherd who had a hundred sheep, lost one, and left the ninety-nine to go after it. [short pause] That's how I am with every child who's still far from home. [short pause] [tenderly] Not with your grandpa. He already made it.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
