@@ -137,3 +137,48 @@ ao fechar, já abre o próximo. Um mistério grande (o que aconteceu depois da f
 Cenas: a atendente vira de costas e passa a mão no olho por meio segundo na cena do "pra você também" (pista sem explicação).
 Saem desta versão: "Mas aquilo não saiu como eu queria", "Então todo mundo faz isso?", "Igualzinha?!", "Ele não queria o Pedro olhando
 pra trás…", "É isso que Eu quero de você… filho que Eu chamo pelo nome", "E a moça da cantina?".
+
+---
+
+# v6 (23/dez) — cada CICLO abre com uma PERGUNTA-GANCHO do Elam (que a pessoa precisa ouvir Deus responder)
+# e fecha com uma RESPOSTA COMPLETA de Deus, cada uma mais profunda que a anterior. Um mistério atravessa o vídeo.
+
+Gancho na tela = a 1ª pergunta: **"Why won't my mind let me *forget* the past?"**
+
+[CICLO 1 — "Por que minha cabeça não me deixa esquecer?"]
+Elam (no balanço): Pai, por que a minha cabeça não me deixa esquecer o que já passou?
+Deus: A moça da cantina disse "bom almoço". E você respondeu… "pra você também".
+Elam (vergonha): Ela nem ia almoçar, Pai! Ela trabalha lá!
+Deus (risinho): Eu sei. Você já voltou naquela fila quarenta e uma vezes, cada vez com uma resposta melhor. Numa delas, arminha de dedo.
+Deus: Sua cabeça volta lá porque quer consertar a cena. Mas o ontem não aceita conserto, filho. Ele só aceita ser entregue.
+→ abre o MISTÉRIO:
+Deus: E aconteceu uma coisa depois que você saiu da fila… que você ainda não sabe.
+Elam: O quê?!
+Deus (risinho): Já te conto.
+
+[CICLO 2 — "E se todo mundo lembrar?"]
+Elam: E se todo mundo da fila lembrar?
+Deus (risinho): Cada um ali estava ocupado revivendo uma cena própria. Ninguém segura o seu momento tão forte quanto você.
+
+[CICLO 3 — "O Senhor lembra das minhas piores cenas?" (a pergunta do adulto)]
+Elam (sério): E o Senhor? O Senhor lembra das minhas piores cenas?
+Deus: Conheço todas. E não te defino por nenhuma.
+Deus: O Pedro, discípulo de Jesus, tinha uma bem pior que a sua. Na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem." Depois saiu e chorou amargamente.
+Elam: E Jesus lembrou disso?
+Deus: Lembrou. Dias depois, acendeu outra fogueira, na praia, com peixe e pão. E perguntou três vezes: "Pedro, você Me ama?" Uma pergunta pra cada frase daquela noite.
+Elam: Outra fogueira?!
+Deus: Jesus não fingiu que a primeira não existiu. Acendeu uma segunda, pra ela não ser a última palavra.
+
+[CICLO 4 — "Como eu paro de voltar lá?"]
+Elam: E como eu paro de voltar lá?
+Deus: Do jeito do Pedro. Jesus não disse "esquece". Disse "Segue-Me". Quem anda atrás de Alguém não fica olhando pra trás. O ontem você entrega pra Mim. O amanhã também. O hoje, você vive comigo.
+
+[CICLO 5 — fecha o MISTÉRIO]
+Elam: E agora o Senhor me conta? O que aconteceu depois da fila?
+Deus (risinho): Ela foi pro fundo da cozinha e riu sozinha. Foi o primeiro sorriso dela hoje. De manhã, ela tinha chorado no carro antes de entrar.
+Elam: Por causa do meu "pra você também"?!
+Deus: Ninguém tinha desejado nada pra ela hoje. Você desejou. A cena que você queria apagar foi a que Eu usei.
+
+[FINAL — replay nº 42 + fecha o gancho]
+Deus: Esse replay você pode ver quantas vezes quiser.   (rebobina → cantina dourada, ela sorrindo, "REPLAY #42")
+Deus: Você volta no que aconteceu. Eu volto no que Eu disse quando te fiz: "Você é Meu."   (Isaías 43:1)
