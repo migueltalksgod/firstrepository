@@ -14,6 +14,7 @@ cauda: 4
 # Elam 13 (24/dez/2026): na varanda de casa ao anoitecer, com o binóculo do vovô
 
 [cena: elam-janela-grito]
+[cena2: elam-varanda-bino @you +0.36]
 Vovo: I see you!
 [cena: elam-varanda-bino]
 Elam (curioso): God, can the people up in heaven see us down here?

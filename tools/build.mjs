@@ -193,13 +193,15 @@ falas.forEach((f) => {
   for (const cenaTx of [f.cena, f.cena2, f.cena3, f.cena4]) {
     let idCena = cenaTx, tCena = f.inicio - 0.3;
     if (cenaTx && cenaTx.includes("@")) {
-      const [id, pal] = cenaTx.split("@").map((x) => x.trim());
+      let [id, pal] = cenaTx.split("@").map((x) => x.trim());
       idCena = id;
+      // (24/dez) "@palavra +0.35" = corta 0,35 s depois do início da palavra (ex.: no meio do "you")
+      let desloc = 0; const md = pal.match(/\s*\+\s*([\d.]+)\s*$/); if (md) { desloc = parseFloat(md[1]) + 0.04; pal = pal.slice(0, md.index).trim(); }
       const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
       // "@Palavra#2" = 2ª ocorrência da palavra na fala
       const [palB, nOc] = pal.split("#"); let oc = parseInt(nOc || "1");
       const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palB) && --oc === 0);
-      if (w) tCena = f.inicio + w.inicio - f.corte - 0.04;
+      if (w) tCena = f.inicio + w.inicio - f.corte - 0.04 + desloc;
       else log(`⚠ palavra "${pal}" não encontrada na ${f.id}; a cena entra no começo da fala`);
     }
     if (idCena && idCena !== cenas[cenas.length - 1].id) cenas.push({ id: idCena, inicio: +Math.max(0, tCena).toFixed(3) });

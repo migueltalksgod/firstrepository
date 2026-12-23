@@ -164,12 +164,12 @@ export async function iniciar(ep, canvas, base) {
         const g = f.gesto || (j === minhas.findIndex((x) => /\?/.test(x.texto || "")) ? "el_pergunta" : null);
         if (!g) return;
         const t0 = f.inicio + Math.min(0.35, (f.fim - f.inicio) * 0.15);
-        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.25 });
-        novo.push({ t: Math.min(f.fim + 0.2, t0 + 1.8), v: gesto("repouso"), transicao: 0.25 });
+        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.45 });
+        novo.push({ t: Math.min(f.fim + 0.3, t0 + 2.0), v: gesto("repouso"), transicao: 0.55 });
       });
       tg.length = 0; tg.push(...novo);
-      te.forEach((k) => { k.transicao = 0.03; });
-      for (let k = te.length - 1; k > 0; k--) if (te[k].t - te[k - 1].t < 1.4 && !te[k].corte) te.splice(k, 1);   // nada de rosto piscando entre expressões
+      te.forEach((k) => { k.transicao = 0.12; });   // troca rápida, mas sem "pulo" de 1 quadro
+      for (let k = te.length - 1; k > 0; k--) if (te[k].t - te[k - 1].t < 1.2 && !te[k].corte) te.splice(k, 1);   // nada de rosto piscando entre expressões
     }
     // (13/dez) ELAM RÁPIDO: expressões e braços mudam depressa, na hora certa. Misto: a maioria bem rápida (~0,15–0,3 s),
     // algumas um pouco mais calmas (~0,35–0,45 s), nunca lentas. Os pés continuam no ritmo natural (são contínuos, não usam trilha).
