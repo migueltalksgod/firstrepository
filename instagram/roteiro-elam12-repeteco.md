@@ -80,3 +80,60 @@ Notas:
 - Retrato de terceiros: a moça que chorou no carro. Mistério plantado cedo (a moça) e revelado no fim.
 - Informação nova: as duas fogueiras de brasas; as três perguntas, uma pra cada negação; "Segue-Me".
 - ~330 palavras (~2min10).
+
+---
+
+# v5 (23/dez) — CICLOS: abrir → fechar → abrir outro (pedido do usuário para segurar a retenção até o fim)
+Meta: ~1min50. Cada ciclo abre com uma pergunta/mistério que a pessoa PRECISA ver respondido e fecha em 8–20 s com informação nova;
+ao fechar, já abre o próximo. Um mistério grande (o que aconteceu depois da fila) atravessa o vídeo e só fecha no fim.
+(🔁 = reaproveita o áudio já gerado; 🆕 = fala nova)
+
+[CICLO 0 — gancho na tela: "Why won't my mind let me *forget* the past?" → fecha na última fala]
+
+[CICLO 1 — abre: o que ele fica revivendo? | fecha: o "pra você também"]
+🔁 Elam: Pai, por que eu fico revivendo uma coisa que já passou?
+🔁 Deus: A moça da cantina disse "bom almoço". E você respondeu… "pra você também".
+🔁 Elam: Ela nem ia almoçar, Pai! Ela trabalha lá!
+
+[CICLO 2 — abre: quantas vezes? | fecha na piada | ABRE O MISTÉRIO GRANDE]
+🔁 Deus (risinho): Eu sei. Você já voltou naquela fila quarenta e uma vezes, cada vez com uma resposta melhor. Numa delas você fez arminha de dedo.
+🆕 Deus: Mas aconteceu uma coisa depois que você saiu da fila… que você não sabe.
+🆕 Elam: O quê?!
+🆕 Deus (risinho): Já te conto.
+
+[CICLO 3 — abre: por que a cabeça não sai de lá? | fecha: como Deus vê]
+🔁 Elam: Mas por que a minha cabeça não consegue sair de lá?
+🔁 Deus: Porque você olha pra essa cena com os seus olhos. Eu olho com os Meus.
+🔁 Elam: E o que o Senhor vê?
+🔁 Deus: Eu vejo um menino que foi gentil com alguém que quase ninguém nota.
+
+[CICLO 4 — abre: e se todos lembrarem? | fecha na fila | ABRE: o que Pedro fez?]
+🔁 Elam: E se todo mundo da fila lembrar?
+🔁 Deus (risinho): Cada um naquela fila estava ocupado revivendo uma cena própria. Igual você.
+🆕 Deus: Até um dos discípulos de Jesus. O Pedro tinha uma cena bem pior que a sua.
+🆕 Elam: Pior que "pra você também"?!
+
+[CICLO 5 — abre: o que ele fez? | fecha: chorou | ABRE: e aí?]
+🆕 Deus: Na noite em que Jesus foi preso, perto de uma fogueira, ele disse três vezes: "Eu não conheço esse homem." Depois saiu e chorou amargamente.
+🔁 Elam: E aí?
+
+[CICLO 6 — abre: "outra fogueira?!" | fecha: uma pergunta pra cada frase]
+🆕 Deus: Dias depois, Jesus acendeu outra fogueira.
+🆕 Elam: Outra fogueira?!
+🔁/🆕 Deus: Na praia, de manhã cedo, com peixe e pão. E perguntou três vezes pro Pedro: "Você Me ama?" Uma pra cada frase daquela noite. E terminou com: "Segue-Me."
+🔁 Deus: Pedro poderia ter ficado preso naquela fogueira pra sempre. Jesus acendeu outra só pra tirar ele de lá.
+🆕 Deus: O ontem você entrega pra Mim, filho. O hoje, você vive.
+
+[CICLO 7 — fecha o MISTÉRIO GRANDE]
+🆕 Elam: E agora o Senhor me conta? O que aconteceu depois da fila?
+🔁 Deus (risinho): Ela foi pro fundo da cozinha e riu sozinha. Foi o primeiro sorriso dela hoje. De manhã, ela tinha chorado no carro antes de entrar.
+🔁 Elam: Por causa do meu "pra você também"?!
+🔁 Deus: Ninguém tinha desejado nada pra ela hoje. Você desejou. Eu só fiz chegar até ela.
+
+[CICLO 8 — replay nº 42 + fecha o gancho]
+🆕 Deus: Esse replay você pode ver quantas vezes quiser.   (rebobina → a cena da cantina com luz dourada, ela sorrindo; contador "REPLAY #42")
+🔁 Deus: Você volta no que aconteceu. Eu volto no que Eu disse quando te fiz: "Você é Meu."
+
+Cenas: a atendente vira de costas e passa a mão no olho por meio segundo na cena do "pra você também" (pista sem explicação).
+Saem desta versão: "Mas aquilo não saiu como eu queria", "Então todo mundo faz isso?", "Igualzinha?!", "Ele não queria o Pedro olhando
+pra trás…", "É isso que Eu quero de você… filho que Eu chamo pelo nome", "E a moça da cantina?".
