@@ -2,7 +2,7 @@ titulo: Why do I keep reliving it?
 idioma: en
 cenario: elam-balanco
 musica: assets/musica/musica-tema-suave.mp3
-gancho: I can't stop *reliving* it
+gancho: Why won't my mind let me *forget* the past?
 gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
@@ -21,7 +21,7 @@ Deus: The lunch lady said, "Enjoy your lunch." And you said… "You too."
 [cena: elam-balanco]
 Elam (vergonha): She wasn't even eating, Dad! She works there!
 [cena: elam-cantina-replay]
-[acao: r1 @forty-one; r2 @better; r3 @finger]
+[acao: r1 @gone; r2 @forty-one; r3 @head; r4 @better; r5 @finger]
 Deus: (risos) I know. You've gone back to that lunch line forty-one times in your head, each time with a better answer. In one of them, you did finger guns.
 [cena: elam-balanco]
 Elam (preocupacao): That was the worst one. But why can't my mind get out of there?

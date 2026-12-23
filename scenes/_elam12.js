@@ -60,7 +60,9 @@ export function cantina(THREE, kit, modo) {
   // efeito de REBOBINAR: faixa azulada com listras na frente da câmera + ícone
   const cr = document.createElement("canvas"); cr.width = 256; cr.height = 512; const gr = cr.getContext("2d"); for (let y = 0; y < 512; y += 6) { gr.fillStyle = `rgba(200,220,255,${0.08 + Math.random() * 0.18})`; gr.fillRect(0, y, 256, 3); } gr.fillStyle = "rgba(255,255,255,0.95)"; gr.font = "bold 90px Arial"; gr.textAlign = "center"; gr.fillText("◀◀", 128, 120);
   const rew = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cr), transparent: true, opacity: 0, depthTest: false, depthWrite: false, toneMapped: false })); rew.renderOrder = 30; root.add(rew);
-  const baloes = { too: balao(THREE, "You too!"), r1: balao(THREE, "Thanks!"), r2: balao(THREE, "Cool, cool 👍"), r3: balao(THREE, "Pew pew!") };
+  const baloes = { too: balao(THREE, "You too!"), r1: balao(THREE, "Thanks!"), r2: balao(THREE, "Thank you, ma'am!"), r3: balao(THREE, "Cool, cool 👍"), r4: balao(THREE, "Have a great day!"), r5: balao(THREE, "Pew pew!") };
+  const RK = ["r1", "r2", "r3", "r4", "r5"];
+  const marcasR = () => { const o = { ...M }; if (o.r4 == null && o.r3 != null && o.r5 != null) o.r4 = (o.r3 + o.r5) / 2; return RK.map((k) => [k, o[k]]).filter(([, x]) => x != null); };
   // (fila) cada um revivendo a própria cena
   const pensa = (txt) => { const b = balao(THREE, txt, "#fff6d8"); b.scale.set(2.0, 0.86, 1); b.visible = false; root.add(b); return b; };
   const pensamentos = modo === "fila" ? [pensa("I waved back… at no one"), pensa("Why did I laugh so loud?"), pensa("Did they see me trip?")] : [];
@@ -72,6 +74,10 @@ export function cantina(THREE, kit, modo) {
   let C0 = { inicio: 0, fim: 5 }, M = {}, camAtual = null;
   const ELAM = v3(0.2, 1.3, 2.2);
   const camR = (tt, u) => ({ pos: v3(-1.4 + 0.4 * u, 4.6, -5.6 + 0.8 * u), alvo: v3(0.4, 3.1, 2.2), fov: 44 });
+  const camR2 = (tt, u) => ({ pos: v3(-2.4 + 0.3 * u, 4.4, -3.8 + 0.6 * u), alvo: v3(0.3, 3.3, 2.2), fov: 40 });
+  const camR3 = (tt, u) => ({ pos: v3(-0.3 + 0.2 * u, 4.8, -3.6 + 0.6 * u), alvo: v3(0.2, 3.3, 2.2), fov: 40 });
+  const CAMS = [camR, camR2, camR3];
+  function camRep(t) { const ks = marcasR(); let i = -1; ks.forEach(([, x], j) => { if (t >= x) i = j; }); const a = i >= 0 ? ks[i][1] : C0.inicio, b = i + 1 < ks.length ? ks[i + 1][1] : C0.fim; const u = kit.clamp01((t - a) / Math.max(0.5, b - a)); return CAMS[(i + 1) % 3](t - a, u); }
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = true;
@@ -91,15 +97,15 @@ export function cantina(THREE, kit, modo) {
     }
     else if (modo === "original") { const tc = M.careta ?? C0.inicio + 3; confusa = sm(kit, tc - 0.6, tc - 0.1, t); baloes.too.visible = t > tc - 0.9 && t < tc + 0.6; }
     else { // replays: cada marca rebobina e mostra outra resposta
-      const ks = ["r1", "r2", "r3"].map((k) => M[k]).filter((x) => x != null);
-      let idx = -1; ks.forEach((x, i) => { if (t >= x) idx = i; });
-      const tk = idx >= 0 ? ks[idx] : C0.inicio; const dt = t - tk;
-      rew.material.opacity = idx >= 0 ? Math.max(0, 1 - dt / 0.38) * 0.9 : 0;
-      { const u = kit.clamp01(tt / Math.max(1, C0.fim - C0.inicio)); const c = camR(tt, u); const d = c.alvo.clone().sub(c.pos).normalize(); rew.position.copy(c.pos).add(d); rew.lookAt(c.pos); rew.scale.set(0.62, 1.0, 1); }
-      ent = idx >= 0 ? sm(kit, 0.2, 0.9, dt) : ent;
-      variante = idx >= 0 ? ["r1", "r2", "r3"][idx] : "too";
-      Object.entries(baloes).forEach(([k, b]) => (b.visible = k === variante && (idx < 0 ? tt > 0.6 : dt > 0.45)));
-      confusa = variante === "r3" ? sm(kit, 1.0, 1.4, dt) : 0.3;
+      const ks = marcasR();
+      let idx = -1; ks.forEach(([, x], i) => { if (t >= x) idx = i; });
+      const tk = idx >= 0 ? ks[idx][1] : C0.inicio; const dt = t - tk;
+      rew.material.opacity = idx >= 0 ? Math.max(0, 1 - dt / 0.22) * 0.95 : 0;
+      { const c = camRep(t); const d = c.alvo.clone().sub(c.pos).normalize(); rew.position.copy(c.pos).add(d); rew.lookAt(c.pos); rew.scale.set(0.62, 1.0, 1); }
+      ent = idx >= 0 ? sm(kit, 0.0, 0.3, dt) : ent;
+      variante = idx >= 0 ? ks[idx][0] : "too";
+      Object.entries(baloes).forEach(([k, b]) => (b.visible = k === variante && (idx < 0 ? tt > 0.6 : dt > 0.15)));
+      confusa = variante === "r5" ? sm(kit, 0.6, 0.9, dt) : 0.3;
     }
     if (modo !== "gentil") expMoca = { smile: 0.6 - 0.7 * confusa, surpresa: confusa, olhoY: 0 };
     moca.pose(t, { lean: 0.05, bracos: { lx: -1.1 + 0.9 * ent, lz: 0.1, le: 0.3, rx: -1.1 + 0.9 * ent, rz: -0.1, re: 0.3 }, cabeca: { pitch: 0.05 + 0.08 * confusa, yaw: 0.15 * confusa }, expr: expMoca });
@@ -107,9 +113,11 @@ export function cantina(THREE, kit, modo) {
     Object.values(baloes).forEach((b) => b.position.set(ELAM.x - 0.2, ELAM.y + 3.6, ELAM.z));
     // o Elam (de pé atrás do balcão do lado dele; o balcão esconde as pernas)
     let br = { lx: -1.0, lz: 0.08, le: 0.6, rx: -1.0, rz: -0.08, re: 0.6 }, lean = 0.05;
-    if (variante === "r2") br = { lx: -1.6, lz: 0.2, le: 0.5, rx: -1.6, rz: -0.2, re: 0.5 };
-    if (variante === "r3") br = { lx: -1.55, lz: 0.05, le: 0.1, rx: -1.55, rz: -0.05, re: 0.1 }, lean = -0.05;
+    if (variante === "r3") br = { lx: -1.6, lz: 0.2, le: 0.5, rx: -1.6, rz: -0.2, re: 0.5 };
+    if (variante === "r5") br = { lx: -1.55, lz: 0.05, le: 0.1, rx: -1.55, rz: -0.05, re: 0.1 }, lean = -0.05;
     if (variante === "r1") br = { lx: -1.0, lz: 0.08, le: 0.6, rx: -2.4, rz: -0.4, re: 0.3 };
+    if (variante === "r2") br = { lx: -1.2, lz: 0.1, le: 0.6, rx: -1.2, rz: -0.1, re: 0.6 }, lean = 0.22;
+    if (variante === "r4") br = { lx: -2.6, lz: 0.5, le: 0.2, rx: -1.0, rz: -0.08, re: 0.6 };
     return { miguel: { visivel: true, pos: ELAM, rot: [0, Math.PI, 0], pose: { lean, bracos: br }, olhar: { yaw: 0, pitch: 0.1 } } };
   }
   function planos(m, fim, inicio) {
@@ -120,7 +128,9 @@ export function cantina(THREE, kit, modo) {
     if (modo === "chegou") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(4.6 - 0.4 * u, 4.0, 4.6 - 0.8 * u), alvo: v3(1.5, 3.0, -1.3), fov: 42 }) }];
     if (modo === "gentil") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-1.6 + 0.6 * u, 4.4, -5.2 + 1.2 * u), alvo: v3(0.6, 3.0, 2.0), fov: 44 - 4 * u }) }];
     if (modo === "fila") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2, 4.4, -7.2 + 0.8 * u), alvo: v3(0.2, 4.6, 2.4), fov: 54 }) }];
-    return [{ inicio, fim, fn: cam }];
+    const ks = marcasR(); if (!ks.length) return [{ inicio, fim, fn: cam }];
+    const cortes = [inicio, ...ks.map(([, x]) => x), fim];
+    return cortes.slice(0, -1).map((a, i) => ({ inicio: a, fim: cortes[i + 1], fn: CAMS[i % 3] }));
   }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf2e6c8, densidade: 0.003 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
