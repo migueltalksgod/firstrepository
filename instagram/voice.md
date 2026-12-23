@@ -305,6 +305,7 @@ Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e
 3. A PRÓPRIA CRIANÇA tira a conclusão e se reconhece nela ("A semente boiando... sou eu").
 4. Deus diz a verdade sem enfeite, mas sem tirar o socorro.
 5. No FINAL o mesmo elemento ganha o sentido maior, e é Deus quem já agia desde antes ("a minha nasceu, Eu plantei em você antes de você nascer").
+Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar que sabe). SEM frases de explicação de como as coisas funcionam ("a morte não apaga quem a pessoa é") e SEM frases prontas/doutrinárias ("chorar não é falta de fé"): Deus fala da criança e da relação com ela.
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
