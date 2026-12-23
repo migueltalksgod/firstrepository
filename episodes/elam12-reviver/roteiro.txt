@@ -31,7 +31,7 @@ Elam (preocupacao): What if everyone in line remembers it?
 [cena: elam-cantina-fila]
 Deus: (risos) Everyone there was busy reliving a moment of their own. Nobody holds on to your moment as tight as you do.
 [cena: elam-balanco]
-Elam (serio): But You remember everything. You must know the really bad things I've done.
+Elam (preocupacao): But You remember everything. You must know the really bad things I've done.
 Deus: I know every one. And I don't define you by any of them.
 [cena: elam-fogueira]
 [acao: nega @three; chora @wept]
@@ -63,7 +63,7 @@ Deus: (risos) She went to the back of the kitchen and laughed by herself. It was
 [cena: elam-cantina-chegou]
 Deus: No one had said that to her in a long time. You said it by accident. I meant it.
 [cena: elam-cantina-dourado]
-Deus: You can watch this replay as many times as you want, in your mind.
+Deus: You can watch this replay as many times as you want, in your mind. {Elam: comovido}
 [cena: elam-balanco]
 [camera: frAfastar]
-Deus: And whenever your mind pulls you back to that day… come back to this conversation. I'll tell you all of it again.
+Deus: And whenever your mind pulls you back to that day… come back to this conversation. I'll tell you all of it again. {Elam: comovido}
