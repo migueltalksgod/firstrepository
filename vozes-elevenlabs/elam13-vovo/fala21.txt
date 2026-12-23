@@ -1,0 +1,1 @@
+{"texto":"[warmly] [with gentle, confident strength] Now the window I keep watching is yours. [short pause] Every afternoon, when you turn the corner from school, the One waiting for you is Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

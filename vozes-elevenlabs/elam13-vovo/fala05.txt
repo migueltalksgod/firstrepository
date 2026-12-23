@@ -1,0 +1,1 @@
+{"texto":"[cheerfully] [shouting from a window] I've got my eye on you, grandson!","voice_id":"NOpBlnGInO9m6vDvFkFC","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
