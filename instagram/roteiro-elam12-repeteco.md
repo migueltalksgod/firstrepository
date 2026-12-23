@@ -180,4 +180,6 @@ Deus (risinho): Ela foi pro fundo da cozinha e riu sozinha. Foi o primeiro sorri
 Deus: Fazia muito tempo que ninguém dizia isso pra ela. Você disse sem querer. Eu quis dizer.
 
 [FINAL — replay nº 42]
-Deus: Esse replay você pode ver quantas vezes quiser na sua mente.   (rebobina → cantina dourada, ela sorrindo, "REPLAY #42")
+Deus: Esse replay você pode ver quantas vezes quiser na sua mente.   (rebobina → cantina dourada, ela sorrindo, sem contador)
+Deus: E sempre que a sua cabeça te puxar de volta praquele dia… volta pra esta conversa. Eu te digo tudo de novo.
+(Replays rápidos SÓ na imagem durante "Sua cabeça volta lá porque quer consertar a cena": "Thank you, ma'am!", "Thanks!", "Have a great day!")
