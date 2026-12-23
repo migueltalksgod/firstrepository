@@ -1,1 +1,1 @@
-{"texto":"[thoughtful] [honest] He didn't want Peter looking back. He wanted Peter walking with Him.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[chuckles softly] She went to the back of the kitchen and laughed by herself. It was her first smile today. [short pause] [tenderly] This morning, she had cried in her car before walking in.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

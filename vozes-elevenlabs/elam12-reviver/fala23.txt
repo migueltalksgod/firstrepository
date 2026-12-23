@@ -1,1 +1,1 @@
-{"texto":"[chuckles softly] She went to the back of the kitchen and laughed by herself. It was her first smile today. [short pause] [tenderly] This morning, she had cried in her car before walking in.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[tenderly] [like a merciful, loving father] And whenever your mind pulls you back to that day… come back to this conversation. [short pause] I'll tell you all of it again.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

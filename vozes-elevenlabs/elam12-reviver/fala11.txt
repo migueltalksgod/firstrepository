@@ -1,1 +1,1 @@
-{"texto":"[a little worried] But what if everyone in line remembers it?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[tenderly] I know every one. [short pause] [with gentle, confident strength] And I don't define you by any of them.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

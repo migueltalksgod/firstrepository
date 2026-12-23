@@ -1,1 +1,1 @@
-{"texto":"[with gentle, confident strength] I didn't give you yesterday to fix, son. [short pause] Yesterday, you hand over to Me, just like you do with tomorrow. [short pause] Today, you live.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[serious] [hesitant] But You remember everything. [short pause] You must know the really bad things I've done.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

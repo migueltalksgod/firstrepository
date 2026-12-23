@@ -1,1 +1,1 @@
-{"texto":"[warmly] Because you look at that moment with your eyes. [short pause] I look at it with Mine.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[surprised] [curious] What?!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

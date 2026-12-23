@@ -1,1 +1,1 @@
-{"texto":"[tenderly] You see something embarrassing. [short pause] I see a boy who was kind to someone almost nobody notices.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[a little worried] What if everyone in line remembers it?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

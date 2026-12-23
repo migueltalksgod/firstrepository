@@ -1,1 +1,1 @@
-{"texto":"[sheepishly] That was the worst one. [short pause] But why can't my mind get out of there?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[calmly] [a little playful] And something happened after you left that line… that you still don't know.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

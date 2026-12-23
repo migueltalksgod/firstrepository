@@ -60,16 +60,16 @@ export function cantina(THREE, kit, modo) {
   // efeito de REBOBINAR: faixa azulada com listras na frente da câmera + ícone
   const cr = document.createElement("canvas"); cr.width = 256; cr.height = 512; const gr = cr.getContext("2d"); for (let y = 0; y < 512; y += 6) { gr.fillStyle = `rgba(200,220,255,${0.08 + Math.random() * 0.18})`; gr.fillRect(0, y, 256, 3); } gr.fillStyle = "rgba(255,255,255,0.95)"; gr.font = "bold 90px Arial"; gr.textAlign = "center"; gr.fillText("◀◀", 128, 120);
   const rew = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cr), transparent: true, opacity: 0, depthTest: false, depthWrite: false, toneMapped: false })); rew.renderOrder = 30; root.add(rew);
-  const baloes = { too: balao(THREE, "You too!"), r1: balao(THREE, "Thanks!"), r2: balao(THREE, "Thank you, ma'am!"), r3: balao(THREE, "Cool, cool 👍"), r4: balao(THREE, "Have a great day!"), r5: balao(THREE, "Pew pew!") };
-  const RK = ["r1", "r2", "r3", "r4", "r5"];
-  const marcasR = () => { const o = { ...M }; if (o.r4 == null && o.r3 != null && o.r5 != null) o.r4 = (o.r3 + o.r5) / 2; return RK.map((k) => [k, o[k]]).filter(([, x]) => x != null); };
+  const baloes = { too: balao(THREE, "Love you, Mom!"), r1: balao(THREE, "Thanks!"), r2: balao(THREE, "Thank you, ma'am!"), r3: balao(THREE, "Cool, cool 👍"), r4: balao(THREE, "Have a great day!") };
+  const RK = ["r1", "r2", "r3", "r4"];
+  const marcasR = () => { const o = { ...M }; return RK.map((k) => [k, o[k]]).filter(([, x]) => x != null); };
   // (fila) cada um revivendo a própria cena
   const pensa = (txt) => { const b = balao(THREE, txt, "#fff6d8"); b.scale.set(2.0, 0.86, 1); b.visible = false; root.add(b); return b; };
   const pensamentos = modo === "fila" ? [pensa("I waved back… at no one"), pensa("Why did I laugh so loud?"), pensa("Did they see me trip?")] : [];
   // (gentil) brilho dourado e partículas quando Deus diz como Ele vê
   const ouro = new THREE.PointLight(0xffd890, 0, 9, 1.4); ouro.position.set(0.2, 4, 1.5); root.add(ouro);
   const tg = textoGlow(THREE, "rgba(255,240,200,1)", "rgba(255,210,120,0.5)"); const faisca = [];
-  if ((modo === "gentil" || modo === "chegou")) for (let i = 0; i < 40; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0 })); sp.userData = { a: Math.random() * 6.28, r: 0.8 + Math.random() * 1.6, y: Math.random() * 3, v: 0.3 + Math.random() * 0.5 }; sp.scale.setScalar(0.08 + Math.random() * 0.08); root.add(sp); faisca.push(sp); }
+  if ((modo === "gentil" || modo === "chegou" || modo === "dourado")) for (let i = 0; i < 40; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tg, transparent: true, depthWrite: false, toneMapped: false, opacity: 0 })); sp.userData = { a: Math.random() * 6.28, r: 0.8 + Math.random() * 1.6, y: Math.random() * 3, v: 0.3 + Math.random() * 0.5 }; sp.scale.setScalar(0.08 + Math.random() * 0.08); root.add(sp); faisca.push(sp); }
   Object.values(baloes).forEach((b) => { b.visible = false; root.add(b); });
   let C0 = { inicio: 0, fim: 5 }, M = {}, camAtual = null;
   const ELAM = v3(0.2, 1.3, 2.2);
@@ -87,11 +87,12 @@ export function cantina(THREE, kit, modo) {
     moca.root.position.set(1.6, 0, -1.3); moca.root.lookAt(0.2, 0, 2.2); moca.root.visible = modo !== "fila";
     // o momento: ela entrega a bandeja e deseja bom almoço; o Elam pega e responde
     let ent = sm(kit, 0, 1.4, tt), confusa = 0, variante = null, expMoca = { smile: 0.6 };
-    if ((modo === "gentil" || modo === "chegou") || modo === "fila") {
+    if ((modo === "gentil" || modo === "chegou" || modo === "dourado") || modo === "fila") {
       ent = 1; confusa = 0;
-      if ((modo === "gentil" || modo === "chegou")) { const tv = M.ver ?? C0.inicio + 2.5, k = sm(kit, tv - 0.2, tv + 1.0, t);
+      if ((modo === "gentil" || modo === "chegou" || modo === "dourado")) { const tv = modo === "dourado" ? C0.inicio + 0.25 : (M.ver ?? C0.inicio + 2.5), k = sm(kit, tv - 0.2, tv + 1.0, t);
         ouro.intensity = 5 * k; expMoca = { smile: 0.9 * k }; faisca.forEach((sp, i) => { const u = sp.userData, y = (u.y + t * u.v) % 3; sp.position.set(0.2 + Math.cos(u.a + t * 0.3) * u.r, 1.8 + y, 1.0 + Math.sin(u.a + t * 0.3) * u.r * 0.6); sp.material.opacity = k * (1 - y / 3); });
-        Object.values(baloes).forEach((b) => (b.visible = false)); baloes.too.visible = t < tv - 0.3; }
+        Object.values(baloes).forEach((b) => (b.visible = false)); baloes.too.visible = modo === "dourado" ? tt > 0.5 : t < tv - 0.3;
+        if (modo === "dourado") { rew.material.opacity = Math.max(0, 1 - tt / 0.35) * 0.95; const c = camR(tt, kit.clamp01(tt / Math.max(1, C0.fim - C0.inicio))); const d = c.alvo.clone().sub(c.pos).normalize(); rew.position.copy(c.pos).add(d); rew.lookAt(c.pos); rew.scale.set(0.62, 1.0, 1); } }
       else { Object.values(baloes).forEach((b) => (b.visible = false));
         pensamentos.forEach((b, i) => { const ti = C0.inicio + 0.4 + i * 1.3; b.visible = t > ti; b.scale.set(2.0 * sm(kit, ti, ti + 0.25, t), 0.86 * sm(kit, ti, ti + 0.25, t), 1); }); }
     }
@@ -108,7 +109,9 @@ export function cantina(THREE, kit, modo) {
       confusa = variante === "r5" ? sm(kit, 0.6, 0.9, dt) : 0.3;
     }
     if (modo !== "gentil") expMoca = { smile: 0.6 - 0.7 * confusa, surpresa: confusa, olhoY: 0 };
-    moca.pose(t, { lean: 0.05, bracos: { lx: -1.1 + 0.9 * ent, lz: 0.1, le: 0.3, rx: -1.1 + 0.9 * ent, rz: -0.1, re: 0.3 }, cabeca: { pitch: 0.05 + 0.08 * confusa, yaw: 0.15 * confusa }, expr: expMoca });
+    let olho = 0; if (modo === "original") { const tc = M.careta ?? C0.inicio + 3; olho = sm(kit, tc + 0.5, tc + 0.8, t) * (1 - sm(kit, tc + 1.4, tc + 1.7, t)); }
+    if (modo === "chegou" || modo === "dourado") expMoca = { smile: 1.0, olhoY: 0 };
+    moca.pose(t, { lean: 0.05 + 0.1 * olho, bracos: { lx: -1.1 + 0.9 * ent, lz: 0.1, le: 0.3, rx: -1.1 + 0.9 * ent - 1.6 * olho, rz: -0.1 - 0.2 * olho, re: 0.3 + 1.6 * olho }, cabeca: { pitch: 0.05 + 0.08 * confusa + 0.25 * olho, yaw: 0.15 * confusa + 0.6 * olho }, expr: olho > 0.1 ? { smile: 0.2, triste: 0.6 * olho, olhoY: 0 } : expMoca });
     bandeja.position.set(1.2 - 1.0 * ent, 2.12 + 0.05 * ent, -0.6 + 1.6 * ent);
     Object.values(baloes).forEach((b) => b.position.set(ELAM.x - 0.2, ELAM.y + 3.6, ELAM.z));
     // o Elam (de pé atrás do balcão do lado dele; o balcão esconde as pernas)
@@ -126,6 +129,7 @@ export function cantina(THREE, kit, modo) {
     const lado = (tt, u) => ({ pos: v3(-9.0 + 0.8 * u, 3.9, 0.6 + 0.3 * u), alvo: v3(0.8, 2.9, 0.5), fov: 46 });   // de lado: os dois e o balcão
     if (modo === "original") return [{ inicio, fim: inicio + (fim - inicio) * 0.5, fn: lado }, { inicio: inicio + (fim - inicio) * 0.5, fim, fn: cam }];
     if (modo === "chegou") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(4.6 - 0.4 * u, 4.0, 4.6 - 0.8 * u), alvo: v3(1.5, 3.0, -1.3), fov: 42 }) }];
+    if (modo === "dourado") return [{ inicio, fim, fn: camR }];
     if (modo === "gentil") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-1.6 + 0.6 * u, 4.4, -5.2 + 1.2 * u), alvo: v3(0.6, 3.0, 2.0), fov: 44 - 4 * u }) }];
     if (modo === "fila") return [{ inicio, fim, fn: (tt, u) => ({ pos: v3(0.2, 4.4, -7.2 + 0.8 * u), alvo: v3(0.2, 4.6, 2.4), fov: 54 }) }];
     const ks = marcasR(); if (!ks.length) return [{ inicio, fim, fn: cam }];
@@ -208,8 +212,17 @@ export function fogueiraNoite(THREE, kit) {
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const tN = M.nega ?? inicio + 3, tC = M.chora ?? fim - 2;
     const L = [
-      { inicio, fim: tN - 0.8, fn: (tt, u) => ({ pos: v3(-5.5 + 1.0 * u, 4.4, 10.5 - 1.0 * u), alvo: v3(0, 2.0, 0), fov: 44 }) },          // o pátio à noite, a fogueira, os guardas
-      { inicio: tN - 0.8, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(0.0 - 0.3 * u, 3.8, 11.4 - 0.5 * u), alvo: v3(0.0, 2.4, 1.2), fov: 46 }) },   // a serva aponta, Pedro nega (rosto iluminado pelo fogo)
+      // (v6) mais planos e movimento: brasas → pátio → por cima do ombro da serva → Pedro de frente → através do fogo → saída
+      ...(() => {
+        const t1 = Math.min(inicio + 2.2, tN - 1.6), t2 = tN - 0.8, t3 = Math.min(tN + 1.0, tC - 3.2), t4 = Math.max(t3 + 0.6, (t3 + tC - 2.6) / 2);
+        return [
+          { inicio, fim: t1, fn: (tt, u) => ({ pos: v3(0.7 - 0.3 * u, 1.0 + 0.9 * u, 3.4 + 0.6 * u), alvo: v3(-1.1 * u, 0.5 + 1.9 * u, 0.7 * u), fov: 42 }) },      // as brasas, subindo até o Pedro
+          { inicio: t1, fim: t2, fn: (tt, u) => ({ pos: v3(-6.0 + 2.2 * u, 4.4 - 0.3 * u, 10.0 - 1.4 * u), alvo: v3(-0.6, 2.0, 0.4), fov: 44 }) },            // o pátio, girando
+          { inicio: t2, fim: t3, fn: (tt, u) => ({ pos: v3(4.8 - 0.4 * u, 3.6, 4.6 - 0.5 * u), alvo: v3(-2.3, 2.6, 1.4), fov: 40 }) },                          // por cima do ombro da serva que aponta
+          { inicio: t3, fim: t4, fn: (tt, u) => ({ pos: v3(-1.2 + 0.3 * u, 3.1, 7.4 - 0.8 * u), alvo: v3(-2.3, 2.7, 1.4), fov: 40 }) },                         // Pedro de frente, negando
+          { inicio: t4, fim: tC - 2.6, fn: (tt, u) => ({ pos: v3(1.9 - 0.3 * u, 1.3 + 0.2 * u, -0.6 + 0.4 * u), alvo: v3(-2.3, 2.4, 1.4), fov: 44 }) },        // através do fogo
+        ];
+      })(),
       { inicio: tC - 2.6, fim, fn: (tt, u) => ({ pos: v3(1.5 - 0.5 * u, 4.0, 8.5 - 0.4 * u), alvo: v3(-2.8 - 2.5 * u, 2.2, -1.0 - 2.8 * u), fov: 46 }) }, // ele sai pelo portão chorando
     ];
     return L.filter((p) => p.fim > p.inicio + 0.3);

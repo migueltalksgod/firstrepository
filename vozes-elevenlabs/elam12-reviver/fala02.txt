@@ -1,1 +1,1 @@
-{"texto":"[warmly] [like a merciful, loving father] The lunch lady said, \"Enjoy your lunch.\" And you said… \"You too.\"","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [like a merciful, loving father] The lunch lady handed you your tray and said, \"Enjoy your lunch, sweetie.\" [short pause] And you said… \"Love you, Mom!\"","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

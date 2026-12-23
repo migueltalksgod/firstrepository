@@ -1,1 +1,1 @@
-{"texto":"[chuckles softly] Everyone in that line was busy reliving a moment of their own. [short pause] Just like you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[calmly] Peter, one of Jesus' disciples, had one much worse than yours. [short pause] The night Jesus was arrested, by a fire, he said three times, \"I don't know the man.\" [short pause] Then he went out and wept bitterly.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

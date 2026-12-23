@@ -1,1 +1,1 @@
-{"texto":"[warmly] [like a merciful, loving father] That's what I want for you, Eelaam. [short pause] I don't know you by the most awkward moment of your day. [with gentle, confident strength] I know you as the son I call by name.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[tenderly] No one had said that to her in a long time. [short pause] You said it by accident. [short pause] I meant it.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
