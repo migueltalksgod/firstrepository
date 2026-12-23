@@ -224,7 +224,9 @@ export function praia(THREE, kit, modo) {
   ceuSol(THREE, root, { baixo: [0.92, 0.66, 0.5], alto: [0.38, 0.52, 0.8], sol: [0.2, 0.08, -0.97], corSol: [0.9, 0.7, 0.45] });
   const areia = new THREE.Mesh(new THREE.PlaneGeometry(120, 60), matTex(THREE, "areia", [30, 15], { corTex: "#e2c89a" })); areia.rotation.x = -Math.PI / 2; areia.position.z = 14; areia.receiveShadow = true; root.add(areia);
   const marM = new THREE.MeshStandardMaterial({ color: 0x4a8ab8, roughness: 0.15, metalness: 0.2, transparent: true, opacity: 0.95 });
-  const mar = new THREE.Mesh(new THREE.PlaneGeometry(200, 120, 60, 30), marM); mar.rotation.x = -Math.PI / 2; mar.position.set(0, 0.02, -60); root.add(mar);
+  const mar = new THREE.Mesh(new THREE.PlaneGeometry(200, 120, 60, 30), marM); mar.rotation.x = -Math.PI / 2; mar.position.set(0, 0.02, -64.8); root.add(mar);
+  // a margem fica longe do fogo: areia molhada + espuma na beira
+  root.add(em(rb(120, 0.01, 1.6, 0xc9ad80, 0.005), 0, 0.012, -4.2)); const espuma = em(rb(120, 0.02, 0.35, 0xf4f4ee, 0.01), 0, 0.03, -4.85); root.add(espuma);
   const posMar = mar.geometry.attributes.position; const base = posMar.array.slice();
   // barco perto da margem com a rede cheia
   const barco = new THREE.Group(); barco.add(em(rb(5.5, 1.0, 1.8, 0x8a5a32, 0.4), 0, 0.5, 0)); barco.add(em(cil(0.08, 0.08, 5, 0x6a4a2a), 0, 3, 0)); barco.add(em(bola(1.4, 0.4, 0.9, 0x9a9a8a), 3.2, 0.3, 0.6)); barco.position.set(-6, 0, -7); barco.rotation.y = 0.3; root.add(barco);
@@ -248,11 +250,11 @@ export function praia(THREE, kit, modo) {
       // Pedro sai da água molhado e vem andando; os outros perto do barco
       // Pedro se joga do barco e vem andando pela água até a praia (~5 s), depois fica perto do fogo
       const an = kit.clamp01((tt - 0.6) / 5.0), anE = an * an * (3 - 2 * an);
-      const naAgua = 1 - kit.smooth(0.55, 0.8, an);
-      pedro.root.position.set(-5.4 + 4.0 * anE, -0.55 * naAgua, -6.2 + 6.0 * anE); pedro.root.lookAt(0.6, 0, 0.4);
+      const pz = -6.8 + 6.6 * anE, naAgua = kit.clamp01((-4.8 - pz) / 1.2);
+      pedro.root.position.set(-5.4 + 4.0 * anE, -0.5 * naAgua, pz); pedro.root.lookAt(0.6, 0, 0.4);
       pedro.pose(t, { andar: an > 0 && an < 1 ? 1 : 0, fase: (t - C0.inicio) * 2.4, lean: 0.12 * (an > 0 && an < 1 ? 1 : 0), bracos: { lx: 0, lz: 0.2 + 0.2 * naAgua, le: 0.2, rx: 0, rz: -0.2 - 0.2 * naAgua, re: 0.2 }, cabeca: { pitch: 0, yaw: 0 }, expr: { smile: 0.5, surpresa: 0.3 } });
       // os outros puxando a rede cheia junto ao barco
-      outros.forEach((d, i) => { d.root.position.set(-7.4 + i * 1.5, 0, -5.4); d.root.lookAt(-4, 0, -8); const pux = Math.sin(t * 2.2 + i) * 0.5 + 0.5; d.pose(t + i, { andar: 0, lean: -0.15 * pux, bracos: { lx: -1.3 + 0.5 * pux, lz: 0.1, le: 0.4 + 0.4 * pux, rx: -1.3 + 0.5 * pux, rz: -0.1, re: 0.4 + 0.4 * pux }, cabeca: { pitch: 0.1, yaw: 0 }, expr: { smile: 0.6 } }); });
+      outros.forEach((d, i) => { d.root.position.set(-7.4 + i * 1.5, 0, -4.4); d.root.lookAt(-4, 0, -8); const pux = Math.sin(t * 2.2 + i) * 0.5 + 0.5; d.pose(t + i, { andar: 0, lean: -0.15 * pux, bracos: { lx: -1.3 + 0.5 * pux, lz: 0.1, le: 0.4 + 0.4 * pux, rx: -1.3 + 0.5 * pux, rz: -0.1, re: 0.4 + 0.4 * pux }, cabeca: { pitch: 0.1, yaw: 0 }, expr: { smile: 0.6 } }); });
     } else {
       // perto do fogo: Jesus pergunta ("Você Me ama?"), Pedro com a mão no peito; em "Follow Me" Jesus anda pela praia e Pedro vai atrás
       const tP = M.pergunta ?? C0.inicio + 1, tS = M.segue ?? C0.inicio + 4, tF = M.fogo ?? C0.fim + 99;
