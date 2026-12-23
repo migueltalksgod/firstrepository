@@ -55,6 +55,11 @@ export function cantina(THREE, kit, modo) {
   // colegas na fila ao fundo
   const fila = ["ava", "kai"].map((n, i) => { const c = criar(THREE, kit, n); c.root.scale.setScalar(1.3); root.add(c.root); return c; });
   const bandeja = new THREE.Group(); bandeja.add(em(rb(1.3, 0.07, 0.85, 0xe07a4a, 0.03), 0, 0, 0)); bandeja.add(em(rb(0.5, 0.12, 0.4, 0xf2d06a, 0.04), -0.25, 0.08, 0)); bandeja.add(em(bola(0.13, 0.13, 0.13, 0xd83a3a), 0.35, 0.12, -0.1)); bandeja.add(em(rb(0.16, 0.3, 0.16, 0xffffff, 0.03), 0.35, 0.18, 0.22)); root.add(bandeja);
+  // carrinho de bandejas ao lado do Elam (esconde a parte de baixo dele nos planos de lado da cantina)
+  { const car = new THREE.Group(); car.position.set(-1.35, 0, 2.2); root.add(car);
+    car.add(em(rb(0.9, 2.3, 1.7, 0xb8bcc4, 0.06, { metalness: 0.5, roughness: 0.35 }), 0, 1.25, 0));
+    for (let i = 0; i < 6; i++) car.add(em(rb(0.95, 0.06, 1.6, [0xe07a4a, 0x4a9ae0, 0x6ac46a][i % 3], 0.02), 0, 2.43 + i * 0.07, 0));
+    for (const z of [-0.7, 0.7]) for (const x of [-0.35, 0.35]) car.add(em(bola(0.09, 0.09, 0.09, 0x222222), x, 0.09, z)); }
   root.add(new THREE.HemisphereLight(0xfff8ec, 0xb0a890, 1.35));
   const sol = new THREE.DirectionalLight(0xfff4e0, 1.3); sol.position.set(-4, 9, 8); sol.castShadow = true; root.add(sol);
   // efeito de REBOBINAR: faixa azulada com listras na frente da câmera + ícone
