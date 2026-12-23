@@ -158,3 +158,35 @@ Elam (olhos brilhando): E o Senhor ficou?
 Deus: Eu nunca tirei. Na arquibancada tinha um lugar vazio, campeão. Na marca do pênalti, não. Eu tava do seu lado.
 
 Bíblia: Hebreus 12:1-2; Lucas 9:30-31; João 11:35, 43; Salmos 56:8.
+
+---
+
+# v6 (24/dez) — sem o futebol; elemento = o BINÓCULO do vovô. "Deixa Eu adivinhar"; "tô de olho, meu neto" na boca de Deus;
+# sem frases de explicação ("como as coisas funcionam") nem frases prontas.
+
+Elam (na varanda, com um binóculo velho apontado pro céu): Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Deixa Eu adivinhar… esse binóculo é do vovô.
+Elam: É. Como o Senhor sabe?
+Deus: Ele ficava na janela com ele, te esperando voltar da escola. E gritava lá de cima: "Tô de olho, meu neto!"
+Elam: Todo dia. A rua inteira ouvia.
+Deus (risinho): Você fingia que não ouvia… e acenava escondido.
+Elam: …E agora eu olho e não acho ele.
+Deus: Uma vez, Jesus subiu num monte com três discípulos. E apareceram Moisés e Elias, que tinham morrido fazia séculos, conversando com Ele sobre o que ia acontecer em Jerusalém.
+Elam: Peraí. Eles sabiam o que ia acontecer aqui embaixo?!
+Deus: Sabiam.
+Elam: Então o vovô pode tá de olho em mim agora?
+Deus: O que Eu sei é pra onde ele tá olhando. Pra Mim. E Eu tô olhando pra você.
+Elam: Então ele me trocou pelo Senhor?
+Deus (risinho): Ele não trocou ninguém. Ele chegou em casa.
+Elam (tristeza): Mas aqui ficou vazio, Pai. A janela dele ficou vazia.
+Deus: Eu sei. Eu vi você parado na frente dela hoje.
+Elam: O Senhor também fica triste?
+Deus: Jesus chorou no túmulo de um amigo. Mesmo sabendo que ia chamar ele pra fora logo depois.
+Elam: E as minhas lágrimas?
+Deus: Eu guardo. Cada uma.
+Elam: Pai… o Senhor fala pro vovô que eu tô bem?
+Deus: Foi ele que Me pediu primeiro. Na última noite, ele orou: "Fica de olho no meu neto."
+Elam (olhos brilhando): E o Senhor ficou?
+Deus: Eu nunca tirei. Pode guardar o binóculo, filho. Eu tô de olho.
+
+Bíblia: Lucas 9:30-31; João 11:35, 43; Salmos 56:8.
