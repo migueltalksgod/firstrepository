@@ -456,7 +456,7 @@ const grupos = legendas.map((g, i) => {
 const gancho = meta.gancho || "";
 // (21/dez) Elam: o gancho fica na tela desde o 1º quadro até o fim da 1ª fala (+0,6 s) — tempo pra ler, até depois do zoom no Elam
 const ganchoFim = meta.gancho_fim ? +meta.gancho_fim : /ELAM/i.test(meta.marca || "") && falas[0] ? Math.min(falas[0].fim + 0.6, (falas[1]?.inicio ?? falas[0].fim + 1) - 0.1) : Math.min(3.2 + (TEASER ? TEASER.dur : 0), (falas[1]?.inicio ?? 3.2) - 0.3);
-const ganchoIni = GRITO && falas[1] ? Math.max(0, falas[1].inicio - 0.15) : 0;
+const ganchoIni = GRITO && falas[1] ? (cenas.find((c) => c.inicio > falas[0].inicio + 0.2)?.inicio ?? Math.max(0, falas[1].inicio - 0.15)) : 0; // (24/dez) o gancho entra junto com a cena do Elam
 const ganchoFimR = GRITO && falas[1] ? Math.min(falas[1].fim + 0.6, (falas[2]?.inicio ?? falas[1].fim + 1) - 0.1) : ganchoFim;
 const ganchoHtml = gancho
   ? `<div id="gancho" class="clip" data-start="${ganchoIni.toFixed(2)}" data-duration="${(ganchoFimR - ganchoIni).toFixed(2)}" data-track-index="4"><div class="t">${esc(gancho).replace(/\*([^*]+)\*/g, "<em>$1</em>")}</div></div>`
