@@ -190,3 +190,31 @@ Elam (olhos brilhando): E o Senhor ficou?
 Deus: Eu nunca tirei. Pode guardar o binóculo, filho. Eu tô de olho.
 
 Bíblia: Lucas 9:30-31; João 11:35, 43; Salmos 56:8.
+
+---
+
+# v7 (24/dez) — ajustes do usuário sobre a v6. "Tô de olho, meu neto!" = VOZ DO VOVÔ (3ª voz nova do ElevenLabs).
+
+Elam (na varanda, com um binóculo velho apontado pro céu): Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
+Deus: Deixa Eu adivinhar… esse binóculo é do seu avô.
+Elam: Como o Senhor sabe?
+Deus: Ele ficava na janela com ele, te esperando voltar da escola. E gritava lá de cima:
+Vovô (lembrança, voz própria): Tô de olho, meu neto!
+Elam: A rua inteira ouvia.
+Deus (risinho): Você fingia que não ouvia… e acenava escondido.
+Elam: …E agora eu olho e não acho ele.
+Deus: Uma vez, Jesus subiu num monte com três discípulos. E apareceram Moisés e Elias, que tinham morrido fazia séculos, conversando com Ele sobre o que ia acontecer em Jerusalém.
+Elam: Peraí. Eles sabiam o que ia acontecer aqui embaixo?!
+Deus: Sabiam.
+Elam: Então o vovô pode tá de olho em mim agora?
+Deus: Ele tá olhando pra Mim. E Eu tô olhando pra você.
+Elam: Então ele me trocou pelo Senhor?
+Deus (risinho): Ele não trocou ninguém, Elam. Ele chegou em casa.
+Elam (tristeza): Mas aqui ficou vazio, Pai. A janela dele ficou vazia.
+Deus: Eu sei. Eu vi você parado na frente dela hoje.
+Elam: O Senhor também fica triste?
+Deus: Jesus chorou no túmulo de um amigo. Mesmo sabendo que ia chamar ele pra fora logo depois.
+Elam: Pai… o Senhor fala pro vovô que eu tô bem?
+Deus: Foi ele que Me pediu primeiro. Na última noite, ele orou: "Fica de olho no meu neto." E Eu fiquei.
+
+Bíblia: Lucas 9:30-31; João 11:35, 43.
