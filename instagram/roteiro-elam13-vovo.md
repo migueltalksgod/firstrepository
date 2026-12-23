@@ -193,7 +193,7 @@ Bíblia: Lucas 9:30-31; João 11:35, 43; Salmos 56:8.
 
 ---
 
-# v7 (24/dez) — ajustes do usuário sobre a v6. "Tô de olho, meu neto!" = VOZ DO VOVÔ (3ª voz nova do ElevenLabs).
+# v7.1 (24/dez) — v7 + troca do "o Senhor também fica triste". Ajustes do usuário sobre a v6. "Tô de olho, meu neto!" = VOZ DO VOVÔ (3ª voz nova do ElevenLabs).
 
 Elam (na varanda, com um binóculo velho apontado pro céu): Deus, quem tá aí no céu consegue ver a gente aqui embaixo?
 Deus: Deixa Eu adivinhar… esse binóculo é do seu avô.
@@ -212,9 +212,11 @@ Elam: Então ele me trocou pelo Senhor?
 Deus (risinho): Ele não trocou ninguém, Elam. Ele chegou em casa.
 Elam (tristeza): Mas aqui ficou vazio, Pai. A janela dele ficou vazia.
 Deus: Eu sei. Eu vi você parado na frente dela hoje.
-Elam: O Senhor também fica triste?
-Deus: Jesus chorou no túmulo de um amigo. Mesmo sabendo que ia chamar ele pra fora logo depois.
+Elam: Agora ninguém mais grita lá de cima.
+Deus (risinho): Quer que Eu grite?
+Elam: A rua inteira ia ouvir!
+Deus: Ia.
 Elam: Pai… o Senhor fala pro vovô que eu tô bem?
 Deus: Foi ele que Me pediu primeiro. Na última noite, ele orou: "Fica de olho no meu neto." E Eu fiquei.
 
-Bíblia: Lucas 9:30-31; João 11:35, 43.
+Bíblia: Lucas 9:30-31.
