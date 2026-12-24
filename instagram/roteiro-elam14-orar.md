@@ -30,11 +30,11 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 **[CICLO 1 — por que orar se Deus já sabe?]**
 
-**Elam (curioso, parando no meio da oração):** Pai… espera. Se o Senhor já sabe de tudo, por que eu tenho que orar?
+**Elam (curioso, parando no meio da oração):** Pai… se o Senhor já sabe de tudo, por que eu tenho que orar?
 
-**Deus:** Deixa Eu adivinhar… você ia Me contar da conversa da sua mãe no telefone hoje. E parou na metade.
+**Deus:** Você tá perguntando isso por causa do telefone de hoje?
 
-**Elam:** É. O Senhor já ouviu. Pra que eu contar de novo?
+**Elam (baixinho):** …É. Eu ouvi a minha mãe falando no telefone que não sabe como vai pagar o aluguel esse mês. Eu ia contar pro Senhor… mas o Senhor já ouviu. Pra que eu contar de novo?
 
 **Deus:** Quando você chega da escola, qual é a primeira coisa que você faz?
 
@@ -94,7 +94,7 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 ### Por que funciona (checagem das regras)
 - Premissa no 1º segundo: menino orando à noite + para no meio + a pergunta que todo adulto já pensou.
-- Deus mostra que já sabe com detalhe concreto ("a conversa da sua mãe no telefone… e parou na metade").
+- Deus mostra que já sabe, com um ar de mistério e sem palavras de mistério ("Você tá perguntando isso por causa do telefone de hoje?"); o Elam confirma e conta a situação que muita gente vive (a mãe preocupada com o aluguel) — é aí que vem a identificação, como no campeão ("É por causa da Emma?").
 - Elemento simples do mundo da criança: o grito "Cheguei!" na porta (a mãe já ouviu, ele grita mesmo assim) → a criança conclui sozinha ("pra ela vir me ver").
 - História bíblica simples, sem nome: o cego da estrada (Jesus pergunta o óbvio porque quer ouvir a voz dele).
 - Momentos "como Eu te vejo": "Eu já tava aqui antes de você terminar", "você não Me cansa", "Eu gosto da sua voz".
