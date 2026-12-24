@@ -409,8 +409,11 @@ export function boneco(THREE, kit, cfg = {}) {
     // 11/dez/2026: sem respiração constante — só estica em gestos pontuais (mão no rosto, ir pro lado), via o.squash
     const sq = (o.squash ?? 0) + (o.vivo ? Math.abs(Math.sin(fase * Math.PI * 2)) * 0.012 * amp : 0);
     corpoG.scale.set(1 - sq * 0.5, 1 + sq, 1 - sq * 0.5);
-    tronco.rotation.x = (o.lean ?? 0) + resp;
-    tronco.rotation.y = o.giro ?? 0;
+    // (24/dez) VIDA: parado, o corpo nunca congela — balança o peso de leve e a cabeça olha em volta devagar
+    const vivo = typeof window !== "undefined" && window.ELAM_VIVO ? 1 - Math.min(1, amp) : 0, sd = cfg.semente ?? 0;
+    tronco.rotation.x = (o.lean ?? 0) + resp + vivo * Math.sin(t * 1.1 + sd) * 0.02;
+    tronco.rotation.y = (o.giro ?? 0) + vivo * Math.sin(t * 0.55 + sd * 0.7) * 0.05;
+    tronco.rotation.z = vivo * Math.sin(t * 0.8 + sd * 1.3) * 0.03;
     const b = { ...BR0, ...(o.bracos || {}) };
     for (const br of bracos) {
       const L = br.lado === 1;
@@ -419,7 +422,7 @@ export function boneco(THREE, kit, cfg = {}) {
       br.cotovelo.rotation.set(-(L ? b.le : b.re), 0, 0);
     }
     const c = o.cabeca || {};
-    cabeca.rotation.set((c.pitch ?? 0) + Math.sin(t * 0.8 + 2) * 0.015, Math.max(-1.13, Math.min(1.13, c.yaw ?? 0)) + Math.sin(t * 0.6) * 0.02, 0); // pescoço nunca gira 360°
+    cabeca.rotation.set((c.pitch ?? 0) + Math.sin(t * 0.8 + 2) * 0.015 + vivo * Math.sin(t * 0.7 + sd) * 0.035, Math.max(-1.13, Math.min(1.13, c.yaw ?? 0)) + Math.sin(t * 0.6) * 0.02 + vivo * Math.sin(t * 0.45 + sd * 0.4) * 0.09, vivo * Math.sin(t * 0.6 + sd * 2) * 0.04); // pescoço nunca gira 360°
     // rosto
     const e = { smile: 0.3, fechados: 0, triste: 0, bravo: 0, aberta: 0, lagrima: 0, susto: 0, ...(o.expr || cfg.expr || {}) };
     const piscar = ((t + (cfg.semente ?? 0) * 0.37) % 3.7) < 0.12 ? 1 : 0;

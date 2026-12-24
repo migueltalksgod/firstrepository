@@ -495,6 +495,13 @@ export async function iniciar(ep, canvas, base) {
       const k = ["gancho", "afastar", "aberto"].includes(p.tipo) ? window.ELAM_CAM : (window.ELAM_CAM_PERTO ?? window.ELAM_CAM);
       c.pos = c.alvo.clone().add(c.pos.clone().sub(c.alvo).multiplyScalar(k));
     }
+    // (24/dez, regra do usuário) a imagem NUNCA fica parada: todo plano tem um movimento contínuo de câmera — aproxima ~9% e
+    // faz um arco leve em volta do alvo (o sentido alterna de um plano pro outro). Desliga com window.ELAM_VIVO = false.
+    if (window.ELAM_VIVO && p.tipo !== "afastar" && p.tipo !== "ganchoElam") {
+      const d = c.pos.clone().sub(c.alvo), sent = Math.round(p.inicio * 7) % 2 ? 1 : -1;
+      d.applyAxisAngle(new THREE.Vector3(0, 1, 0), 0.13 * (u - 0.5) * sent).multiplyScalar(1 - 0.09 * u);
+      c.pos = c.alvo.clone().add(d);
+    }
     const tre = tremor(t, m.tipo === "acao" ? 1.6 : 1);
     camera.position.copy(c.pos).add(new THREE.Vector3(tre.x, tre.y, 0));
     camera.fov = c.fov;

@@ -206,15 +206,17 @@ export function quartoTheo(THREE, kit) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     const tt = t - C0.inicio, dur = Math.max(2, C0.fim - C0.inicio), larga = sm(kit, dur * 0.35, dur * 0.35 + 0.5, tt), olha = sm(kit, dur * 0.4, dur * 0.4 + 0.6, tt);
     tela.intensity = 3.0 + Math.sin(t * 9) * 0.5 * (1 - larga);
-    theo.pose(t, { sentado: true, lean: 0.12 - 0.3 * olha, bracos: { lx: -0.9 * (1 - larga) - 0.1, lz: -0.3 * (1 - larga) + 0.15, le: 1.0 * (1 - larga), rx: -0.9 * (1 - larga) - 0.1, rz: 0.3 * (1 - larga) - 0.15, re: 1.0 * (1 - larga) }, cabeca: { yaw: 0, pitch: -0.65 * olha }, expr: { smile: 0.25 * (1 - olha), triste: 0.6 * olha } });
+    theo.pose(t, { sentado: true, lean: 0.12 - 0.3 * olha, bracos: { lx: -0.9 * (1 - larga) - 0.1, lz: -0.3 * (1 - larga) + 0.15, le: (1.0 + Math.sin(t * 13) * 0.08) * (1 - larga), rx: -0.9 * (1 - larga) - 0.1, rz: 0.3 * (1 - larga) - 0.15, re: (1.0 + Math.sin(t * 11 + 1) * 0.08) * (1 - larga) }, cabeca: { yaw: 0.12 * Math.sin(t * 2.3) * (1 - larga), pitch: -0.65 * olha }, expr: { smile: 0.25 * (1 - olha), triste: 0.6 * olha } });
     theo.root.updateMatrixWorld(true);
     const bE = theo.bracos.find((b) => b.lado === 1), bD = theo.bracos.find((b) => b.lado === -1);
     if (larga < 0.5) { const m = bE.segura.getWorldPosition(v3(0, 0, 0)).add(bD.segura.getWorldPosition(v3(0, 0, 0))).multiplyScalar(0.5); ctrl.position.copy(root.worldToLocal(m)); }
-    else ctrl.position.set(1.4, 0.08, 1.2);
+    else { const q = sm(kit, dur * 0.35 + 0.25, dur * 0.35 + 0.7, tt); const m = bE.segura.getWorldPosition(v3(0, 0, 0)).add(bD.segura.getWorldPosition(v3(0, 0, 0))).multiplyScalar(0.5); ctrl.position.copy(root.worldToLocal(m)).lerp(v3(1.4, 0.08, 1.2), q); ctrl.rotation.set(q * 1.2, q * 2.0, 0); }   // o controle CAI no chão
     return { miguel: { visivel: false } };
   }
-  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [
-    { inicio, fim, fn: (tt, u) => ({ pos: v3(1.0 - 0.3 * u, 3.0 + 0.4 * u, 8.6 - 1.4 * u), alvo: v3(0.4, 1.6, -0.5), fov: 44 }) } ]; }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; const d = fim - inicio, a = inicio + d * 0.35, b = inicio + d * 0.58; return [
+    { inicio, fim: a, fn: (tt, u) => ({ pos: v3(1.8 - 0.8 * u, 2.9, 7.8 - 1.4 * u), alvo: v3(0.4, 1.7, -0.2), fov: 44 }) },          // jogando, a luz da TV piscando
+    { inicio: a, fim: b, fn: (tt, u) => ({ pos: v3(2.8 - 0.3 * u, 1.6, 5.0 - 0.4 * u), alvo: v3(1.0, 0.8, 0.6), fov: 44 }) },         // larga o controle, que cai no chão
+    { inicio: b, fim, fn: (tt, u) => ({ pos: v3(0.2 + 0.5 * u, 1.2, 6.4 - 0.9 * u), alvo: v3(0.4, 2.0, -0.4), fov: 46 }) } ]; }     // de baixo: ele olhando o teto
   return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x1a2238, densidade: 0.01 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
 
@@ -226,7 +228,7 @@ export function cidadeChora(THREE, kit) {
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "areia", [40, 40], { corTex: "#c8ae78" })); chao.rotation.x = -Math.PI / 2; chao.position.y = -9; root.add(chao);
   const morro = new THREE.Mesh(new THREE.SphereGeometry(14, 32, 16), matTex(THREE, "grama", [10, 10], { corTex: "#9aa860" })); morro.scale.y = 0.65; morro.position.set(0, -9, 0); root.add(morro);
   // a cidade lá embaixo: casas de pedra clara, muralha e o templo
-  const r = kit.rng(15); const cidade = new THREE.Group(); cidade.position.set(0, -9, -34); root.add(cidade);
+  const r = kit.rng(15); const cidade = new THREE.Group(); cidade.position.set(0, -9, -34); root.add(cidade); passaros(THREE, kit, root, { n: 6, y: 6, z: -22, dur: 16 });
   for (let i = 0; i < 90; i++) { const w = 1.4 + r() * 1.8, h = 1.2 + r() * 2.2; cidade.add(em(rb(w, h, w, [0xe8d8b8, 0xd8c49c, 0xf0e2c4][i % 3], 0.05), -22 + r() * 44, h / 2, -10 + r() * 18)); }
   cidade.add(em(rb(48, 3.2, 1.2, 0xc8b088, 0.05), 0, 1.6, 9)); cidade.add(em(rb(9, 6, 7, 0xf4ead2, 0.06), 2, 3, -4)); cidade.add(em(rb(4, 2.4, 4, 0xe8c860, 0.1), 2, 7.2, -4));
   // Jesus no alto do morro, de lado pra cidade
@@ -243,7 +245,7 @@ export function cidadeChora(THREE, kit) {
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tg = M.galinha ?? C0.inicio + (C0.fim - C0.inicio) * 0.45;
-    jesus.pose(t, { bracos: { lx: 0.05, lz: 0.12, le: 0.1, rx: 0.05, rz: -0.12, re: 0.1 }, cabeca: { yaw: 0, pitch: 0.18 }, expr: { smile: 0.05, triste: 0.8, lagrima: 1 } });
+    jesus.pose(t, { lean: 0.04 + 0.03 * Math.sin(t * 0.6), bracos: { lx: 0.05, lz: 0.12, le: 0.1, rx: 0.05 - 0.4 * sm(kit, C0.inicio + 4, C0.inicio + 5, t), rz: -0.12, re: 0.1 + 0.9 * sm(kit, C0.inicio + 4, C0.inicio + 5, t) }, cabeca: { yaw: 0.3 * Math.sin(t * 0.35), pitch: 0.18 }, expr: { smile: 0.05, triste: 0.8, lagrima: 1 } });
     // os pintinhos correm pra debaixo das asas
     const j = sm(kit, tg + 0.2, tg + 1.6, t), ab = sm(kit, tg, tg + 0.4, t) * (1 - 0.6 * sm(kit, tg + 1.4, tg + 2.0, t));
     asas.forEach((a, i) => { a.rotation.z = (i ? -1 : 1) * 0.7 * ab; });
