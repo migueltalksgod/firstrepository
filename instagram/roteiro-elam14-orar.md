@@ -36,15 +36,11 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 **Elam (baixinho):** …É. Eu ouvi a minha mãe falando no telefone que não sabe como vai pagar o aluguel esse mês. Eu ia contar pro Senhor… mas o Senhor já ouviu. Pra que eu contar de novo?
 
-**Deus:** Quando você chega da escola, qual é a primeira coisa que você faz?
+**Deus (risinho):** Me responde uma coisa. Quando você chega da escola, qual é a primeira coisa que você faz?
 
 **Elam (sorrindo):** Eu grito "Cheguei!"
 
-**Deus:** Mas a sua mãe ouviu a porta abrir.
-
-**Elam:** …Eu grito mesmo assim.
-
-**Deus:** Por quê?
+**Deus:** Mas a sua mãe ouviu a porta abrir. E você gritou mesmo assim. Por quê?
 
 **Elam (pensando):** Pra ela vir me ver.
 
@@ -64,11 +60,11 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 **Deus (risinho):** Era. Jesus sabia. E perguntou mesmo assim. Porque queria ouvir a voz dele pedindo. E aí curou.
 
-**Elam:** Então tem coisa que o Senhor só faz quando a gente pede?
+**Elam:** Então era só isso? Ele queria ouvir a voz do cego?
 
-**Deus:** Tem coisa que Eu faço com você, e não só por você. Eu gosto de fazer junto.
+**Deus:** Repara numa coisa. Quando os olhos dele abriram, a primeira coisa que ele viu foi Jesus, olhando pra ele, bem de perto. Ele começou gritando de longe… e terminou cara a cara. É isso que a oração faz. Você acha que tá Me pedindo uma coisa. E Eu tô te trazendo pra perto.
 
-*(cena: estrada de terra, o cego sentado gritando; Jesus parando no meio das pessoas e se abaixando na frente dele; os olhos do cego se abrindo pra luz — clarão branco de cena bíblica)*
+*(cena: estrada de terra, o cego sentado gritando; Jesus parando no meio das pessoas e se abaixando na frente dele; os olhos do cego se abrindo pra luz — clarão branco de cena bíblica; no "a primeira coisa que ele viu", visão do cego: a luz abrindo e o rosto de Jesus bem perto, sorrindo)*
 
 ---
 
@@ -76,7 +72,7 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 **Elam:** E quando eu não sei o que falar?
 
-**Deus:** Fala só "Pai". O resto Eu entendo. Hoje, quando você começou e disse "Pai…", Eu já tava aqui antes de você terminar. E aquilo que você ouviu no telefone, o medo que ficou no seu peito, você não precisa carregar sozinho até amanhã. Você pode deixar comigo. Você não Me cansa, Elam. Eu gosto da sua voz.
+**Deus:** Fala só "Pai". O resto Eu entendo. Hoje, quando você começou e disse "Pai…", Eu já tava aqui antes de você terminar. E aquilo que você ouviu no telefone, o medo que ficou no seu peito, você não precisa carregar sozinho até amanhã. Você pode deixar comigo. Você não Me cansa, filho. Eu gosto da sua voz.
 
 *(cena: o Elam de mãos juntas; o abajur; a mãe na cozinha falando baixinho ao telefone, depois sentando e respirando fundo)*
 
@@ -84,11 +80,9 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 
 **[FECHO — volta ao começo]**
 
-**Elam:** Então toda noite eu chego em casa?
+**Elam (fecha os olhos de novo, mãos juntas, sorrindo):** Pai… cheguei.
 
-**Deus:** Toda noite. Não precisa Me contar o que Eu já sei. Só chega. E sempre que você esquecer por que orar, volta pra esta conversa. Eu tô na porta.
-
-**Elam (comovido, sorrindo, de mãos juntas):** Cheguei, Pai.
+**Deus:** Eu ouvi a porta, filho. E já vim te ver.
 
 ---
 
@@ -98,6 +92,7 @@ do nº 9 e o "não sei o que dizer" do nº 8 como ciclos).
 - Elemento simples do mundo da criança: o grito "Cheguei!" na porta (a mãe já ouviu, ele grita mesmo assim) → a criança conclui sozinha ("pra ela vir me ver").
 - História bíblica simples, sem nome: o cego da estrada (Jesus pergunta o óbvio porque quer ouvir a voz dele).
 - Momentos "como Eu te vejo": "Eu já tava aqui antes de você terminar", "você não Me cansa", "Eu gosto da sua voz".
-- Final volta ao começo com virada: "Cheguei" vira a oração; convite para voltar à conversa.
+- Final volta ao começo com virada: o Elam ora "Pai… cheguei" e Deus responde com as duas imagens do ciclo 1 ("Eu ouvi a porta… e já vim te ver" = "pra ela vir me ver").
+- Ensina algo novo sobre como Deus vê a pessoa: orar não é dar notícia, é Deus trazendo a pessoa pra perto (o cego terminou cara a cara).
 - Sem frases prontas/doutrinárias; Deus fala da criança e da relação.
-- Cada pergunta mais profunda: por que orar → muda algo? → e se eu não souber falar? → toda noite?
+- Cada pergunta mais profunda: por que orar → muda algo? → era só pra ouvir a voz? → e se eu não souber falar?
