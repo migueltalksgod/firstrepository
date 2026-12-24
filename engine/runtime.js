@@ -164,8 +164,9 @@ export async function iniciar(ep, canvas, base) {
         const g = f.gesto || (j === minhas.findIndex((x) => /\?/.test(x.texto || "")) ? "el_pergunta" : null);
         if (!g) return;
         const t0 = f.inicio + Math.min(0.35, (f.fim - f.inicio) * 0.15);
-        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.45 });
-        novo.push({ t: Math.min(f.fim + 0.3, t0 + 2.0), v: gesto("repouso"), transicao: 0.55 });
+        // (24/dez, usuário) nada de movimento com menos de ~0,5 s: o braço sobe em 0,75 s e desce em 0,9 s, suave
+        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.75 });
+        novo.push({ t: Math.min(f.fim + 0.3, t0 + 2.2), v: gesto("repouso"), transicao: 0.9 });
       });
       tg.length = 0; tg.push(...novo);
       te.forEach((k) => { k.transicao = 0.12; });   // troca rápida, mas sem "pulo" de 1 quadro

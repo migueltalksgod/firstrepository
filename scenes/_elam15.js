@@ -228,7 +228,7 @@ export function cidadeChora(THREE, kit) {
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "areia", [40, 40], { corTex: "#c8ae78" })); chao.rotation.x = -Math.PI / 2; chao.position.y = -9; root.add(chao);
   const morro = new THREE.Mesh(new THREE.SphereGeometry(14, 32, 16), matTex(THREE, "grama", [10, 10], { corTex: "#9aa860" })); morro.scale.y = 0.65; morro.position.set(0, -9, 0); root.add(morro);
   // a cidade lá embaixo: casas de pedra clara, muralha e o templo
-  const r = kit.rng(15); const cidade = new THREE.Group(); cidade.position.set(0, -9, -34); root.add(cidade); passaros(THREE, kit, root, { n: 6, y: 6, z: -22, dur: 16 });
+  const r = kit.rng(15); const cidade = new THREE.Group(); cidade.position.set(0, -9, -34); root.add(cidade); const aves = passaros(THREE, kit, root, { n: 6, y: 6, z: -22, dur: 16 }); root.children.slice(-6).forEach((o) => o.traverse((m) => { m.castShadow = false; }));
   for (let i = 0; i < 90; i++) { const w = 1.4 + r() * 1.8, h = 1.2 + r() * 2.2; cidade.add(em(rb(w, h, w, [0xe8d8b8, 0xd8c49c, 0xf0e2c4][i % 3], 0.05), -22 + r() * 44, h / 2, -10 + r() * 18)); }
   cidade.add(em(rb(48, 3.2, 1.2, 0xc8b088, 0.05), 0, 1.6, 9)); cidade.add(em(rb(9, 6, 7, 0xf4ead2, 0.06), 2, 3, -4)); cidade.add(em(rb(4, 2.4, 4, 0xe8c860, 0.1), 2, 7.2, -4));
   // Jesus no alto do morro, de lado pra cidade
@@ -245,6 +245,7 @@ export function cidadeChora(THREE, kit) {
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tg = M.galinha ?? C0.inicio + (C0.fim - C0.inicio) * 0.45;
+    aves.atualizar(t);
     jesus.pose(t, { lean: 0.04 + 0.03 * Math.sin(t * 0.6), bracos: { lx: 0.05, lz: 0.12, le: 0.1, rx: 0.05 - 0.4 * sm(kit, C0.inicio + 4, C0.inicio + 5, t), rz: -0.12, re: 0.1 + 0.9 * sm(kit, C0.inicio + 4, C0.inicio + 5, t) }, cabeca: { yaw: 0.3 * Math.sin(t * 0.35), pitch: 0.18 }, expr: { smile: 0.05, triste: 0.8, lagrima: 1 } });
     // os pintinhos correm pra debaixo das asas
     const j = sm(kit, tg + 0.2, tg + 1.6, t), ab = sm(kit, tg, tg + 0.4, t) * (1 - 0.6 * sm(kit, tg + 1.4, tg + 2.0, t));

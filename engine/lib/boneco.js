@@ -401,9 +401,10 @@ export function boneco(THREE, kit, cfg = {}) {
     const passo = Math.sin(fase * Math.PI * 2);
     const resp = Math.sin(t * 1.9 + (cfg.semente ?? 0)) * 0.012;
     // sentado: pernas ESTICADAS para frente (regra do canal); o quadril fica na altura do assento
-    const sent = o.sentado ? 1 : 0;
-    quadril.position.y = sent ? 0.17 : P.perna;
-    pernas.forEach((p) => (p.coxa.rotation.x = sent ? -Math.PI / 2 + 0.1 : passo * 0.55 * amp * p.lado));
+    // (24/dez) sentado pode ser um número 0..1: sentar/levantar fica GRADUAL (nada de perna "pulando" de posição)
+    const sent = typeof o.sentado === "number" ? Math.max(0, Math.min(1, o.sentado)) : o.sentado ? 1 : 0;
+    quadril.position.y = 0.17 * sent + P.perna * (1 - sent);
+    pernas.forEach((p) => (p.coxa.rotation.x = (-Math.PI / 2 + 0.1) * sent + passo * 0.55 * amp * p.lado * (1 - sent)));
     corpoG.position.y = Math.abs(Math.cos(fase * Math.PI * 2)) * 0.06 * amp * S + (o.pulo ?? 0);
     // squash & stretch (pedido do usuário, 10/dez/2026): o.squash > 0 estica, < 0 achata; o.vivo liga a "respiração" elástica
     // 11/dez/2026: sem respiração constante — só estica em gestos pontuais (mão no rosto, ir pro lado), via o.squash

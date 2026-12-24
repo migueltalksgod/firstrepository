@@ -92,7 +92,7 @@ export function cozinhaNoite(THREE, kit, modo = "telefone") {
       mae.pose(t, { sentado: true, lean: 0.12 + 0.12 * olha, bracos: { lx: -1.7 + 0.9 * olha, lz: -0.3, le: 2.2 - 1.2 * olha, rx: -1.5, rz: 0.55, re: 2.3 }, cabeca: { yaw: 0.15 * Math.sin(t * 0.9), pitch: 0.1 + 0.45 * olha }, expr: { smile: 0, triste: 0.75 } });
       cel.visible = true; celMesa.visible = false;
       // o Elam espia na porta do corredor (em pé, metade do corpo atrás do batente)
-      const recua = sm(kit, C0.fim - 0.9, C0.fim - 0.2, t);
+      const recua = sm(kit, C0.fim - 1.6, C0.fim - 0.2, t);
       return { miguel: { visivel: true, pos: v3(-3.85 - 0.8 * recua, ALT_PE, 2.1), rot: [0, 1.15, 0], pose: { pernas: PE(false, t), lean: 0.05, bracos: { lx: -0.9, lz: 0.2, le: 0.4, rx: 0.05, rz: -0.1, re: 0.1 } }, olhar: { yaw: 0.15, pitch: -0.1 } } };
     }
     // "respira": desliga e larga o celular na mesa, encosta, fecha os olhos e respira fundo; a luz quente chega
@@ -138,6 +138,7 @@ export function portaCasa(THREE, kit) {
   portaG.add(em(bola(0.1, 0.1, 0.1, 0xd8b050), PX1 - PX0 - 0.4, 2.1, 0.12));
   // parede direita com o vão da COZINHA (a mãe vem por ali), cabideiro, tapete, quadros
   pl(16, 7, 6.2, 3.5, 3, -Math.PI / 2);
+  root.add(em(rb(30, 0.2, 22, 0xf4efe6, 0.02), 2, 7.0, 3));   /* teto (sem faixa preta em cima) */
   root.add(em(rb(3.0, 0.03, 1.8, 0xc8604a, 0.03), -1.6, 0.02, -1.2));
   root.add(em(cil(0.06, 0.06, 3.6, 0x6a4428), -4.2, 1.8, -2.4)); for (const a of [0, 2, 4]) root.add(em(bola(0.12, 0.12, 0.12, 0x6a4428), -4.2 + Math.cos(a) * 0.25, 3.5, -2.4 + Math.sin(a) * 0.25));
   root.add(em(rb(1.2, 1.6, 0.4, 0xd8a050, 0.2), -4.15, 2.4, -2.15));   // um casaco pendurado
@@ -171,24 +172,26 @@ export function portaCasa(THREE, kit) {
     // o Elam entra andando até o meio do hall, para e grita com o braço pra cima
     const ta = Math.max(0, t - (ab + 0.4)), anda = Math.min(1, ta / 2.0), z = -4.2 + 4.6 * anda, andando = anda > 0 && anda < 1;
     elamPos = v3(-1.6, ALT_PE + (andando ? Math.abs(Math.sin(ta * 4.2)) * 0.05 : 0), z);
-    const g = sm(kit, gr - 0.15, gr + 0.25, t) * (1 - sm(kit, gr + 1.8, gr + 2.3, t));
+    const g = sm(kit, gr - 0.35, gr + 0.4, t) * (1 - sm(kit, gr + 1.7, gr + 2.5, t));
     // a mãe: na pia (de costas pra câmera do hall), vira a cabeça quando ouve a porta; depois vem andando enxugando as mãos
     // caminho: da pia (x 9.5, z 0.6) até o vão da porta (x 6.6, z 2.0) e dali até perto do Elam (x 0.4, z 1.2)
-    const tv = Math.max(0, t - ve), vem = Math.min(1, tv / 2.4), a1 = Math.min(1, vem / 0.35), a2 = Math.max(0, (vem - 0.35) / 0.65);
-    const mx = vem < 0.35 ? COZ - (COZ - 6.6) * a1 : 6.6 - 6.2 * a2, mz = vem < 0.35 ? 0.6 + 1.4 * a1 : 2.0 - 0.8 * a2;
+    // (24/dez, usuário) nada de "corrida": ela sai da pia logo depois de ouvir a porta e vem ANDANDO devagar (~1,5 m/s) até a entrada do hall
+    const tIni = ou + 0.9, tv = Math.max(0, t - tIni), vem = Math.min(1, tv / Math.max(2.5, ve + 0.6 - tIni)), a1 = Math.min(1, vem / 0.35), a2 = Math.max(0, (vem - 0.35) / 0.65);
+    const mx = vem < 0.35 ? COZ - (COZ - 6.6) * a1 : 6.6 - 4.2 * a2, mz = vem < 0.35 ? 0.6 + 1.4 * a1 : 2.0 - 0.8 * a2;
     const ouve = sm(kit, ab + 0.2, ab + 0.7, t), enx = Math.sin(t * 7) * 0.25;
     mae.root.position.set(mx, 0, mz); mae.root.rotation.y = vem > 0 && vem < 0.35 ? -Math.PI / 2 + 0.45 : vem > 0 && vem < 1 ? -Math.PI / 2 - 0.12 : (vem >= 1 ? -Math.PI / 2 - 0.35 : -Math.PI / 2 - 0.3);
-    mae.pose(t, { andar: vem > 0 && vem < 1 ? 1 : 0, fase: tv * 1.7, cabeca: { yaw: vem > 0 ? 0 : -0.35 * ouve, pitch: 0.05 }, bracos: vem >= 1 ? { lx: -0.9, lz: 0.5, le: 0.3, rx: -0.9, rz: -0.5, re: 0.3 } : { lx: -0.7 + enx, lz: 0.15, le: 1.2, rx: -0.7 - enx, rz: -0.15, re: 1.2 }, expr: { smile: 0.5 + 0.5 * ouve } });
+    mae.pose(t, { andar: vem > 0 && vem < 1 ? 1 : 0, fase: tv * 1.1, cabeca: { yaw: vem > 0 ? 0 : -0.35 * ouve, pitch: 0.05 }, bracos: vem >= 1 ? { lx: -0.9, lz: 0.5, le: 0.3, rx: -0.9, rz: -0.5, re: 0.3 } : { lx: -0.7 + enx, lz: 0.15, le: 1.2, rx: -0.7 - enx, rz: -0.15, re: 1.2 }, expr: { smile: 0.5 + 0.5 * ouve } });
     pano.visible = vem < 1;
-    return { miguel: { visivel: true, pos: elamPos, rot: [0, vem >= 1 ? 0.55 : 0, 0], pose: { pernas: PE(andando, ta), lean: 0.03 - 0.08 * g, bracos: { lx: andando ? Math.sin(ta * 4.2) * 0.4 : 0.05, lz: 0.1, le: 0.2, rx: -2.6 * g + (andando ? -Math.sin(ta * 4.2) * 0.4 : 0), rz: -0.1 - 0.2 * g, re: 0.1 } }, olhar: { yaw: vem >= 1 ? 0.2 : 0, pitch: -0.15 * g } } };
+    const virar = sm(kit, ve - 0.2, ve + 1.0, t);   // o Elam vira devagar pra mãe (sem giro brusco)
+    return { miguel: { visivel: true, pos: elamPos, rot: [0, 0.45 * virar, 0], pose: { pernas: PE(andando, ta), lean: 0.03 - 0.08 * g, bracos: { lx: andando ? Math.sin(ta * 4.2) * 0.4 : 0.05, lz: 0.1, le: 0.2, rx: -2.6 * g + (andando ? -Math.sin(ta * 4.2) * 0.4 : 0), rz: -0.1 - 0.2 * g, re: 0.1 } }, olhar: { yaw: 0.2 * virar, pitch: -0.15 * g } } };
   }
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const { ab, gr, ou, ve } = T();
     return [
       { inicio, fim: gr - 0.1, fn: (tt, u) => ({ pos: v3(0.6, 3.1, 6.8 - 1.2 * u), alvo: v3(-1.6, 2.3, -2.4), fov: 48 }) },                      // o hall: a porta abre e o Elam entra
       { inicio: gr - 0.1, fim: ou - 0.1, fn: (tt, u) => ({ pos: v3(-0.6 - 0.3 * u, 2.9, 6.6 - 0.8 * u), alvo: v3(-1.6, 2.5, 0.4), fov: 46 }) },   // "I'm home!"
-      { inicio: ou - 0.1, fim: ve + 0.2, fn: (tt, u) => ({ pos: v3(6.9 + 0.3 * u, 3.6, 6.4 - 0.6 * u), alvo: v3(COZ, 3.0, 0.4), fov: 46 }) }, // a mãe na pia ouviu a porta
-      { inicio: ve + 0.2, fim, fn: (tt, u) => ({ pos: v3(1.0 - 0.4 * u, 3.4, 9.6 - 1.0 * u), alvo: v3(-0.4, 2.7, 0.6), fov: 50 }) },             // ela vem ver ele
+      { inicio: ou - 0.1, fim: ve + 0.2, fn: (tt, u) => { const k = kit.smooth(0.25, 1, u); return { pos: v3(12.4 - 0.6 * u, 3.9, 8.4 - 0.6 * u), alvo: v3(COZ - 1.6 - 1.2 * k, 2.8, 0.8 + 0.6 * k), fov: 54 }; } },   // a mãe na pia ouve e sai andando (a câmera acompanha) // a mãe na pia ouviu a porta
+      { inicio: ve + 0.2, fim, fn: (tt, u) => ({ pos: v3(1.2 - 0.3 * u, 2.9, 11.0 - 1.0 * u), alvo: v3(0.5, 2.5, 0.8), fov: 48 }) },             // ela chega e vê ele             // ela vem ver ele
     ];
   }
   const ret = { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf6ead8, densidade: 0.003 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
@@ -209,13 +212,13 @@ export function estradaCego(THREE, kit, modo = "grita") {
   for (let i = 0; i < 10; i++) for (const sx of [-1, 1]) arvoreLisa(THREE, kit, root, sx * (6 + r() * 5) - 0.6, -i * 7 + 8 - r() * 3, 0.8 + r() * 0.4, [0x7a9a5a, 0x8aa86a, 0x6a8a4a]);
   for (let i = 0; i < 14; i++) root.add(em(rb(0.9 + r(), 0.6 + r() * 0.5, 0.7, 0xc8b89a, 0.2), 3.6 + r() * 1.5, 0.3, -i * 4 + 6));   // muretas de pedra
   for (let i = 0; i < 4; i++) root.add(em(rb(3, 2.6, 3, 0xe8dcc0, 0.08), -9 - i * 2, 1.3, -30 - i * 6));   // casinhas de pedra lá longe
-  passaros(THREE, kit, root, { n: 4, y: 10, z: -20 });
-  const pedra = em(bola(1.2, 0.8, 1.0, 0xb8a88a), 2.3, 0.4, 2.0); root.add(pedra);
+  const antesP = root.children.length; const aves = passaros(THREE, kit, root, { n: 4, y: 10, z: -20 }); root.children.slice(antesP).forEach((o) => o.traverse((m) => { m.castShadow = false; }));   /* (24/dez) agora voam no céu: antes ficavam paradas no chão (a 'barra preta' piscando) */
+  const pedra = em(bola(1.1, 0.62, 1.0, 0xb8a88a), 2.45, 0.31, 2.0); root.add(pedra);   /* baixa: as pernas esticadas ficam POR CIMA */
   luzCinema(THREE, root, { sol: 2.4, pos: [6, 9, 8], hemi: 1.05, contra: 1.0, corSol: 0xffe2b8 });
   const fill = new THREE.PointLight(0xffe0c0, 2.4, 10, 1.3); fill.position.set(1.0, 3.4, 5.5); root.add(fill);
 
   const jesus = criar(THREE, kit, "jesusElam"); root.add(jesus.root);
-  const cego = criar(THREE, kit, "cegoElam"); cego.root.position.set(2.3, 0.62, 2.0); cego.root.rotation.y = -Math.PI / 2; root.add(cego.root);
+  const cego = criar(THREE, kit, "cegoElam"); cego.root.position.set(2.45, 0.66, 2.0); cego.root.rotation.y = -Math.PI / 2; root.add(cego.root);
   const povo = ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const p = criar(THREE, kit, n); root.add(p.root); return p; });
   const brilho = new THREE.PointLight(0xfff2c8, 0, 4, 1.5); root.add(brilho);
   const faisca = vagalumes(THREE, kit, root, { n: 26, centro: [1.9, 2.9, 2.0], raio: [0.9, 0.9, 0.9], cor: 0xfff0b0, tam: 0.05, semente: 61 }); faisca.mat.opacity = 0;
@@ -226,6 +229,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tt = t - C0.inicio, dur = Math.max(2, C0.fim - C0.inicio);
+    aves.atualizar(t);
     let jx = 0.6, jz = 1.6, jr = Math.PI / 2, jLean = 0.22, jBr = { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, jAnda = 0, jFase = 0;
     let cegoBr = { lx: -0.3, lz: 0.2, le: 0.4, rx: -0.3, rz: -0.2, re: 0.4 }, cegoExpr = { smile: 0.1, fechados: 1, aberta: 0 }, cegoCab = { yaw: 0, pitch: -0.2 };
     let povoZ = [-1.2, -2.0, -0.6];
@@ -251,7 +255,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
       const abriu = modo === "rosto" ? 1 : sm(kit, tcu + 0.3, tcu + 0.9, t);
       const pede = modo === "cura" ? sm(kit, p2 - 0.3, p2 + 0.2, t) * (1 - sm(kit, tcu - 1.0, tcu - 0.6, t)) : 0;
       const ofer = modo === "cura" ? sm(kit, p1 - 0.2, p1 + 0.3, t) * (1 - sm(kit, p2, p2 + 0.4, t)) : 0;
-      const levanta = modo === "rosto" ? sm(kit, tst, tst + 0.45, t) : 0;
+      const levanta = modo === "rosto" ? sm(kit, tst, tst + 0.9, t) : 0;
       const festa = modo === "rosto" ? levanta * (1 - sm(kit, tf - 0.6, tf, t)) : 0;
       const ombro = modo === "rosto" ? sm(kit, tf, tf + 0.8, t) : 0;
       const pula = festa * Math.abs(Math.sin(t * 6.5)) * 0.16;
@@ -271,7 +275,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
       // olha em volta maravilhado (céu, árvores) antes de se levantar
       const olhaVolta = modo === "rosto" ? sm(kit, tpv, tpv + 0.4, t) * (1 - levanta) : 0;
       cegoCab = { yaw: olhaVolta * Math.sin((t - tpv) * 1.6) * 0.7, pitch: -0.15 - 0.3 * olhaVolta * (0.5 + 0.5 * Math.sin((t - tpv) * 1.1)) };
-      cego.root.position.set(2.3 - 0.75 * levanta, 0.62 * (1 - levanta) + pula, 2.0);
+      cego.root.position.set(2.45 - 0.9 * levanta, 0.66 * (1 - levanta) + pula, 2.0);
       brilho.position.set(1.8, 2.8, 2.0); brilho.intensity = 4.5 * toca + (modo === "rosto" ? 0.8 + 2.5 * festa : 0) + 2.0 * abriu * (modo === "cura" ? 1 : 0);
       faisca.mat.opacity = Math.min(1, toca * 1.4 + (modo === "cura" ? abriu * 0.8 : festa * 0.6));
       faisca.atualizar(t, { forca: 0.6 + toca + festa });
@@ -281,7 +285,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
       if (modo === "rosto") cego.root.visible = t >= tpv + 0.04;   /* só aparece DEPOIS do corte da visão dele (antes o cabelo tampava a tela) */
       jesus.root.position.set(jx, 0, jz); jesus.root.rotation.y = jr;
       jesus.pose(t, { lean: jLean, bracos: jBr, cabeca: { yaw: 0, pitch: 0.12 + (modo === "cura" && t < p1 ? 0.1 * Math.sin((t - a0) * 5) : 0) + (modo === "rosto" && t < tpv ? 0.06 * Math.sin((t - a0) * 2.2) : 0) }, expr: { smile: 0.85 + 0.15 * festa } });
-      cego.pose(t, { sentado: levanta < 0.5, lean: 0.05 + 0.1 * pede, bracos: cegoBr, cabeca: cegoCab, expr: cegoExpr, squash: modo === "rosto" ? 0.06 * Math.sin(Math.PI * kit.clamp01((t - tst) / 0.45)) : 0 });
+      cego.pose(t, { sentado: 1 - levanta, lean: 0.05 + 0.1 * pede, bracos: cegoBr, cabeca: cegoCab, expr: cegoExpr, squash: modo === "rosto" ? 0.06 * Math.sin(Math.PI * kit.clamp01((t - tst) / 0.45)) : 0 });
       return { miguel: { visivel: false } };
     }
     if (modo === "rosto") cego.root.visible = t >= (M.longe ?? C0.inicio + dur * 0.38) - 0.1;
