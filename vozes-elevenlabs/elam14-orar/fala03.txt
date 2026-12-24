@@ -1,0 +1,1 @@
+{"texto":"[a little sad] [hesitant] …Yeah. I heard my mom on the phone. She doesn't know how she's going to pay the rent this month. I was going to tell You… but You already heard it. So why tell You again?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

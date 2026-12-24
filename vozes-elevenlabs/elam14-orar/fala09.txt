@@ -1,0 +1,1 @@
+{"texto":"[curious] [respectfully] But does it change anything? Or did You already decide everything?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

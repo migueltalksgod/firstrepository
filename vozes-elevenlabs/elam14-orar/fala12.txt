@@ -1,0 +1,1 @@
+{"texto":"[chuckles softly] [warmly] [clear, full voice] It was. Jesus knew. And He asked anyway, because He wanted to hear his voice asking. And then He healed him.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

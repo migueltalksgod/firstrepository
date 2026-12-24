@@ -1,0 +1,33 @@
+titulo: If God knows everything, why pray?
+idioma: en
+cenario: elam-quarto
+musica: assets/musica/musica-tema-suave.mp3
+gancho: If God knows everything, why *pray*?
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressivo: sim
+sem_costas: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+# Elam 14 (24/dez/2026): por que orar se Deus já sabe? "Cheguei!" na porta; o cego cara a cara com Jesus
+
+Elam (curioso): Dad… if You already know everything, why do I have to pray?
+Deus: Is this about the phone call today?
+Elam (tristeza): …Yeah. I heard my mom on the phone. She doesn't know how she's going to pay the rent this month. I was going to tell You… but You already heard it. So why tell You again?
+Deus: (risos) Answer Me something. When you get home from school, what's the first thing you do?
+Elam (sorriso): I yell, "I'm home!"
+Deus: But your mom heard the door open. And you yelled anyway. Why?
+Elam (pensativo): …So she'll come see me.
+Deus: That's what prayer is. You're not giving Me the news. You're coming home.
+Elam (curioso): But does it change anything? Or did You already decide everything?
+Deus: One day, a blind man by the side of the road started shouting Jesus' name. Jesus stopped, came close, and asked him, "What do you want Me to do for you?"
+Elam (confuso): But that's obvious! He was blind!
+Deus: (risos) It was. Jesus knew. And He asked anyway, because He wanted to hear his voice asking. And then He healed him.
+Elam (curioso): So that's it? He just wanted to hear his voice?
+Deus: Look closer. When his eyes opened, the first thing he saw was Jesus, looking at him, right up close. He started out shouting from far away… and ended up face to face. That's what prayer does. You think you're asking Me for something. And I'm bringing you close.
+Elam (preocupacao): And when I don't know what to say?
+Deus: Just say "Dad." I understand the rest. Tonight, when you started with "Dad…", I was already here before you finished. And what you heard on the phone, that fear in your chest, you don't have to carry it alone until tomorrow. You can leave it with Me. You don't tire Me out, son. I love hearing your voice.
+Elam (comovido): Dad… I'm home.
+Deus: I heard the door, son. And I already came to see you.
