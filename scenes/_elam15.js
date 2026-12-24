@@ -42,22 +42,29 @@ function onibusInterior(THREE, kit, root, { luz = "tarde" } = {}) {
   // (24/dez) o banco do Elam é mais LARGO: cabem ele (janela) e o Theo/mochila (corredor) sem um atravessar o outro
   bancoOnibus(-2.25, 0, 3.9); bancoOnibus(2.45, 0);
   for (let i = 1; i < 5; i++) { bancoOnibus(-2.45, -i * 3.0); bancoOnibus(2.45, -i * 3.0); }
-  root.add(em(rb(9, 5.4, 0.3, parede, 0.05), 0, 2.7, -14.5)); root.add(em(rb(4, 1.8, 0.1, luz === "tarde" ? 0xffcf8a : 0xcfe8ff, 0.03, { emissive: luz === "tarde" ? 0xffa850 : 0x9fd0ff, emissiveIntensity: 0.9 }), 0, 3.2, -14.3));
-  for (let i = 0; i < 2; i++) { const l = new THREE.PointLight(0xffe8c8, 1.4, 10, 1.4); l.position.set(0, 4.4, -8 - i * 4); root.add(l); }
+  // parede do FUNDO com uma janela de vidro: dá pra ver a estrada e as árvores ficando pra trás
+  root.add(em(rb(2.5, 5.4, 0.3, parede, 0.05), -3.25, 2.7, -14.5)); root.add(em(rb(2.5, 5.4, 0.3, parede, 0.05), 3.25, 2.7, -14.5));
+  root.add(em(rb(4.0, 2.3, 0.3, 0xf2b81e, 0.05), 0, 1.15, -14.5)); root.add(em(rb(4.0, 1.3, 0.3, parede, 0.05), 0, 4.75, -14.5));
+  { const vt = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.8, 0.05), new THREE.MeshStandardMaterial({ color: 0xe0f0ff, transparent: true, opacity: 0.12, roughness: 0.1 })); vt.position.set(0, 3.2, -14.5); root.add(vt); }
+  for (let i = 0; i < 2; i++) { const l = new THREE.PointLight(0xffe8c8, 0.9, 10, 1.4); l.position.set(0, 4.4, -8 - i * 4); root.add(l); }
   // frente: banco do motorista do lado direito, painel, para-brisa
   root.add(em(rb(1.6, 1.8, 1.4, 0x2a2a2a, 0.15), 3.0, 1.3, 15.0)); root.add(em(rb(8.6, 1.4, 0.6, 0x3a3a3a, 0.1), 0, 1.6, 17.4));
-  root.add(em(rb(8.6, 2.6, 0.1, luz === "tarde" ? 0xffd8a0 : 0xd8ecff, 0.04, { emissive: luz === "tarde" ? 0xffb870 : 0xb8dcff, emissiveIntensity: 0.8 }), 0, 3.6, 17.7));
+  root.add(em(rb(8.6, 2.6, 0.1, luz === "tarde" ? 0xffd8a0 : 0xd8ecff, 0.04, { emissive: luz === "tarde" ? 0xffb870 : 0xb8dcff, emissiveIntensity: 0.35 }), 0, 3.6, 17.7));
   const sol = new THREE.DirectionalLight(luz === "tarde" ? 0xffc890 : 0xffffff, luz === "tarde" ? 1.8 : 2.2); sol.position.set(-8, 7, 4); sol.castShadow = true; root.add(sol); root.add(sol.target);
-  root.add(new THREE.HemisphereLight(0xfff2dc, 0x8a7a6a, luz === "tarde" ? 1.5 : 1.7));
-  for (let i = 0; i < 4; i++) { const l = new THREE.PointLight(luz === "tarde" ? 0xffe2b8 : 0xffffff, 1.6, 9, 1.4); l.position.set(0, 4.6, 6 - i * 4.5); root.add(l); }
+  root.add(new THREE.HemisphereLight(0xfff2dc, 0x8a7a6a, luz === "tarde" ? 1.5 : 1.3));
+  for (let i = 0; i < 4; i++) { const l = new THREE.PointLight(luz === "tarde" ? 0xffe2b8 : 0xffffff, 1.0, 9, 1.4); l.position.set(0, 4.6, 6 - i * 4.5); root.add(l); }
   const rosto = new THREE.PointLight(0xffe0c0, 2.4, 12, 1.3); rosto.position.set(-1.2, 3.6, 5.5); root.add(rosto);
   // LÁ FORA: céu, grama e ÁRVORES PASSANDO sem parar (o ônibus está andando)
   const fora = new THREE.Group(); root.add(fora);
   const ceuCor = luz === "tarde" ? 0xffc890 : 0xbfe0ff;
-  for (const sx of [-1, 1]) {
-    const ceu = new THREE.Mesh(new THREE.PlaneGeometry(120, 40), new THREE.MeshBasicMaterial({ color: ceuCor, fog: false })); ceu.position.set(sx * 34, 8, 0); ceu.rotation.y = -sx * Math.PI / 2; fora.add(ceu);
-    const gr = new THREE.Mesh(new THREE.PlaneGeometry(30, 120), new THREE.MeshStandardMaterial({ color: luz === "tarde" ? 0x7a9a4a : 0x6aae4a, roughness: 1 })); gr.rotation.x = -Math.PI / 2; gr.position.set(sx * 19.5, -0.3, 0); fora.add(gr);
-  }
+  // (24/dez) céu AZUL de dia: uma cúpula em volta do ônibus inteiro (degradê azul em cima, claro no horizonte)
+  { const cv = document.createElement("canvas"); cv.width = 4; cv.height = 256; const g2 = cv.getContext("2d"); const gr2 = g2.createLinearGradient(0, 0, 0, 256);
+    gr2.addColorStop(0, "#4f8fd8"); gr2.addColorStop(0.45, "#8cc0ee"); gr2.addColorStop(0.62, "#d8ecfa"); gr2.addColorStop(1, "#d8ecfa"); g2.fillStyle = gr2; g2.fillRect(0, 0, 4, 256);
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+    const ceu = new THREE.Mesh(new THREE.SphereGeometry(90, 32, 16), new THREE.MeshBasicMaterial({ map: tx, side: THREE.BackSide, fog: false, depthWrite: false })); ceu.renderOrder = -1; fora.add(ceu); }
+  const gr = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({ color: luz === "tarde" ? 0x7a9a4a : 0x6aae4a, roughness: 1 })); gr.rotation.x = -Math.PI / 2; gr.position.set(0, -0.35, 0); fora.add(gr);
+  const asf = new THREE.Mesh(new THREE.PlaneGeometry(7, 200), new THREE.MeshStandardMaterial({ color: 0x5a5a60, roughness: 1 })); asf.rotation.x = -Math.PI / 2; asf.position.set(0, -0.32, 0); fora.add(asf);
+  const faixas = []; for (let i = 0; i < 14; i++) { const f = em(rb(0.2, 0.02, 2.2, 0xf2f0e0, 0.01), 0, -0.3, 0); f.userData.z0 = i * 8; fora.add(f); faixas.push(f); }
   const arvs = []; const r = kit.rng(77), copas = [0x4f9a3c, 0x5aa845, 0x3f8a34, 0x67b650];
   for (const sx of [-1, 1]) for (let i = 0; i < 16; i++) {
     const g = new THREE.Group(); const esc = 0.8 + r() * 0.6;
@@ -66,7 +73,7 @@ function onibusInterior(THREE, kit, root, { luz = "tarde" } = {}) {
   }
   const casas = []; for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) { const h = em(rb(3.5, 2.6, 3, [0xe8d8b8, 0xd8a890, 0xc8d8e8][i], 0.1), sx * 16, 1.0, 0); h.userData.z0 = i * 37 + 12; fora.add(h); casas.push(h); }
   const VEL = 7.5, LOOP = 112;
-  const andar = (t) => { for (const a of arvs) a.position.z = 40 - ((a.userData.z0 + t * VEL) % LOOP); for (const c of casas) c.position.z = 40 - ((c.userData.z0 + t * VEL * 0.6) % LOOP); };
+  const andar = (t) => { for (const f of faixas) f.position.z = 40 - ((f.userData.z0 + t * VEL) % 112); for (const a of arvs) a.position.z = 40 - ((a.userData.z0 + t * VEL) % LOOP); for (const c of casas) c.position.z = 40 - ((c.userData.z0 + t * VEL * 0.6) % LOOP); };
   andar(0);
   return { bancoOnibus, andar };
 }
