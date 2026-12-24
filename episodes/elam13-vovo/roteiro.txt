@@ -8,6 +8,7 @@ marca: ELAM & GOD
 sem_livros: sim
 frente: sim
 expressivo: sim
+sem_costas: sim
 expressao_inicial: curioso
 expressao_final: comovido
 cauda: 4

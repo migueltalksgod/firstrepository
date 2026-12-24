@@ -49,7 +49,10 @@ export const PLANOS_FRENTE = {
   frAfastar: (THREE, a, u) => { const k = u * u * (3 - 2 * u);
     return { pos: R(THREE, a, 0.45 + 1.0 * k, 0.1 + 4.5 * k, 5.0 + 13 * k), alvo: R(THREE, a, 0, -0.4 - 1.6 * k, 0), fov: 38 + 6 * k }; },
   // por trás do ombro: o que ele está olhando (o céu à frente dele)
-  frCostas: (THREE, a, u) => ({ pos: R(THREE, a, 3.2, 3.4, -9.5 + u * 0.6), alvo: R(THREE, a, -1.6, 0.2, 8.0), fov: 50 }),
+  // (24/dez) cenas com parede atrás do Elam (varanda, quarto…): `sem_costas: sim` troca o "por trás" por um de frente, de baixo, que mostra ele e o céu
+  frCostas: (THREE, a, u) => (typeof window !== "undefined" && window.ELAM_SEM_COSTAS)
+    ? { pos: R(THREE, a, -1.4 + u * 0.3, -1.2, 4.6 - u * 0.5), alvo: R(THREE, a, 0.2, 0.4, 0), fov: 44 }
+    : { pos: R(THREE, a, 3.2, 3.4, -9.5 + u * 0.6), alvo: R(THREE, a, -1.6, 0.2, 8.0), fov: 50 },
 };
 
 export const PLANOS = {
