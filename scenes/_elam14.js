@@ -213,7 +213,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
   for (let i = 0; i < 14; i++) root.add(em(rb(0.9 + r(), 0.6 + r() * 0.5, 0.7, 0xc8b89a, 0.2), 3.6 + r() * 1.5, 0.3, -i * 4 + 6));   // muretas de pedra
   for (let i = 0; i < 4; i++) root.add(em(rb(3, 2.6, 3, 0xe8dcc0, 0.08), -9 - i * 2, 1.3, -30 - i * 6));   // casinhas de pedra lá longe
   const antesP = root.children.length; const aves = passaros(THREE, kit, root, { n: 4, y: 10, z: -20 }); root.children.slice(antesP).forEach((o) => o.traverse((m) => { m.castShadow = false; }));   /* (24/dez) agora voam no céu: antes ficavam paradas no chão (a 'barra preta' piscando) */
-  const pedra = em(bola(1.1, 0.62, 1.0, 0xb8a88a), 2.45, 0.31, 2.0); root.add(pedra);   /* baixa: as pernas esticadas ficam POR CIMA */
+  const pedra = em(bola(1.1, 0.62, 1.0, 0x7d8288), 2.45, 0.31, 2.0);   /* (24/dez) cinza: bem diferente da túnica bege do cego */ root.add(pedra);   /* baixa: as pernas esticadas ficam POR CIMA */
   luzCinema(THREE, root, { sol: 2.4, pos: [6, 9, 8], hemi: 1.05, contra: 1.0, corSol: 0xffe2b8 });
   const fill = new THREE.PointLight(0xffe0c0, 2.4, 10, 1.3); fill.position.set(1.0, 3.4, 5.5); root.add(fill);
 
