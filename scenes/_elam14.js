@@ -263,7 +263,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
         : ombro > 0 ? { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5 - 1.0 * ombro, rz: -0.2 + 0.25 * ombro, re: 0.6 - 0.4 * ombro }
         : { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5 - 0.7 * ofer, rz: -0.2 - 0.3 * ofer, re: 0.6 - 0.5 * ofer };
       jLean = 0.22 - 0.12 * festa;
-      if (modo === "rosto") { jx = 0.6 - 0.25 * levanta; }
+      if (modo === "rosto") { jx = 0.6 - 0.55 * levanta; jLean = 0.22 - 0.2 * levanta; }
       cegoExpr = { smile: 0.2 + 0.8 * abriu, fechados: 1 - abriu, brilho: abriu, aberta: modo === "cura" ? Math.max(0.35 * (1 - abriu), 0.5 * pede) * (0.5 + 0.5 * Math.sin(t * 8)) : 0.5 * festa };
       cegoBr = festa > 0.1 ? { lx: -2.7 + Math.sin(t * 7) * 0.3, lz: 0.35, le: 0.2, rx: -2.7 - Math.sin(t * 7) * 0.3, rz: -0.35, re: 0.2 }
         : abriu > 0.5 ? { lx: -1.2, lz: 0.4, le: 0.5, rx: -1.2, rz: -0.4, re: 0.5 }
@@ -271,7 +271,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
       // olha em volta maravilhado (céu, árvores) antes de se levantar
       const olhaVolta = modo === "rosto" ? sm(kit, tpv, tpv + 0.4, t) * (1 - levanta) : 0;
       cegoCab = { yaw: olhaVolta * Math.sin((t - tpv) * 1.6) * 0.7, pitch: -0.15 - 0.3 * olhaVolta * (0.5 + 0.5 * Math.sin((t - tpv) * 1.1)) };
-      cego.root.position.set(2.3 - 0.4 * levanta, 0.62 * (1 - levanta) + pula, 2.0);
+      cego.root.position.set(2.3 - 0.75 * levanta, 0.62 * (1 - levanta) + pula, 2.0);
       brilho.position.set(1.8, 2.8, 2.0); brilho.intensity = 4.5 * toca + (modo === "rosto" ? 0.8 + 2.5 * festa : 0) + 2.0 * abriu * (modo === "cura" ? 1 : 0);
       faisca.mat.opacity = Math.min(1, toca * 1.4 + (modo === "cura" ? abriu * 0.8 : festa * 0.6));
       faisca.atualizar(t, { forca: 0.6 + toca + festa });
@@ -298,18 +298,18 @@ export function estradaCego(THREE, kit, modo = "grita") {
       { inicio: tc + 0.2, fim, fn: (tt, u) => ({ pos: v3(1.5, 3.3, 11.5 - 0.8 * u), alvo: v3(1.5, 2.6, 1.8), fov: 46 }) },                     // chega perto
     ]; }
     if (modo === "cura") { const tcu = M.cura ?? inicio + dur * 0.75, p1 = inicio + (tcu - inicio) * 0.24, p2 = inicio + (tcu - inicio) * 0.5; return [
-      { inicio, fim: p1, fn: (tt, u) => ({ pos: v3(4.0 - 0.4 * u, 3.4, 6.0 - 0.6 * u), alvo: v3(0.6, 3.0, 1.6), fov: 44 }) },                 // Jesus sorri: Ele já sabia
-      { inicio: p1, fim: p2, fn: (tt, u) => ({ pos: v3(0.6 + 1.6 * u, 3.3, 10.8 - 0.6 * u), alvo: v3(1.5, 2.6, 1.8), fov: 46 }) },          // estende a mão: "o que você quer?"
-      { inicio: p2, fim: tcu - 0.9, fn: (tt, u) => ({ pos: v3(-1.0 + 0.6 * u, 3.0, 6.8 - 0.6 * u), alvo: v3(2.2, 2.8, 1.9), fov: 42 }) },   // o cego pede, com a voz dele
-      { inicio: tcu - 0.9, fim: Math.min(fim, tcu + 1.0), fn: (tt, u) => ({ pos: v3(1.7, 3.3, 5.6 - 0.5 * u), alvo: v3(1.6, 2.9, 1.8), fov: 40 }) }, // o toque: brilho e faíscas
-      { inicio: Math.min(fim, tcu + 1.0), fim, fn: (tt, u) => ({ pos: v3(-0.6 + 0.4 * u, 3.0, 7.0), alvo: v3(2.2, 2.9, 1.9), fov: 42 }) },   // os olhos abrem
+      { inicio, fim: p1, fn: (tt, u) => ({ pos: v3(4.2 - 0.8 * u, 4.0, 12.5 - 1.0 * u), alvo: v3(0.8, 2.6, 1.6), fov: 50 }) },                 // Jesus sorri: Ele já sabia
+      { inicio: p1, fim: p2, fn: (tt, u) => ({ pos: v3(0.2 + 2.2 * u, 3.8, 13.0 - 0.8 * u), alvo: v3(1.5, 2.4, 1.8), fov: 50 }) },          // estende a mão: "o que você quer?"
+      { inicio: p2, fim: tcu - 0.9, fn: (tt, u) => ({ pos: v3(-3.2 + 1.0 * u, 3.8, 11.5 - 0.8 * u), alvo: v3(2.0, 2.6, 1.9), fov: 50 }) },   // o cego pede, com a voz dele
+      { inicio: tcu - 0.9, fim: Math.min(fim, tcu + 1.0), fn: (tt, u) => ({ pos: v3(1.6, 3.8, 11.5 - 0.8 * u), alvo: v3(1.5, 2.7, 1.8), fov: 48 }) }, // o toque: brilho e faíscas
+      { inicio: Math.min(fim, tcu + 1.0), fim, fn: (tt, u) => ({ pos: v3(-3.0 + 0.5 * u, 3.6, 11.5), alvo: v3(2.0, 2.7, 1.9), fov: 50 }) },   // os olhos abrem
     ]; }
     const tl = M.longe ?? inicio + dur * 0.38, tf = M.cara ?? inicio + dur * 0.55, tpv = inicio + 3.7;
     return [
       { inicio, fim: tpv, fn: (tt, u) => ({ pos: POV.clone().add(v3(-0.5 * u, 0.04 * Math.sin(tt * 2.4), 0.12 * Math.sin(tt * 1.3))), alvo: v3(0.6, 2.8 + 0.05 * Math.sin(tt * 1.7), 1.6), fov: 58 }) },  // a visão do cego: luz, e Jesus olhando pra ele
-      { inicio: tpv, fim: tl - 0.1, fn: (tt, u) => ({ pos: v3(-0.9 + 0.8 * u, 2.4 + 0.4 * u, 7.4 - 0.6 * u), alvo: v3(2.0, 2.9, 1.9), fov: 46 }) },   // o rosto dele vendo tudo, e se levanta pulando
+      { inicio: tpv, fim: tl - 0.1, fn: (tt, u) => ({ pos: v3(-3.0 + 1.2 * u, 3.4 + 0.4 * u, 12.5 - 0.8 * u), alvo: v3(1.7, 2.8, 1.9), fov: 50 }) },   // o rosto dele vendo tudo, e se levanta pulando
       { inicio: tl - 0.1, fim: tf - 0.1, fn: (tt, u) => ({ pos: v3(2.6, 8.0 - 0.6 * u, 16 - 1.0 * u), alvo: v3(0.6, 1.6, 0.0), fov: 50 }) },  // de longe: o povo comemorando
-      { inicio: tf - 0.1, fim, fn: (tt, u) => { const a = -0.25 + 0.75 * u; return { pos: v3(1.2 + 9.4 * Math.sin(a), 3.3, 1.8 + 9.4 * Math.cos(a)), alvo: v3(1.2, 2.9, 1.8), fov: 44 }; } },  // cara a cara: a câmera gira em volta
+      { inicio: tf - 0.1, fim, fn: (tt, u) => { const a = -0.25 + 0.75 * u; return { pos: v3(0.8 + 12.5 * Math.sin(a), 3.8, 1.9 + 12.5 * Math.cos(a)), alvo: v3(0.8, 2.7, 1.9), fov: 50 }; } },  // cara a cara: a câmera gira em volta
     ];
   }
   atualizar(0);

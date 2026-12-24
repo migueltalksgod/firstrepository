@@ -206,7 +206,7 @@ export function quartoTheo(THREE, kit) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     const tt = t - C0.inicio, dur = Math.max(2, C0.fim - C0.inicio), larga = sm(kit, dur * 0.35, dur * 0.35 + 0.5, tt), olha = sm(kit, dur * 0.4, dur * 0.4 + 0.6, tt);
     tela.intensity = 3.0 + Math.sin(t * 9) * 0.5 * (1 - larga);
-    theo.pose(t, { sentado: true, lean: 0.12 - 0.3 * olha, bracos: { lx: -0.9 * (1 - larga) - 0.1, lz: -0.3 * (1 - larga) + 0.15, le: (1.0 + Math.sin(t * 13) * 0.08) * (1 - larga), rx: -0.9 * (1 - larga) - 0.1, rz: 0.3 * (1 - larga) - 0.15, re: (1.0 + Math.sin(t * 11 + 1) * 0.08) * (1 - larga) }, cabeca: { yaw: 0.12 * Math.sin(t * 2.3) * (1 - larga), pitch: -0.65 * olha }, expr: { smile: 0.25 * (1 - olha), triste: 0.6 * olha } });
+    theo.pose(t, { sentado: true, lean: 0.12 - 0.3 * olha, bracos: { lx: -0.9 * (1 - larga) - 0.1, lz: -0.3 * (1 - larga) + 0.15, le: (1.0 + Math.sin(t * 13) * 0.08) * (1 - larga), rx: -0.9 * (1 - larga) - 0.1, rz: 0.3 * (1 - larga) - 0.15, re: (1.0 + Math.sin(t * 11 + 1) * 0.08) * (1 - larga) }, cabeca: { yaw: 0.12 * Math.sin(t * 2.3) * (1 - larga) + 0.25 * olha * Math.sin(t * 0.9), pitch: -0.65 * olha }, expr: { smile: 0.25 * (1 - olha), triste: 0.6 * olha } });
     theo.root.updateMatrixWorld(true);
     const bE = theo.bracos.find((b) => b.lado === 1), bD = theo.bracos.find((b) => b.lado === -1);
     if (larga < 0.5) { const m = bE.segura.getWorldPosition(v3(0, 0, 0)).add(bD.segura.getWorldPosition(v3(0, 0, 0))).multiplyScalar(0.5); ctrl.position.copy(root.worldToLocal(m)); }
@@ -214,9 +214,9 @@ export function quartoTheo(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim }; const d = fim - inicio, a = inicio + d * 0.35, b = inicio + d * 0.58; return [
-    { inicio, fim: a, fn: (tt, u) => ({ pos: v3(1.8 - 0.8 * u, 2.9, 7.8 - 1.4 * u), alvo: v3(0.4, 1.7, -0.2), fov: 44 }) },          // jogando, a luz da TV piscando
+    { inicio, fim: a, fn: (tt, u) => ({ pos: v3(2.6 - 2.2 * u, 2.6 + 0.6 * u, 8.6 - 2.6 * u), alvo: v3(0.4, 1.7, -0.2), fov: 44 }) },          // jogando, a luz da TV piscando
     { inicio: a, fim: b, fn: (tt, u) => ({ pos: v3(2.8 - 0.3 * u, 1.6, 5.0 - 0.4 * u), alvo: v3(1.0, 0.8, 0.6), fov: 44 }) },         // larga o controle, que cai no chão
-    { inicio: b, fim, fn: (tt, u) => ({ pos: v3(0.2 + 0.5 * u, 1.2, 6.4 - 0.9 * u), alvo: v3(0.4, 2.0, -0.4), fov: 46 }) } ]; }     // de baixo: ele olhando o teto
+    { inicio: b, fim, fn: (tt, u) => ({ pos: v3(-1.0 + 2.6 * u, 1.1 + 0.5 * u, 6.8 - 1.8 * u), alvo: v3(0.4, 2.0, -0.4), fov: 46 }) } ]; }     // de baixo: ele olhando o teto
   return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x1a2238, densidade: 0.01 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
 
@@ -258,7 +258,7 @@ export function cidadeChora(THREE, kit) {
       { inicio, fim: inicio + 2.6, fn: (tt, u) => ({ pos: v3(3.2 - 0.8 * u, 4.0, 10.5 - 1.0 * u), alvo: v3(0.4, 1.2, -6 - 6 * u), fov: 48 }) },        // Jesus e a cidade lá embaixo
       { inicio: inicio + 2.6, fim: tg - 0.2, fn: (tt, u) => ({ pos: v3(-1.8 + 0.5 * u, 3.2, -5.2 + 0.4 * u), alvo: v3(0.6, 2.1, 2.0), fov: 44 }) },      // o rosto dEle, chorando
       { inicio: tg - 0.2, fim: Math.min(fim, tg + 3.6), fn: (tt, u) => ({ pos: v3(-1.4 - 0.6 * u, 2.4, 13.2 - 0.8 * u), alvo: v3(-3.2, 0.6, 6.2), fov: 42 }) },   // a galinha junta os pintinhos
-      { inicio: Math.min(fim, tg + 3.6), fim, fn: (tt, u) => ({ pos: v3(-4.5 + 1.0 * u, 5.0 - 0.6 * u, 9.5 - 1.5 * u), alvo: v3(2.5, 1.0, -6), fov: 50 }) },          // o morro, Jesus e a cidade lá embaixo (Ele não força ninguém)
+      { inicio: Math.min(fim, tg + 3.6), fim, fn: (tt, u) => ({ pos: v3(-6.0 + 4.0 * u, 6.0 - 2.0 * u, 11.0 - 3.5 * u), alvo: v3(2.5, 1.0, -6), fov: 50 }) },          // o morro, Jesus e a cidade lá embaixo (Ele não força ninguém)
     ];
   }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf0dcb8, densidade: 0.006 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
