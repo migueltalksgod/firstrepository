@@ -8,7 +8,7 @@ exemplo bíblico (Jesus chorando sobre a cidade, a galinha e os pintinhos — Lu
 
 **Lugar da conversa:** o ônibus escolar parado no fim da tarde, vazio, o Elam sentado no banco de sempre, com a mochila
 no banco ao lado (o lugar que ele guarda). Se encaixa na regra "lugar ligado ao tema" (o banco guardado vira a imagem central).
-**Gancho na tela:** "If God loves everyone, why do some end up in *hell*?"
+**Gancho na tela:** "If God is love, why does *hell* exist?" (trocado a pedido do usuário, 24/dez)
 **Mistério plantado cedo:** de manhã o Theo sentou em outro lugar e o Elam ficou com a mochila no banco vazio. Só no fim Deus
 revela de quem é o lugar que Ele guarda.
 
