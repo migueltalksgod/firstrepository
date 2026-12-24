@@ -156,8 +156,16 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     const ac = Math.sin(t * 9) * 0.35 * g;
     if (modo === "grito") { // (24/dez) braços ABAIXADOS, apoiados no parapeito da janela, corpo debruçado
       vovo.pose(t, { lean: 0.38, bracos: { lx: -0.8, lz: 0.22, le: 0.3, rx: -0.8, rz: -0.22, re: 0.3 }, cabeca: { pitch: 0.18, yaw: 0 }, expr: { smile: 1, surpresa: 0.3 } });
-    } else vovo.pose(t, { lean: 0.22 + 0.06 * g, bracos: { lx: -2.4 + 1.0 * g, lz: 0.4, le: 1.2 - 0.4 * g, rx: -2.4 - 0.5 * g, rz: -0.4 - 0.4 * g + ac, re: 1.2 - 1.0 * g }, cabeca: { pitch: 0.25 - 0.1 * g, yaw: 0 }, expr: { smile: 0.5 + 0.5 * g, surpresa: 0.3 * g } });
-    bino.position.set(2.6 - 0.45 * g, 5.6 - 0.5 * g, -3.0 + 0.1 * g); bino.rotation.set(0.4 - 0.3 * g, 0, 0);
+    } else {
+      // antes do grito: binóculo nos olhos com as DUAS mãos, olhando pra cima; no grito baixa as mãos, o binóculo fica na
+      // mão esquerda (apoiada) e a direita acena
+      vovo.pose(t, { lean: 0.22 + 0.1 * g, bracos: { lx: -1.85 + 1.05 * g, lz: -0.12 + 0.34 * g, le: 1.65 - 1.35 * g, rx: -1.85 - 0.55 * g, rz: 0.12 - 0.62 * g + ac, re: 1.65 - 1.45 * g }, cabeca: { pitch: -0.2 + 0.35 * g, yaw: 0 }, expr: { smile: 0.4 + 0.6 * g, surpresa: 0.3 * g } });
+      vovo.root.updateMatrixWorld(true);
+      const bE = vovo.bracos.find((b) => b.lado === 1), bD = vovo.bracos.find((b) => b.lado === -1);
+      const pE = root.worldToLocal(bE.segura.getWorldPosition(new THREE.Vector3())), pD = root.worldToLocal(bD.segura.getWorldPosition(new THREE.Vector3()));
+      if (g < 0.5) { bino.position.copy(pE).add(pD).multiplyScalar(0.5).add(new THREE.Vector3(0, 0.04, 0.06)); bino.rotation.set(-0.35, 0, 0); }
+      else { bino.position.copy(pE).add(new THREE.Vector3(0, -0.02, 0.05)); bino.rotation.set(0.2, 0.3, 0.2); }
+    }
     // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
     const tE = Math.max((M.grita ?? C0.inicio + 3) + 2.4, C0.inicio + 5), tt = Math.max(0, t - tE), x = -4 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
     const ace = sm(kit, ta - 0.2, ta + 0.2, t), aw = Math.sin(t * 10) * 0.3 * ace;
@@ -171,7 +179,7 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     if (modo === "grito") return [
       { inicio, fim, fn: (tt) => { const d = tt - inicio, z = 1 - Math.pow(1 - Math.min(1, d / 0.2), 4);
         // TREMOR brusco e rápido junto com o grito (sacode a tela ~0,55 s e para)
-        const tr = d > 0.12 && d < 0.75 ? 0.16 * (1 - (d - 0.12) / 0.63) : 0;
+        const tr = d > 0.12 ? 0.13 : 0;   // (24/dez) treme até o corte, sem parar
         const sx = tr * Math.sin(d * 71), sy = tr * Math.sin(d * 53 + 1.3);
         return { pos: v3(1.9 + 0.4 * z + sx, 4.6 + 1.0 * z + sy, 12.5 - 8.6 * z - 0.25 * d), alvo: v3(2.6 + sx * 0.6, 5.75 + sy * 0.6, -3.3), fov: 40 }; } },
     ];
