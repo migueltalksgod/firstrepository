@@ -30,7 +30,7 @@ function onibusInterior(THREE, kit, root, { luz = "tarde" } = {}) {
     root.add(em(rb(0.3, 1.9, 44, 0xf2b81e, 0.05), sx * 4.35, 0.95, 4));                            // lataria amarela por baixo
     root.add(em(rb(0.3, 1.0, 44, parede, 0.05), sx * 4.35, 4.6, 4));                               // faixa de cima
     for (let i = 0; i < 8; i++) { const z = 14 - i * 3.4;
-      root.add(em(rb(0.1, 2.0, 2.7, luz === "tarde" ? 0xffcf8a : 0xcfe8ff, 0.03, { emissive: luz === "tarde" ? 0xffa850 : 0x9fd0ff, emissiveIntensity: 0.9 }), sx * 4.25, 3.0, z));   // janela
+      { const vid = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.0, 2.7), new THREE.MeshStandardMaterial({ color: luz === "tarde" ? 0xffe2b0 : 0xe0f0ff, transparent: true, opacity: 0.16, roughness: 0.1 })); vid.position.set(sx * 4.25, 3.0, z); root.add(vid); }   // vidro (dá pra ver lá fora)
       root.add(em(rb(0.3, 2.1, 0.5, parede, 0.03), sx * 4.3, 3.0, z - 1.65)); }                       // coluna entre janelas
   }
   root.add(em(rb(9, 0.3, 44, teto, 0.1), 0, 5.2, 4));
@@ -49,13 +49,30 @@ function onibusInterior(THREE, kit, root, { luz = "tarde" } = {}) {
   root.add(new THREE.HemisphereLight(0xfff2dc, 0x8a7a6a, luz === "tarde" ? 1.5 : 1.7));
   for (let i = 0; i < 4; i++) { const l = new THREE.PointLight(luz === "tarde" ? 0xffe2b8 : 0xffffff, 1.6, 9, 1.4); l.position.set(0, 4.6, 6 - i * 4.5); root.add(l); }
   const rosto = new THREE.PointLight(0xffe0c0, 2.4, 12, 1.3); rosto.position.set(-1.2, 3.6, 5.5); root.add(rosto);
-  return { bancoOnibus };
+  // LÁ FORA: céu, grama e ÁRVORES PASSANDO sem parar (o ônibus está andando)
+  const fora = new THREE.Group(); root.add(fora);
+  const ceuCor = luz === "tarde" ? 0xffc890 : 0xbfe0ff;
+  for (const sx of [-1, 1]) {
+    const ceu = new THREE.Mesh(new THREE.PlaneGeometry(120, 40), new THREE.MeshBasicMaterial({ color: ceuCor, fog: false })); ceu.position.set(sx * 34, 8, 0); ceu.rotation.y = -sx * Math.PI / 2; fora.add(ceu);
+    const gr = new THREE.Mesh(new THREE.PlaneGeometry(30, 120), new THREE.MeshStandardMaterial({ color: luz === "tarde" ? 0x7a9a4a : 0x6aae4a, roughness: 1 })); gr.rotation.x = -Math.PI / 2; gr.position.set(sx * 19.5, -0.3, 0); fora.add(gr);
+  }
+  const arvs = []; const r = kit.rng(77), copas = [0x4f9a3c, 0x5aa845, 0x3f8a34, 0x67b650];
+  for (const sx of [-1, 1]) for (let i = 0; i < 16; i++) {
+    const g = new THREE.Group(); const esc = 0.8 + r() * 0.6;
+    g.add(em(rb(0.5, 2.6, 0.5, 0x7a5030, 0.1), 0, 1.3 * esc, 0)); g.add(em(pecas(THREE, kit).bola(1.8 * esc, 1.6 * esc, 1.8 * esc, copas[i % 4]), 0, 3.2 * esc, 0));
+    g.position.set(sx * (7.5 + r() * 6), -0.3, 0); g.userData.z0 = i * 7 + r() * 3; fora.add(g); arvs.push(g);
+  }
+  const casas = []; for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) { const h = em(rb(3.5, 2.6, 3, [0xe8d8b8, 0xd8a890, 0xc8d8e8][i], 0.1), sx * 16, 1.0, 0); h.userData.z0 = i * 37 + 12; fora.add(h); casas.push(h); }
+  const VEL = 7.5, LOOP = 112;
+  const andar = (t) => { for (const a of arvs) a.position.z = 40 - ((a.userData.z0 + t * VEL) % LOOP); for (const c of casas) c.position.z = 40 - ((c.userData.z0 + t * VEL * 0.6) % LOOP); };
+  andar(0);
+  return { bancoOnibus, andar };
 }
 
 // ---------- ÔNIBUS: "dialogo" (fim da tarde, vazio), "manha" (o Theo passa direto e senta no fundo), "final" (tira a mochila) ----------
 export function onibus(THREE, kit, modo = "dialogo") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  onibusInterior(THREE, kit, root, { luz: modo === "manha" ? "manha" : "tarde" });
+  const OI = onibusInterior(THREE, kit, root, { luz: modo === "manha" ? "manha" : "tarde" });
   const mo = mochila(THREE, kit); mo.position.set(-1.25, 0.96, 0.05); mo.rotation.y = 0.15; root.add(mo);
   const theo = modo === "manha" ? criar(THREE, kit, "theoElam") : null; if (theo) root.add(theo.root);
   const crianca = modo === "manha" ? criar(THREE, kit, "kai") : null; if (crianca) root.add(crianca.root);
@@ -63,6 +80,7 @@ export function onibus(THREE, kit, modo = "dialogo") {
   function atualizar(t, { inicio } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
+    OI.andar(t);
     const tt = t - C0.inicio, dur = Math.max(2, C0.fim - C0.inicio);
     if (modo === "manha") {
       // o Theo entra pela frente, passa pelo corredor, olha rapidinho pro banco guardado e segue até o fundo
