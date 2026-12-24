@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] That's not what I want, Eelaam. And that ache you're feeling right now? I'm the one who put it there. It's the same one I feel for Theo. [with gentle, confident strength] And his story isn't over yet.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

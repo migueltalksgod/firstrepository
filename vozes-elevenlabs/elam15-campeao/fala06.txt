@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] Tell Me something. Why do you save that seat next to you every day, even though he sat in the back this morning?","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
