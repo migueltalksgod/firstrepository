@@ -309,6 +309,16 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- **Vídeo 13 "Can people in heaven see us down here?"** (abertura com o grito do vovô "I SEE YOU!"; publicado 24/dez): leitura do usuário —
+  o grito no 1º segundo pode ter DESQUALIFICADO um pouco o público (quem viu o título + o grito e não entendeu do que era o vídeo saiu),
+  mas a retenção DEPOIS disso ficou bem interessante. Regra: a abertura de impacto tem que deixar claro, já no 1º segundo, do que é o
+  vídeo (o grito sozinho não diz o tema); usar com cuidado e medir.
+- 🔴🔴 **FIDELIZAR ENSINANDO ALGO NOVO (24/dez, observação do usuário sobre o Nilo, vale para TODOS os vídeos)**: o Nilo fideliza porque,
+  não importa o tema, todo vídeo ENSINA algo novo sobre a PERSPECTIVA DE DEUS — o que Deus pensa sobre a pessoa, com foco total na
+  pessoa e em quem Deus é. Quem vê o boneco já sabe que o vídeo vai ser interessante, qualquer que seja o assunto, e assiste.
+  No roteiro: todo vídeo do Elam precisa ter pelo menos UMA revelação nova e clara de como Deus vê a pessoa / o que Ele pensa e sente
+  (algo que o público não tinha pensado), dita de forma simples, ligada à pessoa e não à doutrina.
+
 - **Vídeo 1 "A mão no escuro"** (mãe, exame; 2min44; postado 20/dez): 1.100 views, likes > 10%, **21% saem logo no início**
   (meta < 20%; ruim > 30%), **15% chegam na metade** (meta ≥ 40%), **0 comentários, 1 compartilhamento, 6 reposts**.
 - Leitura: o tema emociona e a pessoa se identifica, mas é uma dor ÍNTIMA que ninguém conta em público e o vídeo não deu um
