@@ -15,7 +15,7 @@ no ElevenLabs quando o vídeo precisar.
 ## 📋 FILA NOVA — PERGUNTAS GRANDES DE FÉ (24/dez, escolhidas pelo usuário; estilo do vídeo campeão "If God is love, why does hell exist?")
 Contar cada uma por uma situação concreta do Elam + uma das 5 dores, no formato de CICLOS.
 1. ✅ "God, can people in heaven see us down here?" (luto, avô do Elam) — APROVADO e PUBLICADO 24/dez (Elam 13, `entregas/elam13-vovo.mp4`, 2:09; abertura com o grito "I SEE YOU!" e final "I see you")
-2. ▶ PRÓXIMO: "Dad, if You already know everything, why do I have to pray?" (solidão/ansiedade)
+2. ▶ PRÓXIMO (roteiro PT APROVADO 24/dez, `instagram/roteiro-elam14-orar.md`; traduzir e produzir assim que o render do Elam 15 terminar): "Dad, if You already know everything, why do I have to pray?" (solidão/ansiedade)
 3. "Dad, if You knew Adam would eat the fruit, why did You put the tree there?" (culpa/autoestima)
 4. "Dad, why did Jesus have to die if You could just forgive?" (culpa/autoestima)
 5. "Dad, why does God allow suffering?" — pergunta exatamente assim (depressão/sofrimento)
