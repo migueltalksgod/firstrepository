@@ -1,1 +1,1 @@
-{"texto":"[a little embarrassed] [hesitant] He did. He said You're not real. Did You know he'd be like this?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[a little sad] [hesitant] Yeah… I tried to tell him about You yesterday, but he said You're not real and didn't want to hear any more. Did You know he'd be like this?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -83,7 +83,7 @@ export function onibus(THREE, kit, modo = "dialogo") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const OI = onibusInterior(THREE, kit, root, { luz: "manha" });   // (24/dez) tudo de DIA, dentro e fora
   const mo = mochila(THREE, kit); mo.position.set(-1.2, 0.96, 0.05); mo.rotation.y = 0.15; root.add(mo);
-  const comTheo = ["manha", "manha2", "puxa"].includes(modo);
+  const comTheo = ["manha", "manha2", "puxa", "riso"].includes(modo);
   const theo = comTheo ? criar(THREE, kit, "theoElam") : null; if (theo) root.add(theo.root);
   const crianca = comTheo ? criar(THREE, kit, "kai") : null; if (crianca) root.add(crianca.root);
   let C0 = { inicio: 0, fim: 6 };
@@ -111,6 +111,15 @@ export function onibus(THREE, kit, modo = "dialogo") {
       const k = sm(kit, 0.2, 0.32, u);
       mo.position.set(-1.25 - 0.3 * k, 0.96 + 0.4 * k, 0.05 + 0.5 * k);
       return { miguel: { visivel: true, pos: v3(-3.15, 1.02, 0.1), rot: [0, 0, 0], pose: { lean: 0.04, bracos: { lx: -0.35 - 0.4 * k, lz: -0.25, le: 0.4 + 0.4 * k, rx: -0.5 * k, rz: 0.3 * k, re: 0.6 * k } }, olhar: { yaw: -0.7, pitch: 0.15 } } };
+    }
+    if (modo === "riso") {
+      // (24/dez) o PRIMEIRO DIA: o Theo sentado do lado do Elam, os dois rindo a viagem toda (balançam, se olham, o Theo bate no joelho)
+      const r1 = 0.5 + 0.5 * Math.sin(tt * 1.7), ri = Math.abs(Math.sin(tt * 7)) * (0.4 + 0.6 * r1);
+      theo.root.position.set(-1.1, 0.95, 0.15); theo.root.rotation.y = -0.25;
+      theo.pose(t, { sentado: true, lean: -0.08 * ri + 0.05, bracos: { lx: -0.4 - 0.5 * r1, lz: 0.2, le: 0.6 + 0.6 * Math.abs(Math.sin(tt * 3.5)), rx: -0.3, rz: -0.15, re: 0.4 }, cabeca: { yaw: -0.45, pitch: -0.12 * ri }, expr: { smile: 1, fechados: 0.5 * ri, aberta: 0.5 * ri } });
+      crianca.root.position.set(2.5, 0.95, -6); crianca.pose(t, { sentado: true });
+      mo.position.set(-1.25, -5, 0.05);   // sem mochila no banco: o Theo tá sentado ali
+      return { miguel: { visivel: true, pos: v3(-3.15, 1.02, 0.1), rot: [0, 0.35, 0], pose: { lean: -0.06 * ri, bracos: { lx: -0.3, lz: -0.25, le: 0.4 + 0.3 * ri, rx: -0.6 * r1, rz: 0.25, re: 0.7 * r1 } }, olhar: { yaw: -0.6, pitch: 0.1 } } };
     }
     if (modo === "puxa") {
       // IMAGINAÇÃO: o Elam puxa o Theo pelo braço e faz ele sentar; o Theo senta emburrado, de braços cruzados
@@ -141,6 +150,9 @@ export function onibus(THREE, kit, modo = "dialogo") {
   ret.lugares = { principal: { pos: [-3.15, 1.02, 0.1], rotY: 0 } };
   if (modo === "manha2") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
     { inicio, fim, fn: (tt, u) => ({ pos: v3(-0.3 - 0.3 * u, 3.2, 8.4 - 0.8 * u), alvo: v3(-2.0, 1.8, -0.5), fov: 50 }) } ]; };
+  if (modo === "riso") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; const d = fim - inicio; return [
+    { inicio, fim: inicio + d * 0.5, fn: (tt, u) => ({ pos: v3(-1.6 + 0.4 * u, 3.0, 8.2 - 0.8 * u), alvo: v3(-2.1, 1.9, 0), fov: 48 }) },
+    { inicio: inicio + d * 0.5, fim, fn: (tt, u) => ({ pos: v3(-3.6 + 0.6 * u, 2.6, 7.0 - 0.6 * u), alvo: v3(-1.9, 2.1, 0), fov: 46 }) } ]; };
   if (modo === "puxa") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
     { inicio, fim, fn: (tt, u) => ({ pos: v3(-1.4 + 0.2 * u, 3.1, 8.6 - 0.6 * u), alvo: v3(-2.1, 1.7, 0), fov: 48 }) } ]; };
   if (modo === "manha") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
@@ -152,7 +164,7 @@ export function onibus(THREE, kit, modo = "dialogo") {
 }
 
 // ---------- REFEITÓRIO: o Elam de mãos juntas agradecendo pela comida; o Theo, do lado, ri ----------
-export function refeitorio(THREE, kit) {
+export function refeitorio(THREE, kit, modo = "riso") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const { rb, cil, em } = pecas(THREE, kit);
   const piso = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), matTex(THREE, "pedra", [14, 14], { corTex: "#d8d4cc" })); piso.rotation.x = -Math.PI / 2; root.add(piso);
@@ -175,13 +187,30 @@ export function refeitorio(THREE, kit) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = false;
     const tt = t - C0.inicio, ri = sm(kit, 0.9, 1.2, tt);
+    if (modo === "recusa") {
+      // (24/dez) o Elam fala de Deus pro Theo (mão explicando); o Theo balança a cabeça, cruza os braços, levanta e vai embora
+      const d = Math.max(3, C0.fim - C0.inicio), u = kit.clamp01(tt / d);
+      const nega = sm(kit, 0.3, 0.38, u) * (1 - sm(kit, 0.58, 0.64, u)), cruza = sm(kit, 0.36, 0.46, u) * (1 - sm(kit, 0.6, 0.66, u));
+      const lev = sm(kit, 0.6, 0.74, u), anda = Math.max(0, (u - 0.74) / 0.26);
+      theo.root.position.set(1.6 + 5.5 * anda, 0.92 * (1 - lev), -0.25 - 0.8 * lev);
+      theo.root.rotation.y = -0.55 + (Math.PI / 2 + 0.55) * sm(kit, 0.68, 0.76, u);
+      theo.pose(t, { sentado: 1 - lev, andar: anda > 0 ? 1 : 0, fase: tt * 1.2, lean: -0.08 * nega,
+        bracos: cruza > 0.05 ? { lx: -1.3 * cruza, lz: 0.9 * cruza, le: 1.9 * cruza, rx: -1.3 * cruza, rz: -0.9 * cruza, re: 1.9 * cruza } : {},
+        cabeca: { yaw: (lev > 0.5 ? 0 : 0.35) + nega * 0.45 * Math.sin(tt * 6.5), pitch: 0.05 }, expr: { smile: 0.1, bravo: 0.35 * nega } });
+      const fala = 1 - sm(kit, 0.34, 0.42, u), triste = sm(kit, 0.62, 0.75, u);
+      return { miguel: { visivel: true, pos: v3(-1.0, 0.92, -0.25), rot: [0, 0.55 - 0.25 * triste, 0], pose: { lean: 0.08 * fala - 0.04 * triste, bracos: { lx: -0.25, lz: -0.2, le: 0.3, rx: -0.8 * fala - 0.2 + 0.25 * fala * Math.sin(tt * 3.2), rz: 0.2, re: 0.5 * fala } }, olhar: { yaw: -0.55 + 0.4 * anda, pitch: 0.1 + 0.15 * triste } } };
+    }
     // o Theo ri (corpo balança) e aponta de leve pro Elam
     theo.pose(t, { sentado: true, lean: -0.06 * ri + Math.sin(t * 14) * 0.04 * ri, bracos: { lx: 0.05, lz: 0.1, le: 0, rx: -1.2 * ri, rz: 0.25 * ri, re: 0.2 }, cabeca: { yaw: 0.2, pitch: -0.15 * ri }, expr: { smile: 1.0, fechados: 0.6 * ri, aberta: 0.7 * ri } });
     // o Elam de olhos fechados e mãos juntas (agradecendo); quando o Theo ri, abre os olhos sem graça
     const abre = sm(kit, 1.4, 1.7, tt);
     return { miguel: { visivel: true, pos: v3(-1.0, 0.92, -0.25), rot: [0, 0.15, 0], pose: { lean: 0.06, bracos: { lx: -0.95, lz: -0.32, le: 1.15, rx: -0.95, rz: 0.32, re: 1.15 } }, olhar: { yaw: -0.5 * abre, pitch: 0.25 * (1 - abre) }, fechaOlhos: 1 - abre } };
   }
-  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [
+  function planos(m, fim, inicio) { C0 = { inicio, fim };
+    if (modo === "recusa") { const d = fim - inicio; return [
+      { inicio, fim: inicio + d * 0.55, fn: (tt, u) => ({ pos: v3(0.2 + 0.5 * u, 3.4, 9.8 - 1.2 * u), alvo: v3(0.3, 2.2, -0.2), fov: 46 }) },   // o Elam falando, o Theo balançando a cabeça
+      { inicio: inicio + d * 0.55, fim, fn: (tt, u) => ({ pos: v3(1.5 + 2.0 * u, 3.4, 10.5 - 0.6 * u), alvo: v3(1.5 + 3.5 * u, 2.4, -0.6), fov: 48 }) } ]; }   // ele levanta e vai embora
+    return [
     { inicio, fim, fn: (tt, u) => ({ pos: v3(0.3 + 0.3 * u, 3.6, 10.5 - 1.4 * u), alvo: v3(0.3, 2.1, -0.2), fov: 46 }) } ]; }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8e4dc, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }

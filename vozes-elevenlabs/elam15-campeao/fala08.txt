@@ -1,1 +1,1 @@
-{"texto":"[warmly] [with gentle, confident strength] Then you already know the answer. I made Theo because I love him. Even knowing he might never look at Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [with gentle, confident strength] [clear, full voice] Then you already know the answer. I made Theo because I love him… even knowing he might never love Me back.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

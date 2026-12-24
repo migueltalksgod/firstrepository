@@ -1,1 +1,1 @@
-{"texto":"[warmly] [with gentle, confident strength] [clear, full voice] His place with Me has been saved since before he was born. [warmly] And until he gets there… you're My smile for him.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [with gentle, confident strength] [clear, full voice] His place with Me has been saved since before he was born. [warmly] And until he gets there… you're My face for him.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

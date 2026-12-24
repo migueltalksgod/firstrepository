@@ -1,1 +1,1 @@
-{"texto":"[worried] [hopeful] But Theo has never seen You. How is he going to change?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[worried] [thoughtful] But Theo has never seen You. How is he going to believe?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
