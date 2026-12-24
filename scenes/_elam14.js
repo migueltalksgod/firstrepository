@@ -278,7 +278,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
       // a visão do cego: um clarão branco que vai abrindo
       const fl = modo === "rosto" ? 1 - sm(kit, 0.1, 1.6, tt) : 0;
       flash.material.opacity = 0.85 * fl; flash.position.copy(POV).add(v3(-0.35, 0, 0)); flash.rotation.y = -Math.PI / 2; flash.visible = fl > 0.01;
-      if (modo === "rosto") cego.root.visible = t >= tpv - 0.05;
+      if (modo === "rosto") cego.root.visible = t >= tpv + 0.04;   /* só aparece DEPOIS do corte da visão dele (antes o cabelo tampava a tela) */
       jesus.root.position.set(jx, 0, jz); jesus.root.rotation.y = jr;
       jesus.pose(t, { lean: jLean, bracos: jBr, cabeca: { yaw: 0, pitch: 0.12 + (modo === "cura" && t < p1 ? 0.1 * Math.sin((t - a0) * 5) : 0) + (modo === "rosto" && t < tpv ? 0.06 * Math.sin((t - a0) * 2.2) : 0) }, expr: { smile: 0.85 + 0.15 * festa } });
       cego.pose(t, { sentado: levanta < 0.5, lean: 0.05 + 0.1 * pede, bracos: cegoBr, cabeca: cegoCab, expr: cegoExpr, squash: modo === "rosto" ? 0.06 * Math.sin(Math.PI * kit.clamp01((t - tst) / 0.45)) : 0 });
