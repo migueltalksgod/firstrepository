@@ -267,7 +267,7 @@ export function estradaCego(THREE, kit, modo = "grita") {
         : ombro > 0 ? { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5 - 1.0 * ombro, rz: -0.2 + 0.25 * ombro, re: 0.6 - 0.4 * ombro }
         : { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5 - 0.7 * ofer, rz: -0.2 - 0.3 * ofer, re: 0.6 - 0.5 * ofer };
       jLean = 0.22 - 0.12 * festa;
-      if (modo === "rosto") { jx = 0.6 - 0.55 * levanta; jLean = 0.22 - 0.2 * levanta; }
+      if (modo === "rosto") { jx = 0.6 - 0.95 * levanta; jz = 1.6 + 0.3 * levanta; jLean = 0.22 - 0.2 * levanta; }
       cegoExpr = { smile: 0.2 + 0.8 * abriu, fechados: 1 - abriu, brilho: abriu, aberta: modo === "cura" ? Math.max(0.35 * (1 - abriu), 0.5 * pede) * (0.5 + 0.5 * Math.sin(t * 8)) : 0.5 * festa };
       cegoBr = festa > 0.1 ? { lx: -2.7 + Math.sin(t * 7) * 0.3, lz: 0.35, le: 0.2, rx: -2.7 - Math.sin(t * 7) * 0.3, rz: -0.35, re: 0.2 }
         : abriu > 0.5 ? { lx: -1.2, lz: 0.4, le: 0.5, rx: -1.2, rz: -0.4, re: 0.5 }
@@ -275,7 +275,8 @@ export function estradaCego(THREE, kit, modo = "grita") {
       // olha em volta maravilhado (céu, árvores) antes de se levantar
       const olhaVolta = modo === "rosto" ? sm(kit, tpv, tpv + 0.4, t) * (1 - levanta) : 0;
       cegoCab = { yaw: olhaVolta * Math.sin((t - tpv) * 1.6) * 0.7, pitch: -0.15 - 0.3 * olhaVolta * (0.5 + 0.5 * Math.sin((t - tpv) * 1.1)) };
-      cego.root.position.set(2.45 - 0.9 * levanta, 0.66 * (1 - levanta) + pula, 2.0);
+      const passo = modo === "rosto" ? sm(kit, tst + 0.6, tst + 1.6, t) : 0;   /* de pé, dá um passo pra FRENTE, longe da pedra */
+      cego.root.position.set(2.45 - 0.75 * levanta - 0.75 * passo, 0.66 * (1 - levanta) + pula, 2.0 + 0.25 * passo);
       brilho.position.set(1.8, 2.8, 2.0); brilho.intensity = 4.5 * toca + (modo === "rosto" ? 0.8 + 2.5 * festa : 0) + 2.0 * abriu * (modo === "cura" ? 1 : 0);
       faisca.mat.opacity = Math.min(1, toca * 1.4 + (modo === "cura" ? abriu * 0.8 : festa * 0.6));
       faisca.atualizar(t, { forca: 0.6 + toca + festa });
