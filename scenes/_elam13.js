@@ -144,11 +144,34 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
   const ps = passaros(THREE, kit, root, { n: 4, y: 12, z: -24, dur: 14, cor: 0x3a3440 });
   luzCinema(THREE, root, { sol: 2.2, pos: [-6, 10, 10], hemi: 1.0, contra: 0.8, corSol: 0xfff0d8 });
   const lv = new THREE.PointLight(0xfff0e0, 1.1, 7, 1.4); lv.position.set(2.6, 5.6, -0.6); root.add(lv);
+  // a ESCOLA no fim da rua, do outro lado, com o ônibus escolar parado (o que o vovô procura pelo binóculo)
+  { const { rb, em } = pecas(THREE, kit); const E = new THREE.Group(); E.position.set(-16, 0, 16.5); root.add(E);
+    E.add(em(rb(9, 4.2, 4, 0xb8573e, 0.08), 0, 2.1, 0)); E.add(em(rb(9.4, 0.4, 4.4, 0xe8e0d0, 0.05), 0, 4.4, 0));
+    E.add(em(rb(2.2, 1.2, 0.2, 0xf6f2ea, 0.05), 0, 3.4, -2.05)); E.add(em(rb(1.4, 2.0, 0.2, 0x6a4a2a, 0.04), 0, 1.0, -2.05));
+    for (const x of [-3.2, -1.8, 1.8, 3.2]) E.add(em(rb(1.0, 1.0, 0.15, 0xffe8a8, 0.03, { emissive: 0xffc870, emissiveIntensity: 0.3 }), x, 2.6, -2.05));
+    E.add(em(rb(0.12, 5.5, 0.12, 0xd8d8d8, 0.02), 5.6, 2.75, -1.5)); E.add(em(rb(1.1, 0.7, 0.05, 0x3a6ad8, 0.02), 6.15, 5.0, -1.5));
+    const lz = new THREE.PointLight(0xfff0d8, 6, 26, 1.0); lz.position.set(-14, 6, 10); root.add(lz);
+    const bus = new THREE.Group(); bus.position.set(-9.5, 0, 13.6); root.add(bus);
+    bus.add(em(rb(5.2, 2.0, 2.0, 0xf2b81e, 0.25), 0, 1.4, 0)); bus.add(em(rb(4.6, 0.6, 2.05, 0x2a2a2a, 0.1), -0.2, 1.75, 0));
+    for (const x of [-1.6, 1.6]) for (const z of [-1, 1]) bus.add(em(rb(0.7, 0.7, 0.3, 0x1a1a1a, 0.3), x, 0.4, z)); }
+  // (24/dez) VISÃO PELO BINÓCULO: máscara preta com duas lentes redondas presa na frente da câmera
+  const mascara = (() => {
+    const sh = new THREE.Shape(); sh.moveTo(-6, -6); sh.lineTo(6, -6); sh.lineTo(6, 6); sh.lineTo(-6, 6); sh.lineTo(-6, -6);
+    { const h = new THREE.Path(); h.absarc(-0.12, 0, 0.165, Math.PI / 2, -Math.PI / 2, false); h.absarc(0.12, 0, 0.165, -Math.PI / 2, Math.PI / 2, false); sh.holes.push(h); }   // as duas lentes emendadas (um só contorno)
+    const m = new THREE.Mesh(new THREE.ShapeGeometry(sh, 48), new THREE.MeshBasicMaterial({ color: 0x050505, depthTest: false, depthWrite: false, fog: false }));
+    m.renderOrder = 999; m.visible = false; root.add(m); return m;
+  })();
+  const POV = (t) => { const u = Math.max(0, Math.min(1, (t - M.olha) / Math.max(0.5, M.volta - M.olha))), e = u * u * (3 - 2 * u);
+    return { pos: v3(2.6, 5.9, -2.2), alvo: v3(-15 + 9 * e, 2.0 - 0.5 * e, 15.5 - 6.5 * e), fov: 36 }; };   // da escola e do ônibus até a calçada de casa
   let C0 = { inicio: 0, fim: 10 }, M = {};
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     if (typeof window !== "undefined") window.ELAM_SEM_PERNAS = true;
     ps.atualizar(t);
+    const emPov = modo !== "grito" && M.olha != null && t >= M.olha && t < M.volta;
+    mascara.visible = emPov;
+    if (emPov) { const c = POV(t), dir = c.alvo.clone().sub(c.pos).normalize(); mascara.position.copy(c.pos).addScaledVector(dir, 2.0); mascara.lookAt(c.pos); mascara.scale.set(1.55, 2.1, 1); }
+    vovo.root.visible = !emPov; bino.visible = !emPov;
     const tg = modo === "grito" ? C0.inicio + 0.1 : (M.grita ?? C0.inicio + 3), ta = modo === "grito" ? C0.fim + 99 : (M.acena ?? C0.fim - 2.5);
     const g = sm(kit, tg - 0.3, tg + 0.1, t) * (1 - sm(kit, tg + 2.6, tg + 3.2, t));
     // vovô debruçado na janela (andar de cima); binóculo nos olhos, e no grito ele baixa o binóculo e acena
@@ -169,6 +192,7 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     // o Elam vem andando pela calçada, olha pra baixo sorrindo e acena com a mão baixa, escondido
     const tE = Math.max((M.grita ?? C0.inicio + 3) + 2.4, C0.inicio + 5), tt = Math.max(0, t - tE), x = -4 + 1.25 * tt, passo = Math.abs(Math.sin(tt * 4.2)) * 0.05, ba = Math.sin(tt * 4.2) * 0.5;
     const ace = sm(kit, ta - 0.2, ta + 0.2, t), aw = Math.sin(t * 10) * 0.3 * ace;
+    if (emPov) return { miguel: { visivel: false } };
     if (modo === "grito") { const vazia = false; vovo.root.visible = !vazia; bino.visible = !vazia; if (vazia) { const k = t - (C0.fim - 0.62); vovo.root.visible = false; } return { miguel: { visivel: false } }; }
     vovo.root.visible = true; bino.visible = true;
     return { miguel: { visivel: true, pos: v3(x, 1.25 + passo, 6.2), rot: [0, Math.PI / 2 - 0.25, 0], pose: { lean: 0.03, bracos: { lx: ba * (1 - ace), lz: 0.08, le: 0.25, rx: -ba * (1 - ace) - 0.5 * ace, rz: -0.08 - 0.25 * ace + aw, re: 0.25 + 0.4 * ace } }, olhar: { yaw: -0.2, pitch: 0.25 + 0.15 * ace } } };
@@ -185,7 +209,8 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     ];
     const tg = M.grita ?? inicio + 3, tE = Math.max(tg + 2.4, inicio + 5);
     return [
-      { inicio, fim: tg - 0.1, fn: (tt, u) => ({ pos: v3(-1.5 + 1.0 * u, 2.4, 11.5 - 1.5 * u), alvo: v3(2.6, 5.6, -3.4), fov: 42 }) },   // da rua: a janela de cima, o vovô de binóculo
+      // (24/dez) zoom MAIS RÁPIDO e contínuo da rua até o vovô de binóculo (sem plano parado)
+      { inicio, fim: tg - 0.1, fn: (tt, u) => { const e = 1 - Math.pow(1 - u, 2.2); return { pos: v3(-1.5 + 3.4 * e, 2.4 + 2.9 * e, 11.5 - 6.9 * e), alvo: v3(2.6, 5.6 + 0.2 * e, -3.2), fov: 42 - 2 * e }; } },
       { inicio: tg - 0.1, fim: tE, fn: (tt, u) => ({ pos: v3(1.2 + 0.4 * u, 5.0, 4.2 - 0.6 * u), alvo: v3(2.6, 6.0, -3.2), fov: 40 }) },  // o vovô grita e acena
       { inicio: tE, fim, fn: (tt, u) => { const x = -4 + 1.25 * Math.max(0, tt - tE); return { pos: v3(x + 2.5, 4.4, 16.5), alvo: v3(x + 0.6, 2.8, 6.2), fov: 40 }; } },  // o Elam na calçada, acenando escondido
     ];
