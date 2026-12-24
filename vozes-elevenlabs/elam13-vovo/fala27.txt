@@ -1,1 +1,1 @@
-{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] He used to shout, \"I've got my eye on you.\" [short pause] Now I'm the one saying it: [short pause] [with gentle, confident strength] I see you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] He used to shout, \"I've got my eye on you.\" Now I'm the one saying it, I see you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
