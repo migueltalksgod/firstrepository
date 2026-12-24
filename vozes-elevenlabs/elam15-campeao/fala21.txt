@@ -1,1 +1,1 @@
-{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] Through the seat you save. Every morning you move your backpack for him, he sees a little bit of Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] Theo has never seen My face, Eelaam. But he sees yours every day.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

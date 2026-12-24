@@ -1,14 +1,26 @@
 [
   {
-    "id": "fala12",
+    "id": "fala21",
     "personagem": "deus",
-    "texto": "[warmly] [like a merciful, loving father] [clear, full voice] He already does. Every person has an emptiness in their heart that only I can fill. They try to put other things there, but nothing fills it the way I do.",
+    "texto": "[warmly] [like a merciful, loving father] [clear, full voice] Theo has never seen My face, Eelaam. But he sees yours every day.",
     "voice_id": "GCgFky6Q3DxI6fjURGvx",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.55,
     "similaridade": 0.9,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam15-campeao/fala12.mp3",
-    "assinatura": "{\"texto\":\"[warmly] [like a merciful, loving father] [clear, full voice] He already does. Every person has an emptiness in their heart that only I can fill. They try to put other things there, but nothing fills it the way I do.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam15-campeao/fala21.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [like a merciful, loving father] [clear, full voice] Theo has never seen My face, Eelaam. But he sees yours every day.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
+  },
+  {
+    "id": "fala22",
+    "personagem": "deus",
+    "texto": "[warmly] [with gentle, confident strength] [clear, full voice] His place with Me has been saved since before he was born. [warmly] And until he gets there… you're My smile for him.",
+    "voice_id": "GCgFky6Q3DxI6fjURGvx",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.55,
+    "similaridade": 0.9,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam15-campeao/fala22.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [with gentle, confident strength] [clear, full voice] His place with Me has been saved since before he was born. [warmly] And until he gets there… you're My smile for him.\",\"voice_id\":\"GCgFky6Q3DxI6fjURGvx\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.55,\"similaridade\":0.9}"
   }
 ]
