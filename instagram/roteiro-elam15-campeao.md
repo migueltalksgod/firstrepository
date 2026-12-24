@@ -2,7 +2,7 @@
 
 Base: vídeo campeão do Miguel "If God is love, why does hell exist?" (en06-emma, 42 mil views).
 Sentido mantido: Deus criou quem nunca vai crer **porque ama**; ninguém é forçado (amor não obriga); existe um lugar em
-todo coração que só Deus preenche; e muita gente vai conhecer Deus **através de quem já O conhece**.
+todo coração do tamanho de Deus ("do Meu tamanho", na boca dEle); e muita gente vai conhecer Deus **através de quem já O conhece**.
 Trocado: personagem (Theo, amigo novo do Elam), situação (o ônibus escolar), imagem-símbolo (o LUGAR GUARDADO no banco),
 exemplo bíblico (Jesus chorando sobre a cidade, a galinha e os pintinhos — Lucas 13:34), falas, cenas e o final.
 
@@ -46,7 +46,7 @@ revela de quem é o lugar que Ele guarda.
 
 **Elam:** Ele vai sentir falta do Senhor algum dia?
 
-**Deus:** Ele já sente. Todo mundo tem um lugar por dentro do tamanho de Deus. Ele tenta colocar outras coisas ali. Nada encaixa.
+**Deus:** Ele já sente. Todo mundo tem um lugar por dentro do Meu tamanho. Ele tenta colocar outras coisas ali. Nada encaixa.
 
 *(cena: o Theo sozinho no quarto à noite, jogando videogame, larga o controle e fica olhando o teto)*
 
@@ -84,7 +84,7 @@ revela de quem é o lugar que Ele guarda.
 - Premissa no 1º segundo: o Elam no ônibus, mão na mochila do banco vazio, perguntando o que todo adulto já pensou.
 - Deus mostra que já sabe: "o Theo riu quando você agradeceu pela comida".
 - Elemento simples do mundo da criança: o lugar guardado no ônibus → o próprio Elam conclui ("porque ele é meu amigo").
-- Mesmo sentido do campeão: criado por amor, aperto no coração colocado por Deus, lugar do tamanho de Deus, ninguém forçado, verem Deus através de nós.
+- Mesmo sentido do campeão: criado por amor, aperto no coração colocado por Deus, lugar do tamanho dEle ("do Meu tamanho"), ninguém forçado, verem Deus através de nós.
 - Exemplo bíblico diferente do campeão (sai o jovem rico, entra Jesus chorando sobre a cidade / a galinha e os pintinhos), personagem bíblico sem nome além de Jesus.
 - Final volta ao elemento com sentido maior: o lugar que o Elam guarda pro Theo × o lugar que Deus guarda pro Theo desde antes de ele nascer.
 - Universo do Elam: personagem novo (Theo), cenários novos (ônibus, refeitório, quarto do Theo, morro sobre a cidade). Nada do Miguel/Emma.
