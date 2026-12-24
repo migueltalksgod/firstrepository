@@ -87,7 +87,7 @@ export function onibus(THREE, kit, modo = "dialogo") {
     const tt = t - C0.inicio, dur = Math.max(2, C0.fim - C0.inicio);
     if (modo === "manha") {
       // o Theo entra pela frente, passa pelo corredor, olha rapidinho pro banco guardado e segue até o fundo
-      const u = kit.clamp01(tt / (dur - 0.6)), z = 8.5 - 19 * u;
+      const u = kit.clamp01(tt / (dur - 0.6)), z = 3.6 - 14.1 * u;   /* (24/dez) começa já à frente da câmera: o cabelo não tampa a tela */
       theo.root.position.set(0.15, 0, z); theo.root.rotation.y = Math.PI;
       const olha = sm(kit, 0.28, 0.38, u) * (1 - sm(kit, 0.5, 0.6, u));
       theo.pose(t, { andar: u < 1 ? 1 : 0, fase: tt * 2, cabeca: { yaw: -0.9 * olha, pitch: 0 }, expr: { smile: 0.2 } });

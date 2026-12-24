@@ -15,19 +15,40 @@ cauda: 4
 
 Elam (curioso): Dad… if You already know everything, why do I have to pray?
 Deus: Is this about the phone call today?
+[cena: elam14-cozinha]
+[acao: aluguel @rent]
 Elam (tristeza): …Yeah. I heard my mom on the phone. She doesn't know how she's going to pay the rent this month. I was going to tell You… but You already heard it. So why tell You again?
+[cena: elam14-porta]
+[acao: abre @school]
 Deus: (risos) Answer Me something. When you get home from school, what's the first thing you do?
+[acao: grita @yell]
 Elam (sorriso): I yell, "I'm home!"
+[acao: ouve @heard]
 Deus: But your mom heard the door open. And you yelled anyway. Why?
+[acao: vem @come]
 Elam (pensativo): …So she'll come see me.
+[cena: elam-quarto]
 Deus: That's what prayer is. You're not giving Me the news. You're coming home.
 Elam (curioso): But does it change anything? Or did You already decide everything?
+[cena: elam14-cego]
+[acao: para @stopped]
+[acao: perto @close]
 Deus: One day, a blind man by the side of the road started shouting Jesus' name. Jesus stopped, came close, and asked him, "What do you want Me to do for you?"
+[cena: elam-quarto]
 Elam (confuso): But that's obvious! He was blind!
+[cena: elam14-cego-cura]
+[acao: cura @healed]
 Deus: (risos) It was. Jesus knew. And He asked anyway, because He wanted to hear his voice asking. And then He healed him.
+[cena: elam-quarto]
 Elam (curioso): So that's it? He just wanted to hear his voice?
+[cena: elam14-cego-rosto]
+[acao: longe @far]
+[acao: cara @face]
 Deus: Look closer. When his eyes opened, the first thing he saw was Jesus, looking at him, right up close. He started out shouting from far away… and ended up face to face. That's what prayer does. You think you're asking Me for something. And I'm bringing you close.
+[cena: elam-quarto]
 Elam (preocupacao): And when I don't know what to say?
+[cena: elam14-cozinha-respira @phone]
+[cena2: elam-quarto @tire]
 Deus: Just say "Dad." I understand the rest. Tonight, when you started with "Dad…", I was already here before you finished. And what you heard on the phone, that fear in your chest, you don't have to carry it alone until tomorrow. You can leave it with Me. You don't tire Me out, son. I love hearing your voice.
 Elam (comovido): Dad… I'm home.
 Deus: I heard the door, son. And I already came to see you.
