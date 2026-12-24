@@ -1,8 +1,8 @@
-titulo: If God loves everyone, why do some end up in hell?
+titulo: If God is love, why does hell exist?
 idioma: en
 cenario: elam-onibus
 musica: assets/musica/musica-tema-suave.mp3
-gancho: If God loves everyone, why do some end up in *hell*?
+gancho: If God is love, why does *hell* exist?
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
@@ -24,25 +24,32 @@ Elam (confuso): Then why did You make him?
 Deus: Tell Me something. Why do you save that seat next to you every day, even though he sat in the back this morning?
 [cena: elam-onibus]
 Elam (pensativo): …Because he's my friend. Maybe tomorrow he'll sit with me.
+[cena: elam-theo-bebe]
 Deus: Then you already know the answer. I made Theo because I love him. Even knowing he might never look at Me. {Elam: comovido}
+[cena: elam-onibus]
 Elam (preocupacao): Dad… is he going to hell?
+[cena: elam-theo-rua]
 Deus: That's not what I want, Elam. And that ache you're feeling right now? I'm the one who put it there. It's the same one I feel for Theo. And his story isn't over yet.
+[cena: elam-onibus]
 Elam (curioso): Will he ever miss You?
 [cena: elam-quarto-theo]
 Deus: He already does. Everyone has a space inside them that's My size. He keeps trying to put other things there. Nothing fits.
 [cena: elam-onibus]
 Elam (curioso): But You can do anything. Why don't You make everyone believe and take everyone to heaven?
+[cena: elam-onibus-puxa]
 Deus: Could you grab Theo by the arm and make him sit next to you?
 Elam (pensativo): I mean… I could.
 Deus: And would that make him your friend?
+[cena: elam-onibus]
 Elam (tristeza): No.
 [cena: elam-cidade-chora]
 [acao: galinha @hen]
 [versiculo: Luke 13:34 | how often would I have gathered thy children together, as a hen doth gather her brood under her wings @hen]
 Deus: Once, Jesus looked at a whole city that didn't want Him, and He cried. He said, "How often I wanted to gather you like a hen gathers her chicks under her wings… and you would not."
-[cena: elam-onibus]
 Deus: He could have forced them. He didn't. Love that forces isn't love.
+[cena: elam-onibus]
 Elam (preocupacao): But Theo has never seen You. How is he going to change?
+[cena: elam-onibus-manha2]
 Deus: Through the seat you save. Every morning you move your backpack for him, he sees a little bit of Me.
 [cena: elam-onibus-final]
 Deus: And Elam… the seat next to Theo, the one he doesn't even know is there? I've been saving it since before he was born. {Elam: comovido}
