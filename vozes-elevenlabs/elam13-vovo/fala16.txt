@@ -1,1 +1,1 @@
-{"texto":"[chuckles softly] He didn't trade anyone, Eelaam. [short pause] [tenderly] He just got home.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
+{"texto":"[chuckles softly] [warmly] [clear, full voice] He didn't trade anyone, Eelaam. [short pause] [with gentle, confident strength] He just got home.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
