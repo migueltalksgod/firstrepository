@@ -139,11 +139,11 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
   quintalRua(THREE, kit, root); const C = casa(THREE, kit, root, { acesa: 0.05 });
   const vovo = criar(THREE, kit, "vovoElam"); root.add(vovo.root);
   const bino = binoculo(THREE, kit, 1.1); root.add(bino);
-  { const { rb, em } = pecas(THREE, kit); root.add(em(rb(2.5, 0.5, 0.55, 0x8a5a36, 0.06), 2.6, 4.75, -3.2)); root.add(em(rb(2.7, 0.62, 0.2, 0xe6d6bc, 0.03), 2.6, 4.28, -3.42)); for (let i = 0; i < 6; i++) root.add(em(pecas(THREE, kit).bola(0.18, 0.16, 0.16, [0xe85a8a, 0xf2c040, 0xffffff][i % 3]), 1.65 + i * 0.38, 5.08, -3.15)); }
+  { const { rb, em } = pecas(THREE, kit); root.add(em(rb(2.5, 0.5, 0.55, 0x8a5a36, 0.06), 2.6, 4.75, -2.6)); root.add(em(rb(2.7, 0.66, 0.24, 0xe6d6bc, 0.03), 2.6, 4.26, -2.5)); for (let i = 0; i < 6; i++) root.add(em(pecas(THREE, kit).bola(0.18, 0.16, 0.16, [0xe85a8a, 0xf2c040, 0xffffff][i % 3]), 1.65 + i * 0.38, 5.08, -2.55)); /* (24/dez) floreira e parapeito NA FRENTE da janela: o vovô se debruça pra fora */ }
   sebe(THREE, kit, root);   // parapeito sob a janela (esconde as pernas do vovô)
   const ps = passaros(THREE, kit, root, { n: 4, y: 12, z: -24, dur: 14, cor: 0x3a3440 });
   luzCinema(THREE, root, { sol: 2.2, pos: [-6, 10, 10], hemi: 1.0, contra: 0.8, corSol: 0xfff0d8 });
-  const lv = new THREE.PointLight(0xfff0e0, 2.0, 7, 1.4); lv.position.set(2.6, 6.4, -1.5); root.add(lv);
+  const lv = new THREE.PointLight(0xfff0e0, 1.1, 7, 1.4); lv.position.set(2.6, 5.6, -0.6); root.add(lv);
   let C0 = { inicio: 0, fim: 10 }, M = {};
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
@@ -152,7 +152,7 @@ export function janelaVovo(THREE, kit, modo = "lembranca") {
     const tg = modo === "grito" ? C0.inicio + 0.1 : (M.grita ?? C0.inicio + 3), ta = modo === "grito" ? C0.fim + 99 : (M.acena ?? C0.fim - 2.5);
     const g = sm(kit, tg - 0.3, tg + 0.1, t) * (1 - sm(kit, tg + 2.6, tg + 3.2, t));
     // vovô debruçado na janela (andar de cima); binóculo nos olhos, e no grito ele baixa o binóculo e acena
-    vovo.root.position.set(2.6, 3.98, -3.65); vovo.root.scale.setScalar(0.78); vovo.root.rotation.y = 0;
+    vovo.root.position.set(2.6, 3.98, -2.98); vovo.root.scale.setScalar(0.78); vovo.root.rotation.y = 0;
     const ac = Math.sin(t * 9) * 0.35 * g;
     if (modo === "grito") { // (24/dez) braços ABAIXADOS, apoiados no parapeito da janela, corpo debruçado
       vovo.pose(t, { lean: 0.38, bracos: { lx: -0.8, lz: 0.22, le: 0.3, rx: -0.8, rz: -0.22, re: 0.3 }, cabeca: { pitch: 0.18, yaw: 0 }, expr: { smile: 1, surpresa: 0.3 } });
