@@ -429,13 +429,12 @@ export function construir(THREE, kit) {
   if (typeof window !== "undefined" && window.ELAM_GORRO) {
     const gorro = new THREE.Group(); gorro.position.set(0, HH + 0.1, -0.02); cabeca.add(gorro);
     const branco = new THREE.MeshStandardMaterial({ color: 0xf6f3ee, roughness: 1 }), verm = new THREE.MeshStandardMaterial({ color: 0xd8262e, roughness: 0.75 });
-    // (25/dez v3) gorrinho de Papai Noel normal: aba branca fofa, corpo vermelho macio que cobre a cabeça e a ponta caída de lado com pompom
-    const faixa = box(HW + 0.2, 0.26, HD + 0.2, 0xf6f3ee, { material: branco, radius: 0.13 }); gorro.add(faixa);
-    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.76, 0.55, 32), verm); base.position.y = 0.38; base.scale.set((HW + 0.08) / 1.4, 1, (HD + 0.08) / 1.4); base.castShadow = true; gorro.add(base);
-    const dobra = new THREE.Group(); dobra.position.set(0, 0.64, 0); dobra.rotation.z = -0.9; gorro.add(dobra);   // a ponta tomba pro lado
-    const ponta = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.44, 0.75, 28), verm); ponta.position.y = 0.32; ponta.castShadow = true; dobra.add(ponta);
-    const junta = new THREE.Mesh(new THREE.SphereGeometry(0.44, 24, 16), verm); junta.scale.set(1, 0.55, 0.95); dobra.add(junta);
-    const pom = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), branco); pom.position.y = 0.72; dobra.add(pom);
+    // (25/dez v4) o gorro do 1º teste (o tamanho que o usuário gostou) + uma tampa vermelha baixinha fechando o topo (o cabelo não aparece)
+    const faixa = box(HW + 0.16, 0.22, HD + 0.16, 0xf6f3ee, { material: branco, radius: 0.1 }); gorro.add(faixa);
+    const tampa = box(HW + 0.06, 0.2, HD + 0.06, 0xd8262e, { material: verm, radius: 0.09 }); tampa.position.y = 0.14; gorro.add(tampa);
+    const corpoG = new THREE.Group(); corpoG.position.set(0, 0.12, 0); corpoG.rotation.set(-0.55, 0, 0.25); gorro.add(corpoG);
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.6, 1.05, 28), verm); cone.position.y = 0.5; cone.castShadow = true; corpoG.add(cone);
+    const pom = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 12), branco); pom.position.y = 1.05; corpoG.add(pom);
   }
 
   // ---------------- rosto ----------------
