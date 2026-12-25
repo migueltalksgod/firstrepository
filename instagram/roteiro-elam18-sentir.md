@@ -13,7 +13,7 @@ Frase-recado: "Many think I arrive when they feel Me. But I was already there."
 sem entender o que os outros estão sentindo. Ação + situação que todo mundo reconhece + pergunta aberta. (SEM ronco de barriga.)
 ~240 palavras.
 
-## Roteiro (PT) — v8 (ajustes do usuário, 25/dez)
+## Roteiro (PT) — v9 (ajustes do usuário, 25/dez)
 O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho com força: aí a tela fica escura e mostra o "nada" que ele sentiu.
 
 **Elam:** Pai, por que todo mundo aqui tá sentindo o Senhor e eu não sinto nada?
@@ -28,17 +28,17 @@ O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho 
 **Deus:** Ouvi. Mas o do fundo foi o que voltou pra casa perdoado.
 **Elam:** E se eu sentir que não mereço nem chegar perto?
 **Deus:** Um soldado romano disse isso pra Jesus. Disse assim: "Senhor, eu não sou digno de que entres na minha casa. Só diz uma palavra, e o meu servo vai ficar curado." E Jesus disse que nunca tinha visto uma fé tão grande.
-**Elam:** Ele achava que não merecia… e tinha a maior fé?
-**Deus:** Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" tá olhando pra Mim.
+**Elam:** Mesmo achando que não merecia?
+**Deus:** Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" olha pra Mim.
 **Elam:** Então eu posso chegar só assim, sem chorar nem nada?
 **Deus:** Pode. É assim que a maioria dos Meus filhos chega. E Eu nunca fechei a porta pra nenhum.
 
 **Elam:** Mas como eu vou saber que o Senhor tá aqui, se eu não sinto?
-**Deus:** Você lembra de quando Eu te fiz?
-**Elam:** Ah… não.
-**Deus:** Eu lembro. Você ainda tava na barriga da sua mãe, no escuro. Eu formei o seu coração, as suas mãos, até esse jeito de franzir a testa quando pensa. Você não sentiu nada. E Eu tava ali o tempo todo.
+**Deus:** Quando você ainda tava na barriga da sua mãe, Eu formei o seu coração, as suas mãos, e coloquei vida em você. Você não sentiu nada. E Eu tava ali o tempo todo.
 **Elam:** Então o Senhor tava comigo antes de eu saber que o Senhor existia?
 **Deus:** Antes de você saber, antes de você sentir, antes de você ter nome. Tem muita gente que acha que Eu chego quando ela Me sente. Mas Eu já tava lá antes.
+**Elam:** Então por que eu fico tão incomodado de não sentir nada?
+**Deus:** Porque você quer estar perto de Mim. Ninguém sente falta de quem não ama, filho. Esse incômodo aí… já é o seu coração dizendo sim pra Mim.
 
 
 ## Cenas
@@ -49,4 +49,4 @@ O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho 
   Depois, o do fundo saindo pela porta do templo, com o rosto aliviado, na luz do fim de tarde.
 - "Quando Eu te fiz": luz quente e suave, silhueta de um bebê se formando no escuro, coração começando a bater (som de batida),
   mãozinha abrindo; corte pro Elam olhando as próprias mãos.
-- Final: na fala "Mas Eu já tava lá antes", volta a luz quente do bebê se formando por um instante e corta pro Elam de olhos abertos no louvor, tranquilo; a câmera sobe devagar até a luz do teto.
+- Final: na última fala ("…o seu coração dizendo sim pra Mim"), volta a luz quente do bebê se formando por um instante e corta pro Elam de olhos abertos no louvor, tranquilo; a câmera sobe devagar até a luz do teto.
