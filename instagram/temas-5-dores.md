@@ -16,7 +16,7 @@ no ElevenLabs quando o vídeo precisar.
 Contar cada uma por uma situação concreta do Elam + uma das 5 dores, no formato de CICLOS.
 1. ✅ "God, can people in heaven see us down here?" (luto, avô do Elam) — APROVADO e PUBLICADO 24/dez (Elam 13, `entregas/elam13-vovo.mp4`, 2:09; abertura com o grito "I SEE YOU!" e final "I see you")
 1b. ✅ Elam 15 "If God is love, why does hell exist?" (versão nova do campeão do Miguel: Theo, ônibus, banco guardado, final "you're My smile for him") — APROVADO 24/dez (`entregas/elam15-campeao.mp4`, 2:01; thumb: `entregas/elam15-prompt-thumb.md`, "DID GOD CREATE HELL?")
-2. ▶ EM PRODUÇÃO (Elam 14 v2 renderizando 24/dez; v1 entregue e elogiado, v2 = cena do cego com mais ação + movimento no vídeo todo): "Dad, if You already know everything, why do I have to pray?" (solidão/ansiedade)
+2. ✅ APROVADO (Elam 14, 25/dez, `entregas/elam14-orar.mp4`): "Dad, if You already know everything, why do I have to pray?" (solidão/ansiedade)
 3. "Dad, if You knew Adam would eat the fruit, why did You put the tree there?" (culpa/autoestima)
 4. "Dad, why did Jesus have to die if You could just forgive?" (culpa/autoestima)
 5. "Dad, why does God allow suffering?" — pergunta exatamente assim (depressão/sofrimento)
