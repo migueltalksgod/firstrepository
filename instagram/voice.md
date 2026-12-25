@@ -134,6 +134,7 @@ Como fazer em todo roteiro (junto com todas as outras regras e o nosso padrão):
 Tirado APENAS da leitura dos 22 roteiros de referência de outro canal (500 mil a 3 milhões de views cada). Nada aqui é
 regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada conversa usa o que couber nela.
 🔴 NUNCA reaproveitar frases, histórias, personagens, objetos-símbolo ou piadas desses vídeos. Só a essência.
+🔴 (25/dez, esclarecimento do usuário) O objetivo é fazer o vídeo que o Nilo FARIA, num TEMA QUE ELE AINDA NÃO FEZ: estudar os vídeos dele para escrever um vídeo novo no mesmo estilo (pingue-pongue curto, 1ª resposta de 1–5 palavras com graça, humor, informação nova, imagem simples, história bíblica em 3–5 falas, final que volta ao começo). Não reescrever um tema que ele já fez.
 
 1. **Abertura (1ª fala, curta)**: varia. Pode ser a pergunta grande direto ("Pai, por que…?"), um pedido absurdo de
    criança que esconde a dor ("me deixa doente amanhã"), uma pergunta "hipotética" que entrega o próprio erro, uma
