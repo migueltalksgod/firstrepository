@@ -210,6 +210,7 @@ export const GESTOS = {
   el_desanimo: { lx: 0.05, lz: 0.05, le: 0, rx: 0.05, rz: -0.05, re: 0, lean: 0.18, shrug: -0.04 },
   el_cabeca: { lx: -2.5, lz: 0.2, le: 1.9, rx: -2.5, rz: -0.2, re: 1.9, lean: -0.03 },
   el_eu: { ...RETO, rx: -0.75, rz: 0.15, re: 1.9, ry: 1.2 },
+  el_voce: { ...RETO, rx: -1.5, rz: 0.08, re: 0.05, lean: 0.05, soUm: 1 },   // (25/dez) aponta pra pessoa (pra câmera), braço reto pra frente
   el_piscadinha: { ...RETO, rx: -1.2, rz: -0.2, re: 0.9, lean: 0.04 },
   el_coracao: { lx: -0.5, lz: -0.15, le: 1.7, ly: -0.9, rx: -0.5, rz: 0.15, re: 1.7, ry: 0.9, lean: 0.05 },
   // (14/dez) ESPANTO/UAU do Elam: só UM braço sobe (até a altura do peito) e o corpo vai pra TRÁS

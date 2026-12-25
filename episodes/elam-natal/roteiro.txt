@@ -6,6 +6,8 @@ musica_lufs: -19
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
+gorro: sim
+olha_camera: sim
 expressivo: sim
 sem_costas: sim
 expressao_inicial: alegria
@@ -15,10 +17,12 @@ cauda: 3
 # Story de Natal (25/dez/2026): o Elam fala com o pessoal, na ilha com neve, árvore de Natal e presentes
 
 [gesto: el_oi]
+[acao: g_abrir @videos]
 Elam (alegria): Hey! Are you enjoying the videos?
 [gesto: el_coracao]
 Elam (comovido): Thanks for being here with me this year.
+[acao: g_el_voce @you]
 [acao: festa @Merry]
-[gesto: el_vitoria]
+[acao: g_el_vitoria @Merry]
 [camera: frHeroi]
 Elam (alegria): Jesus was born for you. Merry Christmas!

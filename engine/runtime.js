@@ -111,6 +111,10 @@ export async function iniciar(ep, canvas, base) {
           tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.9 });
         } else if (e || f.gesto) tg.push({ t: Math.max(0.001, f.inicio - 0.1), v: gestoE(f.gesto || GESTO_DA_EXPRESSAO[e] || "repouso", f.gesto ? null : e), transicao: 0.5 });
         if (elam && f.gesto) tg.push({ t: f.fim + 0.4, v: gesto("repouso"), transicao: 0.7 }); // gesto marcado: abaixa ao terminar
+        // (25/dez) gestos NO MEIO da fala, no tempo da palavra: [acao: g_<gesto> @Palavra] (ex.: aponta pra pessoa em "you", braços pra cima em "Merry")
+        if (elam) { const gm = Object.entries(marcos).filter(([k, tm]) => k.startsWith("g_") && tm >= f.inicio - 0.05 && tm <= f.fim + 0.05).sort((a, b) => a[1] - b[1]);
+          gm.forEach(([k, tm]) => tg.push({ t: Math.max(0.001, tm - 0.2), v: gesto(k.slice(2)), transicao: 0.4 }));
+          if (gm.length && !f.gesto) tg.push({ t: f.fim + 0.5, v: gesto("repouso"), transicao: 0.7 }); }
         // (24/dez) MODO EXPRESSIVO (expressivo: sim no roteiro): o rosto troca no meio das falas longas, como gente de verdade
         if (window.ELAM_EXPRESSIVO && e && f.fim - f.inicio > 4.0) {
           const VARX = { curioso: ["pensativo", "surpresa"], surpresa: ["curioso", "alegria"], sorriso: ["alegria", "vergonha"], alegria: ["sorriso", "risada"],
@@ -162,11 +166,17 @@ export async function iniciar(ep, canvas, base) {
       const novo = [{ t: 0, v: gesto("repouso") }];
       minhas.forEach((f, j) => {
         const g = f.gesto || (j === minhas.findIndex((x) => /\?/.test(x.texto || "")) ? "el_pergunta" : null);
-        if (!g) return;
-        const t0 = f.inicio + Math.min(0.35, (f.fim - f.inicio) * 0.15);
-        // (24/dez, usuário) nada de movimento com menos de ~0,5 s: o braço sobe em 0,75 s e desce em 0,9 s, suave
-        novo.push({ t: t0, v: gestoE(g, null), transicao: 0.75 });
-        novo.push({ t: Math.min(f.fim + 0.3, t0 + 2.2), v: gesto("repouso"), transicao: 0.9 });
+        // (25/dez) + gestos no meio da fala ([acao: g_<gesto> @Palavra]): cada gesto segura até o próximo (ou ~2 s) e depois abaixa
+        const ev = [];
+        if (g) ev.push([f.inicio + Math.min(0.35, (f.fim - f.inicio) * 0.15), g]);
+        Object.entries(marcos).filter(([k, tm]) => k.startsWith("g_") && tm >= f.inicio - 0.05 && tm <= f.fim + 0.05).forEach(([k, tm]) => ev.push([Math.max(0.001, tm - 0.25), k.slice(2)]));
+        ev.sort((a, b) => a[0] - b[0]);
+        ev.forEach(([t0, gg], k) => {
+          // (24/dez, usuário) nada de movimento com menos de ~0,5 s: o braço sobe em 0,75 s e desce em 0,9 s, suave
+          novo.push({ t: t0, v: gestoE(gg, null), transicao: k ? 0.5 : 0.75 });
+          const prox = ev[k + 1]?.[0];
+          if (prox == null || prox - t0 > 2.4) novo.push({ t: Math.min(f.fim + 0.5, t0 + 2.2), v: gesto("repouso"), transicao: 0.9 });
+        });
       });
       tg.length = 0; tg.push(...novo);
       te.forEach((k) => { k.transicao = 0.12; });   // troca rápida, mas sem "pulo" de 1 quadro
@@ -370,6 +380,11 @@ export async function iniciar(ep, canvas, base) {
           pitch: w * m.pitchLuz * k * 0.75 + nw * o.pitch + Math.sin(t * 0.29 + 1) * 0.025,
           ex: o.ex + vai * 0.12, ey: o.ey, mao: o.mao,
         };
+        // (25/dez) story de Natal: o Elam olha DIRETO pra pessoa (pra lente), com um leve balanço vivo
+        if (window.ELAM_OLHA_CAMERA) { const cab = ator.ancoras?.cabeca ? ator.ancoras.cabeca() : ator.root.position.clone().add(new THREE.Vector3(0, 2.4, 0));
+          const d = camera.position.clone().sub(cab), ry = ator.root.rotation.y;
+          const yw = Math.atan2(d.x, d.z) - ry, pt = -Math.atan2(d.y, Math.hypot(d.x, d.z));
+          olhar = { yaw: Math.max(-0.6, Math.min(0.6, yw)) + Math.sin(t * 0.9) * 0.04, pitch: Math.max(-0.5, Math.min(0.4, pt)) + Math.sin(t * 0.7 + 1) * 0.03, ex: 0, ey: 0, mao: o.mao }; }
         if (window.ELAM_MOV) {
           // ELAM (12/dez/2026): quando ELE fala, levanta a cabeça meio de lado e olha para o lado (sem esticar o pescoço);
           // quando Deus responde, a cabeça fica parada (não vira para lugar nenhum) — ele só reage e ouve com atenção.
