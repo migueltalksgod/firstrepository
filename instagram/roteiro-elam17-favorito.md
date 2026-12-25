@@ -1,7 +1,7 @@
 # Elam 17 — "Dad, do You have a favorite?" (escrito livre, a partir da análise dos vídeos do Nilo + campeão do Miguel)
 
 Gancho na tela: "Does God have a *favorite*?"
-1º segundo (como o Nilo faz): 2 s de um homem antigo escrevendo num pergaminho, à luz de lamparina, "…o discípulo que Jesus amava", e corte seco pro Elam.
+1º segundo (regra: tem que prometer que vem mais): o Elam já em AÇÃO, tentando colocar o desenho dele por cima do troféu da irmã; o troféu cai com barulho (CLANG) e ele congela. Já é tensão + humor + pergunta.
 Lugar: cozinha, na frente da GELADEIRA (o troféu da irmã em cima; o desenho dele embaixo do ímã de pizza).
 Frase-recado: "Who's My favorite? Whoever's talking to Me right now."
 Informação nova: o apóstolo João nunca escreve o próprio nome no evangelho dele; se chama de "o discípulo que Jesus amava".
@@ -10,9 +10,10 @@ Dor: autoestima / comparação (irmão, colega, "Deus abençoa mais os outros").
 
 ## Roteiro (PT)
 
+*(1º quadro: o Elam na ponta dos pés tentando passar o desenho dele pra cima do troféu da irmã na geladeira. O troféu balança e cai: CLANG. Ele congela, segurando o troféu.)*
 **Elam:** Pai, o Senhor tem filho favorito?
 **Deus:** Tenho.
-**Elam:** Eu sabia. É a Grace, né?
+**Elam:** *(devolvendo o troféu rápido pro lugar)* Eu sabia. É a Grace, né?
 **Deus:** Por que seria a Grace?
 **Elam:** Ela ganhou o troféu de leitura. Foi direto pra geladeira. Meu desenho tá lá desde março… embaixo do ímã de pizza.
 **Deus:** *(risinho)* Eu vi. O ímã tá segurando firme.

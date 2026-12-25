@@ -1,7 +1,7 @@
 # Elam 18 — "Dad, do You ever sleep?" (tema novo, no estilo dos vídeos do Nilo)
 
 Gancho na tela: "Does God ever *sleep*?"
-1º segundo: 2 s de um barco numa tempestade à noite; no fundo do barco, alguém dormindo tranquilo com a cabeça num travesseiro. Corte seco pro Elam.
+1º segundo (regra: tem que prometer que vem mais): 1,5 s de um barco numa tempestade, ondas batendo, gente gritando, e no fundo alguém DORMINDO num travesseiro (pergunta na cabeça: "como ele dorme?"), com o gancho já na tela. Corte seco pro quarto escuro com a lanterna varrendo as paredes e um rangido na porta: já é ação e tensão.
 Lugar: o quarto do Elam, de madrugada, luz apagada; ele embaixo do cobertor com uma lanterna acesa.
 Dor: ansiedade (não conseguir dormir, sentir que precisa vigiar tudo, pensar demais à noite).
 Informação nova: (1) a Bíblia diz que Deus não cochila nem dorme (Sl 121:4); (2) no barco, Jesus dormia NUM TRAVESSEIRO, e o
@@ -11,8 +11,11 @@ Frase-recado: "You can sleep. I never do."
 
 ## Roteiro (PT)
 
+*(1º quadro: o gancho já na tela sobre o barco na tempestade; corte seco: quarto escuro, a luz da lanterna varrendo rápido as paredes, a câmera tremendo junto. Um rangido na porta. O Elam aponta a lanterna pra porta, olhos arregalados.)*
 **Elam:** Pai, o Senhor dorme?
 **Deus:** Nunca.
+**Elam:** Ótimo. Então o Senhor fica de olho na porta e eu fico na janela.
+**Deus:** *(risinho)* Combinado.
 **Elam:** Nem um cochilo?
 **Deus:** Nem um bocejo.
 **Elam:** Nem quando a vovó conta a mesma história pela quinta vez?

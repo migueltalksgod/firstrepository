@@ -364,6 +364,11 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   - **Humor curto** a cada ~20 s (retém o meio) e **um mistério plantado cedo** que só se resolve no fim (mantém ≥ 40% na metade).
   - Nada de pedir compartilhamento ou comentário. O motivo nasce do conteúdo.
 
+- 🔴🔴 **O 1º SEGUNDO PRECISA PROMETER QUE TEM MAIS (25/dez, observação do usuário sobre um vídeo de dança que flopou)**: a menina
+  dançava devagar com a câmera parada e "a gente não sabia se tinha mais alguma coisa além daquilo" — por isso todo mundo pulou.
+  Regra: o 1º quadro já mostra AÇÃO acontecendo (movimento, som, algo dando errado ou prestes a dar) + uma TENSÃO/pergunta aberta,
+  para quem chega sentir que algo vai acontecer e querer ver o resto. Nada de abrir com o personagem parado ou um plano bonito sem
+  conflito. Teste: "se a pessoa visse só o 1º segundo, ela saberia que vem mais coisa?"
 - 🔴 **PREMISSA NO 1º SEGUNDO (22/dez, princípio do usuário tirado de um canal viral de Roblox, fora do nicho)**: o vídeo viraliza
   quando quem chega entende em 1–2 s O QUE vai assistir e tem motivo para querer ver o final ("uma criança se achando a protagonista"
   → quero ver o que acontece). O vídeo dela que NÃO viralizou demorou 6–8 s comentando coisas soltas antes de dizer a premissa.
