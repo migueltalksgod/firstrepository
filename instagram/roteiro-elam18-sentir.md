@@ -13,7 +13,7 @@ Frase-recado: "Many think I arrive when they feel Me. But I was already there."
 sem entender o que os outros estão sentindo. Ação + situação que todo mundo reconhece + pergunta aberta. (SEM ronco de barriga.)
 ~240 palavras.
 
-## Roteiro (PT) — v9 (ajustes do usuário, 25/dez)
+## Roteiro (PT) — v10 (ajustes do usuário, 25/dez)
 O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho com força: aí a tela fica escura e mostra o "nada" que ele sentiu.
 
 **Elam:** Pai, por que todo mundo aqui tá sentindo o Senhor e eu não sinto nada?
@@ -21,15 +21,15 @@ O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho 
 **Elam:** Ah… a moça do meu lado tá chorando. O pastor também. Aí eu fechei o olho com força… *(tela escura: só o silêncio e o escuro, nada acontece)* e nada.
 **Deus:** Lágrima não é prova, filho. Quem Me tem é quem Me quer. E Eu nunca rejeito um coração que diz sim pra Mim, mesmo sem lágrima nenhuma.
 **Elam:** Mas parece que todo mundo sente alguma coisa, Pai. Menos eu.
-**Deus:** Uma vez, dois homens foram orar no templo. Um ficou bem na frente, de pé, falando bonito de tudo de bom que fazia.
+**Deus:** Uma vez, dois homens foram orar no templo. Um ficou bem na frente, de pé, parecendo o mais santo do templo, falando bonito de tudo de bom que fazia.
 **Elam:** E o outro?
 **Deus:** Ficou lá no fundo. Nem levantou os olhos. Só batia no peito e dizia: "Deus, tem misericórdia de mim, que sou pecador."
 **Elam:** E o Senhor ouviu os dois?
 **Deus:** Ouvi. Mas o do fundo foi o que voltou pra casa perdoado.
 **Elam:** E se eu sentir que não mereço nem chegar perto?
-**Deus:** Um soldado romano disse isso pra Jesus. Disse assim: "Senhor, eu não sou digno de que entres na minha casa. Só diz uma palavra, e o meu servo vai ficar curado." E Jesus disse que nunca tinha visto uma fé tão grande.
+**Deus:** Um soldado romano também achava isso. Pediu pra Jesus curar o servo dele, mas disse que não era digno de receber Jesus em casa. Pediu só uma palavra. E Jesus disse que nunca tinha visto uma fé tão grande.
 **Elam:** Mesmo achando que não merecia?
-**Deus:** Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" olha pra Mim.
+**Deus:** Por isso mesmo. Ele não olhou pra si, olhou pra Jesus. Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" olha pra Mim.
 **Elam:** Então eu posso chegar só assim, sem chorar nem nada?
 **Deus:** Pode. É assim que a maioria dos Meus filhos chega. E Eu nunca fechei a porta pra nenhum.
 
@@ -37,8 +37,7 @@ O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho 
 **Deus:** Quando você ainda tava na barriga da sua mãe, Eu formei o seu coração, as suas mãos, e coloquei vida em você. Você não sentiu nada. E Eu tava ali o tempo todo.
 **Elam:** Então o Senhor tava comigo antes de eu saber que o Senhor existia?
 **Deus:** Antes de você saber, antes de você sentir, antes de você ter nome. Tem muita gente que acha que Eu chego quando ela Me sente. Mas Eu já tava lá antes.
-**Elam:** Então por que eu fico tão incomodado de não sentir nada?
-**Deus:** Porque você quer estar perto de Mim. Ninguém sente falta de quem não ama, filho. Esse incômodo aí… já é o seu coração dizendo sim pra Mim.
+**Deus:** E esse incômodo que você sente por não sentir nada… ninguém sente falta de quem não ama, filho. É o seu coração dizendo sim pra Mim.
 
 
 ## Cenas
