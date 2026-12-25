@@ -585,7 +585,10 @@ gritoW.forEach((w, k) => {
   tweens.push(`tl.to("#gw${k}",{x:"+=6",yoyo:true,repeat:5,duration:0.03},${(w.t + 0.12).toFixed(3)});`);
 });
 if (gancho) {
-  tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:0,scale:0.35,y:-60},{opacity:1,scale:1,y:0,duration:0.5,ease:"back.out(2.6)"},${ganchoIni.toFixed(3)});` : /* (24/dez) o gancho entra com um SALTINHO */ `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
+  // (24/dez, regra do usuário) no ELAM o título-gancho já está na tela no 1º quadro, SEM animação de entrada (sem salto);
+  // gancho_fixo: nao volta à animação antiga; gancho_fixo: sim liga o fixo também fora do Elam
+  const ganchoFixo = /^(sim|s|yes|1|true)$/i.test(String(meta.gancho_fixo || "").trim()) || (/ELAM/i.test(meta.marca || "") && !/^(nao|não|n|no|0|false)$/i.test(String(meta.gancho_fixo || "").trim()));
+  if (!ganchoFixo) tweens.push(/ELAM/i.test(meta.marca || "") ? `tl.fromTo("#gancho .t",{opacity:0,scale:0.35,y:-60},{opacity:1,scale:1,y:0,duration:0.5,ease:"back.out(2.6)"},${ganchoIni.toFixed(3)});` : /* (24/dez) o gancho entra com um SALTINHO */ `tl.fromTo("#gancho .t",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.25,ease:"back.out(2)"},0);`); // Elam: já aparece no 1º quadro
   tweens.push(`tl.to("#gancho .t",{opacity:0,y:-20,duration:0.25,ease:"power2.in"},${(ganchoFimR - 0.27).toFixed(3)});`);
 }
 cenas.slice(1).forEach((c, i) => {
