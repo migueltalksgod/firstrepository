@@ -47,6 +47,8 @@ export const EXPRESSOES = {
   comovido: { bLr: 0.2, bRr: 0.2, bLy: 0.03, bRy: 0.03, smile: 0.55, shine: 1, wide: 0.25 },
   brilho: { bLy: 0.04, bRy: 0.04, smile: 0.4, shine: 1, wide: 0.3 },
   bravo: { bLr: -0.35, bRr: -0.35, bLy: 0.0, bRy: 0.0, smile: -0.45, mouthW: 0.85, eye: 0.9 },
+  // (24/dez) Elam BRAVO de verdade: sobrancelhas bem franzidas e baixas (mandando o Theo sentar)
+  el_bravo: { bLr: -0.62, bRr: -0.62, bLy: -0.035, bRy: -0.035, smile: -0.5, mouthW: 0.7, eye: 0.82 },
   // ---- novas (pedido do usuário: mais gestos de rosto) ----
   desconfiado: { bLy: 0.06, bRy: -0.03, bLr: 0.05, bRr: -0.25, eye: 0.62, eyeR: 0.8, mx: 0.03, smile: -0.12, mouthW: 0.7, ladoSorriso: -0.5 },
   ironico: { bLy: 0.09, bRy: -0.01, bRr: -0.12, smile: 0.5, mx: -0.035, eye: 0.78, mouthW: 0.85, tilt: 0.05, ladoSorriso: 0.9 },
