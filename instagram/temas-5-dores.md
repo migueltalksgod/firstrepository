@@ -12,6 +12,17 @@ tempestade, mar-calmo, buzina, motor-aproxima, pedal, transicao. Sons novos (bip
 no ElevenLabs quando o vídeo precisar.
 
 
+## 📋 FILA "DEUS REFÚGIO" (25/dez, aprovada pelo usuário — produzir um por um, nesta ordem de potencial de views)
+Regra: Deus explica PROPÓSITOS com imagens simples, mas é EXPLÍCITO sobre quem Ele é, onde Ele se coloca no dia da pessoa,
+como ela lida com Ele e como Ele gostaria que ela lidasse. Objetivo: Deus como REFÚGIO SEGURO. + item 11 do filtro (enviado).
+1. ▶ Elam 16 "Is it bad that I only talk to You when something's wrong?" — "I'm not your emergency exit. I'm your home." (`roteiro-elam16-casa.md`)
+2. "Why do I hide from You when I mess up?" — Adão: "I'm not looking for your mistake. I'm looking for you."
+3. "Where do I go when I can't tell anyone?" — Sl 32:7: "You don't have to explain it to Me. I already know, and I'm staying."
+4. "Do I have to fix myself before I come to You?" — leproso: "Come as you are. Fixing you is My job."
+5. "Can I come to You when I'm mad at You?" — Salmos: "Bring it to Me. I can handle you."
+6. "What do You want from me?" — Marta e Maria: "I don't want your performance. I want you."
+7. "Can I be weak in front of You?" — 2Co 12:9: "You don't have to be strong with Me."
+
 ## 📋 FILA NOVA — PERGUNTAS GRANDES DE FÉ (24/dez, escolhidas pelo usuário; estilo do vídeo campeão "If God is love, why does hell exist?")
 Contar cada uma por uma situação concreta do Elam + uma das 5 dores, no formato de CICLOS.
 1. ✅ "God, can people in heaven see us down here?" (luto, avô do Elam) — APROVADO e PUBLICADO 24/dez (Elam 13, `entregas/elam13-vovo.mp4`, 2:09; abertura com o grito "I SEE YOU!" e final "I see you")
