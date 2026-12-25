@@ -310,6 +310,9 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
 ## 🔴🔴 CICLO "CRÍTICA → E EU? → LIÇÃO" (25/dez, regra do usuário, Elam 18)
 Cada parte do vídeo: (1) Deus descreve/critica um comportamento humano SEM acusar ninguém, sempre com "tem gente que…", "quem…",
 "alguém…" (quem assiste se inclui); (2) o Elam faz uma pergunta PESSOAL, pra ele mesmo ("E eu?"); (3) Deus responde com a lição.
+🔴 (25/dez, usuário) DEUS NEM SEMPRE CONCORDA COM A PERGUNTA: Ele já sabe que o Elam não precisa do que pede, então muitas vezes
+responde perguntando o que o Elam QUER ("E o que você queria sentir?"). Usar esse tipo de linguagem.
+O Elam não tira conclusões precipitadas (nada de "então ela tem o Senhor e eu não?" logo de cara); ele mostra o incômodo aos poucos.
 Respostas curtas e envergonhadas do Elam começam com "Ah…" ("Ah… só fome, né") + coçar a cabeça, gota de suor e bochechas vermelhas.
 
 ## 🔴🔴🔴 COMO DEUS EXPLICA — técnica dos vídeos do Nilo (24/dez, regra do usuário, vale para TODOS os vídeos)
