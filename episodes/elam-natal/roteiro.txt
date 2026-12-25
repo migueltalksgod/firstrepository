@@ -1,0 +1,24 @@
+titulo: Merry Christmas from Elam
+idioma: en
+cenario: elam-natal
+musica: assets/musica/musica-natal.mp3
+musica_lufs: -19
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressivo: sim
+sem_costas: sim
+expressao_inicial: alegria
+expressao_final: el_fechados_sorri
+final: MERRY CHRISTMAS
+cauda: 3
+# Story de Natal (25/dez/2026): o Elam fala com o pessoal, na ilha com neve, árvore de Natal e presentes
+
+[gesto: el_oi]
+Elam (alegria): Hey! Are you enjoying the videos?
+[gesto: el_coracao]
+Elam (comovido): Thanks for being here with me this year.
+[acao: festa @Merry]
+[gesto: el_vitoria]
+[camera: frHeroi]
+Elam (alegria): Jesus was born for you. Merry Christmas!

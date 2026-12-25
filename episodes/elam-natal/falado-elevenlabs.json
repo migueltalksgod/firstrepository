@@ -1,0 +1,13 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    }
+  },
+  "fala01": "[excited] [cheerful] Hey! Are you enjoying the videos?",
+  "fala02": "[warmly] [grateful] Thanks for being here with me this year.",
+  "fala03": "[tenderly] Jesus was born for you. [short pause] [joyfully] Merry Christmas!"
+}

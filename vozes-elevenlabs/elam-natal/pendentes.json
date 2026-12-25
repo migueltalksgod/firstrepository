@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[excited] [cheerful] Hey! Are you enjoying the videos?",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-natal/fala01.mp3",
+    "assinatura": "{\"texto\":\"[excited] [cheerful] Hey! Are you enjoying the videos?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "miguel",
+    "texto": "[warmly] [grateful] Thanks for being here with me this year.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-natal/fala02.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [grateful] Thanks for being here with me this year.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala03",
+    "personagem": "miguel",
+    "texto": "[tenderly] Jesus was born for you. [short pause] [joyfully] Merry Christmas!",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-natal/fala03.mp3",
+    "assinatura": "{\"texto\":\"[tenderly] Jesus was born for you. [short pause] [joyfully] Merry Christmas!\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  }
+]
