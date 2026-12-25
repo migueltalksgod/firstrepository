@@ -9,19 +9,17 @@ parado no louvor sem sentir nada enquanto todo mundo chorava, e quase ninguém f
 Informação nova / história bíblica: o fariseu e o publicano (Lc 18:9-14) — o que só batia no peito e pedia misericórdia foi o que voltou perdoado.
 Imagem simples + informação nova: a Terra gira a ~1.670 km/h no equador (mais de 1.600 km/h) e ninguém sente; Deus sustenta tudo (Hb 1:3). Lição das fontes em inglês: a presença de Deus é um FATO; senti-la é uma percepção (Rick Warren: "He'd rather you trust His presence than feel His presence"; Ligonier: "feeling that God is absent doesn't mean He is").
 Frase-recado: "You don't feel the Earth spin, and it never stopped. You don't feel Me holding you, and I never let go."
-1º segundo: louvor na igreja, todo mundo de mãos levantadas, a senhora do lado chorando; o Elam olha em volta, aperta os olhos com
-força tentando sentir alguma coisa… e a barriga ronca (som). Ação + situação que todo mundo reconhece + pergunta aberta.
+1º segundo: louvor na igreja, todo mundo de mãos levantadas, a senhora do lado chorando; o Elam aperta os olhos com força tentando
+sentir alguma coisa, abre um olho pra espiar os outros. Ação + situação que todo mundo reconhece + pergunta aberta. (SEM ronco de barriga.)
 ~240 palavras.
 
-## Roteiro (PT) — v3 (ajustes do usuário, 25/dez)
-Estrutura de cada ciclo: Deus descreve/critica um comportamento humano SEM acusar ninguém ("tem gente que…", "quem…", para quem assiste
-se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com a lição.
+## Roteiro (PT) — v6 (sem a fome; direto na explicação)
+Estrutura de cada ciclo: Deus descreve/critica um comportamento humano SEM acusar ninguém ("tem gente que…", "quem…") → o Elam
+faz uma pergunta pessoal ("E eu?") → Deus responde com a lição.
 
 **Elam:** Pai, por que todo mundo aqui tá sentindo o Senhor e eu não sinto nada?
 **Deus:** Nada mesmo?
-**Elam:** Ah… só fome, né. *(coça a cabeça; gota de suor; bochechas vermelhas de vergonha; som de coçar)*
-**Deus:** *(risinho)* Eu ouvi. Foi alto.
-**Elam:** A moça do meu lado tá chorando. Então ela tem o Senhor e eu não?
+**Elam:** Nada. A moça do meu lado tá chorando. Eu fechei o olho com força… e nada. Então ela tem o Senhor e eu não?
 
 **Deus:** Tem gente que chora no louvor e sai daqui do mesmo jeito que entrou. E tem gente que não sente nada… e volta no domingo seguinte, porque Me quer. Lágrima não é prova, filho. Quem Me tem é quem Me quer.
 **Elam:** E eu? Eu quero o Senhor… mas não sinto nada. Isso conta?
@@ -44,17 +42,17 @@ se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com 
 **Elam:** E quem segura tudo isso?
 **Deus:** Eu. Tem muita gente que acha que Eu sumi só porque não Me sente… e Eu tô segurando o mundo inteiro debaixo dos pés dela.
 **Elam:** E eu? O Senhor tá me segurando agora?
-**Deus:** Você não sente a Terra girar, e ela nunca parou. Não sente Eu te segurar, e Eu nunca soltei. *(risinho)* Você não precisa Me sentir pra estar nas Minhas mãos.
+**Deus:** Você não sente a Terra girar, e ela nunca parou. Não sente Eu te segurar, e Eu nunca soltei.
 
-**Elam:** *(sorrindo; a barriga ronca de novo)* Pai… agora posso ir comer?
-**Deus:** *(risinho)* Pode. Mas segura firme no biscoito… o mundo tá girando.
+**Elam:** *(solta o banco, devagar, e sorri)* Então eu posso só ficar aqui… mesmo sem sentir nada?
+**Deus:** Pode, filho. Eu tô aqui do mesmo jeito. Você não precisa Me sentir pra estar nas Minhas mãos.
 
 ## Cenas
 - Abertura: louvor na igreja (luzes quentes, banda pequena, pessoas de mãos levantadas); a senhora do lado com lágrimas; o Elam aperta
-  os olhos, abre um olho pra espiar, a barriga ronca (som).
+  os olhos, abre um olho pra espiar os outros.
 - Templo antigo (clarão branco, bíblica): na frente, um homem de roupa fina, de pé, braços abertos, falando alto e olhando em volta;
   lá no fundo, perto da parede, outro homem de cabeça baixa batendo no peito. A câmera passa pelo primeiro e para no segundo.
   Depois, o do fundo saindo pela porta do templo, com o rosto aliviado, na luz do fim de tarde.
 - Terra girando: a câmera sai da igreja, sobe pelo céu e mostra a Terra girando no espaço (com o ponto da igreja marcado); volta pro Elam segurando no banco com as duas mãos, olhos arregalados.
 - "Eu nunca soltei": mãos de luz gigantes e suaves por baixo da Terra (só um instante, partículas), corte pro Elam sorrindo.
-- Final: o Elam saindo pelo corredor da igreja até a mesa do lanche, pegando um biscoito, sorrindo e olhando pra cima.
+- Final: o Elam solta o banco, fica de olhos abertos olhando o louvor, tranquilo, e sorri; a câmera sobe devagar até a luz do teto.
