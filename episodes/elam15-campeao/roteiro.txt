@@ -10,7 +10,7 @@ frente: sim
 expressivo: sim
 sem_costas: sim
 expressao_inicial: curioso
-expressao_final: comovido
+expressao_final: el_fechados_sorri
 cauda: 4
 # Elam 15 (24/dez/2026): versão nova do campeão do Miguel; no ônibus escolar, o banco guardado pro Theo
 
@@ -54,4 +54,4 @@ Elam (preocupacao): But Theo has never seen You. How is he going to believe?
 Deus: Theo has never seen My face. But he sees yours, son.
 [cena: elam-onibus-final]
 [acao: rostoDeus @you're]
-Deus: His place with Me has been saved since before he was born. And until he gets there… you're My face for him. {Elam: comovido}
+Deus: His place with Me has been saved since before he was born. And until he gets there… you're My face for him.
