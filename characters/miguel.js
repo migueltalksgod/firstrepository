@@ -430,7 +430,8 @@ export function construir(THREE, kit) {
     const gorro = new THREE.Group(); gorro.position.set(0, HH + 0.1, -0.02); cabeca.add(gorro);
     const branco = new THREE.MeshStandardMaterial({ color: 0xf6f3ee, roughness: 1 }), verm = new THREE.MeshStandardMaterial({ color: 0xd8262e, roughness: 0.75 });
     const faixa = box(HW + 0.16, 0.22, HD + 0.16, 0xf6f3ee, { material: branco, radius: 0.1 }); gorro.add(faixa);
-    const corpoG = new THREE.Group(); corpoG.position.set(0, 0.08, 0); corpoG.rotation.set(-0.55, 0, 0.25); gorro.add(corpoG);
+    const copa = box(HW + 0.1, 0.5, HD + 0.1, 0xd8262e, { material: verm, radius: 0.2 }); copa.position.y = 0.3; gorro.add(copa);   // (25/dez) copa vermelha fechando o topo da cabeça (o cabelo não aparece por cima)
+    const corpoG = new THREE.Group(); corpoG.position.set(0, 0.42, -0.05); corpoG.rotation.set(-0.6, 0, 0.25); gorro.add(corpoG);
     const cone = new THREE.Mesh(new THREE.ConeGeometry(0.6, 1.05, 28), verm); cone.position.y = 0.5; cone.castShadow = true; corpoG.add(cone);
     const pom = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 12), branco); pom.position.y = 1.05; corpoG.add(pom);
   }
