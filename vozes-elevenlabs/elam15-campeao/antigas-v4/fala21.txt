@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] Theo has never seen My face. But he sees yours, son.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
