@@ -1,0 +1,1 @@
+{"texto":"[a little sad] [honestly] But it looks like everyone feels something, Dad. Except me.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

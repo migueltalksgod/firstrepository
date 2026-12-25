@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] [clear, full voice] When you were still in your mother's womb, I formed your heart, your hands… and I put life in you. [calmly] You didn't feel a thing. [with gentle, confident strength] And I was there the whole time.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

@@ -1,0 +1,1 @@
+{"texto":"[curious] [thoughtful] But how will I know You're here, if I can't feel You?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,36 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    },
+    "deus": {
+      "estabilidade": 0.55,
+      "similaridade": 0.9,
+      "voice_id": "GCgFky6Q3DxI6fjURGvx"
+    }
+  },
+  "fala01": "[curious] [confused] Dad, why does everyone here feel You… and I don't feel anything?",
+  "fala02": "[warmly] [like a merciful, loving father] [clear, full voice] And what did you want to feel?",
+  "fala03": "[hesitant] [a little sad] Ah… the lady next to me is crying. The pastor too. So I closed my eyes really tight… [pause] and nothing.",
+  "fala04": "[warmly] [like a merciful, loving father] [clear, full voice] Tears aren't proof, son. [with gentle, confident strength] The ones who have Me are the ones who want Me. [tenderly] And I never turn away a heart that says yes to Me, even without a single tear.",
+  "fala05": "[a little sad] [honestly] But it looks like everyone feels something, Dad. Except me.",
+  "fala06": "[warmly] [clear, full voice] Once, two men went to pray in the temple. One stood right at the front and talked about all the good things he did.",
+  "fala07": "[curious] And the other one?",
+  "fala08": "[warmly] [clear, full voice] The other one stayed way in the back. He wouldn't even lift his eyes. He just beat his chest and said, \"God, be merciful to me, a sinner.\"",
+  "fala09": "[curious] [respectfully] And did You hear them both?",
+  "fala10": "[warmly] [with gentle, confident strength] [clear, full voice] I did. But the one in the back was the one who went home forgiven.",
+  "fala11": "[worried] [hesitant] What if I feel like I don't even deserve to come close?",
+  "fala12": "[warmly] [clear, full voice] A Roman soldier said the same thing when Jesus was on His way to his house to heal his servant. He said, \"Lord, I am not worthy that thou shouldest come into my house: but speak the word only, and my servant shall be healed.\" [with gentle, confident strength] And Jesus said He had never seen such great faith.",
+  "fala13": "[surprised] [curious] Even though he thought he didn't deserve it?",
+  "fala14": "[warmly] [with gentle, confident strength] [clear, full voice] That's exactly why. He didn't look at himself. He looked at Jesus. [calmly] [reassuring] Whoever thinks they need a lot of emotion to come close to Me is looking at themselves. Whoever comes saying \"I need You\" is looking at Me.",
+  "fala15": "[thoughtful] [hopeful] So I can come just like this… without crying or anything?",
+  "fala16": "[warmly] [like a merciful, loving father] [clear, full voice] You can. That's how most of My children come. [with gentle, confident strength] And I've never shut the door on any of them.",
+  "fala17": "[curious] [thoughtful] But how will I know You're here, if I can't feel You?",
+  "fala18": "[tenderly] [like a merciful, loving father] [clear, full voice] When you were still in your mother's womb, I formed your heart, your hands… and I put life in you. [calmly] You didn't feel a thing. [with gentle, confident strength] And I was there the whole time.",
+  "fala19": "[amazed] [moved] So You were with me… before I even knew You existed?",
+  "fala20": "[warmly] [with gentle, confident strength] [clear, full voice] Before you knew, before you felt, before you even had a name. [calmly] A lot of people think I show up when they feel Me. [tenderly] But I was already there.",
+  "fala21": "[warmly] [with gentle, confident strength] [clear, full voice] Feelings come and go, son. I don't. [short pause] I AM."
+}

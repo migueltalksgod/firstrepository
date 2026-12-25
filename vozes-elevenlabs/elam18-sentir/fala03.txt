@@ -1,0 +1,1 @@
+{"texto":"[hesitant] [a little sad] Ah… the lady next to me is crying. The pastor too. So I closed my eyes really tight… [pause] and nothing.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

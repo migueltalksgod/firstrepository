@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] [clear, full voice] Tears aren't proof, son. [with gentle, confident strength] The ones who have Me are the ones who want Me. [tenderly] And I never turn away a heart that says yes to Me, even without a single tear.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

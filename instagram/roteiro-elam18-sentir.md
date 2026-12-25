@@ -27,7 +27,7 @@ O Elam fica de OLHOS ABERTOS o vídeo todo, exceto quando diz que fechou o olho 
 **Elam:** E o Senhor ouviu os dois?
 **Deus:** Ouvi. Mas o do fundo foi o que voltou pra casa perdoado.
 **Elam:** E se eu sentir que não mereço nem chegar perto?
-**Deus:** Um soldado romano pediu pra Jesus curar o servo dele. Jesus disse que ia até a casa dele. E o soldado respondeu: "Senhor, eu não sou digno de que entres debaixo do meu telhado. Mas dize somente uma palavra, e o meu servo será curado." E Jesus disse que nunca tinha visto uma fé tão grande.
+**Deus:** Um soldado romano disse a mesma coisa quando Jesus estava indo até a casa dele para curar o servo. Ele disse: "Senhor, eu não sou digno de que entres em minha casa. Mas dize somente uma palavra, e o meu servo será curado." E Jesus disse que nunca tinha visto uma fé tão grande.
 **Elam:** Mesmo achando que não merecia?
 **Deus:** Por isso mesmo. Ele não olhou pra si, olhou pra Jesus. Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" olha pra Mim.
 **Elam:** Então eu posso chegar só assim, sem chorar nem nada?
