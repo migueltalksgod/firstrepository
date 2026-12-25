@@ -1,0 +1,25 @@
+titulo: Hi, I'm Elam
+idioma: en
+cenario: ilha-elam
+musica: assets/musica/musica-tema-suave.mp3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+expressivo: sim
+sem_costas: sim
+olha_camera: sim
+expressao_inicial: alegria
+expressao_final: sorriso
+final: ELAM & GOD
+cauda: 3
+# Vídeo de apresentação para fixar no perfil (25/dez/2026)
+
+[gesto: el_oi]
+Elam (alegria): Hi! I'm Elam.
+[gesto: abrir]
+Elam (sorriso): Here, I talk with God.
+[acao: g_el_voce @you]
+Elam (curioso): I ask Him all the questions you've always wanted to ask, and I get His answers.
+[gesto: el_coracao]
+[acao: g_el_vitoria @One]
+Elam (alegria): I hope I can help you. One video every day!

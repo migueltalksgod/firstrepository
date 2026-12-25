@@ -1,0 +1,14 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    }
+  },
+  "fala01": "[cheerful] Hi! I'm Elam.",
+  "fala02": "[warmly] Here, I talk with God.",
+  "fala03": "[curious] [warmly] I ask Him all the questions you've always wanted to ask... and I get His answers.",
+  "fala04": "[sincerely] I hope I can help you. [excited] One video every day!"
+}

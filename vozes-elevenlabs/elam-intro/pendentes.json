@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[cheerful] Hi! I'm Eelaam.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-intro/fala01.mp3",
+    "assinatura": "{\"texto\":\"[cheerful] Hi! I'm Eelaam.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "miguel",
+    "texto": "[warmly] Here, I talk with God.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-intro/fala02.mp3",
+    "assinatura": "{\"texto\":\"[warmly] Here, I talk with God.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala03",
+    "personagem": "miguel",
+    "texto": "[curious] [warmly] I ask Him all the questions you've always wanted to ask... and I get His answers.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-intro/fala03.mp3",
+    "assinatura": "{\"texto\":\"[curious] [warmly] I ask Him all the questions you've always wanted to ask... and I get His answers.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala04",
+    "personagem": "miguel",
+    "texto": "[sincerely] I hope I can help you. [excited] One video every day!",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-intro/fala04.mp3",
+    "assinatura": "{\"texto\":\"[sincerely] I hope I can help you. [excited] One video every day!\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  }
+]
