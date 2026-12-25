@@ -307,6 +307,11 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
 - Frase final que convida a voltar no vídeo (salvar): "sempre que a sua cabeça te puxar de volta praquele dia… volta pra esta conversa. Eu te digo tudo de novo."
 - Na cena, objetos de cena escondem o que não pode aparecer (ex.: carrinho de bandejas na frente das pernas do Elam no plano de lado).
 
+## 🔴🔴 CICLO "CRÍTICA → E EU? → LIÇÃO" (25/dez, regra do usuário, Elam 18)
+Cada parte do vídeo: (1) Deus descreve/critica um comportamento humano SEM acusar ninguém, sempre com "tem gente que…", "quem…",
+"alguém…" (quem assiste se inclui); (2) o Elam faz uma pergunta PESSOAL, pra ele mesmo ("E eu?"); (3) Deus responde com a lição.
+Respostas curtas e envergonhadas do Elam começam com "Ah…" ("Ah… só fome, né") + coçar a cabeça, gota de suor e bochechas vermelhas.
+
 ## 🔴🔴🔴 COMO DEUS EXPLICA — técnica dos vídeos do Nilo (24/dez, regra do usuário, vale para TODOS os vídeos)
 Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e repetida nos outros:
 1. Deus mostra que JÁ SABE, com um detalhe concreto do dia da criança ("a feira é amanhã", "o caderno tem o nome dela em todas as páginas").

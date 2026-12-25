@@ -30,6 +30,8 @@ se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com 
 **Deus:** Ficou lá no fundo. Nem levantou os olhos. Só batia no peito e dizia: "Deus, tem misericórdia de mim, que sou pecador."
 **Elam:** E qual dos dois o Senhor ouviu?
 **Deus:** O do fundo. Foi ele que voltou pra casa perdoado.
+**Elam:** E se eu sentir que não mereço nem chegar perto?
+**Deus:** Um soldado romano disse pra Jesus: "Senhor, eu não sou digno de que entres na minha casa. Só diz uma palavra." E Jesus disse que nunca tinha visto uma fé tão grande.
 
 **Deus:** Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" tá olhando pra Mim.
 **Elam:** Então eu posso chegar só assim, sem chorar nem nada?
