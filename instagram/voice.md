@@ -88,6 +88,14 @@ Fluxo de ROTEIRO (23/dez, regra do usuário): mostrar o roteiro SÓ EM PORTUGUÊ
 
 10. **CONTEXTO BEM AMPLO (23/dez, regra do usuário)**: o contexto tem que ser do DIA A DIA do público (EUA, 18–40 anos), algo que qualquer pessoa vive amanhã (ex.: deitar no fim de um dia normal e pegar o celular). Evitar situações específicas (aniversário, medalha, igreja, festa) que só parte do público vive.
 
+11. **FEITO PARA SER ENVIADO (25/dez, regra do usuário)**: todo vídeo nasce com os 2 motivos de compartilhamento dos EUA:
+    (a) **"vou mandar para fulano porque o vídeo diz por mim o que eu não consigo dizer"** → um DESTINATÁRIO óbvio (quem está de luto,
+    a amiga que sumiu, quem tem medo de decidir) e uma FRASE-RECADO final de Deus, curta e completa sozinha ("isso é pra você");
+    (b) **"vou mandar porque eu nunca tinha visto Deus assim"** → INFORMAÇÃO NOVA: o vídeo revela algo que muita gente não sabe sobre
+    QUEM DEUS É no dia a dia da pessoa e QUEM A PESSOA É PARA DEUS (como Ele a vê), com base bíblica concreta (ex.: Deus canta sobre
+    você — Sf 3:17; a 1ª coisa que Jesus fez depois da negação de Pedro foi fazer café da manhã pra ele — Jo 21). Os dois juntos =
+    resposta + direção + informação. Comentários vêm de "sou eu", de nomes de quem a pessoa perdeu/ama e de marcar alguém.
+
 Formato para PROPOR temas: tabela com dor · 1ª fala do Elam · imagem-símbolo · por que vão comentar (com dado/fonte) + top 3.
 
 ## TOM DE VOZ DE DEUS (19/dez/2026 — regra fixa do usuário)
