@@ -341,23 +341,34 @@ export function theoBebe(THREE, kit) {
   const sol = new THREE.DirectionalLight(0xffe0b0, 2.2); sol.position.set(5, 7, 3); root.add(sol);
   const raio = new THREE.PointLight(0xffe8c0, 3.0, 9, 1.3); raio.position.set(1.0, 3.4, 1.6); root.add(raio);
   const mae = criar(THREE, kit, "maeTheo"); mae.root.position.set(-0.6, 0.95, -2.5); root.add(mae.root);
-  const bebe = new THREE.Group(); root.add(bebe);
-  bebe.add(em(bola(0.55, 0.42, 0.42, 0xfff2f8), 0, 0, 0)); bebe.add(em(bola(0.3, 0.3, 0.3, 0x8a5a3a), 0.38, 0.12, 0.05));
+  // (25/dez, usuário) o Theo BEBÊ de verdade: o rosto do Theo menor, cabelo curtinho, mesma cor de pele, no colo da mãe
+  const bebe = criar(THREE, kit, "theoBebe"); root.add(bebe.root); bebe.root.scale.multiplyScalar(0.62);   // bem menor que a mãe
+  const manta = em(bola(0.42, 0.22, 0.34, 0xbfe0f8), 0, 0, 0); root.add(manta);   // mantinha azul no colo
   const brilhos = []; for (let i = 0; i < 18; i++) { const b = em(bola(0.04, 0.04, 0.04, 0xfff0b0, { emissive: 0xffe080, emissiveIntensity: 1.5 }), 0, 0, 0); root.add(b); brilhos.push(b); }
+  const caixa = new THREE.Box3(), cab = v3(0, 0, 0);
   let C0 = { inicio: 0, fim: 6 };
   function atualizar(t, { inicio } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
-    const nin = Math.sin(t * 2.2) * 0.12;
-    mae.pose(t, { sentado: true, lean: 0.05, bracos: { lx: -0.8, lz: -0.35, le: 1.1, rx: -0.8, rz: 0.35, re: 1.1 }, cabeca: { yaw: 0, pitch: 0.22 }, expr: { smile: 1 } });
+    const tt = t - C0.inicio, nin = Math.sin(t * 2.0) * 0.06;
+    mae.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.45, lz: -0.25, le: 1.0, rx: -0.45, rz: 0.25, re: 1.0 }, cabeca: { yaw: 0.05 * Math.sin(t * 0.8), pitch: 0.45 }, expr: { smile: 1 } });
     mae.root.updateMatrixWorld(true);
     const bE = mae.bracos.find((b) => b.lado === 1), bD = mae.bracos.find((b) => b.lado === -1);
-    const m = bE.segura.getWorldPosition(v3(0, 0, 0)).add(bD.segura.getWorldPosition(v3(0, 0, 0))).multiplyScalar(0.5);
-    bebe.position.copy(root.worldToLocal(m)).add(v3(0, 0.12, 0.05)); bebe.rotation.z = nin;
-    brilhos.forEach((b, i) => { const a = t * 0.6 + i * 0.35; b.position.set(bebe.position.x + Math.cos(a) * (0.9 + (i % 3) * 0.2), bebe.position.y + 0.3 + Math.sin(t * 1.3 + i) * 0.35, bebe.position.z + Math.sin(a) * 0.6); });
+    const m = root.worldToLocal(bE.segura.getWorldPosition(v3(0, 0, 0)).add(bD.segura.getWorldPosition(v3(0, 0, 0))).multiplyScalar(0.5));
+    // sentadinho no colo, de frente, balançando de leve (a mãe nina)
+    bebe.root.position.copy(m).add(v3(0, -0.95, 0.5)); bebe.root.rotation.set(0, 0.15 * Math.sin(t * 0.7), nin);
+    const olhaMae = Math.max(0, Math.sin(tt * 0.9 - 1.2));   // de vez em quando olha pra cima, pra mãe
+    const tchau = Math.max(0, Math.sin(tt * 3.2)) * (tt > 1.5 ? 1 : 0);
+    bebe.pose(t, { sentado: true, bracos: { lx: -0.6 - 0.9 * tchau, lz: 0.35, le: 0.9, rx: -0.5, rz: -0.3, re: 1.0 }, cabeca: { yaw: 0.15 * Math.sin(t * 1.1), pitch: -0.35 * olhaMae + 0.05 }, expr: { smile: 0.7 + 0.3 * tchau, aberta: 0.35 * tchau } });
+    manta.position.copy(bebe.root.position).add(v3(0, 0.02, 0.05));
+    bebe.root.updateMatrixWorld(true); caixa.setFromObject(bebe.root); caixa.getCenter(cab); cab.y = caixa.max.y - (caixa.max.y - caixa.min.y) * 0.28;
+    brilhos.forEach((b, i) => { const a = t * 0.6 + i * 0.35; b.position.set(cab.x + Math.cos(a) * (0.7 + (i % 3) * 0.2), cab.y + Math.sin(t * 1.3 + i) * 0.35, cab.z + Math.sin(a) * 0.5); });
     return { miguel: { visivel: false } };
   }
-  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [
-    { inicio, fim, fn: (tt, u) => ({ pos: v3(0.4 - 0.3 * u, 2.4, 7.0 - 1.4 * u), alvo: v3(-0.6, 2.1, -2.3), fov: 44 }) } ]; }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; const d = fim - inicio, T = inicio + d * 0.45; return [
+    // 1) a mãe com ele no colo
+    { inicio, fim: T, fn: (tt, u) => ({ pos: v3(0.6 - 0.4 * u, 2.6, 7.4 - 1.0 * u), alvo: v3(-0.6, 2.0, -2.3), fov: 44 }) },
+    // 2) perto do rostinho dele, ainda no colo da mãe
+    { inicio: T, fim, fn: (tt, u) => ({ pos: v3(cab.x + 0.5 - 0.3 * u, cab.y + 0.4, cab.z + 4.4 - 0.7 * u), alvo: v3(cab.x, cab.y + 0.15, cab.z), fov: 42 }) } ]; }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf6ead8, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
 
