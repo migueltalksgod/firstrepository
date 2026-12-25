@@ -72,8 +72,10 @@ export function construir(THREE, kit) {
       bg.attributes.position.needsUpdate = true; } else brilhos.material.opacity = 0;
     // comentários: um a cada 0,45 s, com "pulinho"; sobem devagar e somem juntos ~5 s depois
     const C = m.comentarios ?? 1e9;
+    if (typeof window !== 'undefined') window.__dbgCards = { t, C, keys: Object.keys(m).join(',') };
     cards.forEach((c, i) => { const t0 = C + i * 0.45, u = t - t0;
-      const vida = 2.55 - i * 0.4;   // todos somem juntos antes da próxima fala if (u < 0 || u > vida) { c.sp.visible = false; return; }
+      const vida = 2.55 - i * 0.4;   // todos somem juntos antes da próxima fala
+      if (u < 0 || u > vida) { c.sp.visible = false; return; }
       c.sp.visible = true; const pop = u < 0.35 ? Math.sin((u / 0.35) * Math.PI * 0.5) * (1 + 0.25 * Math.sin((u / 0.35) * Math.PI)) : 1;
       const sai = 1 - sm(vida - 0.4, vida, u);
       c.sp.material.opacity = Math.min(1, u / 0.15) * sai;
