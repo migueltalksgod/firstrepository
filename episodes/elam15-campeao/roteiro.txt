@@ -3,6 +3,7 @@ idioma: en
 cenario: elam-onibus
 musica: assets/musica/musica-tema-suave.mp3
 gancho: If God is love, why does *hell* exist?
+gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
@@ -52,4 +53,5 @@ Elam (preocupacao): But Theo has never seen You. How is he going to believe?
 [cena: elam-onibus-manha2]
 Deus: Theo has never seen My face. But he sees yours, son.
 [cena: elam-onibus-final]
+[acao: rostoDeus @you're]
 Deus: His place with Me has been saved since before he was born. And until he gets there… you're My face for him. {Elam: comovido}
