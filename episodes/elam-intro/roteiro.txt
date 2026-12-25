@@ -23,15 +23,15 @@ Elam (alegria): Hi! I'm Elam.
 [acao: luz @answers]
 [som: luz-divina @and]
 [camera: frHeroi]
-Elam (sorriso): Here, I ask God your questions… and God answers.
+Elam (alegria): Here, I ask God your questions… and God answers.
 [gesto: explicar]
 [camera: frRetrato]
-Elam (curioso): Hard questions, funny questions… and the ones we never had the courage to ask out loud.
+Elam (alegria): Hard questions, funny questions… and the ones we never had the courage to ask out loud.
 [acao: comentarios @comments]
 [acao: g_el_voce @Leave]
 [som: pop @comments; pop @comments +0.45; pop @comments +0.9; pop @comments +1.35; pop @comments +1.8]
 [camera: frSimetrico]
-Elam (curioso): Got a question for God? Leave it here in the comments. Maybe I'll ask Him in the next video!
+Elam (alegria): Got a question for God? Leave it here in the comments. Maybe I'll ask Him in the next video!
 [gesto: el_coracao]
 [acao: g_el_vitoria @new]
 [acao: brilho2 @tomorrow]

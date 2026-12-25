@@ -73,7 +73,7 @@ export function construir(THREE, kit) {
     // comentários: um a cada 0,45 s, com "pulinho"; sobem devagar e somem juntos ~5 s depois
     const C = m.comentarios ?? 1e9;
     cards.forEach((c, i) => { const t0 = C + i * 0.45, u = t - t0;
-      const vida = 2.7; if (u < 0 || u > vida) { c.sp.visible = false; return; }
+      const vida = 2.55 - i * 0.4;   // todos somem juntos antes da próxima fala if (u < 0 || u > vida) { c.sp.visible = false; return; }
       c.sp.visible = true; const pop = u < 0.35 ? Math.sin((u / 0.35) * Math.PI * 0.5) * (1 + 0.25 * Math.sin((u / 0.35) * Math.PI)) : 1;
       const sai = 1 - sm(vida - 0.4, vida, u);
       c.sp.material.opacity = Math.min(1, u / 0.15) * sai;
@@ -87,5 +87,16 @@ export function construir(THREE, kit) {
       const pos = new THREE.Vector3(c.sx * hw, (c.sy + 0.02 * c.u) * hh, -d);
       c.sp.position.copy(root.worldToLocal(cam.localToWorld(pos))); c.sp.scale.set(w * c.pop, w * 0.266 * c.pop, 1); });
   }
-  return { ...base, root, atualizar, aposCamera };
+  // pra onde ele olha quando mostra algo (o resto do tempo: na pessoa, na câmera)
+  function olharExtra(t, m = {}) {
+    const L = m.luz ?? 1e9, C = m.comentarios ?? 1e9;
+    const wl = sm(L + 0.1, L + 0.5, t) * (1 - sm(L + 1.6, L + 2.1, t));          // olha pra luz lá em cima
+    if (wl > 0) return { yaw: -0.15, pitch: -0.5, w: wl };
+    const w1 = sm(C + 0.05, C + 0.4, t) * (1 - sm(C + 0.8, C + 1.05, t));        // 1º comentário (esquerda da tela)
+    if (w1 > 0) return { yaw: -0.45, pitch: -0.18, w: w1 };
+    const w2 = sm(C + 0.85, C + 1.15, t) * (1 - sm(C + 1.6, C + 2.0, t));        // 2º (direita), depois volta pra pessoa
+    if (w2 > 0) return { yaw: 0.45, pitch: -0.12, w: w2 };
+    return null;
+  }
+  return { ...base, root, atualizar, aposCamera, olharExtra };
 }

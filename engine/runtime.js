@@ -386,6 +386,8 @@ export async function iniciar(ep, canvas, base) {
           const d = camera.position.clone().sub(cab), ry = ator.root.rotation.y;
           const yw = Math.atan2(d.x, d.z) - ry, pt = -Math.atan2(d.y, Math.hypot(d.x, d.z));
           olhar = { yaw: Math.max(-0.6, Math.min(0.6, yw)) + Math.sin(t * 0.9) * 0.04, pitch: Math.max(-0.5, Math.min(0.4, pt)) + Math.sin(t * 0.7 + 1) * 0.03, ex: 0, ey: 0, mao: o.mao }; }
+        // (25/dez) só olha pra outro lugar quando MOSTRA um elemento (a cena diz pra onde e quanto): ex.: os comentários, a luz
+        if (window.ELAM_OLHA_CAMERA && m.cena.olharExtra) { const x = m.cena.olharExtra(t, marcos); if (x && x.w > 0) { olhar.yaw += (x.yaw - olhar.yaw) * x.w; olhar.pitch += (x.pitch - olhar.pitch) * x.w; } }
         if (window.ELAM_MOV) {
           // ELAM (12/dez/2026): quando ELE fala, levanta a cabeça meio de lado e olha para o lado (sem esticar o pescoço);
           // quando Deus responde, a cabeça fica parada (não vira para lugar nenhum) — ele só reage e ouve com atenção.
