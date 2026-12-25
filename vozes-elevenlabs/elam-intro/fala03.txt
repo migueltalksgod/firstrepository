@@ -1,1 +1,1 @@
-{"texto":"[curious] [warmly] I ask Him all the questions you've always wanted to ask... and I get His answers.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[playfully] Hard questions, funny questions... [softer] and the ones we never had the courage to ask out loud.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

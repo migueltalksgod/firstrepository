@@ -1,6 +1,6 @@
 titulo: Hi, I'm Elam
 idioma: en
-cenario: ilha-elam
+cenario: elam-intro-palco
 musica: assets/musica/musica-tema-suave.mp3
 marca: ELAM & GOD
 sem_livros: sim
@@ -12,14 +12,28 @@ expressao_inicial: alegria
 expressao_final: sorriso
 final: ELAM & GOD
 cauda: 3
-# Vídeo de apresentação para fixar no perfil (25/dez/2026)
+# Vídeo de apresentação para fixar no perfil (25/dez/2026, v2: mais completo e dinâmico)
 
 [gesto: el_oi]
+[som: sininhos @Hi]
+[acao: brilho @Hi]
+[camera: frGancho]
 Elam (alegria): Hi! I'm Elam.
 [gesto: abrir]
-Elam (sorriso): Here, I talk with God.
-[acao: g_el_voce @you]
-Elam (curioso): I ask Him all the questions you've always wanted to ask, and I get His answers.
+[acao: luz @answers]
+[som: luz-divina @and]
+[camera: frHeroi]
+Elam (sorriso): Here, I ask God your questions… and God answers.
+[gesto: explicar]
+[camera: frRetrato]
+Elam (curioso): Hard questions, funny questions… and the ones we never had the courage to ask out loud.
+[acao: comentarios @comments]
+[acao: g_el_voce @Leave]
+[som: pop @comments; pop @comments +0.45; pop @comments +0.9; pop @comments +1.35; pop @comments +1.8]
+[camera: frSimetrico]
+Elam (curioso): Got a question for God? Leave it here in the comments. Maybe I'll ask Him in the next video!
 [gesto: el_coracao]
-[acao: g_el_vitoria @One]
-Elam (alegria): I hope I can help you. One video every day!
+[acao: g_el_vitoria @new]
+[acao: brilho2 @tomorrow]
+[som: sininhos @tomorrow]
+Elam (alegria): I hope I can help you. A new video every day. See you tomorrow!

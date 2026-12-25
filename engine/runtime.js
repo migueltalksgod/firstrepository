@@ -28,6 +28,7 @@ export async function iniciar(ep, canvas, base) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   const camera = new THREE.PerspectiveCamera(40, W / H, 0.05, 1000);
+  if (typeof window !== "undefined") window.__CAMERA = camera;   // (25/dez) cenas podem pôr elementos de tela (ex.: balões de comentário) presos à câmera
 
   const falas = ep.falas;
   const marcos = ep.marcos || {};
@@ -523,6 +524,8 @@ export async function iniciar(ep, canvas, base) {
     camera.fov = c.fov;
     camera.updateProjectionMatrix();
     camera.lookAt(c.alvo);
+    camera.updateMatrixWorld();
+    if (m.cena.aposCamera) m.cena.aposCamera(t, camera);   // (25/dez) elementos de tela presos à câmera (ex.: balões de comentário)
 
     renderer.toneMappingExposure = m.exposicao;
     const K = composerDe(m);

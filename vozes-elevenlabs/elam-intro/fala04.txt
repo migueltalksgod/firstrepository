@@ -1,1 +1,1 @@
-{"texto":"[sincerely] I hope I can help you. [excited] One video every day!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[curious] [cheerful] Got a question for God? Leave it here in the comments. Maybe I'll ask Him in the next video!","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

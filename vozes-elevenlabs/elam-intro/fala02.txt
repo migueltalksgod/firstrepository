@@ -1,1 +1,1 @@
-{"texto":"[warmly] Here, I talk with God.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[warmly] [excited] Here, I ask God your questions... and God answers.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
