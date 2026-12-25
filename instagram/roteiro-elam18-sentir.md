@@ -7,8 +7,8 @@ Por que esse tema: em 2026, podcasts e vídeos cristãos discutem a vergonha de 
 sentiria assim"; 46% da Gen Z às vezes duvida que Deus a ama em momentos difíceis (Lifeway 2026). Quase todo cristão já ficou
 parado no louvor sem sentir nada enquanto todo mundo chorava, e quase ninguém fala disso.
 Informação nova / história bíblica: o fariseu e o publicano (Lc 18:9-14) — o que só batia no peito e pedia misericórdia foi o que voltou perdoado.
-Imagem simples: dormir no sofá e acordar na cama, coberto, sem ter sentido ninguém te carregar.
-Frase-recado: "You don't have to feel Me to be in My arms."
+Imagem simples + informação nova: a Terra gira a ~1.670 km/h no equador (mais de 1.600 km/h) e ninguém sente; Deus sustenta tudo (Hb 1:3). Lição das fontes em inglês: a presença de Deus é um FATO; senti-la é uma percepção (Rick Warren: "He'd rather you trust His presence than feel His presence"; Ligonier: "feeling that God is absent doesn't mean He is").
+Frase-recado: "You don't feel the Earth spin, and it never stopped. You don't feel Me holding you, and I never let go."
 1º segundo: louvor na igreja, todo mundo de mãos levantadas, a senhora do lado chorando; o Elam olha em volta, aperta os olhos com
 força tentando sentir alguma coisa… e a barriga ronca (som). Ação + situação que todo mundo reconhece + pergunta aberta.
 ~240 palavras.
@@ -38,16 +38,16 @@ se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com 
 **Deus:** Pode. É assim que a maioria dos Meus filhos chega. E Eu nunca fechei a porta pra nenhum.
 
 **Elam:** Mas como eu vou saber que o Senhor tá aqui, se eu não sinto?
-**Deus:** Ontem você dormiu no sofá e acordou na sua cama, coberto. Você sentiu quando te carregaram?
-**Elam:** Não. Eu tava dormindo.
-**Deus:** Quem te levou?
-**Elam:** A minha mãe.
-**Deus:** Você não sentiu nada. E foi carregado o caminho todo. Tem muita gente assim comigo: acha que tá sozinha… e tá no colo.
-**Elam:** E eu? Eu tô no colo agora?
-**Deus:** Desde que entrou por aquela porta com fome. *(risinho)* Você não precisa Me sentir pra estar no Meu colo.
+**Deus:** Agora mesmo, sentado aí, você tá girando com a Terra a mais de mil e seiscentos quilômetros por hora. Tá sentindo?
+**Elam:** Ah… não. *(olha pro chão, segura no banco)*
+**Deus:** E tá girando. Desde que você nasceu, nem um segundo parado. Você nunca sentiu, e ela nunca parou.
+**Elam:** E quem segura tudo isso?
+**Deus:** Eu. Tem muita gente que acha que Eu sumi só porque não Me sente… e Eu tô segurando o mundo inteiro debaixo dos pés dela.
+**Elam:** E eu? O Senhor tá me segurando agora?
+**Deus:** Você não sente a Terra girar, e ela nunca parou. Não sente Eu te segurar, e Eu nunca soltei. *(risinho)* Você não precisa Me sentir pra estar nas Minhas mãos.
 
 **Elam:** *(sorrindo; a barriga ronca de novo)* Pai… agora posso ir comer?
-**Deus:** *(risinho)* Pode. E se dormir no sofá de novo, Eu sei o caminho até a sua cama.
+**Deus:** *(risinho)* Pode. Mas segura firme no biscoito… o mundo tá girando.
 
 ## Cenas
 - Abertura: louvor na igreja (luzes quentes, banda pequena, pessoas de mãos levantadas); a senhora do lado com lágrimas; o Elam aperta
@@ -55,5 +55,6 @@ se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com 
 - Templo antigo (clarão branco, bíblica): na frente, um homem de roupa fina, de pé, braços abertos, falando alto e olhando em volta;
   lá no fundo, perto da parede, outro homem de cabeça baixa batendo no peito. A câmera passa pelo primeiro e para no segundo.
   Depois, o do fundo saindo pela porta do templo, com o rosto aliviado, na luz do fim de tarde.
-- Flashback da noite: o Elam dormindo torto no sofá com a TV ligada; a mãe pega ele no colo, sobe a escada, cobre ele na cama, apaga a luz.
+- Terra girando: a câmera sai da igreja, sobe pelo céu e mostra a Terra girando no espaço (com o ponto da igreja marcado); volta pro Elam segurando no banco com as duas mãos, olhos arregalados.
+- "Eu nunca soltei": mãos de luz gigantes e suaves por baixo da Terra (só um instante, partículas), corte pro Elam sorrindo.
 - Final: o Elam saindo pelo corredor da igreja até a mesa do lanche, pegando um biscoito, sorrindo e olhando pra cima.
