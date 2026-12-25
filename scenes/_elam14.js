@@ -93,7 +93,9 @@ export function cozinhaNoite(THREE, kit, modo = "telefone") {
       cel.visible = true; celMesa.visible = false;
       // o Elam espia na porta do corredor (em pé, metade do corpo atrás do batente)
       const recua = sm(kit, C0.fim - 1.6, C0.fim - 0.2, t);
-      return { miguel: { visivel: true, pos: v3(-3.85 - 0.8 * recua, ALT_PE, 2.1), rot: [0, 1.15, 0], pose: { pernas: PE(false, t), lean: 0.05, bracos: { lx: -0.9, lz: 0.2, le: 0.4, rx: 0.05, rz: -0.1, re: 0.1 } }, olhar: { yaw: 0.15, pitch: -0.1 } } };
+      // (24/dez) ele ANDA de costas (passos de verdade, não desliza): pernas alternando no sentido contrário + sobe/desce a cada passo
+      const anda = recua > 0.01 && recua < 0.99, fp = (t - (C0.fim - 1.6)) * 1.3;
+      return { miguel: { visivel: true, pos: v3(-3.85 - 1.0 * recua, ALT_PE + (anda ? Math.abs(Math.sin(fp * 4.2)) * 0.05 : 0), 2.1), rot: [0, 1.15, 0], pose: { pernas: PE(anda, -fp), lean: 0.05 - 0.06 * (anda ? 1 : 0), bracos: { lx: -0.9, lz: 0.2, le: 0.4, rx: 0.05, rz: -0.1, re: 0.1 } }, olhar: { yaw: 0.15, pitch: -0.1 } } };
     }
     // "respira": desliga e larga o celular na mesa, encosta, fecha os olhos e respira fundo; a luz quente chega
     const k1 = sm(kit, 0.3, 1.3, tt), k2 = sm(kit, 1.3, 2.4, tt), resp = Math.sin(Math.max(0, tt - 2.4) * 1.3) * 0.5 + 0.5;
