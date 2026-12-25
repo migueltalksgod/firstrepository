@@ -13,39 +13,41 @@ Frase-recado: "You don't feel the Earth spin, and it never stopped. You don't fe
 força tentando sentir alguma coisa… e a barriga ronca (som). Ação + situação que todo mundo reconhece + pergunta aberta.
 ~240 palavras.
 
-## Roteiro (PT) — v5 (mais natural, menos teatral)
-Estrutura de cada ciclo: Deus descreve/critica um comportamento humano SEM acusar ninguém ("tem gente que…", "quem…") → o Elam
-faz uma pergunta pessoal → Deus responde com a lição.
+## Roteiro (PT) — v3 (ajustes do usuário, 25/dez)
+Estrutura de cada ciclo: Deus descreve/critica um comportamento humano SEM acusar ninguém ("tem gente que…", "quem…", para quem assiste
+se incluir) → o Elam faz uma pergunta PESSOAL ("e eu?") → Deus responde com a lição.
 
 **Elam:** Pai, por que todo mundo aqui tá sentindo o Senhor e eu não sinto nada?
-**Deus:** Nada?
-**Elam:** Ah… só fome. *(coça a cabeça; gota de suor; bochechas vermelhas)*
-**Deus:** *(risinho)* É, Eu ouvi.
-**Elam:** A moça do meu lado tá chorando. Ela tem o Senhor e eu não?
+**Deus:** Nada mesmo?
+**Elam:** Ah… só fome, né. *(coça a cabeça; gota de suor; bochechas vermelhas de vergonha; som de coçar)*
+**Deus:** *(risinho)* Eu ouvi. Foi alto.
+**Elam:** A moça do meu lado tá chorando. Então ela tem o Senhor e eu não?
 
-**Deus:** Tem gente que chora no louvor e sai do mesmo jeito que entrou. E tem gente que não sente nada, mas volta todo domingo porque quer ficar perto de Mim. Chorar não mostra quem Me tem, filho.
-**Elam:** Mas eu quero o Senhor. Só não sinto. Isso conta?
-**Deus:** Conta. Uma vez, dois homens foram orar no templo. Um ficou lá na frente, contando tudo de bom que fazia.
+**Deus:** Tem gente que chora no louvor e sai daqui do mesmo jeito que entrou. E tem gente que não sente nada… e volta no domingo seguinte, porque Me quer. Lágrima não é prova, filho. Quem Me tem é quem Me quer.
+**Elam:** E eu? Eu quero o Senhor… mas não sinto nada. Isso conta?
+**Deus:** Conta. Uma vez, dois homens foram orar no templo. Um ficou bem na frente, de pé, falando bonito de tudo de bom que fazia.
 **Elam:** E o outro?
-**Deus:** Ficou no fundo, sem coragem nem de olhar pra cima. Só batia no peito e dizia: "Deus, tem misericórdia de mim, que sou pecador."
-**Elam:** E qual o Senhor ouviu?
+**Deus:** Ficou lá no fundo. Nem levantou os olhos. Só batia no peito e dizia: "Deus, tem misericórdia de mim, que sou pecador."
+**Elam:** E qual dos dois o Senhor ouviu?
 **Deus:** O do fundo. Foi ele que voltou pra casa perdoado.
-**Elam:** Às vezes eu acho que nem mereço chegar perto.
-**Deus:** Um soldado romano disse isso pra Jesus: "Eu não sou digno de que entres na minha casa. Só diz uma palavra." Jesus falou que nunca tinha visto tanta fé.
-**Elam:** Ele achava que não merecia… e tinha a maior fé?
-**Deus:** Pois é. Quem precisa sentir muito pra chegar perto de Mim acaba olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" tá olhando pra Mim.
+**Elam:** E se eu sentir que não mereço nem chegar perto?
+**Deus:** Um soldado romano disse pra Jesus: "Senhor, eu não sou digno de que entres na minha casa. Só diz uma palavra." E Jesus disse que nunca tinha visto uma fé tão grande.
 
-**Elam:** Mas como eu sei que o Senhor tá aqui, se eu não sinto?
-**Deus:** Agora, sentado aí, você tá girando junto com a Terra a mais de mil e seiscentos quilômetros por hora. Tá sentindo?
-**Elam:** Ah… não. *(segura no banco)*
-**Deus:** Mas tá girando. Desde que você nasceu. Nunca parou.
+**Deus:** Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si mesmo. Quem chega dizendo "eu preciso de Ti" tá olhando pra Mim.
+**Elam:** Então eu posso chegar só assim, sem chorar nem nada?
+**Deus:** Pode. É assim que a maioria dos Meus filhos chega. E Eu nunca fechei a porta pra nenhum.
+
+**Elam:** Mas como eu vou saber que o Senhor tá aqui, se eu não sinto?
+**Deus:** Agora mesmo, sentado aí, você tá girando com a Terra a mais de mil e seiscentos quilômetros por hora. Tá sentindo?
+**Elam:** Ah… não. *(olha pro chão, segura no banco)*
+**Deus:** E tá girando. Desde que você nasceu, nem um segundo parado. Você nunca sentiu, e ela nunca parou.
 **Elam:** E quem segura tudo isso?
-**Deus:** Eu. Muita gente acha que Eu sumi só porque não Me sente. Eu continuo segurando tudo.
-**Elam:** Me segurando também?
-**Deus:** Você não sente a Terra girar, e ela nunca parou. Não sente Eu te segurar, e Eu nunca soltei.
+**Deus:** Eu. Tem muita gente que acha que Eu sumi só porque não Me sente… e Eu tô segurando o mundo inteiro debaixo dos pés dela.
+**Elam:** E eu? O Senhor tá me segurando agora?
+**Deus:** Você não sente a Terra girar, e ela nunca parou. Não sente Eu te segurar, e Eu nunca soltei. *(risinho)* Você não precisa Me sentir pra estar nas Minhas mãos.
 
-**Elam:** *(sorri; a barriga ronca de novo)* Pai… posso ir comer agora?
-**Deus:** *(risinho)* Pode. Vai lá.
+**Elam:** *(sorrindo; a barriga ronca de novo)* Pai… agora posso ir comer?
+**Deus:** *(risinho)* Pode. Mas segura firme no biscoito… o mundo tá girando.
 
 ## Cenas
 - Abertura: louvor na igreja (luzes quentes, banda pequena, pessoas de mãos levantadas); a senhora do lado com lágrimas; o Elam aperta
