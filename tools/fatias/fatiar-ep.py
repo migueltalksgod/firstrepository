@@ -23,7 +23,24 @@ def clip(m):
 h = re.sub(r'<div [^>]*class="clip[^"]*"[^>]*>', clip, h)
 h = re.sub(r'(<div id="root"[^>]*data-duration=")[\d.]+(")', lambda m: f'{m.group(1)}{D:.3f}{m.group(2)}', h)
 # gsap: desloca a posição (último número) de cada tween do tl
-h = re.sub(r'(\n\s*tl\.[a-zA-Z]+\(.*,)(-?[\d.]+)\);', lambda m: f'{m.group(1)}{max(0.0, float(m.group(2)) - OFF):.3f});', h)
+# (24/dez) tween que JÁ TERMINOU antes da fatia começar (ex.: o clarão branco da cruz) não pode ser tocado de novo no início
+# da fatia (era isso que fazia o 2º clarão): vira duração ~0 no instante 0 → só aplica o estado final (e a pré-rolagem descarta
+# os 2 primeiros quadros)
+def desloca(m):
+    corpo, pos = m.group(1), float(m.group(2))
+    dm = re.findall(r'duration:([\d.]+)', corpo)
+    dur = float(dm[-1]) if dm else 0.0
+    rp = re.findall(r'repeat:(\d+)', corpo)
+    if rp: dur *= int(rp[-1]) + 1
+    if OFF > 0 and pos < OFF and pos + dur <= OFF + 0.2:   # terminou (ou falta < 0,2 s): só o estado final
+        if dm: corpo = re.sub(r'duration:[\d.]+(?!.*duration:)', 'duration:0.001', corpo)
+        corpo = re.sub(r'repeat:\d+', 'repeat:0', corpo)
+        return f'{corpo}0.000);'
+    if OFF > 0 and pos < OFF and dm:   # começou antes e ainda dura: só o que falta (o GSAP não aceita posição negativa)
+        corpo = re.sub(r'duration:[\d.]+(?!.*duration:)', f'duration:{pos + dur - OFF:.3f}', corpo)
+        return f'{corpo}0.000);'
+    return f'{corpo}{max(0.0, pos - OFF):.3f});'
+h = re.sub(r'(\n\s*tl\.[a-zA-Z]+\(.*,)(-?[\d.]+)\);', desloca, h)
 h = h.replace('motor.render(e.detail.time)', f'motor.render(e.detail.time + {OFF})').replace('motor.render(0);', f'motor.render({OFF});')
 open(dst + "/index.html", "w").write(h)
 print(dst)
