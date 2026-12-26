@@ -394,6 +394,11 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   do pai na mesa enquanto você conta algo, chorar no carro antes de entrar no trabalho, o "tô bem" que não era verdade). Na história do
   Elam esse momento aparece concreto, nos primeiros segundos, do jeito que acontece na vida real (detalhe exato, não genérico).
   Teste antes de escrever: "alguém vai comentar 'isso aconteceu comigo hoje'?".
+- 🔴🔴 **MALÍCIA NA ESCOLHA DO TEMA (26/dez, regra do usuário)**: (a) a IDADE DA DOR tem que bater com o Elam (criança): nada de dor
+  típica de adolescente (ex.: "visualizou e não respondeu", celular/grupo de amigos como drama); a situação é de criança e a dor por
+  trás é de adulto. (b) Temas que a pessoa sente mas tem VERGONHA de mostrar que sente (rejeição, "ninguém fala comigo", carência
+  exposta) ela assiste calada e NÃO curte, NÃO comenta e NÃO compartilha, pra ninguém ver. Preferir temas que a pessoa fica à vontade
+  (ou orgulhosa) de mostrar que se identificou: honra a alguém, consolo a outra pessoa, fé, gratidão, uma dúvida que todo mundo tem.
 - 🔴🔴 **MENSAGEM CLARA (26/dez, regra do usuário)**: no Elam 14 teve comentário de gente que não entendeu a resposta. Todo vídeo = pergunta
   SIMPLES + resposta PROFUNDA e CLARA, sobre uma dor real de milhões. A resposta central cabe numa frase que qualquer um entende de
   primeira; ela aparece dita de forma direta (sem depender de metáfora) e volta no final com as mesmas palavras. Metáfora/história só
