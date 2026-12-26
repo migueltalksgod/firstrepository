@@ -394,6 +394,13 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   do pai na mesa enquanto você conta algo, chorar no carro antes de entrar no trabalho, o "tô bem" que não era verdade). Na história do
   Elam esse momento aparece concreto, nos primeiros segundos, do jeito que acontece na vida real (detalhe exato, não genérico).
   Teste antes de escrever: "alguém vai comentar 'isso aconteceu comigo hoje'?".
+- 🔴🔴🔴 **DNA DO TEMA CAMPEÃO "Se Deus é amor, por que existe o inferno?" (26/dez, deu certo no Nilo, no Miguel e no Elam 15: 4,9% de
+  compartilhamento)**: (1) é a pergunta PROIBIDA que todo mundo já fez e tem medo de fazer em voz alta (crente com vergonha, cético usa
+  como ataque: os dois clicam); (2) o título É o paradoxo no caráter de Deus ("se Ele é X, por que Y?"), em ≤ 8 palavras, com uma
+  palavra quente; (3) o risco é ENORME (eternidade) mas vira pessoal: todo mundo tem um "Theo" que ama e que não crê; (4) a resposta
+  DEFENDE o caráter de Deus e o mostra MELHOR do que a pessoa temia (alívio: "Deus não é cruel"); (5) dá à pessoa algo pra fazer e
+  uma resposta pra dar aos outros ("agora sei o que responder") → compartilha. Fórmula: paradoxo no caráter de Deus + pessoa amada
+  concreta + resposta que mostra Deus melhor + um passo prático.
 - 🔴🔴 **MALÍCIA NA ESCOLHA DO TEMA (26/dez, regra do usuário)**: (a) (corrigido pelo usuário) a IDADE DA DOR é a de um ADULTO: a dor
   do vídeo é uma dor que adultos de 18–35 vivem de verdade; nada de dor típica de adolescente (ex.: "visualizou e não respondeu",
   drama de grupo de amigos/celular). O Elam conta a situação do jeito dele, mas o que dói ali é coisa de adulto. (b) Temas que a pessoa sente mas tem VERGONHA de mostrar que sente (rejeição, "ninguém fala comigo", carência
