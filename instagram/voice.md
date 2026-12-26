@@ -388,6 +388,10 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   10 s, salvamento 2,2% (bom), likes ok, reposts, mas **0 comentários e 0 compartilhamentos** → não sai da bolha.
   Leitura: o tema gera SALVAMENTO (dúvida pra guardar), não ENVIO; quem tem um "Theo" não manda um vídeo de inferno pra ele (soa sermão);
   a frase final era pra quem assiste, não um recado pra outra pessoa.
+- 🔴🔴 **MENSAGEM CLARA (26/dez, regra do usuário)**: no Elam 14 teve comentário de gente que não entendeu a resposta. Todo vídeo = pergunta
+  SIMPLES + resposta PROFUNDA e CLARA, sobre uma dor real de milhões. A resposta central cabe numa frase que qualquer um entende de
+  primeira; ela aparece dita de forma direta (sem depender de metáfora) e volta no final com as mesmas palavras. Metáfora/história só
+  para ilustrar o que já foi dito com clareza. Antes de fechar um roteiro: "se a pessoa só ouvir a última fala, ela sabe a resposta?"
 - 🔴🔴 Regras que saem daqui (26/dez, pedido do usuário: buscar compartilhamento e comentário):
   - **O vídeo tem que ser um RECADO que a pessoa manda pra alguém específico e que essa pessoa vai GOSTAR de receber** (honra,
     consolo, "isso é você"), nunca algo que soe como sermão pra quem recebe. Teste: "eu mandaria isso pra minha mãe/amiga/irmão
