@@ -1,0 +1,1 @@
+{"texto":"[warmly] [clear, full voice] What's left is smoke. It's still in the air… [with gentle, confident strength] but the fire is over.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

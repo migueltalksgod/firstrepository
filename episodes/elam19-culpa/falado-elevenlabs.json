@@ -1,0 +1,43 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    },
+    "deus": {
+      "estabilidade": 0.55,
+      "similaridade": 0.9,
+      "voice_id": "GCgFky6Q3DxI6fjURGvx"
+    }
+  },
+  "fala01": "[sad] [worried] Dad, if You forgive everything… why do I still feel guilty?",
+  "fala02": "[warmly] [like a merciful, loving father] [clear, full voice] The fire's already out, Elam. And the alarm keeps beeping.",
+  "fala03": "[sheepishly] Ah… it's the toast.",
+  "fala04": "[chuckles softly] [warmly] I'm not talking about the toast.",
+  "fala05": "[tenderly] [clear, full voice] You asked Me to forgive you five times today. [with gentle, confident strength] I heard you the first time.",
+  "fala06": "[sad] [hesitant] I said something mean to my mom. That I wanted a different mom. And I slammed the door.",
+  "fala07": "[sad] [honestly] Then I said sorry. She hugged me. But the light in her room stayed on really late.",
+  "fala08": "[warmly] [like a merciful, loving father] [clear, full voice] I saw it. I'll tell you what she was doing in there.",
+  "fala09": "[calmly] [clear, full voice] What you said to your mom was the fire. [tenderly] That tight feeling you have now is the alarm.",
+  "fala10": "[thoughtful] [a little unsure] But if I still feel guilty… was I really forgiven?",
+  "fala11": "[warmly] [like a merciful, loving father] [clear, full voice] The alarm doesn't decide if there's still a fire, son. [with gentle, confident strength] It just makes noise.",
+  "fala12": "[calmly] [reassuring] Guilt was there for one thing: to bring you back. [tenderly] And you came back.",
+  "fala13": "[warmly] [clear, full voice] What's left is smoke. It's still in the air… [with gentle, confident strength] but the fire is over.",
+  "fala14": "[warmly] [clear, full voice] Once, some men brought a man lying on a mat to Jesus. Jesus looked at him and said, \"Son, thy sins be forgiven thee.\"",
+  "fala15": "[curious] And he stayed lying there?",
+  "fala16": "[warmly] [clear, full voice] No. Jesus said, \"Arise,\" and he got up and carried his mat away.",
+  "fala17": "[calmly] [clear, full voice] Some people I forgive… and they stay lying on the mat, asking Me to forgive them again every day.",
+  "fala18": "[thoughtful] And me? How do I make the alarm stop?",
+  "fala19": "[warmly] [like a merciful, loving father] [clear, full voice] Open the window. Every time it beeps, say, \"He already forgave me.\" [tenderly] And let the smoke out.",
+  "fala20": "[thoughtful] [a little unsure] But don't You remember what I said?",
+  "fala21": "[calmly] [with gentle, confident strength] It is written: \"their sins and their iniquities will I remember no more.\" [tenderly] When I forgive, I don't remember anymore.",
+  "fala22": "[surprised] [curious] You forgot?",
+  "fala23": "[warmly] [with gentle, confident strength] I chose not to remember. And what I choose, no one can undo.",
+  "fala24": "[sad] [worried] And my mom? Is she still mad?",
+  "fala25": "[warmly] [like a merciful, loving father] [clear, full voice] Remember the light that was on? [tenderly] She was kneeling by her bed.",
+  "fala26": "[tenderly] [clear, full voice] She didn't ask Me to teach you a lesson. She asked Me to help you stop punishing yourself.",
+  "fala27": "[warmly] [reassuring] She already let it go. I already let it go. [tenderly] Now it's just you.",
+  "fala28": "[tenderly] [like a merciful, loving father] You're not that sentence, son. [with gentle, confident strength] You're My forgiven son. [tenderly] And when I forgive… I don't remember anymore."
+}

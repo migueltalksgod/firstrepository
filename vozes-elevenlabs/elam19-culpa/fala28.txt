@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] You're not that sentence, son. [with gentle, confident strength] You're My forgiven son. [tenderly] And when I forgive… I don't remember anymore.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

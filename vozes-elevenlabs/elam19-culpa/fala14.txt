@@ -1,0 +1,1 @@
+{"texto":"[warmly] [clear, full voice] Once, some men brought a man lying on a mat to Jesus. Jesus looked at him and said, \"Son, thy sins be forgiven thee.\"","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

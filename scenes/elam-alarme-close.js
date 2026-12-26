@@ -1,0 +1,6 @@
+// ELAM 19: O alarme apitando (close)
+import { elam19 } from "./_elam19.js";
+export const perfil = { id: "elam-alarme-close", nome: "O alarme apitando (close)", tipo: "acao" };
+export function sons(m, c) { return c ? [{ som: 'alarme', t: c.inicio, vol: 0.3, dur: Math.max(1, c.fim - c.inicio + 0.2) }] : []; }
+export function expressoes(m, c) { return [{ t: 0, expr: "neutro" }]; }
+export function construir(THREE, kit) { return elam19(THREE, kit, "close"); }

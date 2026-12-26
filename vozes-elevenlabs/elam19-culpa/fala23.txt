@@ -1,0 +1,1 @@
+{"texto":"[warmly] [with gentle, confident strength] I chose not to remember. And what I choose, no one can undo.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

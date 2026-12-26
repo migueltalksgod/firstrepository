@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [clear, full voice] You asked Me to forgive you five times today. [with gentle, confident strength] I heard you the first time.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

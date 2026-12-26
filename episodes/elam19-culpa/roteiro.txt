@@ -1,0 +1,78 @@
+titulo: If God forgives, why does the guilt stay?
+idioma: en
+cenario: elam-alarme-abana
+musica: assets/musica/musica-tema-suave.mp3
+gancho: If God forgives, why does the *guilt* stay?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+abertura: frGanchoRapido
+expressivo: sim
+expressao_inicial: el_triste_rosto
+expressao_final: comovido
+cauda: 4
+# Elam 19 (26/dez/2026): o alarme de fumaça que continua apitando depois que o fogo apagou = a culpa depois do perdão
+
+[cena: elam-alarme-abana]
+Elam (el_triste_rosto): Dad, if You forgive everything… why do I still feel guilty?
+[cena2: elam-alarme-close @fire's]
+Deus: The fire's already out, Elam. And the alarm keeps beeping.
+[cena: elam-alarme-abana2]
+Elam (vergonha): Ah… it's the toast.
+[cena: elam-torrada]
+Deus: (risos) I'm not talking about the toast.
+[cena: elam-ora-cinco]
+Deus: You asked Me to forgive you five times today. I heard you the first time.
+[cena: elam-porta-bate]
+[acao: bate @slammed]
+Elam (el_triste_rosto): I said something mean to my mom. That I wanted a different mom. And I slammed the door.
+[cena: elam-abraco]
+[cena2: elam-luz-porta @light]
+Elam (el_triste_rosto): Then I said sorry. She hugged me. But the light in her room stayed on really late.
+Deus: I saw it. I'll tell you what she was doing in there.
+[cena: elam-porta-bate2]
+[cena2: elam-alarme-close2 @tight]
+Deus: What you said to your mom was the fire. That tight feeling you have now is the alarm.
+[cena: elam-cozinha19]
+Elam (pensativo): But if I still feel guilty… was I really forgiven?
+[cena: elam-alarme-close3]
+Deus: The alarm doesn't decide if there's still a fire, son. It just makes noise.
+[cena: elam-volta]
+Deus: Guilt was there for one thing: to bring you back. And you came back.
+[cena: elam-fumaca]
+Deus: What's left is smoke. It's still in the air… but the fire is over.
+[cena: elam-maca-chega]
+[cena2: elam-maca-jesus @Jesus]
+[versiculo: Mark 2:5 | Son, thy sins be forgiven thee @Son,]
+Deus: Once, some men brought a man lying on a mat to Jesus. Jesus looked at him and said, "Son, thy sins be forgiven thee."
+[cena: elam-cozinha19]
+Elam (curioso): And he stayed lying there?
+[cena: elam-maca-levanta]
+Deus: No. Jesus said, "Arise," and he got up and carried his mat away.
+[cena: elam-maca-fica]
+Deus: Some people I forgive… and they stay lying on the mat, asking Me to forgive them again every day.
+[cena: elam-cozinha19]
+Elam (pensativo): And me? How do I make the alarm stop?
+[cena: elam-janela]
+Deus: Open the window. Every time it beeps, say, "He already forgave me." And let the smoke out.
+[cena: elam-cozinha19]
+Elam (pensativo): But don't You remember what I said?
+[cena: elam-caderno19]
+[versiculo: Hebrews 8:12 | their sins and their iniquities will I remember no more @written:]
+Deus: It is written: "their sins and their iniquities will I remember no more." When I forgive, I don't remember anymore.
+[cena: elam-cozinha19]
+Elam (curioso): You forgot?
+[cena: elam-casa-noite]
+Deus: I chose not to remember. And what I choose, no one can undo.
+[cena: elam-cozinha19]
+Elam (el_triste_rosto): And my mom? Is she still mad?
+[cena: elam-mae-ajoelha]
+Deus: Remember the light that was on? She was kneeling by her bed.
+[cena: elam-mae-ajoelha2]
+Deus: She didn't ask Me to teach you a lesson. She asked Me to help you stop punishing yourself.
+[cena: elam-mae-levanta]
+Deus: She already let it go. I already let it go. Now it's just you.
+[cena: elam-final19]
+[acao: janela @You're]
+Deus: You're not that sentence, son. You're My forgiven son. And when I forgive… I don't remember anymore.

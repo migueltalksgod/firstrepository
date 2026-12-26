@@ -7,7 +7,7 @@ resposta clara numa frase que volta no final, destinatário + pergunta de coment
 
 ---
 
-## A) "Pai, se o Senhor perdoa tudo, por que eu ainda me sinto culpado?"
+## A) ✅ APROVADO 26/dez (Elam 19) — "Pai, se o Senhor perdoa tudo, por que eu ainda me sinto culpado?"
 
 **Gancho na tela:** Se Deus perdoa, por que a *culpa* fica? (If God forgives, why does the *guilt* stay?)
 **Frase clara:** "Quando Eu perdoo, Eu não lembro mais." (When I forgive, I don't remember it anymore.)
@@ -30,7 +30,7 @@ Deus: O que você falou pra sua mãe foi o fogo. Esse aperto que você sente ago
 [ciclo 2]
 Elam (pensativo): Mas se eu ainda me sinto culpado… será que eu fui perdoado mesmo?
 Deus: O alarme não decide se ainda tem fogo, filho. Ele só faz barulho.
-Deus: A culpa serviu pra uma coisa: te trazer de volta. Você voltou. Pronto, ela já fez o trabalho dela.
+Deus: A culpa serviu pra uma coisa: te trazer de volta. Você voltou.
 Deus: O que ficou é fumaça. Ainda tá no ar… mas o fogo acabou.
 
 [ciclo 3 — crítica → e eu?]
@@ -39,7 +39,6 @@ Elam: E ele continuou deitado?
 Deus: Não. Jesus disse "levanta", e ele levantou e levou a maca embora.
 Deus: Tem gente que Eu perdoo… e continua deitada na maca, pedindo perdão de novo todo dia.
 Elam: E eu? Como eu faço o alarme parar?
-Deus: Abanando o pano, não. Isso é pedir perdão de novo e de novo.
 Deus: Abre a janela. Toda vez que apitar, você diz: "Ele já me perdoou." E deixa a fumaça sair.
 Elam (pensativo): Mas o Senhor não lembra do que eu falei?
 Deus: Tá escrito: "dos seus pecados Eu não Me lembrarei mais." Quando Eu perdoo, Eu não lembro mais.
