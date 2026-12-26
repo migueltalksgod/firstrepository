@@ -13,35 +13,47 @@ expressao_final: comovido
 cauda: 4
 # Elam 18 (25/dez/2026): no louvor da igreja, todo mundo chorando e o Elam não sente nada
 
+[cena: elam-igreja]
 Elam (curioso): Dad, why does everyone here feel You… and I don't feel anything?
 Deus: And what did you want to feel?
+[cena: elam-igreja-moca]
 [cena2: elam-igreja-olhos @pastor]
 [acao: fecha @closed]
 Elam (preocupacao): Ah… the lady next to me is crying. The pastor too. So I closed my eyes really tight… and nothing.
-[cena: elam-igreja-povo]
+[cena: elam-igreja-quieto]
+[cena2: elam-igreja-sim @And]
 Deus: Tears aren't proof, son. The ones who have Me are the ones who want Me. And I never turn away a heart that says yes to Me, even without a single tear.
 [cena: elam-igreja]
 Elam (tristeza): But it looks like everyone feels something, Dad. Except me.
-[cena: elam-templo]
+[cena: elam-templo-geral]
+[cena2: elam-templo-fariseu @One]
 Deus: Once, two men went to pray in the temple. One stood right at the front and talked about all the good things he did.
 Elam (curioso): And the other one?
+[cena: elam-templo-publicano]
+[cena2: elam-templo-peito @beat]
 [acao: peito @beat]
 [versiculo: Luke 18:13 | God be merciful to me a sinner @God,]
 [acao: fundo @stayed]
 Deus: The other one stayed way in the back. He wouldn't even lift his eyes. He just beat his chest and said, "God, be merciful to me, a sinner."
+[cena: elam-templo-ambos]
 Elam (curioso): And did You hear them both?
+[cena2: elam-templo-sai @But]
 [acao: sai @went]
 Deus: I did. But the one in the back was the one who went home forgiven.
 [cena: elam-igreja]
 Elam (preocupacao): What if I feel like I don't even deserve to come close?
-[cena: elam-centuriao]
+[cena: elam-centuriao-chega]
+[cena2: elam-centuriao-curva @He]
+[cena3: elam-servo @but]
+[cena4: elam-centuriao-cura @healed +1.0]
 [acao: fala @Lord,]
 [versiculo: Matthew 8:8 | Lord, I am not worthy @Lord,]
 Deus: A Roman soldier said the same thing when Jesus was on His way to his house to heal his servant. He said, "Lord, I am not worthy that thou shouldest come into my house: but speak the word only, and my servant shall be healed." And Jesus said He had never seen such great faith.
 [cena: elam-igreja]
 Elam (surpresa): Even though he thought he didn't deserve it?
-[cena: elam-centuriao-olha]
-[cena2: elam-templo-comparar @Whoever]
+[cena2: elam-centuriao-olha @He]
+[cena3: elam-templo-fariseu2 @Whoever]
+[cena4: elam-templo-olhacima @comes]
 Deus: That's exactly why. He didn't look at himself. He looked at Jesus. Whoever thinks they need a lot of emotion to come close to Me is looking at themselves. Whoever comes saying "I need You" is looking at Me.
 [cena: elam-igreja]
 Elam (pensativo): So I can come just like this… without crying or anything?
@@ -50,13 +62,14 @@ Deus: You can. That's how most of My children come. And I've never shut the door
 [cena: elam-igreja]
 Elam (curioso): But how will I know You're here, if I can't feel You?
 [cena: elam-ventre]
+[cena2: elam-mae-barriga @didn't]
 [acao: maos @hands…]
 [acao: vida @life]
 Deus: When you were still in your mother's womb, I formed your heart, your hands… and I put life in you. You didn't feel a thing. And I was there the whole time.
 [cena: elam-igreja]
 Elam (comovido): So You were with me… before I even knew You existed?
-[cena: elam-ventre]
-[cena2: elam-igreja-alto @A]
+[cena: elam-ventre2]
+[cena2: elam-igreja-alto @lot]
 Deus: Before you knew, before you felt, before you even had a name. A lot of people think I show up when they feel Me. But I was already there.
 [cena: elam-igreja-final]
 Deus: Feelings come and go, son. I don't. I AM.

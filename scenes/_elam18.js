@@ -111,8 +111,9 @@ export function igreja(THREE, kit, modo = "dialogo") {
     entrando.forEach(({ c, atraso }, i) => { const k = Math.max(0, t - C0.inicio - atraso); const z = -23.2 + Math.min(10, k * 1.4);
       c.root.position.set(5.4 + (i - 1) * 0.5, 0, z); c.root.rotation.y = 0; c.pose(t, { andar: k > 0 && k * 1.4 < 10 ? 1 : 0, fase: t * 1.6 + i, cabeca: { yaw: 0.2 * Math.sin(t * 0.5 + i), pitch: -0.05 }, expr: { smile: 0.5 } }); c.root.visible = k > 0; });
     luzAlto.intensity = modo === "alto" ? 40 * sm(kit, C0.inicio, C0.inicio + 1.0, t) : 0;
+    if (modo === "quieto") { luzAlto.position.set(3.7, 12.5, -1.5); luzAlto.target.position.set(3.7, 2.5, -2.85); luzAlto.intensity = 26 * sm(kit, C0.inicio + 1.2, C0.inicio + 2.6, t); }
     const sentadoTranquilo = { visivel: true, pos: v3(0, 1.02, 0.05), rot: [0, 0, 0], pose: { lean: 0.02, bracos: { lx: -0.3, lz: -0.25, le: 0.5, rx: -0.3, rz: 0.25, re: 0.5 } }, olhar: { yaw: 0.12 * Math.sin(t * 0.4), pitch: modo === "alto" ? -0.45 : -0.12 } };
-    if (modo === "povo" || modo === "porta" || modo === "alto") return { miguel: sentadoTranquilo };
+    if (["povo", "porta", "alto", "moca", "quieto", "sim"].includes(modo)) return { miguel: sentadoTranquilo };
     if (modo === "olhos") {
       const tf = M.fecha ?? C0.inicio + 2.2; fechaK = sm(kit, tf, tf + 0.55, t);
       return { miguel: { visivel: false } };
@@ -138,6 +139,12 @@ export function igreja(THREE, kit, modo = "dialogo") {
   if (modo === "olhos") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; M = { ...M, ...(m || {}) }; return [
     // visão do Elam: o pastor chorando lá na frente; a câmera respira de leve e os olhos fecham
     { inicio, fim, fn: (tt, u) => ({ pos: v3(0.05 * Math.sin(tt * 0.9), 3.05, 0.55 + 0.4 * u), alvo: v3(0.2 + 0.3 * Math.sin(tt * 0.5), 3.4 - 0.2 * u, 18), fov: 40 - 6 * u }) } ]; };
+  if (modo === "moca") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
+    { inicio, fim, fn: (tt, u) => ({ pos: v3(3.2 - 0.6 * u, 3.3, 6.0 - 1.0 * u), alvo: v3(1.9, 3.0, 0), fov: 40 }) } ]; };                 // a moça do lado chorando, de mãos levantadas
+  if (modo === "quieto") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
+    { inicio, fim, fn: (tt, u) => ({ pos: v3(5.2 - 0.6 * u, 4.0, 3.6 - 1.0 * u), alvo: v3(3.7, 3.5, -2.85), fov: 40 }) } ]; };             // o homem quieto, sem lágrima (e a luz chega nele)
+  if (modo === "sim") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; return [
+    { inicio, fim, fn: (tt, u) => ({ pos: v3(-7.6 + 0.8 * u, 5.6 - 0.4 * u, -1.2 - 0.8 * u), alvo: v3(2.0, 2.8, -9.5), fov: 50 }) } ]; };     // toda a igreja: corações que dizem sim, com ou sem lágrima
   if (modo === "povo") ret.planos = (m, fim, inicio) => { C0 = { inicio, fim }; const d = fim - inicio, A = inicio + d * 0.34, B = inicio + d * 0.68; return [
     { inicio, fim: A, fn: (tt, u) => ({ pos: v3(2.9 - 0.4 * u, 3.2, 5.6 - 0.8 * u), alvo: v3(1.9, 3.0, 0), fov: 40 }) },                // a moça chorando (lágrima não é prova)
     { inicio: A, fim: B, fn: (tt, u) => ({ pos: v3(4.9 - 0.4 * u, 3.9, 3.2 - 0.6 * u), alvo: v3(3.7, 3.5, -2.85), fov: 40 }) },        // o homem quieto, sem lágrima, que está ali porque quer
@@ -191,23 +198,38 @@ export function templo(THREE, kit, modo = "historia") {
     pub.tronco.add(em(bola(tw * 0.06, th * 0.03, tw * 0.06, 0x3a2410), b.max.x + tw * 0.04, b.min.y + th * 0.24, (b.max.z + b.min.z) / 2 + tw * 0.08)); }
   const gente = [["judeuTemplo", -6.0, -9.0, 0.6], ["fielD", 5.4, -8.0, -0.7]].map(([n, x, z, ry]) => { const c = criar(THREE, kit, n === "fielD" ? "judeuTemplo" : n, n === "fielD" ? { semente: 366, veu: 0x8a9ab0 } : {}); c.root.position.set(x, 0, z); c.root.rotation.y = ry; root.add(c.root); return c; });
   let C0 = { inicio: 0, fim: 14 }, M = {};
-  const pubPos = (t) => { const ts = modo === "comparar" ? 1e9 : (M.sai ?? C0.fim - 3), k = Math.max(0, t - ts - 0.6); const z = 6.2 + Math.min(4.8, k * 1.6); return { z, anda: k > 0 && z < 11 ? 1 : 0, vira: sm(kit, ts + 0.1, ts + 0.7, t) }; };
+  const pubPos = (t) => { const ts = ["comparar", "fariseu2", "olhacima", "geral", "fariseu", "publicano", "peito", "ambos"].includes(modo) ? 1e9 : (M.sai ?? C0.fim - 3), k = Math.max(0, t - ts - 0.6); const z = 6.2 + Math.min(4.8, k * 1.6); return { z, anda: k > 0 && z < 11 ? 1 : 0, vira: sm(kit, ts + 0.1, ts + 0.7, t) }; };
   function atualizar(t, ctx = {}) {
     const { inicio, marcos } = ctx; if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const fala = Math.sin(t * 5) * 0.5 + 0.5;
     far.root.rotation.y = Math.PI + 0.35 * Math.sin(t * 0.6);   // virado pra gente/câmera do altar, olhando em volta
-    far.pose(t, { lean: -0.12, bracos: { lx: -1.6 - 0.25 * fala, lz: 0.7, le: 0.2, rx: -1.6 - 0.25 * (1 - fala), rz: -0.7, re: 0.2 }, cabeca: { yaw: 0.4 * Math.sin(t * 0.8), pitch: -0.25 }, expr: { smile: 0.7, aberta: 0.5 * fala } });
+    if (modo === "fariseu2") far.pose(t, { lean: -0.16, bracos: { lx: -1.3, lz: 0.9, le: 1.9, rx: -1.3, rz: -0.9, re: 1.9 }, cabeca: { yaw: 0.35 * Math.sin(t * 0.7), pitch: -0.35 }, expr: { smile: 0.8 } }); else far.pose(t, { lean: -0.12, bracos: { lx: -1.6 - 0.25 * fala, lz: 0.7, le: 0.2, rx: -1.6 - 0.25 * (1 - fala), rz: -0.7, re: 0.2 }, cabeca: { yaw: 0.4 * Math.sin(t * 0.8), pitch: -0.25 }, expr: { smile: 0.7, aberta: 0.5 * fala } });
     gente.forEach((c, i) => c.pose(t, { cabeca: { yaw: 0.2 * Math.sin(t * 0.4 + i), pitch: 0.05 }, expr: { smile: 0.2 } }));
     // o publicano: cabeça baixa, olhando pro chão, batendo no peito; no fim vira e sai pela porta, aliviado
-    const p = pubPos(t), tp = modo === "comparar" ? C0.inicio + (C0.fim - C0.inicio) * 0.5 : (M.peito ?? C0.inicio + 7), bate = t > tp - 0.3 && p.vira < 0.2 ? Math.max(0, Math.sin((t - tp) * 8)) : 0;
+    const p = pubPos(t), tp = modo === "comparar" ? C0.inicio + (C0.fim - C0.inicio) * 0.5 : (M.peito ?? C0.inicio + 7), bate = t > tp - 0.3 && t < tp + 2.3 && p.vira < 0.2 ? Math.max(0, Math.sin((t - tp) * 8)) : 0;   // (26/dez) só 3 batidas, depois a mão fica no peito
     pub.root.position.set(2.6, 0, p.z); pub.root.rotation.y = Math.PI * (1 - p.vira);
     pub.pose(t, { andar: p.anda, fase: t * 1.8, lean: 0.25 * (1 - p.vira),
       bracos: p.vira > 0.2 ? { lx: 0.05, lz: 0.1, le: 0.1, rx: 0.05, rz: -0.1, re: 0.1 } : { lx: -0.4, lz: -0.15, le: 1.2, rx: -0.75 - 0.35 * bate, rz: 0.55, re: 1.75 - 0.3 * bate },
       cabeca: { yaw: 0, pitch: 0.55 * (1 - p.vira) }, expr: p.vira > 0.2 ? { smile: 0.8 } : { smile: -0.1, triste: 0.7, fechados: 0.5 } });
+    if (modo === "olhacima") pub.pose(t, { lean: -0.04, bracos: { lx: -0.7, lz: 0.35, le: 0.4, rx: -0.7, rz: -0.35, re: 0.4 }, cabeca: { yaw: 0, pitch: -0.45 }, expr: { smile: 0.6, fechados: 0.2 } });   // olha pra cima: "eu preciso de Ti"
     fumaca.forEach((b, i) => { const k = ((t * 0.12 + i / 14) % 1); b.position.set(3.5 + Math.sin(k * 6 + i) * 0.35, 2.6 + k * 6, -10.6 + Math.cos(k * 5) * 0.2); b.scale.setScalar(0.6 + k * 2.2); b.material.opacity = 0.22 * (1 - k); });
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
+    { C0 = { inicio, fim }; M = { ...(m || {}) }; const d = fim - inicio, T = inicio + Math.min(3.6, d * 0.55);
+      const P = {
+        geral: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(3.3 - 0.2 * u, 5.4 - 0.3 * u, 9.6 - 0.3 * u), alvo: v3(-1.0, 2.2, -5.0), fov: 50 }) }],                 // o templo: o da frente e o do fundo
+        fariseu: [{ inicio, fim: T, fn: (tt, u) => ({ pos: v3(-2.6 + 0.8 * u, 4.0, -12.2 + 1.0 * u), alvo: v3(-0.6, 2.8, -4.0), fov: 46 }) },
+                  { inicio: T, fim, fn: (tt, u) => ({ pos: v3(-10.5 + 1.0 * u, 3.6, -2.4 - 0.6 * u), alvo: v3(-1.0, 3.0, -5.0), fov: 44 }) }],
+        publicano: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(5.6 - 0.6 * u, 3.6, -2.4 + 0.8 * u), alvo: v3(2.6, 2.6, 6.2), fov: 44 }) }],                   // lá no fundo, de cabeça baixa
+        peito: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(3.3 - 0.4 * u, 2.0, 1.0 + 0.6 * u), alvo: v3(2.6, 2.9, 6.2), fov: 44 }) }],                        // batendo no peito
+        ambos: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-0.4 + 0.4 * u, 5.6 - 0.4 * u, -12.4 + 0.8 * u), alvo: v3(1.0, 2.4, 2.0), fov: 50 }) }],          // os dois: na frente e lá no fundo
+        fariseu2: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-3.0 + 0.6 * u, 2.2, -12.0 + 0.6 * u), alvo: v3(-1.0, 3.6, -5.0), fov: 44 }) }],                 // o que olha pra si mesmo
+        olhacima: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(3.0 - 0.3 * u, 1.8, 1.4 + 0.6 * u), alvo: v3(2.6, 3.4, 6.2), fov: 44 }) }],                     // o que olha pra Deus
+      };
+      if (P[modo]) return P[modo];
+      if (modo === "sai") return [{ inicio, fim, fn: (tt, u) => { const p = pubPos(tt); return { pos: v3(1.6, 3.2, p.z - 5.5), alvo: v3(2.4, 2.6, p.z + 2), fov: 44 }; } }];
+    }
     if (modo === "comparar") { C0 = { inicio, fim }; M = {}; const T = inicio + (fim - inicio) * 0.5; return [
       { inicio, fim: T, fn: (tt, u) => ({ pos: v3(-2.6 + 0.8 * u, 4.0, -12.2 + 1.0 * u), alvo: v3(-0.6, 2.8, -4.0), fov: 46 }) },        // quem olha pra si (o da frente, se exibindo)
       { inicio: T, fim, fn: (tt, u) => ({ pos: v3(3.3 - 0.4 * u, 2.0, 1.0 + 0.6 * u), alvo: v3(2.6, 2.9, 6.2), fov: 44 }) } ]; }      // quem diz "eu preciso de Ti" (o do fundo)
@@ -276,13 +298,14 @@ export function centuriao(THREE, kit, modo = "historia") {
   const servo = criar(THREE, kit, "servoElam"); root.add(servo.root);
   let C0 = { inicio: 0, fim: 12 }, M = {};
   const caixa = new THREE.Box3();
-  const jz = (t) => { const tt = t - C0.inicio; return -9 + Math.min(tt, 3.2) * 1.5; };   // Jesus anda até parar (z ≈ -4.2)
+  const base = () => (M.fala ?? C0.inicio + 6.3) - 6.3;
+  const jz = (t) => { const tt = t - base(); return -9 + Math.min(tt, 3.2) * 1.5; };   // Jesus anda até parar (z ≈ -4.2)
   function atualizar(t, ctx = {}) {
     const { inicio, marcos } = ctx; if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     aves.atualizar(t);
-    const tt = t - C0.inicio, d = Math.max(4, C0.fim - C0.inicio), tf = M.fala ?? C0.inicio + d * 0.35;
+    const B = base(), tt = t - B, d = 17, tf = B + 6.3;
     const z = jz(t), anda = tt < 3.2 ? 1 : 0;
-    const espanto = sm(kit, C0.inicio + d * 0.82, C0.inicio + d * 0.88, t);
+    const espanto = sm(kit, B + 14.0, B + 14.8, t);
     jesus.root.position.set(-0.4, 0, z); jesus.root.rotation.y = 0.35 * espanto * 0 + (espanto > 0.5 ? -0.5 * espanto : 0);
     jesus.pose(t, { andar: anda, fase: tt * 1.6, cabeca: { yaw: 0.35 * (1 - espanto) * (tt > 3 ? 1 : 0), pitch: 0.05 }, bracos: espanto > 0.1 ? { lx: -0.9 * espanto, lz: 0.4, le: 0.3, rx: 0.05, rz: -0.1, re: 0.1 } : {}, expr: { smile: 0.6 + 0.3 * espanto } });
     dA.root.position.set(-2.0, 0, z - 1.6); dA.pose(t, { andar: anda, fase: tt * 1.6 + 0.3, expr: { smile: 0.3, susto: 0.5 * espanto } });
@@ -299,20 +322,25 @@ export function centuriao(THREE, kit, modo = "historia") {
       return { miguel: { visivel: false } };
     }
     // o centurião: sai da porta (vai até a rua), para na frente de Jesus, mão no peito; em "Lord," se curva de cabeça baixa
-    const sai = sm(kit, C0.inicio + 0.6, C0.inicio + 2.8, t), curva = sm(kit, tf - 0.3, tf + 0.4, t) * (1 - 0.6 * sm(kit, tf + 6, tf + 7, t));
+    const sai = sm(kit, B + 0.6, B + 2.8, t), curva = sm(kit, tf - 0.3, tf + 0.4, t) * (1 - 0.6 * sm(kit, tf + 6, tf + 7, t));
     const cx = 2.9 - 1.7 * sai, cz = -0.8 - 1.8 * sai;
     cent.root.position.set(cx, 0, cz); cent.root.rotation.y = -Math.PI / 2 * (1 - sai) + (Math.PI + 0.35) * sai;
     cent.pose(t, { andar: sai > 0.02 && sai < 0.98 ? 1 : 0, fase: tt * 1.6, lean: 0.35 * curva,
       bracos: { lx: -0.9 * (0.4 + 0.6 * curva), lz: -0.35, le: 1.5, rx: -0.25 - 0.6 * (1 - curva) * sm(kit, tf - 2, tf - 1.5, t), rz: 0.15, re: 0.3 }, cabeca: { yaw: 0, pitch: 0.35 * curva - 0.05 }, expr: { smile: 0.1, triste: 0.2 * curva } });
     roupa.capa.rotation.x = 0.06 + 0.25 * (sai > 0.02 && sai < 0.98 ? 1 : 0) + 0.04 * Math.sin(t * 1.3);
     // o servo aparece curado na porta, sorrindo e acenando
-    const cura = sm(kit, C0.inicio + d * 0.84, C0.inicio + d * 0.92, t);
+    const cura = sm(kit, B + 14.3, B + 15.3, t);
     porta.rotation.y = -1.3 * cura; servo.root.visible = cura > 0.02;
     servo.root.position.set(6.5 - 3.9 - 0.6 * cura, 0, -2 + 1.2); servo.root.rotation.y = -Math.PI / 2;
     servo.pose(t, { bracos: { lx: 0.05, lz: 0.1, le: 0.1, rx: -2.4 * cura, rz: -0.3 + 0.25 * Math.sin(t * 7), re: 0.3 }, expr: { smile: 1, aberta: 0.4 } });
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) {
+    if (modo !== "historia" && modo !== "olha") { C0 = { inicio, fim }; M = { ...M, ...(m || {}) }; const P = {
+      chega: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-4.2 + 1.2 * u, 3.6, 6.5 - 1.0 * u), alvo: v3(0.6, 2.4, -3.5), fov: 46 }) }],          // Jesus indo pra casa dele; o centurião sai e vai até Ele
+      curva: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-6.2 + 0.5 * u, 3.3, -1.6 - 0.3 * u), alvo: v3(0.5, 2.7, -3.3), fov: 44 }) }],        // "Senhor, eu não sou digno…" (se curva)
+      cura: [{ inicio, fim, fn: (tt, u) => ({ pos: v3(-3.5 + 1.0 * u, 3.4, 7.0 - 0.8 * u), alvo: v3(1.2, 2.4, -2.4), fov: 50 }) }] };         // Jesus admirado; o servo curado na porta
+      return P[modo] || P.chega; }
     if (modo === "olha") { C0 = { inicio, fim }; return [
       { inicio, fim, fn: (tt, u) => ({ pos: v3(-5.6 + 0.5 * u, 2.9, -0.4 - 0.4 * u), alvo: v3(0.3, 2.4, -3.3), fov: 46 }) } ]; }   // o centurião ajoelhado olhando pro rosto de Jesus
     C0 = { inicio, fim }; M = { ...(m || {}) }; const d = fim - inicio, tf = M.fala ?? inicio + d * 0.35, tc = inicio + d * 0.82;
@@ -327,7 +355,7 @@ export function centuriao(THREE, kit, modo = "historia") {
 }
 
 // ---------- O ELAM BEBÊ sendo formado no ventre (coração → mãos → vida) ----------
-export function ventre(THREE, kit) {
+export function ventre(THREE, kit, modo = "1") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const { em, bola } = pecas(THREE, kit);
   // a "bolha" quente em volta: degradê vermelho-rosado com luz vinda de fora
@@ -354,7 +382,7 @@ export function ventre(THREE, kit) {
     const { inicio, marcos } = ctx; if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     m.uniforms.t.value = t;
     const d = Math.max(4, C0.fim - C0.inicio), tm = M.maos ?? C0.inicio + d * 0.3, tv = M.vida ?? C0.inicio + d * 0.45;
-    const maos = sm(kit, tm - 0.2, tm + 0.6, t), vida = sm(kit, tv - 0.1, tv + 0.9, t);
+    const maos = modo === "2" ? 1 : sm(kit, tm - 0.2, tm + 0.6, t), vida = modo === "2" ? 1 : sm(kit, tv - 0.1, tv + 0.9, t);
     const bat = Math.pow(Math.max(0, Math.sin(t * 7.5)), 8);   // batida do coração
     // encolhido, flutuando de leve; nas "mãos" ele abre as mãozinhas; na "vida" uma luz dourada entra e ele sorri
     bebe.root.rotation.set(0.15 + 0.04 * Math.sin(t * 0.6), 0.3 + 0.12 * Math.sin(t * 0.3), 0.12 * Math.sin(t * 0.5));
@@ -370,6 +398,8 @@ export function ventre(THREE, kit) {
     return { miguel: { visivel: false } };
   }
   function planos(mm, fim, inicio) {
+    if (modo === "2") { C0 = { inicio, fim }; return [
+      { inicio, fim, fn: (tt, u) => ({ pos: v3(peito.x - 3.0 + 2.0 * u, peito.y + 1.6 - 0.6 * u, peito.z + 6.5 - 1.0 * u), alvo: v3(peito.x, peito.y + 0.3, peito.z), fov: 42 }) } ]; }
     C0 = { inicio, fim }; M = { ...(mm || {}) }; const d = fim - inicio, tm = M.maos ?? inicio + d * 0.3;
     return [
       { inicio, fim: tm, fn: (tt, u) => ({ pos: v3(peito.x + 1.4 - 0.8 * u, peito.y + 0.6, peito.z + 7.0 - 1.2 * u), alvo: v3(peito.x, peito.y + 0.2, peito.z), fov: 38 }) },        // o coraçãozinho batendo
@@ -378,4 +408,63 @@ export function ventre(THREE, kit) {
   }
   function sons(mm, c) { const ini = c?.inicio ?? 0; return [{ som: "coracao", t: ini, vol: 0.55, dur: Math.max(3, (c?.fim ?? ini + 8) - ini) }]; }
   return { root, atualizar, planos, sons, estilo: ESTILO_NOITE, nevoa: { cor: 0x6a1a1a, densidade: 0.0 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- O SERVO doente em casa (bíblica): sentado na cama, fraco; em "healed" ele se endireita e sorri, com a luz da janela ----------
+export function servo(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola } = pecas(THREE, kit);
+  const piso = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), matTex(THREE, "pedra", [8, 8], { corTex: "#cdb894" })); piso.rotation.x = -Math.PI / 2; root.add(piso);
+  root.add(em(rb(16, 8, 0.4, 0xeadcbc, 0.05), 0, 4, -4)); root.add(em(rb(0.4, 8, 12, 0xe2d2b0, 0.05), -6, 4, 1));
+  const janela = em(rb(2.4, 2.2, 0.1, 0xfff0c8, 0.04, { emissive: 0xffd890, emissiveIntensity: 0.8 }), 2.6, 4.4, -3.75); root.add(janela);
+  root.add(em(rb(5, 0.9, 2.6, 0x8a5a34, 0.1), 0, 0.45, -2.2)); root.add(em(rb(5.1, 0.35, 2.7, 0xe8dcc0, 0.12), 0, 1.05, -2.2)); root.add(em(rb(1.4, 0.4, 1.0, 0xf2ead8, 0.15), -1.8, 1.35, -2.6));
+  root.add(em(rb(0.9, 1.3, 0.9, 0x6a4a3a, 0.08), 3.4, 0.65, -2.8)); root.add(em(bola(0.25, 0.3, 0.25, 0xc8a050), 3.4, 1.5, -2.8));   // mesinha com jarro
+  root.add(new THREE.HemisphereLight(0xfff0dc, 0x5a4a3a, 0.9));
+  const sol = new THREE.SpotLight(0xffe0a8, 0, 20, 0.5, 0.7, 1.2); sol.position.set(3.5, 6.5, -2.5); sol.target.position.set(0, 1.5, -1.5); root.add(sol); root.add(sol.target);
+  const fill = new THREE.PointLight(0xffe2c0, 1.6, 12, 1.3); fill.position.set(0, 4, 5); root.add(fill);
+  const sv = criar(THREE, kit, "servoElam", { expr: { smile: 0 } }); sv.root.position.set(0.2, 1.2, -2.0); root.add(sv.root);
+  const manta = em(rb(2.4, 0.3, 1.4, 0xd8c8a8, 0.15), 0.2, 1.3, -1.5); root.add(manta);
+  let C0 = { inicio: 0, fim: 4 }, M = {};
+  function atualizar(t, ctx = {}) {
+    const { inicio, marcos } = ctx; if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    const cura = sm(kit, C0.fim - 1.3, C0.fim - 0.6, t);
+    sv.pose(t, { sentado: true, lean: 0.35 * (1 - cura) - 0.05 * cura + 0.03 * Math.sin(t * 1.2) * (1 - cura), bracos: { lx: -0.5 + -1.0 * cura, lz: -0.2, le: 0.9 - 0.6 * cura, rx: -0.5 - 1.0 * cura, rz: 0.2, re: 0.9 - 0.6 * cura },
+      cabeca: { yaw: 0, pitch: 0.4 * (1 - cura) - 0.25 * cura }, expr: { smile: -0.2 + 1.2 * cura, triste: 0.6 * (1 - cura), fechados: 0.6 * (1 - cura), susto: 0.3 * cura } });
+    sol.intensity = 4 + 26 * cura; janela.material.emissiveIntensity = 0.8 + 1.0 * cura;
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [
+    { inicio, fim, fn: (tt, u) => ({ pos: v3(3.0 - 1.0 * u, 3.4, 9.0 - 1.4 * u), alvo: v3(0.2, 2.4, -2.0), fov: 44 }) } ]; }   // o servo doente; e de repente curado
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xe8dcc8, densidade: 0.005 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
+}
+
+// ---------- A MÃE do Elam grávida, perto da janela, com a mão na barriga, sorrindo (ele não sentia nada; Deus estava lá) ----------
+export function maeBarriga(THREE, kit) {
+  const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola } = pecas(THREE, kit);
+  const piso = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), matTex(THREE, "madeira", [8, 8], { corTex: "#b08a60" })); piso.rotation.x = -Math.PI / 2; root.add(piso);
+  root.add(em(rb(16, 8, 0.3, 0xf2e6d0, 0.05), 0, 4, -4));
+  root.add(em(rb(3.2, 3.2, 0.1, 0xfff2c8, 0.04, { emissive: 0xffe0a0, emissiveIntensity: 1.0 }), 2.4, 3.8, -3.82));
+  for (let i = 0; i < 2; i++) root.add(em(rb(1.3, 3.6, 0.12, 0xf0b8b8, 0.03), 2.4 + (i ? 1.9 : -1.9), 3.8, -3.7));     // cortinas
+  root.add(em(rb(2.4, 1.0, 1.6, 0xb0805a, 0.2), -0.4, 0.5, -2.4)); root.add(em(rb(2.4, 1.8, 0.4, 0xa0704a, 0.15), -0.4, 1.6, -3.1));   // poltrona
+  root.add(em(rb(0.9, 1.0, 0.9, 0xe8e0d0, 0.1), -3.0, 0.5, -2.6)); root.add(em(bola(0.35, 0.3, 0.35, 0x8ac08a), -3.0, 1.2, -2.6));   // berço/cesta ao lado (com mantinha verde)
+  root.add(new THREE.HemisphereLight(0xfff2dc, 0x8a7a6a, 1.3));
+  const sol = new THREE.DirectionalLight(0xffe0b0, 2.0); sol.position.set(5, 7, 3); root.add(sol);
+  const raio = new THREE.PointLight(0xffe8c0, 2.4, 9, 1.3); raio.position.set(0.8, 3.6, 1.4); root.add(raio);
+  const mae = criar(THREE, kit, "mamaeElam", { expr: { smile: 0.9 } }); mae.root.position.set(-0.4, 0.95, -2.3); root.add(mae.root);
+  { mae.root.updateMatrixWorld(true); const b = new THREE.Box3(), inv = new THREE.Matrix4().copy(mae.tronco.matrixWorld).invert();
+    for (const ch of mae.tronco.children) if (ch.isMesh) { ch.geometry.computeBoundingBox(); b.union(ch.geometry.boundingBox.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, ch.matrixWorld))); }
+    const tw = b.max.x - b.min.x, th = b.max.y - b.min.y;
+    mae.tronco.add(em(bola(tw * 0.42, th * 0.3, tw * 0.36, 0x9fb8d8), (b.max.x + b.min.x) / 2, b.min.y + th * 0.3, b.max.z + tw * 0.05)); }   // a barriga
+  const brilhos = []; for (let i = 0; i < 14; i++) { const p = em(bola(0.04, 0.04, 0.04, 0xfff0b0, { emissive: 0xffe080, emissiveIntensity: 1.5 }), 0, 0, 0); root.add(p); brilhos.push(p); }
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    mae.pose(t, { sentado: true, lean: -0.05, bracos: { lx: -0.55, lz: -0.3, le: 1.1, rx: -0.4 + 0.05 * Math.sin(t * 1.1), rz: 0.35, re: 1.25 }, cabeca: { yaw: 0.1 * Math.sin(t * 0.5), pitch: 0.4 }, expr: { smile: 1, fechados: 0.3 } });
+    brilhos.forEach((p, i) => { const a = t * 0.5 + i * 0.45; p.position.set(-0.4 + Math.cos(a) * 1.0, 2.2 + Math.sin(t * 1.2 + i) * 0.3, -1.5 + Math.sin(a) * 0.5); });
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim }; return [
+    { inicio, fim, fn: (tt, u) => ({ pos: v3(1.6 - 0.8 * u, 2.8, 7.4 - 1.2 * u), alvo: v3(-0.4, 2.2, -2.2), fov: 44 }) } ]; }
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf6ead8, densidade: 0.004 }, lugares: { principal: { pos: [0, -50, 0], rotY: 0 } } };
 }
