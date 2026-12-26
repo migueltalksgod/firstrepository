@@ -110,27 +110,33 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — rascunho v1 (26/dez)
+## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — v2 (26/dez)
 
 **Gancho na tela:** Por que Deus era tão *bravo*? (Why was God so *angry*?)
 **Frase clara:** "Eu nunca fui bravo com você. Eu sou bravo com o que te machuca." (I was never angry at you. I'm angry at what hurts you.)
-**Imagem:** o joelho ralado que a mãe lavou e ardeu.
+**Imagem:** o joelho ralado que a mãe lavou e ardeu. **Mistério:** "quem você leu hoje e quem você ama são o mesmo".
 **Destinatário:** quem se afastou porque cresceu com um "Deus bravo". **Comentário:** "Que história da Bíblia te dava medo quando criança?"
 
-[Cena: noite, quarto. O Elam lendo a Bíblia infantil com lanterna, na página do dilúvio. Ele fecha o livro com força: PÁ.]
+[Cena: noite, quarto. O Elam lendo a Bíblia com lanterna, na página do dilúvio. Ele fecha o livro com força: PÁ.]
 
 Elam (preocupado): Pai, por que no Antigo Testamento o Senhor era tão bravo?
-Deus: Parece, né?
-Elam: Parece muito.
-Deus: Lembra do dia que você ralou o joelho na calçada?
+Deus: Deixa Eu adivinhar. Gênesis seis: "Destruirei o homem que criei de sobre a face da terra."
+Elam: É… mas do Jesus eu não tenho medo.
+Deus: (risos) Engraçado. Quem você leu hoje e quem você ama… são o mesmo.
+Elam: Como assim?
+Deus: Já te mostro. Lembra do dia que você ralou o joelho na calçada?
 Elam: Lembro. A mamãe passou aquele negócio que arde. Eu gritei.
 Deus: Ela tava brava com você?
 Elam (pensativo): Não… ela tava tirando a sujeira. Pra não infeccionar.
 Deus: Ardeu porque ela te amava. Não porque tava brava.
 
-[ciclo 2]
+[ciclo 2 — preparando o terreno]
 Elam: Mas o Senhor afogou o mundo inteiro.
-Deus: Um homem passou anos martelando um barco gigante, no meio de todo mundo. E a porta ficou aberta até o último dia.
+Deus: Naquele tempo, todo mundo machucava todo mundo. O mais forte pegava o que queria. Ninguém dormia em paz.
+Deus: Aí Eu pedi pra um homem construir um barco gigante. No seco. No meio de todo mundo.
+Elam: No seco? Devem ter rido dele.
+Deus: Riram. Por anos. E todo dia ele avisava: "Entra. Ainda dá tempo."
+Deus: E a porta ficou aberta até o último dia.
 Elam: E ninguém entrou?
 Deus: Ninguém quis.
 Elam (pensativo): Então… o Senhor tava esperando eles.
@@ -145,11 +151,11 @@ Deus: Ficou bravo. Comigo. Porque Eu perdoei demais.
 Elam: O profeta ficou bravo porque o Senhor perdoou?!
 Deus: Ficou.
 
-[final]
+[final — fecha o mistério]
 Elam: Então como o Senhor é de verdade?
-Deus: Não olha só pro corte. Olha pra cruz.
+Deus: Não olha só pro corte. Olha pra cruz. Quem tava ali era Eu.
 Deus: O que tinha que arder em você… Eu deixei arder em Mim.
 [O Elam abre o livro de novo, com a lanterna.]
 Deus: Eu nunca fui bravo com você, filho. Eu sou bravo com o que te machuca.
 
-(~250 palavras)
+(~310 palavras)

@@ -394,6 +394,11 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   do pai na mesa enquanto você conta algo, chorar no carro antes de entrar no trabalho, o "tô bem" que não era verdade). Na história do
   Elam esse momento aparece concreto, nos primeiros segundos, do jeito que acontece na vida real (detalhe exato, não genérico).
   Teste antes de escrever: "alguém vai comentar 'isso aconteceu comigo hoje'?".
+- 🔴🔴 **1ª RESPOSTA DE DEUS CRIATIVA, NUNCA IGUAL (26/dez, regra do usuário)**: cada vídeo abre a resposta de Deus de um jeito novo e
+  esperto, ligado a um detalhe do momento. Exemplo aprovado: "Deixa Eu adivinhar. Gênesis seis: '…'" (cita o versículo que o Elam leu
+  naquela noite) → "É… mas do Jesus eu não tenho medo." Nunca repetir a fórmula do vídeo anterior.
+- 🔴🔴 **PREPARAR O TERRENO (26/dez, regra do usuário)**: antes de uma informação forte (ex.: "ninguém entrou na arca"), Deus prepara o
+  contexto em 2–3 falas curtas (como era o mundo, o que o homem fazia, como reagiram), pra a informação cair com peso.
 - 🔴🔴🔴 **DEUS NÃO SE EXPLICA (26/dez, regra do usuário, base: vídeo do Nilo "Deus metido?", o do bombeiro)**: Deus não se justifica nem
   conta as próprias intenções ("Eu sempre procurei...", "Eu tentei...", "Eu sempre fui..."). A postura é de quem não se sente ameaçado:
   (1) responde com uma IMAGEM concreta que a criança já conhece e deixa ELA julgar ("Se o bombeiro grita 'por aqui', ele é metido?" →
