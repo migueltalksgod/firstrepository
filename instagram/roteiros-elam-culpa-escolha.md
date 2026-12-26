@@ -114,48 +114,46 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v6 (26/dez, configurações de antes)
+## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v7 (26/dez, regras antigas + essência + 8 pilares + nada previsível)
 
 **Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
 **Frase clara:** "Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém."
-(I don't let evil grow because I'm weak, son. I wait because I won't lose anyone.)
-**Imagem (bíblica, Mt 13):** o mato e a horta da vovó = o joio e o trigo. O Elam arranca a cenoura achando que era mato.
-**Destinatário:** quem pergunta por que Deus deixa o mal acontecer. **Comentário:** "Quem você já chamou de 'mato' e Deus transformou?"
+**Imagem (bíblica, Mt 13 + Jo 12:24):** o mato e a horta da vovó = o joio e o trigo.
+**Surpresas (fatos verdadeiros do joio):** nasce idêntico ao trigo até a raiz; na hora do fruto o trigo pesa e CURVA a cabeça e o joio fica
+EM PÉ, vazio; o grão do joio deixa quem come TONTO, vendo tudo errado; semente que "morre" é a única que dá fruto.
+**Comentário:** "Você já foi joio na vida de alguém?"
 
 [Cena: tarde, horta da vovó. O Elam, de luvas, puxa o mato com força, bravo. Joga um punhado de lado.]
 
 Elam (bravo, com respeito): Pai, se o Senhor é bom, por que não arranca logo o diabo do mundo? Igual eu tô arrancando esse mato?
 Deus: (risos) Cuidado. Esse aí que você puxou… era a cenoura da sua avó.
 Elam: Ah… não! Eles são iguaizinhos!
-Deus: São. Jesus contou uma história assim.
-
-[ciclo 1 — preparando o terreno]
-Deus: Um homem plantou trigo bom no campo. De noite, um inimigo veio escondido e jogou joio no meio.
-Deus: Uma erva ruim que nasce igualzinha ao trigo.
-Elam: E ele arrancou?
-Deus: Os empregados quiseram. O dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
-Elam (pensativo): Porque embaixo da terra… as raízes tão misturadas. Igual aqui.
-Deus: Isso. O campo é o mundo. E quem plantou o joio foi o diabo.
+Deus: Jesus contou uma história assim. Um inimigo jogou joio no meio de um trigal.
+Deus: Joio nasce igualzinho ao trigo. Folha, caule… até a raiz.
+Elam: Então como alguém sabe quem é quem?
+Deus: Só no fim. Quando amadurece, o trigo fica tão cheio de grão que curva a cabeça.
+Deus: E o joio fica em pé. De cabeça erguida. Vazio.
+Elam: O ruim fica de nariz em pé! (risos)
 
 [ciclo 2]
-Elam: Mas o mato tá sufocando a horta, Pai. Tem guerra. Tem criança sofrendo.
-Deus: Eu vejo cada folha. Nenhuma cai sem Eu saber.
-Elam: Mas só ver… não adianta.
-Deus: Por isso Eu não fiquei olhando. Eu desci pra horta.
-Deus: Virei semente. Caí na terra, morri na cruz… e brotei no terceiro dia.
-Deus: Desde então, tem trigo nascendo no mundo inteiro.
+Elam: Mas enquanto isso o joio machuca, Pai. Tem guerra. Tem criança sofrendo.
+Deus: Sabe o que acontece com quem come o grão do joio? Fica tonto. Enxerga tudo errado.
+Deus: É isso que o diabo faz com o mundo. Deixa as pessoas tontas… achando que longe de Mim é melhor.
+Elam: Então arranca logo!
+Deus: O dono do campo disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
 
 [ciclo 3 — crítica → e eu?]
-Deus: Tem gente que quer que Eu arranque todo mundo que machuca… e esquece que um dia também foi mato.
-Elam: E eu? Eu já fui mato?
+Deus: Tem gente que quer que Eu arranque todo mundo que erra… e esquece que um dia também andou tonto.
+Elam: E eu? Eu sou trigo ou joio?
 Deus: Se Eu tivesse arrancado tudo no seu pior dia… você não estaria aqui me ouvindo.
 Elam: Ah…
 
 [final]
-Elam: E o diabo?
-Deus: Na colheita, o joio vai pro fogo. Ele sabe. Por isso tem tanta pressa.
-Deus: E o trigo Eu guardo no Meu celeiro. De lá, ninguém tira.
+Elam: E o que o Senhor fez enquanto isso?
+Deus: Eu desci na horta. Virei um grão de trigo. Caí na terra… e morri.
+Elam: Morreu?! Mas semente que morre…
+Deus: …é a única que dá fruto. Três dias depois, Eu brotei. E hoje tem trigo nascendo no mundo inteiro.
 [O Elam pega a cenoura do chão e planta de novo, com cuidado.]
 Deus: Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém.
 
-(~320 palavras)
+(~330 palavras)

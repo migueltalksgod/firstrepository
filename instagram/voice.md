@@ -404,6 +404,10 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   verdade, OUTRA coisa que Deus fez e OUTRA coisa que Deus é." Todo roteiro: pega a dúvida mais ácida (Deus cruel? injusto? ausente?
   metido?) e revela, com fatos e ações de Deus (não com explicação), que aquilo era outra coisa — e essa outra coisa é o mais lindo dEle.
   Referências: "Deus metido?" (bombeiro) e "Deus maldoso" do Nilo (transcrição a receber).
+- 🔴🔴🔴 **NADA PREVISÍVEL (26/dez, regra do usuário, junto com as regras antigas + a essência + os 8 pilares)**: o espectador NUNCA consegue
+  prever o que Deus vai falar. Informação nova e inesperada o tempo todo (um fato curioso e verdadeiro sobre a imagem bíblica, uma virada,
+  o Elam começando uma frase e Deus terminando de um jeito que ninguém esperava). Se um trecho dá pra adivinhar, trocar. O vídeo prende do
+  início ao fim porque é gostoso de acompanhar: a pessoa só assiste.
 - 🔴🔴🔴 **ANÁLISE "Deus maldoso" do Nilo (26/dez — referência de vídeo REPLETO DE SENTIDO; tema dele: "por que antes o Senhor era tão
   bravo?", então NÃO fazer esse tema)**: (1) a acusação vira revelação: "bravo" → bravo com o LOBO, pra proteger a ovelha; (2) UM objeto
   carrega tudo e ganha sentido 3 vezes (cajado: puxa a ovelha / bate no lobo → o pastor LARGA o cajado e entra no meio dos lobos = cruz
