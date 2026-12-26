@@ -200,3 +200,47 @@ Deus: Quando não souber o que dizer, só fala o nome dela. Eu entendo o resto.
 Deus: Você Me pediu pra curar sua vó. Eu vou fazer mais: Eu nunca vou soltar a mão dela. Nem a sua.
 
 (~300 palavras)
+
+---
+
+## G) "Por que Deus deixa a gente sofrer?" — v1 (26/dez, estrutura início/meio/fim; tema 1 da fila atual)
+
+**Problema vivido:** o Elam quebrou o braço uma semana antes da final que ele treinou o ano inteiro; no hospital viu no jornal guerra e criança com fome.
+**Atinge:** quem perdeu algo pelo que lutou, quem está sofrendo agora e quem não entende o sofrimento do mundo.
+**Gancho na tela (provisório):** Por que Deus *deixa* a gente sofrer? (Why does God *let* us hurt?)
+
+[INÍCIO]
+Elam: Pai, por que o Senhor deixa a gente sofrer?
+Deus: (risinho) Deixa Eu adivinhar… o braço.
+Elam: Como o Senhor sabe?
+Deus: Eu tava lá. Escada da escola, uma semana antes da final.
+Elam: Eu treinei o ano inteiro, Pai. Agora vou ver o jogo do banco.
+Elam: E não é só eu. No hospital passou no jornal: guerra, criança sem comida… O Senhor pode tudo. Por que não impede?
+
+[MEIO]
+Deus: Me responde uma coisa. Quando a sua mãe te ensinou a andar, ela te segurou pra sempre?
+Elam: Não. Senão eu nunca ia andar.
+Deus: Pois é. Eu fiz vocês livres de verdade. Livres pra amar… e livres pra machucar.
+Elam: Então a guerra é culpa das pessoas?
+Deus: Muita dor vem de escolhas erradas. E desde o primeiro "não" pra Mim, o mundo ficou quebrado: escada escorrega, corpo adoece.
+Elam: Mas o Senhor podia tirar a liberdade.
+Deus: Podia. Aí ninguém ia machucar ninguém… e ninguém ia te amar de verdade também. Amor obrigado não é amor.
+Elam: Então o Senhor só olha de longe?
+Deus: Nunca. Eu entrei na dor. Em Jesus, Eu nasci num estábulo, passei fome, fui traído, chorei no túmulo de um amigo e fui pregado numa cruz.
+Elam: O Senhor sofreu também?
+Deus: Sofri. Pra que nenhuma dor sua tivesse a última palavra.
+Elam: E esse braço? Serve pra quê?
+Deus: Olha o seu gesso. O que tem nele?
+Elam: O nome do pessoal do time. Até o do Leo, que nunca falava comigo.
+Deus: O osso tá colando por dentro, onde você não vê. E por fora, Eu tô juntando gente em volta de você. Nenhuma dor passa por você sem Eu tirar alguma coisa boa dela.
+
+[FINALIZAÇÃO]
+Elam: E se doer de novo?
+Deus: Às vezes vai doer. Mas você nunca vai sofrer sozinho. E um dia Eu vou enxugar cada lágrima, e não vai ter mais dor nenhuma.
+
+[FINAL]
+Elam: O gesso vai sair, né?
+Deus: Vai. E as marcas vão sumir.
+Deus: As Minhas, Eu guardei nas mãos. Pra você nunca esquecer que Eu sei exatamente como é doer.
+
+(~320 palavras; Bíblia: Gn 3, Jo 11:35, Rm 8:28, Ap 21:4, Jo 20:27)
