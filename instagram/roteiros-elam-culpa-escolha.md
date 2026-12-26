@@ -73,6 +73,9 @@ Deus: Não. Mas tanto faz também não.
 Deus: Quando você vai na sorveteria com a sua mãe, ela já sabe que você vai pedir chocolate.
 Elam: Óbvio. Eu sempre peço chocolate. Ninguém precisa mandar.
 Deus: Ela sabe porque te conhece. Eu te conheço inteiro. Saber não é mandar.
+[Na mesa, ao lado da ficha: uma foto antiga da vovó jovem na frente de um quadro-negro.]
+Elam: A vovó disse: "escolhe com o coração". Fácil pra ela falar.
+Deus: Ela também já tremeu numa escolha. Já te conto.
 
 [ciclo 2]
 Elam (aflito): Mas e se eu escolher errado e sair do plano do Senhor?
