@@ -23,8 +23,9 @@ Elam (vergonha): She's not even my mom, Dad! She's the lunch lady!
 [cena: elam-cantina-replay]
 [acao: r1 @keeps; r2 @wants; r3 @Yesterday; r4 @handed]
 Deus: Your mind keeps going back because it wants to fix the scene. But yesterday can't be fixed, son. It can only be handed over.
-[cena: elam-balanco]
+[cena: elam-cantina]
 Deus: And something happened after you left that line… that you still don't know.
+[cena: elam-balanco]
 Elam (surpresa): What?!
 Deus: (risos) I'll tell you soon.
 Elam (preocupacao): What if everyone in line remembers it?
@@ -32,6 +33,7 @@ Elam (preocupacao): What if everyone in line remembers it?
 Deus: (risos) Everyone there was busy reliving a moment of their own. Nobody holds on to your moment as tight as you do.
 [cena: elam-balanco]
 Elam (preocupacao): But You remember everything. You must know the really bad things I've done.
+[cena: elam-cantina-replay]
 Deus: I know every one. And I don't define you by any of them.
 [cena: elam-fogueira]
 [acao: nega @three; chora @wept]
@@ -46,16 +48,17 @@ Elam (curioso): And Jesus remembered that?
 Deus: He did. Days later, He lit another fire, on the beach, with fish and bread. And He asked Peter three times, "Do you love Me?" One question for each sentence from that night.
 [cena: elam-balanco]
 Elam (surpresa): Another fire?!
-[cena: elam-praia2]
+[cena: elam-fogueira]
+[cena2: elam-praia2 @He]
 [acao: pergunta @second; fogo @second]
 Deus: Jesus didn't pretend the first one never happened. He lit a second one to show Peter the first one had been forgiven.
 [cena: elam-balanco]
 Elam (pensativo): And how do I stop going back to that day?
 [cena: elam-praia2]
+[cena2: elam-balanco @Yesterday,]
 [acao: pergunta @way; segue @Follow]
 [versiculo: John 21:19 | Follow me @Follow]
 Deus: The way Peter did. Jesus didn't say, "Forget it." He said, "Follow Me." Whoever walks behind Me doesn't keep looking back. Yesterday, you hand over to Me. Today, you live with Me.
-[cena: elam-balanco]
 Elam (curioso): But what about the lunch lady?
 [cena: elam-cozinha]
 [cena2: elam-carro-manha @This]
