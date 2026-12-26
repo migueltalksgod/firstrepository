@@ -11,7 +11,8 @@ olha_camera: sim
 expressao_inicial: alegria
 expressao_final: sorriso
 final: ELAM & GOD
-cauda: 3
+cauda: 2.2
+gap: 0.12
 # Vídeo de apresentação para fixar no perfil (25/dez/2026, v2: mais completo e dinâmico)
 
 [gesto: el_oi]

@@ -4,7 +4,9 @@
     "miguel": {
       "estabilidade": 0.45,
       "similaridade": 0.85,
-      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+      "ritmo": 1.12,
+      "pausa_max": 0.14
     }
   },
   "fala01": "[cheerful] Hi! I'm Elam.",

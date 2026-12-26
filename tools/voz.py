@@ -104,11 +104,11 @@ def sem_respiracao(x, sr, abaixo_db=28.0, folga=0.06):
     return y[a:b], a / sr
 
 
-def acelerar_fala(x, sr, fator, pausa_min=0.16):
+def acelerar_fala(x, sr, fator, pausa_min=0.16, pausa_max=None):
     """Acelera SÓ os trechos de fala (pedido do usuário, 11/dez/2026: Deus fala um pouco mais rápido,
     mas as pausas continuam iguais). Silêncios >= pausa_min ficam intactos; a fala passa pelo atempo
     do ffmpeg (sem mudar o tom). Devolve (áudio, mapa) onde mapa = [[t_original, t_novo], ...]."""
-    if abs(fator - 1.0) < 1e-3 or len(x) == 0:
+    if (abs(fator - 1.0) < 1e-3 and not pausa_max) or len(x) == 0:
         return x, [[0.0, 0.0], [len(x) / sr, len(x) / sr]]
     passo = int(sr * 0.01)
     n = len(x) // passo
@@ -130,7 +130,10 @@ def acelerar_fala(x, sr, fator, pausa_min=0.16):
     saida, mapa, t_novo = [], [[0.0, 0.0]], 0.0
     for a, b, pausa in trechos:
         seg = x[a:b]
-        if not pausa and len(seg) > sr * 0.05:
+        # (26/dez) pausa_max: vídeos contínuos (apresentação) — pausas longas encolhem até pausa_max (metade no começo, metade no fim)
+        if pausa and pausa_max and len(seg) > sr * pausa_max:
+            h = int(sr * pausa_max / 2); seg = np.concatenate([seg[:h], seg[-h:]])
+        if not pausa and len(seg) > sr * 0.05 and abs(fator - 1.0) >= 1e-3:
             r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
                                 "-af", f"atempo={fator}", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-"],
                                input=seg.astype(np.float32).tobytes(), capture_output=True, check=True)
@@ -160,7 +163,7 @@ def main():
             # voz pronta (ElevenLabs): só apara, normaliza e mede
             bruto, sr = carregar(f["arquivo"])
             bruto, corte = sem_respiracao(bruto, sr)
-            bruto, mapa = acelerar_fala(bruto, sr, float(v.get("ritmo", 1.0)))
+            bruto, mapa = acelerar_fala(bruto, sr, float(v.get("ritmo", 1.0)), pausa_max=v.get("pausa_max"))
             inicios = frases_por_silencio(bruto, sr, len(f["frases"]))
             with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
                 sf.write(tmp.name, bruto, sr)
