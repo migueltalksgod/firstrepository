@@ -110,52 +110,47 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — v2 (26/dez)
+## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — v3 (26/dez, texto novo)
 
 **Gancho na tela:** Por que Deus era tão *bravo*? (Why was God so *angry*?)
-**Frase clara:** "Eu nunca fui bravo com você. Eu sou bravo com o que te machuca." (I was never angry at you. I'm angry at what hurts you.)
-**Imagem:** o joelho ralado que a mãe lavou e ardeu. **Mistério:** "quem você leu hoje e quem você ama são o mesmo".
-**Destinatário:** quem se afastou porque cresceu com um "Deus bravo". **Comentário:** "Que história da Bíblia te dava medo quando criança?"
+**Frase clara:** "Eu nunca gritei com você. Eu gritei por você." (I never shouted at you. I shouted for you.)
+**Imagem:** o dia em que o pai gritou "PARA!" quando o Elam correu atrás da bola e vinha um carro.
+**Mistério:** o desenho de Deus com um raio na mão.
+**Destinatário:** quem cresceu com medo de um "Deus bravo". **Comentário:** "Qual 'PARA!' da sua vida te salvou?"
 
-[Cena: noite, quarto. O Elam lendo a Bíblia com lanterna, na página do dilúvio. Ele fecha o livro com força: PÁ.]
+[Cena: mesa da cozinha. O Elam colore um desenho pra escola dominical: "QUEM É DEUS?". De um lado, Deus com um RAIO na mão. Do outro, Jesus sorrindo.]
 
-Elam (preocupado): Pai, por que no Antigo Testamento o Senhor era tão bravo?
-Deus: Deixa Eu adivinhar. Gênesis seis: "Destruirei o homem que criei de sobre a face da terra."
-Elam: É… mas do Jesus eu não tenho medo.
-Deus: (risos) Engraçado. Quem você leu hoje e quem você ama… são o mesmo.
-Elam: Como assim?
-Deus: Já te mostro. Lembra do dia que você ralou o joelho na calçada?
-Elam: Lembro. A mamãe passou aquele negócio que arde. Eu gritei.
-Deus: Ela tava brava com você?
-Elam (pensativo): Não… ela tava tirando a sujeira. Pra não infeccionar.
-Deus: Ardeu porque ela te amava. Não porque tava brava.
+Elam (pensativo): Pai, por que no Antigo Testamento o Senhor era tão bravo?
+Deus: Tô vendo o raio que você colocou na Minha mão.
+Elam: É que lá na Bíblia o Senhor é assim. O Jesus eu desenhei sorrindo.
+Deus: (risos) Lembra do dia da bola na rua?
+Elam: Lembro. Eu corri atrás dela e o papai gritou "PARA!" bem alto. Eu chorei.
+Deus: Por que ele gritou?
+Elam: Vinha um carro.
+Deus: Quem grita assim… é quem viu o carro.
+Elam (pensativo): Ele não tava bravo comigo. Ele tava com medo de me perder.
 
 [ciclo 2 — preparando o terreno]
-Elam: Mas o Senhor afogou o mundo inteiro.
-Deus: Naquele tempo, todo mundo machucava todo mundo. O mais forte pegava o que queria. Ninguém dormia em paz.
-Deus: Aí Eu pedi pra um homem construir um barco gigante. No seco. No meio de todo mundo.
-Elam: No seco? Devem ter rido dele.
-Deus: Riram. Por anos. E todo dia ele avisava: "Entra. Ainda dá tempo."
-Deus: E a porta ficou aberta até o último dia.
-Elam: E ninguém entrou?
-Deus: Ninguém quis.
-Elam (pensativo): Então… o Senhor tava esperando eles.
+Elam: Mas o Senhor mandou praga, morte… no Egito.
+Deus: No Egito, um rei fez um povo inteiro de escravo. Batia neles todo dia. Mandou jogar os bebês no rio.
+Elam: Que horror.
+Deus: Eu mandei avisar esse rei. Uma vez. Duas. Dez vezes.
+Elam: Dez?! E ele não ouviu nenhuma?
+Deus: Nenhuma.
+Elam (pensativo): Então o Senhor não tava bravo com o povo… tava bravo com quem machucava eles.
 
 [ciclo 3 — crítica → e eu?]
-Deus: Tem gente que leu só as páginas que ardem… e fechou o livro.
-Elam: Ah… eu fechei agora.
-Deus: (risos) Eu vi.
-Deus: Uma vez Eu mandei avisar uma cidade inimiga: "Em quarenta dias, acabou." Eles se arrependeram. E Eu não acabei.
-Elam: E o profeta?
-Deus: Ficou bravo. Comigo. Porque Eu perdoei demais.
-Elam: O profeta ficou bravo porque o Senhor perdoou?!
-Deus: Ficou.
+Deus: Tem gente que só escutou o grito… e nunca viu o carro.
+Elam: Ah… e eu desenhei o raio.
+Deus: Desenha de novo. Mas desenha onde Eu tava.
+Elam: Onde o Senhor tava?
+Deus: Quando o carro veio pra cima de você de verdade… Eu não gritei. Eu entrei na frente.
+[A cruz. A luz.]
+Elam: Era o Senhor… na cruz?
+Deus: Era Eu. O mesmo do Egito. O mesmo que você desenhou sorrindo.
 
-[final — fecha o mistério]
-Elam: Então como o Senhor é de verdade?
-Deus: Não olha só pro corte. Olha pra cruz. Quem tava ali era Eu.
-Deus: O que tinha que arder em você… Eu deixei arder em Mim.
-[O Elam abre o livro de novo, com a lanterna.]
-Deus: Eu nunca fui bravo com você, filho. Eu sou bravo com o que te machuca.
+[final]
+[O Elam apaga o raio e desenha Deus de braços abertos, junto com Jesus.]
+Deus: Eu nunca gritei com você, filho. Eu gritei por você.
 
-(~310 palavras)
+(~300 palavras)
