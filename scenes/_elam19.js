@@ -148,14 +148,16 @@ function corredor(THREE, kit, root) {
   { const c = document.createElement("canvas"); c.width = 256; c.height = 96; const x = c.getContext("2d"); x.fillStyle = "#f2c230"; x.fillRect(0, 0, 256, 96); x.fillStyle = "#3a2a1a"; x.font = "bold 64px sans-serif"; x.textAlign = "center"; x.fillText("ELAM", 128, 72);
     const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.34), new THREE.MeshStandardMaterial({ map: tx })); pl.position.set(0.1, 3.4, 1.05); pl.rotation.y = Math.PI / 2; pE.add(pl); }
   // porta da mãe (no fundo, z=-9.85), fechada; a luz quente passa por BAIXO dela
-  g.add(em(rb(2.2, 4.4, 0.16, 0xf4ecdc, 0.04), 0.6, 2.25, -9.78)); g.add(em(cil(0.08, 0.08, 0.2, 0xc8b080), 1.4, 2.1, -9.64, Math.PI / 2, 0, 0));
+  g.add(em(rb(2.2, 4.4, 0.05, 0x3a2a1a, 0.01, { emissive: 0xffc878, emissiveIntensity: 0.5 }), 0.6, 2.25, -9.86));
+  const pM = new THREE.Group(); pM.position.set(-0.5, 0, -9.78); g.add(pM);
+  pM.add(em(rb(2.2, 4.4, 0.16, 0xf4ecdc, 0.04), 1.1, 2.25, 0)); pM.add(em(cil(0.08, 0.08, 0.2, 0xc8b080), 1.9, 2.1, 0.14, Math.PI / 2, 0, 0));
   const fresta = em(rb(2.1, 0.05, 0.02, 0xffd890, 0.005, { emissive: 0xffc870, emissiveIntensity: 2.2 }), 0.6, 0.03, -9.68); g.add(fresta);
   const fLuz = new THREE.SpotLight(0xffc878, 6, 6, 1.2, 0.8, 1.4); fLuz.position.set(0.6, 0.15, -9.6); fLuz.target.position.set(0.6, 0, -7); g.add(fLuz); g.add(fLuz.target);
   // quadros na parede
   for (const [z, c] of [[1.5, 0x8ab0d8], [5, 0xd8a08a]]) { g.add(em(rb(0.06, 1.2, 1.6, 0x8a6a4a, 0.02), 2.82, 3.6, z)); g.add(em(rb(0.04, 1.0, 1.4, c, 0.01), 2.78, 3.6, z)); }
   const hemi = new THREE.HemisphereLight(0xb8c0d8, 0x4a3a30, 0.7); g.add(hemi);
   const teto = new THREE.PointLight(0xffe0b8, 2.2, 14, 1.3); teto.position.set(0, 5.8, 0); g.add(teto);
-  return { g, pE, fresta, fLuz, teto, hemi };
+  return { g, pE, pM, fresta, fLuz, teto, hemi };
 }
 
 // ---------- uma casa vista de fora à noite (x=60) ----------
@@ -260,7 +262,20 @@ export function elam19(THREE, kit, modo = "dialogo") {
     const bal = Math.sin(t * 1.6);
 
     if (modo === "dialogo") return undefined;
-    if (modo === "abana" || modo === "abana2") {
+    if (modo === "abana2") {
+      // (26/dez, pedido do usuário) "Ah… é da torrada": sem graça, abaixa o pano, vai até o banquinho e SENTA (a conversa segue sentado)
+      K.pano.visible = true;
+      const anda = sm(T0 + 0.5, T0 + 1.5, t), senta = sm(T0 + 1.4, T0 + 2.1, t);
+      const x = 1.1 - 1.1 * anda, z = -0.2 + 0.2 * anda;
+      const f = Math.sin(t * 6.5) * 0.42 * (anda > 0.02 && anda < 0.98 ? 1 : 0);
+      const coxa = Math.PI / 2 + (0.32 - Math.PI / 2) * senta;
+      const ry = -0.15 * (1 - anda) + (anda > 0.02 && anda < 0.9 ? -0.6 * Math.sin(Math.PI * anda) : 0);
+      return { miguel: { visivel: true, pos: v3(x, 0.98 + 0.02 * senta + Math.abs(Math.cos(t * 6.5)) * 0.04 * (f ? 1 : 0), z), rot: [0, ry, 0],
+        pose: { pernas: [{ coxa: coxa + f, joelho: -Math.PI / 2 }, { coxa: coxa - f, joelho: -Math.PI / 2 }], lean: 0.08 * Math.sin(Math.PI * senta) + 0.02 * bal,
+          bracos: { lx: -0.15, lz: 0.12, le: 0.1, rx: -0.55 * (1 - senta) - 0.3 * senta, rz: -0.12, re: 0.6, soUm: 1 } },
+        olhar: { yaw: 0.35 * (1 - anda), pitch: 0.12 - 0.1 * senta } } };
+    }
+    if (modo === "abana") {
       // EM PÉ embaixo do alarme, abanando o pano lá em cima (abana) / pano abaixado, sem graça, olhando a torradeira (abana2)
       K.pano.visible = true;
       const ab = modo === "abana" ? 1 : 0, w = Math.sin(t * 9);
@@ -305,7 +320,8 @@ export function elam19(THREE, kit, modo = "dialogo") {
       mae.root.visible = true;
       const ta = modo === "volta" ? T0 + 1.6 : T0 + 0.3, ab = sm(ta, ta + 0.9, t);
       COR.pE.rotation.y = 1.45;
-      if (modo === "volta") { COR.fresta.material.emissiveIntensity = 2.2; }
+      COR.pM.rotation.y = 0;
+      if (modo === "volta") { COR.fresta.material.emissiveIntensity = 2.2; COR.pM.rotation.y = 1.4 * sm(ta - 0.7, ta - 0.1, t); mae.root.visible = t > ta - 0.35; }
       const mz = modo === "volta" ? -8.2 : -1.0;
       mae.root.position.set(-30 + 0.3, -0.15 * ab, mz); mae.root.rotation.y = modo === "volta" ? 0 : -Math.PI / 2 + 0.25;
       mae.pose(t, { lean: 0.35 * ab, bracos: { lx: -1.2 * ab - 0.1, lz: -0.55 * ab, le: 0.9 * ab, rx: -1.2 * ab - 0.1, rz: 0.55 * ab, re: 0.9 * ab }, cabeca: { yaw: 0, pitch: 0.25 * ab }, expr: { smile: 0.55 * ab, fechados: ab > 0.8 ? 1 : 0, triste: 0.15 } });
@@ -414,7 +430,7 @@ export function elam19(THREE, kit, modo = "dialogo") {
     const Ax = ALARME;
     switch (modo) {
       case "abana": return [cam(THREE, inicio, fim, [3.2, 2.4, 9.5], [1.9, 3.2, 5.6], [1.2, 3.2, -0.6], [1.2, 3.8, -0.8], 50)];         // de frente-baixo: ele abanando + o alarme no teto
-      case "abana2": return [cam(THREE, inicio, fim, [2.6, 3.0, 6.4], [2.2, 3.0, 5.4], [1.1, 2.8, -0.4], [1.1, 2.9, -0.4], 42)];
+      case "abana2": return [cam(THREE, inicio, fim, [2.6, 3.4, 7.8], [1.8, 3.3, 7.0], [1.0, 2.8, -0.3], [0.3, 2.7, -0.1], 44)];
       case "close": return [cam(THREE, inicio, fim, [Ax[0] - 1.6, Ax[1] - 2.4, Ax[2] + 2.8], [Ax[0] - 1.1, Ax[1] - 1.9, Ax[2] + 2.0], [Ax[0], Ax[1] - 0.15, Ax[2]], [Ax[0], Ax[1] - 0.12, Ax[2]], 40)];
       case "close2": return [cam(THREE, inicio, fim, [Ax[0] + 2.4, Ax[1] - 2.0, Ax[2] + 1.6], [Ax[0] + 1.6, Ax[1] - 1.5, Ax[2] + 1.0], [Ax[0], Ax[1] - 0.1, Ax[2]], [Ax[0], Ax[1] - 0.1, Ax[2]], 42)];
       case "close3": return [cam(THREE, inicio, A, [1.4, 3.6, 2.2], [1.3, 3.3, 1.4], [1.3, 2.4, -3.35], [1.3, 2.5, -3.35], 44),                              // a torradeira (o fogo já acabou)
@@ -430,10 +446,10 @@ export function elam19(THREE, kit, modo = "dialogo") {
       case "porta": return [cam(THREE, inicio, fim, [-30 + 2.0, 3.4, 4.2], [-30 + 1.4, 3.3, 3.0], [-30 - 1.8, 2.8, -2.0], [-30 - 2.0, 2.9, -2.2], 46)];
       case "porta2": return [cam(THREE, inicio, fim, [-30 + 1.6, 3.6, 2.8], [-30 + 1.2, 3.5, 2.2], [-30 - 2.6, 3.0, -2.4], [-30 - 2.6, 3.0, -2.6], 42)];
       case "abraco": return [cam(THREE, inicio, fim, [-30 - 2.4, 4.0, 7.6], [-30 - 2.0, 3.8, 6.4], [-30 - 0.5, 2.8, -1.0], [-30 - 0.5, 2.8, -1.0], 44)];
-      case "volta": return [cam(THREE, inicio, fim, [-30 + 2.4, 4.0, -1.6], [-30 + 2.2, 3.8, -2.6], [-30 + 0.3, 2.8, -7.6], [-30 + 0.3, 2.8, -7.6], 48)];
+      case "volta": return [cam(THREE, inicio, fim, [-30 + 1.2, 4.4, 7.0], [-30 + 1.0, 4.2, 5.4], [-30 + 0.3, 2.9, -7.6], [-30 + 0.3, 2.9, -7.6], 34)];
       case "luz": return [cam(THREE, inicio, fim, [-30 + 0.2, 1.6, 2.0], [-30 + 0.4, 1.0, -3.0], [-30 + 0.6, 0.8, -9.7], [-30 + 0.6, 0.6, -9.7], 46)];   // a luz embaixo da porta da mãe
       case "mae": return [cam(THREE, inicio, fim, [45 - 2.4, 3.2, 3.8], [45 - 1.8, 3.0, 3.0], [45 + 2.25, 2.0, -1.2], [45 + 2.25, 2.1, -1.2], 44)];
-      case "mae2": return [cam(THREE, inicio, fim, [45 - 1.6, 3.2, 3.0], [45 - 1.2, 3.1, 2.4], [45 + 2.25, 2.4, -1.2], [45 + 2.25, 2.45, -1.2], 38)];   // de perto, as mãos juntas e o rosto
+      case "mae2": return [cam(THREE, inicio, fim, [45 - 1.6, 2.3, 3.0], [45 - 1.2, 2.3, 2.4], [45 + 2.25, 2.3, -1.2], [45 + 2.25, 2.35, -1.2], 40)];   // de perto, as mãos juntas e o rosto
       case "maeLevanta": return [cam(THREE, inicio, fim, [45 - 1.6, 4.0, 3.6], [45 - 1.0, 3.8, 2.8], [45 + 2.25, 2.4, -1.2], [45 + 2.3, 2.8, -1.2], 46)];
       case "caderno": return [cam(THREE, inicio, fim, [-30, 6.6, 31.9], [-30, 5.8, 31.5], [-30, 0, 30.15], [-30, 0, 30.1], 46)];
       case "casa": return [cam(THREE, inicio, fim, [300 + 3, 3.0, 20], [300 + 1.4, 4.4, 16], [300, 4.0, -4], [300, 5.0, -4], 46)];
