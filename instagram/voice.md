@@ -1,9 +1,3 @@
-🔴🔴🔴🔴🔴 **ESCRITA DE ROTEIROS DO ELAM — PRIORIDADE (26/dez, regra do usuário, revisada)**: TODAS as regras de roteiro voltam a valer, mas
-no topo, acima de todas: (1) a ESSÊNCIA MAIS PROFUNDA (abaixo); (2) os 8 PILARES do vídeo "Deus maldoso" do Nilo (seção "ANÁLISE 'Deus maldoso'"
-no voice.md); (3) clareza da lição e viralização. Quando uma regra menor atrapalhar a clareza ou deixar o começo esquisito (ex.: contexto/ação antes
-da pergunta), ela cede. 🔴 A IMAGEM/EXEMPLO central é SEMPRE tipicamente BÍBLICA (pastor/ovelha/lobo, joio e trigo, semente, pão, luz, videira,
-filho pródigo…), nunca um exemplo qualquer do dia a dia (rabo de cobra, cachorro do vizinho).
-
 # voice.md — ELAM & GOD (perfil atual)
 
 > Lido por todas as skills /ig-*. Elas procuram em `~/.claude/instagram/voice.md`;
@@ -410,10 +404,6 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   verdade, OUTRA coisa que Deus fez e OUTRA coisa que Deus é." Todo roteiro: pega a dúvida mais ácida (Deus cruel? injusto? ausente?
   metido?) e revela, com fatos e ações de Deus (não com explicação), que aquilo era outra coisa — e essa outra coisa é o mais lindo dEle.
   Referências: "Deus metido?" (bombeiro) e "Deus maldoso" do Nilo (transcrição a receber).
-- 🔴🔴🔴 **RITMO DE COMEÇO, MEIO E FIM (26/dez, regra do usuário)**: o vídeo não começa no meio. O Elam chega SEM SABER NADA: a 1ª fala é o
-  sentimento/situação dele (ex.: "Pai, eu tenho medo do Senhor" / "eu tô com medo do diabo"), Deus responde curto e leve (risinho +
-  mostra que sabe de onde veio), e a pergunta ácida aparece aos poucos, nascendo das respostas. Cada pergunta do Elam nasce da resposta
-  anterior de Deus (conhecimento sendo somado), sempre ácida mas com respeito. Deus nunca responde como se o Elam já soubesse o assunto.
 - 🔴🔴🔴 **ANÁLISE "Deus maldoso" do Nilo (26/dez — referência de vídeo REPLETO DE SENTIDO; tema dele: "por que antes o Senhor era tão
   bravo?", então NÃO fazer esse tema)**: (1) a acusação vira revelação: "bravo" → bravo com o LOBO, pra proteger a ovelha; (2) UM objeto
   carrega tudo e ganha sentido 3 vezes (cajado: puxa a ovelha / bate no lobo → o pastor LARGA o cajado e entra no meio dos lobos = cruz

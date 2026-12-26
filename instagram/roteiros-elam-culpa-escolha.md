@@ -114,46 +114,48 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, eu tô com medo do diabo" — v5 (26/dez: começo, meio e fim; o Elam não sabe nada e vai perguntando)
+## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v6 (26/dez, configurações de antes)
 
 **Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
-**Frase final:** "Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo."
-**Imagem bíblica:** o joio e o trigo (Mt 13) → Ele mesmo virou semente (Jo 12:24) → a colheita e o celeiro.
+**Frase clara:** "Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém."
+(I don't let evil grow because I'm weak, son. I wait because I won't lose anyone.)
+**Imagem (bíblica, Mt 13):** o mato e a horta da vovó = o joio e o trigo. O Elam arranca a cenoura achando que era mato.
+**Destinatário:** quem pergunta por que Deus deixa o mal acontecer. **Comentário:** "Quem você já chamou de 'mato' e Deus transformou?"
 
-[começo]
-Elam: Pai… eu tô com medo do diabo.
-Deus: (risos) Foi o que o pastor falou domingo, né?
-Elam: Foi. Ele disse que o diabo anda por aí procurando alguém pra devorar.
-Deus: Anda mesmo.
-Elam (assustado): Mas o Senhor não é mais forte que ele?
-Deus: Muito mais.
-Elam: Então… por que o Senhor não acaba logo com ele?
+[Cena: tarde, horta da vovó. O Elam, de luvas, puxa o mato com força, bravo. Joga um punhado de lado.]
 
-[meio]
-Deus: Jesus contou uma história sobre isso. Um homem plantou trigo bom no campo dele.
-Elam: Tá…
-Deus: De noite, um inimigo entrou escondido e jogou joio no meio. Uma erva ruim que nasce igualzinha ao trigo.
-Elam: Que maldade. E ele arrancou?
-Deus: Os empregados quiseram. Mas o dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
-Elam: Mas por quê?
-Deus: Embaixo da terra, as raízes estavam todas misturadas.
-Elam (pensativo): Então se puxar um… sai o outro junto.
-Deus: Isso. O campo é o mundo. E o inimigo é o diabo.
-Elam: Mas, Pai… o joio tá machucando o trigo. Tem guerra. Tem criança sofrendo.
-Deus: Eu vejo cada espiga. Nenhuma cai sem Eu saber.
-Elam: Mas só ver… não adianta, né?
-Deus: Por isso Eu não fiquei só olhando. Eu desci pro campo.
-Elam: Desceu?
+Elam (bravo, com respeito): Pai, se o Senhor é bom, por que não arranca logo o diabo do mundo? Igual eu tô arrancando esse mato?
+Deus: (risos) Cuidado. Esse aí que você puxou… era a cenoura da sua avó.
+Elam: Ah… não! Eles são iguaizinhos!
+Deus: São. Jesus contou uma história assim.
+
+[ciclo 1 — preparando o terreno]
+Deus: Um homem plantou trigo bom no campo. De noite, um inimigo veio escondido e jogou joio no meio.
+Deus: Uma erva ruim que nasce igualzinha ao trigo.
+Elam: E ele arrancou?
+Deus: Os empregados quiseram. O dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
+Elam (pensativo): Porque embaixo da terra… as raízes tão misturadas. Igual aqui.
+Deus: Isso. O campo é o mundo. E quem plantou o joio foi o diabo.
+
+[ciclo 2]
+Elam: Mas o mato tá sufocando a horta, Pai. Tem guerra. Tem criança sofrendo.
+Deus: Eu vejo cada folha. Nenhuma cai sem Eu saber.
+Elam: Mas só ver… não adianta.
+Deus: Por isso Eu não fiquei olhando. Eu desci pra horta.
 Deus: Virei semente. Caí na terra, morri na cruz… e brotei no terceiro dia.
 Deus: Desde então, tem trigo nascendo no mundo inteiro.
 
-[fim]
-Elam: E por que o Senhor ainda não colhe tudo?
-Deus: Se Eu tivesse arrancado tudo no seu pior dia, filho… você não estaria aqui ouvindo isso.
-Elam: …
-Deus: E ainda tem gente que você ama no meio desse campo.
-Elam: Então… eu não preciso ter medo?
-Deus: Na colheita, o joio vai pro fogo. O trigo, Eu guardo no Meu celeiro. E de lá ninguém tira.
-Deus: Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo.
+[ciclo 3 — crítica → e eu?]
+Deus: Tem gente que quer que Eu arranque todo mundo que machuca… e esquece que um dia também foi mato.
+Elam: E eu? Eu já fui mato?
+Deus: Se Eu tivesse arrancado tudo no seu pior dia… você não estaria aqui me ouvindo.
+Elam: Ah…
 
-(~310 palavras)
+[final]
+Elam: E o diabo?
+Deus: Na colheita, o joio vai pro fogo. Ele sabe. Por isso tem tanta pressa.
+Deus: E o trigo Eu guardo no Meu celeiro. De lá, ninguém tira.
+[O Elam pega a cenoura do chão e planta de novo, com cuidado.]
+Deus: Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém.
+
+(~320 palavras)
