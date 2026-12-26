@@ -12,7 +12,7 @@ expressao_final: comovido
 cauda: 4
 # Elam 12 v6.2 (23/dez/2026): ciclos pergunta-gancho -> resposta completa; o "Love you, Mom!" pra moça da cantina
 
-[camera: frGancho]
+[camera: frGanchoRapido]
 Elam (pensativo): Dad, why won't my mind let me forget the past?
 [cena: elam-cantina]
 [acao: careta @Mom]
