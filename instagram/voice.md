@@ -404,6 +404,14 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   verdade, OUTRA coisa que Deus fez e OUTRA coisa que Deus é." Todo roteiro: pega a dúvida mais ácida (Deus cruel? injusto? ausente?
   metido?) e revela, com fatos e ações de Deus (não com explicação), que aquilo era outra coisa — e essa outra coisa é o mais lindo dEle.
   Referências: "Deus metido?" (bombeiro) e "Deus maldoso" do Nilo (transcrição a receber).
+- 🔴🔴🔴 **ANÁLISE "Deus maldoso" do Nilo (26/dez — referência de vídeo REPLETO DE SENTIDO; tema dele: "por que antes o Senhor era tão
+  bravo?", então NÃO fazer esse tema)**: (1) a acusação vira revelação: "bravo" → bravo com o LOBO, pra proteger a ovelha; (2) UM objeto
+  carrega tudo e ganha sentido 3 vezes (cajado: puxa a ovelha / bate no lobo → o pastor LARGA o cajado e entra no meio dos lobos = cruz
+  → leva nos ombros = final); (3) cada objeção da criança é a do adulto, cada vez mais afiada ("hoje tem lobo pior e o Senhor não bate",
+  "por que não veio antes?") e cada resposta vai mais fundo; (4) fatos concretos preparam o terreno (violência, o grito de Sodoma,
+  crianças queimadas, "Eu esperei anos"); (5) Deus só diz o que FEZ ("largou o cajado e entrou"), nunca se defende; (6) informação nova
+  que vira o espectador do avesso ("longe de Mim a ovelha vira lobo" → você também era lobo; "lobo que confia nEle muda"); (7) termina
+  na intimidade, com promessa pessoal ("do Meu ombro ninguém te tira"); (8) falas curtas, ~280 palavras.
 - 🔴🔴🔴 **DEUS NÃO SE EXPLICA (26/dez, regra do usuário, base: vídeo do Nilo "Deus metido?", o do bombeiro)**: Deus não se justifica nem
   conta as próprias intenções ("Eu sempre procurei...", "Eu tentei...", "Eu sempre fui..."). A postura é de quem não se sente ameaçado:
   (1) responde com uma IMAGEM concreta que a criança já conhece e deixa ELA julgar ("Se o bombeiro grita 'por aqui', ele é metido?" →
