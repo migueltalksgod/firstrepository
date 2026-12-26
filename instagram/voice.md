@@ -9,10 +9,14 @@ elaborada do Elam + resposta aleatória de Deus que ninguém entende, tipo "torr
 3. **Meio**: depois da introdução, Deus vai dando indícios da lição AOS POUCOS (progressivo, nunca tudo de uma vez); o Elam vai
    compreendendo. Deus usa exemplos, explica o que acontece e mostra o propósito dEle no meio de uma lição sobre o agir do Elam
    (o Elam = o público). Reflexões profundas.
+   No meio, Deus mostra CAMINHOS MELHORES (o caminho dEle), com exemplos do dia a dia das pessoas E da Bíblia quando se encaixam
+   perfeitamente. Nada raso; mas sempre CLARO: nada complexo, nada que obrigue a pessoa a ligar uma analogia na outra ou conectar
+   muitos pontos. Simples, edificante, inteligente.
 4. **Finalização**: Deus TIRA O PESO do Elam (do público) e completa ainda mais: diz algo que, sem usar essas palavras, chama a
    pessoa a mergulhar mais fundo no amor e no cuidado dEle (nada de "quero que você mergulhe mais fundo"; as próprias palavras de Deus
    transparecem isso).
 5. **Final**: o fecho de tudo, que pode ligar o final com algo do meio, pro arrepio.
+6. **Tema**: qualquer dor de ALTA demanda (as mais pesquisadas/perguntadas); só de se identificar com a dor a pessoa já fica.
 
 # voice.md — ELAM & GOD (perfil atual)
 

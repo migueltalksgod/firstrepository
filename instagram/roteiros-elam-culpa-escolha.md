@@ -157,3 +157,46 @@ Deus: Esse aperto que você sentiu olhando a foto… fui Eu que coloquei.
 Deus: Eu sempre chego primeiro, filho. E agora Eu quero chegar lá com você.
 
 (~300 palavras)
+
+
+---
+
+## F) "Pai, cura a minha vó?" — v1 (26/dez, estrutura início/meio/fim)
+
+**Dor de alta demanda:** cura / alguém que a gente ama doente ("healing" entre as buscas mais altas do app da Bíblia; "why doesn't God heal").
+**Gancho na tela (provisório):** Deus vai *curar* minha vó? (Will God *heal* my grandma?)
+**Frase final:** "Você Me pediu pra curar sua vó. Eu vou fazer mais: Eu nunca vou soltar a mão dela. Nem a sua."
+
+[INÍCIO]
+Elam: Pai, cura a minha vó?
+Deus: A vó Rose… lá do hospital, né?
+Elam: Como o Senhor sabe?
+Deus: Eu tava lá hoje. Quando você segurou a mão dela e ela sorriu.
+Elam: Ela tá tão fraquinha, Pai. Quase não abre o olho.
+
+[MEIO]
+Deus: Eu sei. Eu tô do lado da cama dela agora.
+Elam: Então cura ela! O Senhor pode.
+Deus: Posso. E Eu amo ela mais do que você imagina.
+Elam: Mais do que eu?
+Deus: Mais. Eu conheço ela desde antes de ela ser a sua vó.
+Elam: E se ela não sarar?
+Deus: Às vezes Eu curo aqui. E às vezes Eu curo lá em casa… onde nada mais dói, pra sempre.
+Elam: Mas eu quero ela aqui.
+Deus: Eu sei, filho. Uma vez, duas irmãs Me mandaram um recado: "Senhor, aquele que Tu amas está doente."
+Elam: E o Senhor foi?
+Deus: Fui. E quando cheguei, chorei com elas na porta do túmulo do meu amigo.
+Elam: O Senhor chorou?
+Deus: Chorei. E depois chamei ele pelo nome, e ele saiu vivo. Eu não deixo a morte ter a última palavra.
+Elam: Então o que eu faço agora?
+Deus: Vai amanhã. Lê pra ela. Segura a mão. Cada minuto com ela é um presente que Eu tô te dando.
+
+[FINALIZAÇÃO]
+Elam: E se eu não souber orar direito?
+Deus: Você não precisa de palavras bonitas. A cura dela não depende da força da sua oração. Depende do Meu amor.
+Deus: Quando não souber o que dizer, só fala o nome dela. Eu entendo o resto.
+
+[FINAL]
+Deus: Você Me pediu pra curar sua vó. Eu vou fazer mais: Eu nunca vou soltar a mão dela. Nem a sua.
+
+(~300 palavras)
