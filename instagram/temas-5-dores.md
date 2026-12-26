@@ -6,7 +6,7 @@
 - ❌ RECUSADOS: temas de situação específica (vovó doente, cachorro, pai morrer); temas de "comunidade" (milagre pro tio crer,
   orar anos pela mãe, gente ruim na igreja, vergonha de falar de Jesus, amigos largando a fé); "por que criou o diabo", "Bíblia
   escrita por homens", "ser cristão é só regra", "tantas religiões", "o que fazia antes de criar o mundo", "é pecado ter dúvida",
-  "eu sou um robô?", "cansa de perdoar", "tem ciúme", "medo de morrer".
+  "eu sou um robô?", "cansa de perdoar", "tem ciúme", "medo de morrer", "tem mesmo um plano pra mim?", "remédio pra ansiedade é falta de fé?", "ainda fala com as pessoas hoje?", "como é a cara do Senhor?".
 - Leitura: gosta de pergunta GRANDE e universal, curtíssima, que soa como criança e toca (a) um ESTIGMA atual entre fé e emoção
   ("ansiedade é pecado?") ou (b) a curiosidade mais básica sobre Deus ("quem criou o Senhor?"); e de paradoxos "se Deus X, por que Y"
   ligados a uma dor do dia a dia (culpa, decisão).
