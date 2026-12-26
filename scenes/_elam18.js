@@ -268,6 +268,12 @@ export function ventre(THREE, kit) {
   root.add(new THREE.HemisphereLight(0xffc8a8, 0x6a1a1a, 1.4));
   const luzFora = new THREE.PointLight(0xffd0a0, 3.2, 20, 1.2); luzFora.position.set(2.5, 6, 4); root.add(luzFora);
   const bebe = criar(THREE, kit, "bebeElam"); bebe.root.position.set(0, 1.0, 0); root.add(bebe.root);
+  // (26/dez, usuário) cabelinho de bebê: um topetinho enroladinho bem no meio da cabeça, cor de mel como o do Elam
+  { bebe.root.updateMatrixWorld(true); const topo = bebe.cabeca.worldToLocal(bebe.ancoras.cabeca());
+    const mel = 0xd9a45a, tufo = new THREE.Group(); const bb = new THREE.Box3().setFromObject(bebe.cabeca), hw = bebe.cabeca.worldToLocal(new THREE.Vector3(0, bb.max.y, 0)).y; tufo.position.set(0, hw - 0.04, 0); tufo.scale.setScalar(1.9); bebe.cabeca.add(tufo);
+    const { anel: anelT } = pecas(THREE, kit);
+    const cachinho = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.03, 12, 28, Math.PI * 1.55), new THREE.MeshStandardMaterial({ color: mel, roughness: 0.7 })); cachinho.position.set(0, 0.07, 0.02); cachinho.rotation.set(0.25, Math.PI / 2, 0.6); tufo.add(cachinho);
+    tufo.add(em(bola(0.06, 0.05, 0.06, mel), 0, 0.03, 0)); tufo.add(em(bola(0.045, 0.04, 0.045, mel), 0.07, 0.02, 0.03)); tufo.add(em(bola(0.045, 0.04, 0.045, mel), -0.06, 0.02, -0.03)); }
   const coracao = em(new THREE.Mesh(coracaoGeo(THREE, 0.22, 0.12).geo, new THREE.MeshStandardMaterial({ color: 0xff4a5a, emissive: 0xff3040, emissiveIntensity: 1.2, transparent: true, opacity: 0.9 })), 0, 0, 0); root.add(coracao);
   const brilho = new THREE.PointLight(0xffe0a0, 0, 6, 1.4); root.add(brilho);
   const parts = []; const r = kit.rng(21);
