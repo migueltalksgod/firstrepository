@@ -18,6 +18,9 @@ export const PLANOS_FRENTE = {
   // abertura: corpo inteiro centrado e simétrico, vindo num zoom contínuo até o retrato
   frGancho: (THREE, a, u) => { const k = u * (0.6 + 0.4 * u * (3 - 2 * u));
     return { pos: R(THREE, a, 0.15 + 0.2 * k, -0.55 + 0.6 * k, 11.5 - 6.2 * k), alvo: R(THREE, a, 0, -0.75 + 0.35 * k, 0), fov: 40 - 2 * k }; },
+  // (26/dez) abertura um pouco MAIS RÁPIDA (Elam 18): mesma distância, mas o zoom sai mais depressa e chega perto mais cedo
+  frGanchoRapido: (THREE, a, u) => { const k = 1 - Math.pow(1 - Math.min(1, u * 1.15), 2.2);
+    return { pos: R(THREE, a, 0.15 + 0.2 * k, -0.55 + 0.6 * k, 11.5 - 6.6 * k), alvo: R(THREE, a, 0, -0.75 + 0.35 * k, 0), fov: 40 - 2 * k }; },
   // (20/dez) abertura FRONTAL reta (referência do usuário): câmera bem de frente, na altura do peito, olhando reto;
   // corpo inteiro centralizado na metade de baixo da tela e o céu livre em cima para o título-gancho; aproxima bem devagar
   frAbertura: (THREE, a, u) => ({ pos: R(THREE, a, -0.5 + 1.0 * u, -0.9, 10.5 - 1.2 * u), alvo: R(THREE, a, 0, -0.1, 0), fov: 40 }),
