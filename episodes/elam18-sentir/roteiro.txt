@@ -18,8 +18,9 @@ Deus: And what did you want to feel?
 [cena2: elam-igreja-olhos @pastor]
 [acao: fecha @closed]
 Elam (preocupacao): Ah… the lady next to me is crying. The pastor too. So I closed my eyes really tight… and nothing.
-[cena: elam-igreja]
+[cena: elam-igreja-povo]
 Deus: Tears aren't proof, son. The ones who have Me are the ones who want Me. And I never turn away a heart that says yes to Me, even without a single tear.
+[cena: elam-igreja]
 Elam (tristeza): But it looks like everyone feels something, Dad. Except me.
 [cena: elam-templo]
 Deus: Once, two men went to pray in the temple. One stood right at the front and talked about all the good things he did.
@@ -39,9 +40,14 @@ Elam (preocupacao): What if I feel like I don't even deserve to come close?
 Deus: A Roman soldier said the same thing when Jesus was on His way to his house to heal his servant. He said, "Lord, I am not worthy that thou shouldest come into my house: but speak the word only, and my servant shall be healed." And Jesus said He had never seen such great faith.
 [cena: elam-igreja]
 Elam (surpresa): Even though he thought he didn't deserve it?
+[cena: elam-centuriao-olha]
+[cena2: elam-templo-comparar @Whoever]
 Deus: That's exactly why. He didn't look at himself. He looked at Jesus. Whoever thinks they need a lot of emotion to come close to Me is looking at themselves. Whoever comes saying "I need You" is looking at Me.
+[cena: elam-igreja]
 Elam (pensativo): So I can come just like this… without crying or anything?
+[cena: elam-igreja-porta]
 Deus: You can. That's how most of My children come. And I've never shut the door on any of them.
+[cena: elam-igreja]
 Elam (curioso): But how will I know You're here, if I can't feel You?
 [cena: elam-ventre]
 [acao: maos @hands…]
@@ -49,6 +55,8 @@ Elam (curioso): But how will I know You're here, if I can't feel You?
 Deus: When you were still in your mother's womb, I formed your heart, your hands… and I put life in you. You didn't feel a thing. And I was there the whole time.
 [cena: elam-igreja]
 Elam (comovido): So You were with me… before I even knew You existed?
+[cena: elam-ventre]
+[cena2: elam-igreja-alto @A]
 Deus: Before you knew, before you felt, before you even had a name. A lot of people think I show up when they feel Me. But I was already there.
 [cena: elam-igreja-final]
 Deus: Feelings come and go, son. I don't. I AM.
