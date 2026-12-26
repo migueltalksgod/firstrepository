@@ -328,7 +328,7 @@ export function trilhaOlhar(falas, id) {
     const defrente = typeof window !== "undefined" && window.ELAM_DEFRENTE;
     if (defrente && f.personagem === id && /\?\s*["”']?$/.test(f.texto.trim())) {
       const e0 = nomeExpressao(f.emocao) || "neutro";
-      if (["tristeza", "preocupacao", "medo", "el_triste_seco", "el_triste_rosto", "el_triste"].includes(e0) || dur < 1.6) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
+      if (["tristeza", "preocupacao", "medo", "el_triste_seco", "el_triste_rosto", "el_triste"].includes(e0) || dur < 2.3) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
       seq(ini, f.fim, [["deus", 0], ["outro", 0.28], ["deus", 0.7]], 0.5); return;
     }
     // pedido do usuário: na primeira pergunta o Miguel olha só para Deus
