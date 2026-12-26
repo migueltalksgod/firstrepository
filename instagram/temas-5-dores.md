@@ -1,4 +1,16 @@
 # Elam — temas por dor (20/dez/2026)
+
+## 🎯 GOSTO DO USUÁRIO EM TEMAS (registro vivo — atualizar a cada escolha)
+- ✅ ESCOLHIDOS: "Quem criou o Senhor?" · "Ansiedade é pecado?" · (antes) "Se o Senhor perdoa tudo, por que eu ainda me sinto
+  culpado?" · "Se o Senhor já sabe meu futuro, tanto faz o que eu escolho?" · campeão "Se Deus é amor, por que existe o inferno?"
+- ❌ RECUSADOS: temas de situação específica (vovó doente, cachorro, pai morrer); temas de "comunidade" (milagre pro tio crer,
+  orar anos pela mãe, gente ruim na igreja, vergonha de falar de Jesus, amigos largando a fé); "por que criou o diabo", "Bíblia
+  escrita por homens", "ser cristão é só regra", "tantas religiões", "o que fazia antes de criar o mundo", "é pecado ter dúvida",
+  "eu sou um robô?", "cansa de perdoar", "tem ciúme", "medo de morrer".
+- Leitura: gosta de pergunta GRANDE e universal, curtíssima, que soa como criança e toca (a) um ESTIGMA atual entre fé e emoção
+  ("ansiedade é pecado?") ou (b) a curiosidade mais básica sobre Deus ("quem criou o Senhor?"); e de paradoxos "se Deus X, por que Y"
+  ligados a uma dor do dia a dia (culpa, decisão).
+
 Uma DOR = um produto futuro. Cada SUBTEMA = um vídeo (e, depois, uma série dentro do produto).
 Para cada um: a 1ª PERGUNTA do Elam (a essência do vídeo), a MENSAGEM que Deus quer passar, e sugestões de história bíblica
 e de imagem do dia a dia. Cuidado sempre: nada de prometer cura nem substituir tratamento; Deus pode lembrar que médico,
