@@ -114,36 +114,32 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v2 (26/dez, só essência + 8 pilares)
+## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v3 (26/dez, imagem nova: a cobra do sítio do vovô)
 
-**Frase final:** "O diabo ainda late, filho. Mas a corrente tá na Minha mão." (The devil still barks, son. But the chain is in My hand.)
-**Objeto que cresce:** o cachorro bravo do vizinho, preso na corrente → a corrente tem dono → Deus entrou no quintal (cruz) e saiu com a
-chave → quem assiste também já morou naquele quintal → a mão de Deus.
+**Frase final:** "O diabo ainda se mexe, filho. Mas a cabeça dele já foi esmagada." (The devil still moves, son. But his head has already been crushed.)
+**Objeto que cresce:** a cobra que o vovô matou com a enxada e o rabo continuou mexendo → a promessa do primeiro jardim (esmagar a cabeça)
+→ a cruz (Ele mordeu o calcanhar, Eu esmaguei a cabeça) → quem assiste também foi mordido → o remédio.
 
 Elam: Pai, por que o Senhor não acaba logo com o diabo?
-Deus: Quem disse que Eu não vou?
-Elam: Então por que ele ainda tá aí, fazendo tanta coisa ruim?
-Deus: Sabe aquele cachorro bravo do vizinho? Que pula no portão quando você passa?
-Elam: Sei. Todo dia eu levo um susto.
-Deus: E ele já te mordeu alguma vez?
-Elam: Não… ele fica na corrente.
-Deus: Isso. Ele late, pula, assusta. Mas a corrente tem dono.
-Elam: Mas o diabo machuca gente de verdade, Pai. Tem guerra, tem gente má.
-Deus: A única arma dele é a mentira. No primeiro jardim, ele convenceu o homem de que Eu escondia o que era bom.
-Deus: E longe de Mim, as pessoas começam a morder umas às outras.
-Elam: Então é só o Senhor fechar o portão e acabar com ele!
-Deus: Se Eu fecho hoje, quem ainda tá lá dentro do quintal fica lá dentro.
-Elam: Tem gente lá dentro?
-Deus: Muita. Gente que você ama.
-Elam: Então entra lá e tira eles!
-Deus: Eu entrei. Uma noite, Eu entrei no quintal dele. E ele mordeu. Até o fim. Na cruz.
-Elam: Peraí… e ele ganhou?
-Deus: Três dias depois, Eu saí. Com a chave na mão.
-Elam: Então ele já perdeu?!
-Deus: Já perdeu. Ele só ainda late. E o portão ficou aberto pra quem quiser sair.
-Elam: E se ele latir pra mim?
-Deus: Você também já morou naquele quintal, filho. E quem te tirou de lá fui Eu.
-Deus: Ele pode latir a vida inteira. Mas nunca mais encosta em quem tá comigo.
-Deus: O diabo ainda late, filho. Mas a corrente tá na Minha mão.
+Deus: Lembra da cobra lá no sítio do seu avô?
+Elam: A que ele matou com a enxada? Credo. Mesmo sem cabeça, o rabo ficou se mexendo um tempão.
+Deus: E ela ainda era perigosa?
+Elam: Não… só parecia. Ela já tava morta.
+Deus: Isso. O diabo é esse rabo.
+Elam: Mas ele faz muita coisa ruim, Pai. Tem guerra, tem gente má.
+Deus: No primeiro jardim, ele chegou com uma mentira: que Eu escondia o que era bom. O homem acreditou, e o veneno se espalhou.
+Deus: Ali mesmo, Eu prometi: um dia, alguém vai esmagar a cabeça dessa serpente. E ela vai morder o calcanhar dele.
+Elam: E quem esmagou?
+Deus: Eu. Na cruz, ela mordeu. Fundo. Mas o calcanhar era o Meu… e a cabeça era a dela.
+Elam: Peraí. Ele morreu… e mesmo assim ganhou?
+Deus: Três dias depois, Eu levantei. Ela não.
+Elam: Então por que o rabo ainda mexe?
+Deus: Porque ainda tem gente perdida no mato onde ela está. E Eu tô buscando um por um.
+Elam: E se ele me morder?
+Deus: Filho, todo mundo já foi mordido. Você também.
+Elam (assustado): Eu?!
+Deus: Toda vez que você acreditou que longe de Mim era melhor… era o veneno.
+Deus: Mas o remédio já foi pago. Com o Meu sangue. E quem toma, vive.
+Deus: O diabo ainda se mexe, filho. Mas a cabeça dele já foi esmagada.
 
-(~270 palavras)
+(~280 palavras)
