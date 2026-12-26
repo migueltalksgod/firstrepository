@@ -110,47 +110,49 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — v3 (26/dez, texto novo)
+## C) ❌ tema retirado (26/dez): o Nilo já fez ("Deus maldoso" — por que antes o Senhor era tão bravo?)
 
-**Gancho na tela:** Por que Deus era tão *bravo*? (Why was God so *angry*?)
-**Frase clara:** "Eu nunca gritei com você. Eu gritei por você." (I never shouted at you. I shouted for you.)
-**Imagem:** o dia em que o pai gritou "PARA!" quando o Elam correu atrás da bola e vinha um carro.
-**Mistério:** o desenho de Deus com um raio na mão.
-**Destinatário:** quem cresceu com medo de um "Deus bravo". **Comentário:** "Qual 'PARA!' da sua vida te salvou?"
+---
 
-[Cena: mesa da cozinha. O Elam colore um desenho pra escola dominical: "QUEM É DEUS?". De um lado, Deus com um RAIO na mão. Do outro, Jesus sorrindo.]
+## D) "Pai, se o Senhor é bom, por que não acaba logo com o diabo?" — v1 (26/dez)
 
-Elam (pensativo): Pai, por que no Antigo Testamento o Senhor era tão bravo?
-Deus: Tô vendo o raio que você colocou na Minha mão.
-Elam: É que lá na Bíblia o Senhor é assim. O Jesus eu desenhei sorrindo.
-Deus: (risos) Lembra do dia da bola na rua?
-Elam: Lembro. Eu corri atrás dela e o papai gritou "PARA!" bem alto. Eu chorei.
-Deus: Por que ele gritou?
-Elam: Vinha um carro.
-Deus: Quem grita assim… é quem viu o carro.
-Elam (pensativo): Ele não tava bravo comigo. Ele tava com medo de me perder.
+**Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
+**Frase clara:** "O diabo ainda late. Mas quem segura a corrente sou Eu." (The devil still barks. But I'm the one holding the chain.)
+**Objeto que cresce:** o cachorro bravo acorrentado no quintal do vizinho → a corrente tem dono → Deus entrou no quintal (cruz) e saiu
+com a chave → o Elam passa na frente do portão segurando a mão de Deus.
+**Destinatário:** quem vive com medo/ansiedade do mal. **Comentário:** "Qual latido anda te dando medo?"
+
+[Cena: fim de tarde, calçada. O Elam passa na frente de um portão. Um cachorro enorme pula latindo, a corrente estica com um TRANC. O Elam dá um pulo e derruba a mochila.]
+
+Elam (assustado): Pai, se o Senhor é bom, por que não acaba logo com o diabo?
+Deus: (risos) Você pulou tão alto que quase passou o muro.
+Elam: É que ele late igual o diabo.
+Deus: Olha de novo. Ele parou no meio do caminho.
+Elam (pensativo): Ah… é a corrente. Ele não alcança.
 
 [ciclo 2 — preparando o terreno]
-Elam: Mas o Senhor mandou praga, morte… no Egito.
-Deus: No Egito, um rei fez um povo inteiro de escravo. Batia neles todo dia. Mandou jogar os bebês no rio.
-Elam: Que horror.
-Deus: Eu mandei avisar esse rei. Uma vez. Duas. Dez vezes.
-Elam: Dez?! E ele não ouviu nenhuma?
-Deus: Nenhuma.
-Elam (pensativo): Então o Senhor não tava bravo com o povo… tava bravo com quem machucava eles.
+Elam: Mas o diabo machuca gente de verdade.
+Deus: Desde o primeiro jardim, ele só tem uma arma: a mentira. Ele convenceu o primeiro homem de que Eu escondia o que era bom.
+Deus: E até hoje é assim. Ele late, ameaça, assusta… mas ele não tem força pra arrancar ninguém da Minha mão.
+Elam: Então por que o Senhor não acaba com ele de uma vez?
+Deus: Porque ainda tem gente brincando perto do portão dele. E Eu quero buscar cada uma antes de fechar.
+Elam (pensativo): Então o Senhor tá esperando… por causa da gente.
+Deus: Por causa de gente que você ama.
 
 [ciclo 3 — crítica → e eu?]
-Deus: Tem gente que só escutou o grito… e nunca viu o carro.
-Elam: Ah… e eu desenhei o raio.
-Deus: Desenha de novo. Mas desenha onde Eu tava.
-Elam: Onde o Senhor tava?
-Deus: Quando o carro veio pra cima de você de verdade… Eu não gritei. Eu entrei na frente.
-[A cruz. A luz.]
-Elam: Era o Senhor… na cruz?
-Deus: Era Eu. O mesmo do Egito. O mesmo que você desenhou sorrindo.
+Deus: Tem gente que passa a vida com medo do latido… e esquece quem segura a corrente.
+Elam: Ah… eu tenho medo até de passar aqui.
+Deus: Uma noite, Eu entrei no quintal dele.
+Elam: E ele mordeu?
+Deus: Mordeu. Até o fim. Na cruz.
+Elam: E ele ganhou?
+Deus: Três dias depois, Eu saí. Com a chave na mão.
+Elam: Então ele já perdeu?
+Deus: Já. Ele só ainda late.
 
 [final]
-[O Elam apaga o raio e desenha Deus de braços abertos, junto com Jesus.]
-Deus: Eu nunca gritei com você, filho. Eu gritei por você.
+[O Elam pega a mochila. Estende a mão. Uma luz suave segura a mão dele. O cachorro late; o Elam passa devagar, tranquilo.]
+Deus: Quando você passar aqui, segura a Minha mão.
+Deus: O diabo ainda late, filho. Mas quem segura a corrente sou Eu.
 
 (~300 palavras)
