@@ -114,40 +114,46 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v4 (26/dez, imagem bíblica: o joio e o trigo)
+## D) "Pai, eu tô com medo do diabo" — v5 (26/dez: começo, meio e fim; o Elam não sabe nada e vai perguntando)
 
 **Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
-**Frase clara (final):** "Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo."
-(I don't let the weeds grow because I'm weak, son. I wait because I won't lose a single grain of wheat.)
-**Imagem bíblica que cresce:** o joio e o trigo (Mt 13) → as raízes misturadas → Deus vê cada espiga → Ele mesmo virou semente, caiu na
-terra e brotou (Jo 12:24 = cruz e ressurreição) → a colheita e o celeiro.
-**Comentário:** "Quem você já chamou de joio e Deus transformou em trigo?"
+**Frase final:** "Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo."
+**Imagem bíblica:** o joio e o trigo (Mt 13) → Ele mesmo virou semente (Jo 12:24) → a colheita e o celeiro.
 
-Elam: Pai, por que o Senhor não acaba logo com o diabo?
-Deus: Você quer arrancar o joio agora, né?
-Elam: Joio?
-Deus: Jesus contou: um homem plantou trigo bom no campo. De noite, um inimigo veio e plantou joio no meio.
-Deus: Uma erva que nasce igualzinha ao trigo.
-Elam: Que maldade! E aí?
-Deus: Os empregados perguntaram: "Quer que a gente arranque agora?"
-Elam: Eu arrancava!
-Deus: O dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
-Elam: Por quê?
-Deus: Lá embaixo, as raízes estão todas misturadas.
+[começo]
+Elam: Pai… eu tô com medo do diabo.
+Deus: (risos) Foi o que o pastor falou domingo, né?
+Elam: Foi. Ele disse que o diabo anda por aí procurando alguém pra devorar.
+Deus: Anda mesmo.
+Elam (assustado): Mas o Senhor não é mais forte que ele?
+Deus: Muito mais.
+Elam: Então… por que o Senhor não acaba logo com ele?
+
+[meio]
+Deus: Jesus contou uma história sobre isso. Um homem plantou trigo bom no campo dele.
+Elam: Tá…
+Deus: De noite, um inimigo entrou escondido e jogou joio no meio. Uma erva ruim que nasce igualzinha ao trigo.
+Elam: Que maldade. E ele arrancou?
+Deus: Os empregados quiseram. Mas o dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
+Elam: Mas por quê?
+Deus: Embaixo da terra, as raízes estavam todas misturadas.
 Elam (pensativo): Então se puxar um… sai o outro junto.
-Deus: Isso. O campo é o mundo. E quem plantou o joio foi o diabo.
-Elam: Mas o joio tá sufocando o trigo, Pai. Tem guerra, tem gente má, tem criança sofrendo.
-Deus: Eu vejo cada espiga, filho. Nenhuma cai sem Eu saber.
-Elam: Então por que não separa logo?
-Deus: Se Eu tivesse arrancado tudo no seu pior dia… você não estaria aqui ouvindo isso.
+Deus: Isso. O campo é o mundo. E o inimigo é o diabo.
+Elam: Mas, Pai… o joio tá machucando o trigo. Tem guerra. Tem criança sofrendo.
+Deus: Eu vejo cada espiga. Nenhuma cai sem Eu saber.
+Elam: Mas só ver… não adianta, né?
+Deus: Por isso Eu não fiquei só olhando. Eu desci pro campo.
+Elam: Desceu?
+Deus: Virei semente. Caí na terra, morri na cruz… e brotei no terceiro dia.
+Deus: Desde então, tem trigo nascendo no mundo inteiro.
+
+[fim]
+Elam: E por que o Senhor ainda não colhe tudo?
+Deus: Se Eu tivesse arrancado tudo no seu pior dia, filho… você não estaria aqui ouvindo isso.
 Elam: …
-Deus: E Eu não fiquei parado. Eu mesmo desci pro campo.
-Deus: Virei semente: caí na terra, morri na cruz… e brotei no terceiro dia.
-Deus: Hoje tem trigo nascendo no mundo inteiro por causa disso.
-Elam: E o diabo?
-Deus: Na colheita, o joio vai pro fogo. E ele sabe disso. Por isso tem tanta pressa.
-Elam: E o trigo?
-Deus: O trigo Eu guardo no Meu celeiro. E de lá ninguém tira.
+Deus: E ainda tem gente que você ama no meio desse campo.
+Elam: Então… eu não preciso ter medo?
+Deus: Na colheita, o joio vai pro fogo. O trigo, Eu guardo no Meu celeiro. E de lá ninguém tira.
 Deus: Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo.
 
-(~300 palavras)
+(~310 palavras)
