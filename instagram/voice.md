@@ -1,3 +1,10 @@
+🔴🔴🔴🔴🔴 **ESCRITA DE ROTEIROS DO ELAM — SÓ ISTO VALE (26/dez, regra do usuário, PREVALECE sobre TODAS as outras regras de escrita/roteiro deste arquivo e do voice.md)**:
+para ESCREVER roteiros, considerar APENAS: (1) a ESSÊNCIA MAIS PROFUNDA (abaixo); (2) os 8 PILARES tirados do vídeo "Deus maldoso" do Nilo
+(seção "ANÁLISE 'Deus maldoso'" no voice.md); (3) o entendimento dos vídeos do Nilo (sem copiar tema, falas ou objetos). Todas as outras regras
+de escrita (contexto/ação antes da pergunta, premissa no 1º segundo, ciclos, críticas "tem gente que", "Ah…", destinatário/frase-recado, mensagem
+clara, dor de adulto, idade da dor, temas que dão vergonha, 1ª resposta criativa, preparar o terreno etc.) NÃO devem mais ser consideradas ao
+escrever. Regras de ANIMAÇÃO, MONTAGEM, VOZ, LEGENDA e PRODUÇÃO continuam valendo.
+
 # voice.md — ELAM & GOD (perfil atual)
 
 > Lido por todas as skills /ig-*. Elas procuram em `~/.claude/instagram/voice.md`;

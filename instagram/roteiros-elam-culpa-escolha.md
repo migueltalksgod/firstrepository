@@ -114,45 +114,36 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, se o Senhor é bom, por que não acaba logo com o diabo?" — v1 (26/dez)
+## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v2 (26/dez, só essência + 8 pilares)
 
-**Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
-**Frase clara:** "O diabo ainda late. Mas quem segura a corrente sou Eu." (The devil still barks. But I'm the one holding the chain.)
-**Objeto que cresce:** o cachorro bravo acorrentado no quintal do vizinho → a corrente tem dono → Deus entrou no quintal (cruz) e saiu
-com a chave → o Elam passa na frente do portão segurando a mão de Deus.
-**Destinatário:** quem vive com medo/ansiedade do mal. **Comentário:** "Qual latido anda te dando medo?"
+**Frase final:** "O diabo ainda late, filho. Mas a corrente tá na Minha mão." (The devil still barks, son. But the chain is in My hand.)
+**Objeto que cresce:** o cachorro bravo do vizinho, preso na corrente → a corrente tem dono → Deus entrou no quintal (cruz) e saiu com a
+chave → quem assiste também já morou naquele quintal → a mão de Deus.
 
-[Cena: fim de tarde, calçada. O Elam passa na frente de um portão. Um cachorro enorme pula latindo, a corrente estica com um TRANC. O Elam dá um pulo e derruba a mochila.]
-
-Elam (assustado): Pai, se o Senhor é bom, por que não acaba logo com o diabo?
-Deus: (risos) Você pulou tão alto que quase passou o muro.
-Elam: É que ele late igual o diabo.
-Deus: Olha de novo. Ele parou no meio do caminho.
-Elam (pensativo): Ah… é a corrente. Ele não alcança.
-
-[ciclo 2 — preparando o terreno]
-Elam: Mas o diabo machuca gente de verdade.
-Deus: Desde o primeiro jardim, ele só tem uma arma: a mentira. Ele convenceu o primeiro homem de que Eu escondia o que era bom.
-Deus: E até hoje é assim. Ele late, ameaça, assusta… mas ele não tem força pra arrancar ninguém da Minha mão.
-Elam: Então por que o Senhor não acaba com ele de uma vez?
-Deus: Porque ainda tem gente brincando perto do portão dele. E Eu quero buscar cada uma antes de fechar.
-Elam (pensativo): Então o Senhor tá esperando… por causa da gente.
-Deus: Por causa de gente que você ama.
-
-[ciclo 3 — crítica → e eu?]
-Deus: Tem gente que passa a vida com medo do latido… e esquece quem segura a corrente.
-Elam: Ah… eu tenho medo até de passar aqui.
-Deus: Uma noite, Eu entrei no quintal dele.
-Elam: E ele mordeu?
-Deus: Mordeu. Até o fim. Na cruz.
-Elam: E ele ganhou?
+Elam: Pai, por que o Senhor não acaba logo com o diabo?
+Deus: Quem disse que Eu não vou?
+Elam: Então por que ele ainda tá aí, fazendo tanta coisa ruim?
+Deus: Sabe aquele cachorro bravo do vizinho? Que pula no portão quando você passa?
+Elam: Sei. Todo dia eu levo um susto.
+Deus: E ele já te mordeu alguma vez?
+Elam: Não… ele fica na corrente.
+Deus: Isso. Ele late, pula, assusta. Mas a corrente tem dono.
+Elam: Mas o diabo machuca gente de verdade, Pai. Tem guerra, tem gente má.
+Deus: A única arma dele é a mentira. No primeiro jardim, ele convenceu o homem de que Eu escondia o que era bom.
+Deus: E longe de Mim, as pessoas começam a morder umas às outras.
+Elam: Então é só o Senhor fechar o portão e acabar com ele!
+Deus: Se Eu fecho hoje, quem ainda tá lá dentro do quintal fica lá dentro.
+Elam: Tem gente lá dentro?
+Deus: Muita. Gente que você ama.
+Elam: Então entra lá e tira eles!
+Deus: Eu entrei. Uma noite, Eu entrei no quintal dele. E ele mordeu. Até o fim. Na cruz.
+Elam: Peraí… e ele ganhou?
 Deus: Três dias depois, Eu saí. Com a chave na mão.
-Elam: Então ele já perdeu?
-Deus: Já. Ele só ainda late.
+Elam: Então ele já perdeu?!
+Deus: Já perdeu. Ele só ainda late. E o portão ficou aberto pra quem quiser sair.
+Elam: E se ele latir pra mim?
+Deus: Você também já morou naquele quintal, filho. E quem te tirou de lá fui Eu.
+Deus: Ele pode latir a vida inteira. Mas nunca mais encosta em quem tá comigo.
+Deus: O diabo ainda late, filho. Mas a corrente tá na Minha mão.
 
-[final]
-[O Elam pega a mochila. Estende a mão. Uma luz suave segura a mão dele. O cachorro late; o Elam passa devagar, tranquilo.]
-Deus: Quando você passar aqui, segura a Minha mão.
-Deus: O diabo ainda late, filho. Mas quem segura a corrente sou Eu.
-
-(~300 palavras)
+(~270 palavras)
