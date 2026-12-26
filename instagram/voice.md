@@ -388,6 +388,12 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   10 s, salvamento 2,2% (bom), likes ok, reposts, mas **0 comentários e 0 compartilhamentos** → não sai da bolha.
   Leitura: o tema gera SALVAMENTO (dúvida pra guardar), não ENVIO; quem tem um "Theo" não manda um vídeo de inferno pra ele (soa sermão);
   a frase final era pra quem assiste, não um recado pra outra pessoa.
+- 🔴🔴🔴 **"ISSO ACABOU DE ACONTECER COMIGO" (26/dez, observação do usuário sobre o perfil do Miguel)**: os vídeos que mais tocavam tinham
+  comentários como "isso acabou de acontecer comigo", "parece coincidência esse vídeo aparecer pra mim justo agora". Ou seja: a situação do
+  vídeo é um MOMENTO ESPECÍFICO E COMUM que milhões viveram hoje ou nesta semana (a mensagem visualizada e não respondida, o celular
+  do pai na mesa enquanto você conta algo, chorar no carro antes de entrar no trabalho, o "tô bem" que não era verdade). Na história do
+  Elam esse momento aparece concreto, nos primeiros segundos, do jeito que acontece na vida real (detalhe exato, não genérico).
+  Teste antes de escrever: "alguém vai comentar 'isso aconteceu comigo hoje'?".
 - 🔴🔴 **MENSAGEM CLARA (26/dez, regra do usuário)**: no Elam 14 teve comentário de gente que não entendeu a resposta. Todo vídeo = pergunta
   SIMPLES + resposta PROFUNDA e CLARA, sobre uma dor real de milhões. A resposta central cabe numa frase que qualquer um entende de
   primeira; ela aparece dita de forma direta (sem depender de metáfora) e volta no final com as mesmas palavras. Metáfora/história só
