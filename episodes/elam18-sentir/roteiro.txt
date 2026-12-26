@@ -9,7 +9,7 @@ sem_livros: sim
 frente: sim
 expressivo: sim
 expressao_inicial: curioso
-expressao_final: el_fechados_sorri
+expressao_final: comovido
 cauda: 4
 # Elam 18 (25/dez/2026): no louvor da igreja, todo mundo chorando e o Elam não sente nada
 

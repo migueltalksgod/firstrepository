@@ -196,6 +196,22 @@ Object.assign(FIGURINOS, {
   theoBebe: { arred: 1.6, escala: 0.46, pele: "morena", semente: 333, cabelo: { estilo: "curto", cor: [0x1e1410, 0x2a1d16] }, roupa: { tronco: 0xfff2f8, calca: 0xfff2f8, sapato: 0xfff2f8 }, expr: { smile: 0.8 } },   // ELAM 15: o Theo BEBÊ (rosto do Theo menor, cabelo curtinho)
   theoElam: { arred: 1.5, escala: 1.0, pele: "morena", semente: 331, cabelo: { estilo: "cacheado", cor: [0x1e1410, 0x2a1d16] }, roupa: { tronco: 0xd8453a, capuz: true, calca: 0x2f3a52, sapato: 0xf2f0ea }, mochila: 0x2f6ad8, expr: { smile: 0.5 } },   // ELAM 15: o amigo que não acredita
   pastorElam: { arred: 1.5, adulto: true, pele: "media", semente: 319, cabelo: { estilo: "cacheado", cor: [0x3a2618, 0x4a3020] }, barba: [0x4a3020], roupa: { tunica: true, tronco: 0xd8c8a4, colete: 0x8a6a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  // (25/dez) Elam 18 "Why can't I feel God?": a moça que chora no louvor, o pastor, fiéis, o fariseu e o publicano, o centurião, o servo e o Elam bebê
+  mocaIgreja: { arred: 1.5, adulto: true, pele: "media", semente: 351, cabelo: { estilo: "longo", cor: [0x3a2416, 0x4a2e1c] }, roupa: { tronco: 0xc87a8a, calca: 0x4a4a6a, sapato: 0x6a4a3a }, expr: { smile: 0.4 } },
+  pastorIgreja: { arred: 1.5, adulto: true, pele: "escura", semente: 352, oculos: 0x3a2a20, cabelo: { estilo: "curto", cor: [0x2a2a2a, 0x3a3a3a] }, barba: [0x3a3a3a, 0x4a4a4a], roupa: { tronco: 0x2f3f5f, calca: 0x2a2a3a, sapato: 0x2a1a12 } },
+  fielA: { arred: 1.5, adulto: true, pele: "clara", semente: 353, cabelo: { estilo: "curto", cor: [0x8a5a30, 0x9a6a3a] }, roupa: { tronco: 0x5a8ac8, calca: 0x3a3a4a, sapato: 0x4a3a2a } },
+  fielB: { arred: 1.5, adulto: true, pele: "morena", semente: 354, cabelo: { estilo: "rabo", cor: [0x1e1410, 0x2a1d16] }, roupa: { tronco: 0xe8b84a, calca: 0x4a5a7a, sapato: 0xf2f0ea } },
+  fielC: { arred: 1.5, adulto: true, pele: "escura", semente: 355, cabelo: { estilo: "cacheado", cor: [0x1e1410] }, roupa: { tronco: 0x7ab88a, calca: 0x3a3a48, sapato: 0x2a2a2a } },
+  fielD: { arred: 1.5, adulto: true, pele: "clara", semente: 356, oculos: 0x5a4a3a, cabelo: { estilo: "curto", cor: [0xdcd8d0, 0xc8c4bc] }, sobrancelha: 0xc0b8b0, roupa: { tronco: 0xa87ac8, calca: 0x4a4a5a, sapato: 0x5a4a3a } },
+  fielE: { arred: 1.5, adulto: true, pele: "media", semente: 357, cabelo: { estilo: "longo", cor: [0xc8934a, 0xb5823a] }, roupa: { tronco: 0xf2ece2, calca: 0x6a7aa0, sapato: 0xffffff } },
+  fielF: { arred: 1.5, adulto: true, pele: "media", semente: 358, cabelo: { estilo: "curto", cor: [0x1e1612] }, barba: [0x1e1612], roupa: { tronco: 0xc8604a, calca: 0x3a4a5a, sapato: 0x3a2a1a } },
+  cantoraIgreja: { arred: 1.5, adulto: true, pele: "morena", semente: 359, cabelo: { estilo: "volumoso", cor: [0x2a1d16, 0x3a2618] }, roupa: { tronco: 0xf2ece2, calca: 0x2a2a3a, sapato: 0x2a2a2a }, expr: { smile: 0.5 } },
+  fariseuElam: { arred: 1.5, adulto: true, pele: "media", semente: 360, cabelo: { estilo: "veu" }, veu: 0xf2ead0, barba: [0x2a1d16, 0x3a2618], roupa: { tunica: true, tronco: 0x2f4f9f, colete: 0xf2ead0, faixa: 0xe8c04a, cinto: 0xe8c04a, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
+  publicanoElam: { arred: 1.5, adulto: true, pele: "media", semente: 361, cabelo: { estilo: "curto", cor: [0x3a2618, 0x4a3020] }, barba: [0x3a2618], roupa: { tunica: true, tronco: 0x8a7a5a, colete: 0x5a4a3a, cinto: 0x3e2a18, sandalia: 0x5a3a20 } },
+  judeuTemplo: { arred: 1.5, adulto: true, pele: "media", semente: 362, cabelo: { estilo: "veu" }, veu: 0xb89a6a, barba: [0xdcd8d0, 0xc8c4bc], roupa: { tunica: true, tronco: 0xd8c4a0, colete: 0x8a6a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 } },
+  centuriaoElam: { arred: 1.5, adulto: true, pele: "clara", semente: 363, bone: { cor: 0xb8bcc4, virado: false }, cabelo: { estilo: "curto", cor: [0x3a2618] }, roupa: { tunica: true, tronco: 0xb02a2a, colete: 0xb8bcc4, cinto: 0x5a3a20, sandalia: 0x6a4022 } },
+  servoElam: { arred: 1.5, adulto: true, escala: 0.92, pele: "morena", semente: 364, cabelo: { estilo: "cacheado", cor: [0x1e1410] }, roupa: { tunica: true, tronco: 0xe8dcc0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.9 } },
+  bebeElam: { arred: 1.7, escala: 0.46, pele: "clara", semente: 365, cabelo: { estilo: "careca" }, roupa: { tronco: 0xf2b88c, calca: 0xf2b88c, sapato: 0xf2b88c }, expr: { smile: 0.3, fechados: 1 } },
   filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
 });
 
