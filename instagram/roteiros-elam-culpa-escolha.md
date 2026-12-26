@@ -25,11 +25,13 @@ Deus: Você pediu perdão cinco vezes hoje. Eu ouvi na primeira.
 Elam (triste): Eu falei uma coisa feia pra minha mãe. Que eu queria outra mãe. E bati a porta.
 Elam: Depois eu pedi desculpa. Ela me abraçou. Mas a luz do quarto dela ficou acesa até tarde.
 Deus: Eu vi. Já te conto o que ela fazia lá.
+Deus: O que você falou pra sua mãe foi o fogo. Esse aperto que você sente agora é o alarme.
 
 [ciclo 2]
 Elam (pensativo): Mas se eu ainda me sinto culpado… será que eu fui perdoado mesmo?
 Deus: O alarme não decide se ainda tem fogo, filho. Ele só faz barulho.
-Deus: A culpa serviu pra uma coisa: te trazer de volta. Você voltou. Daí pra frente, quem apita não sou Eu.
+Deus: A culpa serviu pra uma coisa: te trazer de volta. Você voltou. Pronto, ela já fez o trabalho dela.
+Deus: O que ficou é fumaça. Ainda tá no ar… mas o fogo acabou.
 
 [ciclo 3 — crítica → e eu?]
 Deus: Uma vez trouxeram até Jesus um homem deitado numa maca. Jesus olhou pra ele e disse: "Filho, os teus pecados estão perdoados."
@@ -37,7 +39,8 @@ Elam: E ele continuou deitado?
 Deus: Não. Jesus disse "levanta", e ele levantou e levou a maca embora.
 Deus: Tem gente que Eu perdoo… e continua deitada na maca, pedindo perdão de novo todo dia.
 Elam: E eu? Como eu faço o alarme parar?
-Deus: Toda vez que ele apitar, você diz: "Ele já apagou."
+Deus: Abanando o pano, não. Isso é pedir perdão de novo e de novo.
+Deus: Abre a janela. Toda vez que apitar, você diz: "Ele já me perdoou." E deixa a fumaça sair.
 Elam (pensativo): Mas o Senhor não lembra do que eu falei?
 Deus: Tá escrito: "dos seus pecados Eu não Me lembrarei mais." Quando Eu perdoo, Eu não lembro mais.
 Elam: O Senhor esqueceu?
@@ -48,7 +51,7 @@ Elam: E a minha mãe? Ela ainda tá brava?
 Deus: Lembra da luz acesa? Ela tava ajoelhada do lado da cama.
 Deus: Ela não Me pediu pra te dar uma lição. Ela pediu pra você parar de se castigar.
 Deus: Ela já soltou. Eu já soltei. Só falta você.
-[O alarme para. Silêncio. O Elam solta o pano.]
+[O Elam larga o pano e abre a janela. A fumaça sai. O alarme para. Silêncio.]
 Deus: Você não é aquela frase, filho. Você é Meu filho perdoado. E quando Eu perdoo… Eu não lembro mais.
 
 (~300 palavras)
