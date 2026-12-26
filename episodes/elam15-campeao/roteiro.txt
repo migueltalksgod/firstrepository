@@ -7,7 +7,6 @@ gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
 frente: sim
-abertura: frGanchoRapido
 expressivo: sim
 sem_costas: sim
 expressao_inicial: curioso
