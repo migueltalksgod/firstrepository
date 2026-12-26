@@ -107,3 +107,49 @@ Deus: Então escolhe, filho. Eu já tô lá na frente… nos dois caminhos.
 Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer um.
 
 (~300 palavras)
+
+---
+
+## C) "Pai, por que no Antigo Testamento o Senhor era tão bravo?" — rascunho v1 (26/dez)
+
+**Gancho na tela:** Por que Deus era tão *bravo*? (Why was God so *angry*?)
+**Frase clara:** "Eu nunca fui bravo com você. Eu sou bravo com o que te machuca." (I was never angry at you. I'm angry at what hurts you.)
+**Imagem:** o joelho ralado que a mãe lavou e ardeu.
+**Destinatário:** quem se afastou porque cresceu com um "Deus bravo". **Comentário:** "Que história da Bíblia te dava medo quando criança?"
+
+[Cena: noite, quarto. O Elam lendo a Bíblia infantil com lanterna, na página do dilúvio. Ele fecha o livro com força: PÁ.]
+
+Elam (preocupado): Pai, por que no Antigo Testamento o Senhor era tão bravo?
+Deus: Parece, né?
+Elam: Parece muito.
+Deus: Lembra do dia que você ralou o joelho na calçada?
+Elam: Lembro. A mamãe passou aquele negócio que arde. Eu gritei.
+Deus: Ela tava brava com você?
+Elam (pensativo): Não… ela tava tirando a sujeira. Pra não infeccionar.
+Deus: Ardeu porque ela te amava. Não porque tava brava.
+
+[ciclo 2]
+Elam: Mas o Senhor afogou o mundo inteiro.
+Deus: Um homem passou anos martelando um barco gigante, no meio de todo mundo. E a porta ficou aberta até o último dia.
+Elam: E ninguém entrou?
+Deus: Ninguém quis.
+Elam (pensativo): Então… o Senhor tava esperando eles.
+
+[ciclo 3 — crítica → e eu?]
+Deus: Tem gente que leu só as páginas que ardem… e fechou o livro.
+Elam: Ah… eu fechei agora.
+Deus: (risos) Eu vi.
+Deus: Uma vez Eu mandei avisar uma cidade inimiga: "Em quarenta dias, acabou." Eles se arrependeram. E Eu não acabei.
+Elam: E o profeta?
+Deus: Ficou bravo. Comigo. Porque Eu perdoei demais.
+Elam: O profeta ficou bravo porque o Senhor perdoou?!
+Deus: Ficou.
+
+[final]
+Elam: Então como o Senhor é de verdade?
+Deus: Não olha só pro corte. Olha pra cruz.
+Deus: O que tinha que arder em você… Eu deixei arder em Mim.
+[O Elam abre o livro de novo, com a lanterna.]
+Deus: Eu nunca fui bravo com você, filho. Eu sou bravo com o que te machuca.
+
+(~250 palavras)
