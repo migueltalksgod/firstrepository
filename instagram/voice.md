@@ -315,6 +315,13 @@ responde perguntando o que o Elam QUER ("E o que você queria sentir?"). Usar es
 O Elam não tira conclusões precipitadas (nada de "então ela tem o Senhor e eu não?" logo de cara); ele mostra o incômodo aos poucos.
 Respostas curtas e envergonhadas do Elam começam com "Ah…" ("Ah… só fome, né") + coçar a cabeça, gota de suor e bochechas vermelhas.
 
+## 🔴🔴 LIÇÃO VISUAL QUE A PESSOA LEVA PRO DIA (26/dez, ideia do usuário para vídeos futuros)
+Referência de outro nicho: um homem numa passarela corta um monstro preto ao meio e ele vira 2, depois 4, depois 8 (quanto mais
+luta, mais monstros); a reflexão: "não lute contra os pensamentos, deixe-os passar" — corta pro homem deixando o monstro passar, e
+ele vai embora sem se multiplicar. É uma imagem SIMPLES, que a pessoa guarda e lembra durante o dia, e que ensina uma ação prática.
+No Elam: quando o tema permitir, Deus usa uma IMAGEM-AÇÃO assim (mostrada em cena, com o "errado" acontecendo primeiro e o "certo"
+depois), adaptada ao nosso mundo e ligada à verdade de Deus. Nunca copiar a cena da referência (passarela, monstro preto, espada).
+
 ## 🔴🔴🔴 COMO DEUS EXPLICA — técnica dos vídeos do Nilo (24/dez, regra do usuário, vale para TODOS os vídeos)
 Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e repetida nos outros:
 1. Deus mostra que JÁ SABE, com um detalhe concreto do dia da criança ("a feira é amanhã", "o caderno tem o nome dela em todas as páginas").
