@@ -1,5 +1,13 @@
 # Elam — temas por dor (20/dez/2026)
 
+## 📋 FILA ATUAL (26/dez, escolhida pelo usuário)
+1. "Pai, por que Deus permite o sofrimento?" (com um PROBLEMA concreto do Elam)
+2. "Pai, por que eu me escondo do Senhor quando erro?"
+3. "Pai, eu preciso me consertar antes de ir até o Senhor?"
+4. "Pai, por que Jesus teve que morrer se o Senhor podia só perdoar?"
+5. (já escolhidos antes) "Quem criou o Senhor?" · "Ansiedade é pecado?" · "Se o Senhor tá sempre comigo, por que eu me sinto tão sozinho?"
+🔴 Regra do usuário: a pergunta sempre traz um PROBLEMA vivido (não só uma dúvida teórica).
+
 ## 🎯 GOSTO DO USUÁRIO EM TEMAS (registro vivo — atualizar a cada escolha)
 - ✅ ESCOLHIDOS: "Quem criou o Senhor?" · "Ansiedade é pecado?" · "Se o Senhor tá sempre comigo, por que eu me sinto tão sozinho?" · (antes) "Se o Senhor perdoa tudo, por que eu ainda me sinto
   culpado?" · "Se o Senhor já sabe meu futuro, tanto faz o que eu escolho?" · campeão "Se Deus é amor, por que existe o inferno?"
