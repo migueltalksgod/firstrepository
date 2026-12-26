@@ -114,54 +114,45 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v8 (26/dez, + quem é quem na parábola, vontade e poder de Deus)
+## D) ❌ tema retirado (26/dez, pedido do usuário): "por que Deus não acaba logo com o diabo?"
 
-**Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
-**Frase clara:** "Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém."
-**Imagem (bíblica, Mt 13 + Jo 12:24):** o mato e a horta da vovó = o joio e o trigo.
-**Surpresas (fatos verdadeiros do joio):** nasce idêntico ao trigo até a raiz; na hora do fruto o trigo pesa e CURVA a cabeça e o joio fica
-EM PÉ, vazio; o grão do joio deixa quem come TONTO, vendo tudo errado; semente que "morre" é a única que dá fruto.
-**Comentário:** "Você já foi joio na vida de alguém?"
+---
 
-[Cena: tarde, horta da vovó. O Elam, de luvas, puxa o mato com força, bravo. Joga um punhado de lado.]
+## E) "Pai, eu tô com dó das pessoas da aldeia" (quem nunca ouviu falar de Jesus) — v1 (26/dez, no ritmo dos textos do Nilo)
 
-Elam (bravo, com respeito): Pai, se o Senhor é bom, por que não arranca logo o diabo do mundo? Igual eu tô arrancando esse mato?
-Deus: (risos) Cuidado. Esse aí que você puxou… era a cenoura da sua avó.
-Elam: Ah… não! Eles são iguaizinhos!
-Deus: Jesus contou uma história assim. Um inimigo jogou joio no meio de um trigal.
-Deus: Joio nasce igualzinho ao trigo. Folha, caule… até a raiz.
-Elam: Então como alguém sabe quem é quem?
-Deus: Só no fim. Quando amadurece, o trigo fica tão cheio de grão que curva a cabeça.
-Deus: E o joio fica em pé. De cabeça erguida. Vazio.
-Elam: O ruim fica de nariz em pé! (risos)
+**Gancho na tela:** E quem *nunca* ouviu falar de Jesus? (What about those who *never* heard of Jesus?)
+**Frase final:** "Ninguém tá longe demais pra Mim, filho. Eu sempre chego primeiro."
+**Imagens bíblicas:** o céu que fala de Deus em todas as línguas (Sl 19) → o soldado romano que orava sem conhecer Jesus, e Deus mandou
+Pedro até a casa dele (At 10) → o missionário de domingo era Deus indo.
 
-[ciclo 2]
-Elam: Mas enquanto isso o joio machuca, Pai. Tem guerra. Tem criança sofrendo.
-Deus: Sabe o que acontece com quem come o grão do joio? Fica tonto. Enxerga tudo errado.
-Deus: É isso que o diabo faz com o mundo. Deixa as pessoas tontas… achando que longe de Mim é melhor.
-Elam: Então arranca logo!
-Deus: O dono do campo disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
-Elam (pensativo): Porque as raízes tão misturadas… Peraí. Quem é quem nessa história?
-Deus: O campo é o mundo. O trigo são os Meus filhos: todo mundo que confia em Mim.
-Deus: O joio é o que o diabo plantou: a mentira, o ódio, tudo que machuca.
-Deus: E os empregados apressados… são vocês, quando querem justiça na hora.
-Elam: E o dono do campo?
-Deus: Sou Eu. E Eu não perco nenhum trigo.
+Elam: Pai, eu tô com dó das pessoas da aldeia.
+Deus: (risos) Do vídeo que o missionário mostrou domingo, né?
+Elam: É. Ele disse que lá ninguém nunca ouviu falar de Jesus. Nem uma vez.
+Deus: É verdade.
+Elam: Então eles vão pro inferno? Mas não é culpa deles, Pai.
+Deus: Sabe o céu de noite? Aquele que você fica olhando da janela?
+Elam: Sei.
+Deus: Lá na aldeia é o mesmo céu. E toda noite ele fala de Mim. Sem nenhuma palavra, em todas as línguas.
+Elam: O céu fala?
+Deus: Fala. Quem olha lá pra cima sabe que alguém acendeu tudo aquilo. E Eu escuto cada um que olha procurando quem foi.
+Elam: Mas olhar estrela não ensina sobre Jesus.
+Deus: Não. Por isso Eu vou atrás.
+Deus: Uma vez, um soldado romano orava todo dia pra um Deus que ele nem conhecia direito.
+Elam: E o Senhor ouviu?
+Deus: Ouvi. Mandei um anjo na casa dele. E mandei o Pedro andar dois dias só pra contar de Jesus pra ele.
+Elam: Dois dias? Só pra ele?
+Deus: Só pra ele. E a casa inteira dele creu naquele dia.
+Elam: E pra aldeia, o Senhor manda alguém?
+Deus: Já mandei. Aquele missionário que você viu domingo… era Eu indo.
+Elam: Peraí. Era o Senhor?
+Deus: Cada pé que pisa naquela aldeia pra falar de Mim, sou Eu chegando.
+Elam: Mas e quem morreu antes de alguém chegar lá?
+Deus: Quem chegou primeiro naquela aldeia não foi o missionário, filho. Fui Eu.
+Deus: Eu tava lá em cada noite que alguém olhou pro céu e perguntou quem fez aquilo.
+Elam: Então… por que eu fiquei com tanto dó deles?
+Deus: Porque Eu coloquei esse dó em você. É assim que Eu chamo quem vai levar a notícia.
+Elam: Eu? Mas eu nem sei onde fica a aldeia.
+Deus: Começa orando por ela hoje. Eu cuido do caminho.
+Deus: Ninguém tá longe demais pra Mim, filho. Eu sempre chego primeiro.
 
-[ciclo 3 — crítica → e eu?]
-Deus: Tem gente que quer que Eu arranque todo mundo que erra… e esquece que um dia também andou tonto.
-Elam: E eu? Eu sou trigo ou joio?
-Deus: Se Eu tivesse arrancado tudo no seu pior dia… você não estaria aqui me ouvindo.
-Elam: Ah…
-
-[final]
-Elam: E o que o Senhor fez enquanto isso?
-Deus: Eu desci na horta. Virei um grão de trigo. Caí na terra… e morri.
-Elam: Morreu?! Mas semente que morre…
-Deus: …é a única que dá fruto. Três dias depois, Eu brotei. E hoje tem trigo nascendo no mundo inteiro.
-Deus: E até quem hoje anda tonto, se voltar pra Mim, Eu transformo em trigo.
-Deus: Na colheita, Eu mesmo vou separar. O joio vai pro fogo. Nenhuma mentira dele fica de pé.
-[O Elam pega a cenoura do chão e planta de novo, com cuidado.]
-Deus: Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém.
-
-(~330 palavras)
+(~320 palavras)
