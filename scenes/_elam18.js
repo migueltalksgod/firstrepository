@@ -183,6 +183,12 @@ export function templo(THREE, kit, modo = "historia") {
   // o FARISEU na frente (de pé, braços abertos, falando bonito), gente olhando, e o PUBLICANO no fundo
   const far = criar(THREE, kit, "fariseuElam"); far.root.position.set(-1.0, 0, -5.0); root.add(far.root);
   const pub = criar(THREE, kit, "publicanoElam"); root.add(pub.root);
+  // (26/dez) o cobrador de impostos: bolsinha de moedas de couro presa no cinto (do lado)
+  { pub.root.updateMatrixWorld(true); const b = new THREE.Box3(), inv = new THREE.Matrix4().copy(pub.tronco.matrixWorld).invert();
+    for (const ch of pub.tronco.children) if (ch.isMesh) { ch.geometry.computeBoundingBox(); b.union(ch.geometry.boundingBox.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, ch.matrixWorld))); }
+    const tw = b.max.x - b.min.x, th = b.max.y - b.min.y;
+    const bolsa = em(bola(tw * 0.13, th * 0.13, tw * 0.11, 0x6a4020), b.max.x + tw * 0.04, b.min.y + th * 0.12, (b.max.z + b.min.z) / 2 + tw * 0.08); pub.tronco.add(bolsa);
+    pub.tronco.add(em(bola(tw * 0.06, th * 0.03, tw * 0.06, 0x3a2410), b.max.x + tw * 0.04, b.min.y + th * 0.24, (b.max.z + b.min.z) / 2 + tw * 0.08)); }
   const gente = [["judeuTemplo", -6.0, -9.0, 0.6], ["fielD", 5.4, -8.0, -0.7]].map(([n, x, z, ry]) => { const c = criar(THREE, kit, n === "fielD" ? "judeuTemplo" : n, n === "fielD" ? { semente: 366, veu: 0x8a9ab0 } : {}); c.root.position.set(x, 0, z); c.root.rotation.y = ry; root.add(c.root); return c; });
   let C0 = { inicio: 0, fim: 14 }, M = {};
   const pubPos = (t) => { const ts = modo === "comparar" ? 1e9 : (M.sai ?? C0.fim - 3), k = Math.max(0, t - ts - 0.6); const z = 6.2 + Math.min(4.8, k * 1.6); return { z, anda: k > 0 && z < 11 ? 1 : 0, vira: sm(kit, ts + 0.1, ts + 0.7, t) }; };
