@@ -114,32 +114,40 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v3 (26/dez, imagem nova: a cobra do sítio do vovô)
+## D) "Pai, por que o Senhor não acaba logo com o diabo?" — v4 (26/dez, imagem bíblica: o joio e o trigo)
 
-**Frase final:** "O diabo ainda se mexe, filho. Mas a cabeça dele já foi esmagada." (The devil still moves, son. But his head has already been crushed.)
-**Objeto que cresce:** a cobra que o vovô matou com a enxada e o rabo continuou mexendo → a promessa do primeiro jardim (esmagar a cabeça)
-→ a cruz (Ele mordeu o calcanhar, Eu esmaguei a cabeça) → quem assiste também foi mordido → o remédio.
+**Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
+**Frase clara (final):** "Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo."
+(I don't let the weeds grow because I'm weak, son. I wait because I won't lose a single grain of wheat.)
+**Imagem bíblica que cresce:** o joio e o trigo (Mt 13) → as raízes misturadas → Deus vê cada espiga → Ele mesmo virou semente, caiu na
+terra e brotou (Jo 12:24 = cruz e ressurreição) → a colheita e o celeiro.
+**Comentário:** "Quem você já chamou de joio e Deus transformou em trigo?"
 
 Elam: Pai, por que o Senhor não acaba logo com o diabo?
-Deus: Lembra da cobra lá no sítio do seu avô?
-Elam: A que ele matou com a enxada? Credo. Mesmo sem cabeça, o rabo ficou se mexendo um tempão.
-Deus: E ela ainda era perigosa?
-Elam: Não… só parecia. Ela já tava morta.
-Deus: Isso. O diabo é esse rabo.
-Elam: Mas ele faz muita coisa ruim, Pai. Tem guerra, tem gente má.
-Deus: No primeiro jardim, ele chegou com uma mentira: que Eu escondia o que era bom. O homem acreditou, e o veneno se espalhou.
-Deus: Ali mesmo, Eu prometi: um dia, alguém vai esmagar a cabeça dessa serpente. E ela vai morder o calcanhar dele.
-Elam: E quem esmagou?
-Deus: Eu. Na cruz, ela mordeu. Fundo. Mas o calcanhar era o Meu… e a cabeça era a dela.
-Elam: Peraí. Ele morreu… e mesmo assim ganhou?
-Deus: Três dias depois, Eu levantei. Ela não.
-Elam: Então por que o rabo ainda mexe?
-Deus: Porque ainda tem gente perdida no mato onde ela está. E Eu tô buscando um por um.
-Elam: E se ele me morder?
-Deus: Filho, todo mundo já foi mordido. Você também.
-Elam (assustado): Eu?!
-Deus: Toda vez que você acreditou que longe de Mim era melhor… era o veneno.
-Deus: Mas o remédio já foi pago. Com o Meu sangue. E quem toma, vive.
-Deus: O diabo ainda se mexe, filho. Mas a cabeça dele já foi esmagada.
+Deus: Você quer arrancar o joio agora, né?
+Elam: Joio?
+Deus: Jesus contou: um homem plantou trigo bom no campo. De noite, um inimigo veio e plantou joio no meio.
+Deus: Uma erva que nasce igualzinha ao trigo.
+Elam: Que maldade! E aí?
+Deus: Os empregados perguntaram: "Quer que a gente arranque agora?"
+Elam: Eu arrancava!
+Deus: O dono disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
+Elam: Por quê?
+Deus: Lá embaixo, as raízes estão todas misturadas.
+Elam (pensativo): Então se puxar um… sai o outro junto.
+Deus: Isso. O campo é o mundo. E quem plantou o joio foi o diabo.
+Elam: Mas o joio tá sufocando o trigo, Pai. Tem guerra, tem gente má, tem criança sofrendo.
+Deus: Eu vejo cada espiga, filho. Nenhuma cai sem Eu saber.
+Elam: Então por que não separa logo?
+Deus: Se Eu tivesse arrancado tudo no seu pior dia… você não estaria aqui ouvindo isso.
+Elam: …
+Deus: E Eu não fiquei parado. Eu mesmo desci pro campo.
+Deus: Virei semente: caí na terra, morri na cruz… e brotei no terceiro dia.
+Deus: Hoje tem trigo nascendo no mundo inteiro por causa disso.
+Elam: E o diabo?
+Deus: Na colheita, o joio vai pro fogo. E ele sabe disso. Por isso tem tanta pressa.
+Elam: E o trigo?
+Deus: O trigo Eu guardo no Meu celeiro. E de lá ninguém tira.
+Deus: Eu não deixo o joio crescer porque sou fraco, filho. Eu espero porque não quero perder nenhum trigo.
 
-(~280 palavras)
+(~300 palavras)
