@@ -1,12 +1,15 @@
 # Elam — temas por dor (20/dez/2026)
 
 ## 🎯 GOSTO DO USUÁRIO EM TEMAS (registro vivo — atualizar a cada escolha)
-- ✅ ESCOLHIDOS: "Quem criou o Senhor?" · "Ansiedade é pecado?" · (antes) "Se o Senhor perdoa tudo, por que eu ainda me sinto
+- ✅ ESCOLHIDOS: "Quem criou o Senhor?" · "Ansiedade é pecado?" · "Se o Senhor tá sempre comigo, por que eu me sinto tão sozinho?" · (antes) "Se o Senhor perdoa tudo, por que eu ainda me sinto
   culpado?" · "Se o Senhor já sabe meu futuro, tanto faz o que eu escolho?" · campeão "Se Deus é amor, por que existe o inferno?"
 - ❌ RECUSADOS: temas de situação específica (vovó doente, cachorro, pai morrer); temas de "comunidade" (milagre pro tio crer,
   orar anos pela mãe, gente ruim na igreja, vergonha de falar de Jesus, amigos largando a fé); "por que criou o diabo", "Bíblia
   escrita por homens", "ser cristão é só regra", "tantas religiões", "o que fazia antes de criar o mundo", "é pecado ter dúvida",
   "eu sou um robô?", "cansa de perdoar", "tem ciúme", "medo de morrer", "tem mesmo um plano pra mim?", "remédio pra ansiedade é falta de fé?", "ainda fala com as pessoas hoje?", "como é a cara do Senhor?".
+- Critério do usuário (26/dez): perguntas que se aplicam a situações VIVIDAS — DIRETAS ("eu não sinto Deus") ou INDIRETAS (pergunta
+  sobre Deus que atinge uma situação real, ex.: "por que criou quem nunca vai crer?" → quem falou de Jesus e foi rejeitado), sempre com
+  fundamento bíblico de sermão/edificação.
 - Leitura: gosta de pergunta GRANDE e universal, curtíssima, que soa como criança e toca (a) um ESTIGMA atual entre fé e emoção
   ("ansiedade é pecado?") ou (b) a curiosidade mais básica sobre Deus ("quem criou o Senhor?"); e de paradoxos "se Deus X, por que Y"
   ligados a uma dor do dia a dia (culpa, decisão).
