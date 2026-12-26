@@ -28,11 +28,11 @@ Deus: And something happened after you left that line… that you still don't kn
 [cena: elam-balanco]
 Elam (surpresa): What?!
 Deus: (risos) I'll tell you soon.
-Elam (preocupacao): What if everyone in line remembers it?
+Elam (el_triste_rosto): What if everyone in line remembers it?
 [cena: elam-cantina-fila]
 Deus: (risos) Everyone there was busy reliving a moment of their own. Nobody holds on to your moment as tight as you do.
 [cena: elam-balanco]
-Elam (preocupacao): But You remember everything. You must know the really bad things I've done.
+Elam (el_triste_rosto): But You remember everything. You must know the really bad things I've done.
 [cena: elam-cantina-replay]
 Deus: I know every one. And I don't define you by any of them.
 [cena: elam-fogueira]

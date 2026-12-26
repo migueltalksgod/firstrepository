@@ -373,7 +373,7 @@ export async function iniciar(ep, canvas, base) {
         // olhar variado (pedido do usuário): mistura "para Deus" com frente/lado/baixo
         const o = amostrar(td.to, t, 0.55);
         // (19/dez) ELAM DE FRENTE: todo olhar que não é pra Deus vai pro lado ESQUERDO da tela (longe das câmeras)
-        if (window.ELAM_DEFRENTE) { if (o.yaw > 0) o.yaw = -o.yaw * 1.1; o.ex = 0; o.ey = 0; o.vai = 0; } // (19/dez) olhos CENTRADOS no rosto: acompanham a cabeça (não escorregam)
+        if (window.ELAM_DEFRENTE) { if (o.yaw > 0) o.yaw = -o.yaw * 1.1 * (1 - (o.fica || 0)) + o.yaw * (o.fica || 0); o.ex = 0; o.ey = 0; o.vai = 0; } // (19/dez) olhos CENTRADOS no rosto: acompanham a cabeça (não escorregam)
         const w = o.deus, nw = 1 - w;
         const vai = o.vai * nw * (Math.sin(t * 0.47) * 0.09 + Math.sin(t * 0.83 + 2) * 0.04); // cabeça de um lado pro outro
         olhar = {

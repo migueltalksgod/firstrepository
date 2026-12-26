@@ -83,6 +83,7 @@ export const EXPRESSOES = {
   // triste do Elam: olhos lacrimejados, cabeça baixa (os braços em V e ombros pra frente vêm do gesto)
   // (23/dez, Elam 11) triste SEM lágrimas: sobrancelhas e rosto tristes, braços em V
   el_triste_seco: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, nod: 0.2, onda: 0.4, olhoY: -0.02 },
+  el_triste_rosto: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.85, nod: 0.12, onda: 0.4 },   // (26/dez) só o rosto triste (sem lágrima, sem brilho, sem mudar os braços)
   el_triste: { bLr: 0.34, bRr: 0.34, bLy: 0.02, bRy: 0.02, smile: -0.55, eye: 0.8, tear: 0.45, shine: 0.5, nod: 0.24, onda: 0.4, olhoY: -0.02 },
   // 😯 olhos um pouco pra cima e boca quadradinha aberta (close de reação do Elam)
   el_uau: { bocaQuad: 1, open: 0.95, mouthW: 0.85, wide: 0.3, bLy: 0.09, bRy: 0.09, olhoY: 0.045, smile: -0.05, nod: -0.06 },
@@ -285,7 +286,7 @@ export function amplitude(fala, t) {
 // O vídeo sempre termina com ele olhando para Deus.
 // deus: peso do olhar para Deus (0..1); yaw/pitch: olhar quando não é para Deus (pitch>0 = para baixo);
 // ex/ey: desvio dos olhos no rosto; mao: mão direita perto da boca (0..1); vai: balanço lateral da cabeça.
-const O0 = { deus: 0, yaw: 0, pitch: 0, ex: 0, ey: 0, mao: 0, vai: 0 };
+const O0 = { deus: 0, yaw: 0, pitch: 0, ex: 0, ey: 0, mao: 0, vai: 0, fica: 0 };
 export const OLHARES = {
   deus: { ...O0, deus: 1, ex: -0.02, ey: 0.015 },
   frente: { ...O0, yaw: 0.34, pitch: 0.06, ex: 0.022, ey: -0.005, vai: 1 },
@@ -293,6 +294,8 @@ export const OLHARES = {
   lado: { ...O0, yaw: 0.42, pitch: 0.02, ex: 0.028, ey: 0, vai: 0.7 },
   pensando: { ...O0, yaw: 0.36, pitch: -0.2, ex: 0.028, ey: 0.028, vai: 0.5 },
   baixo: { ...O0, yaw: 0.18, pitch: 0.3, ex: 0.012, ey: -0.03, vai: 0.6 },
+  // (26/dez) Elam de frente, pergunta que ele puxa lá do fundo: olha pro OUTRO lado (oposto a Deus), um pouco pra baixo, e volta (como o Miguel)
+  outro: { ...O0, yaw: 0.5, pitch: 0.22, ex: 0.02, ey: -0.01, vai: 0.35, fica: 1 },
   vergonha: { ...O0, yaw: -0.2, pitch: 0.24, ex: -0.015, ey: -0.03, mao: 0, vai: 0.4 }, // sem a mão no rosto (pedido do usuário)
 };
 const ALIAS_OLHAR = { god: "deus", ceu: "deus", cima: "deus", ahead: "frente", forward: "frente", down: "baixo", shy: "vergonha", thinking: "pensando" };
@@ -320,6 +323,14 @@ export function trilhaOlhar(falas, id) {
       return;
     }
     if (ultima) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
+    // (26/dez, usuário) ELAM DE FRENTE: pergunta pensada = olha pra Deus → pro outro lado, um pouco pra baixo → volta pra Deus
+    //   (inclusive na 1ª pergunta); pergunta aflita (triste/preocupado) = só o rosto triste, olhando pra Deus
+    const defrente = typeof window !== "undefined" && window.ELAM_DEFRENTE;
+    if (defrente && f.personagem === id && /\?\s*["”']?$/.test(f.texto.trim())) {
+      const e0 = nomeExpressao(f.emocao) || "neutro";
+      if (["tristeza", "preocupacao", "medo", "el_triste_seco", "el_triste_rosto", "el_triste"].includes(e0) || dur < 1.6) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
+      seq(ini, f.fim, [["deus", 0], ["outro", 0.28], ["deus", 0.7]], 0.5); return;
+    }
     // pedido do usuário: na primeira pergunta o Miguel olha só para Deus
     if (i === 0 && f.personagem === id) { tr.push({ t: ini, v: olharModo("deus"), transicao: 0.6 }); return; }
     if (f.personagem === id) {
