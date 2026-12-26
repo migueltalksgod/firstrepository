@@ -394,6 +394,14 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   do pai na mesa enquanto você conta algo, chorar no carro antes de entrar no trabalho, o "tô bem" que não era verdade). Na história do
   Elam esse momento aparece concreto, nos primeiros segundos, do jeito que acontece na vida real (detalhe exato, não genérico).
   Teste antes de escrever: "alguém vai comentar 'isso aconteceu comigo hoje'?".
+- 🔴🔴🔴 **DEUS NÃO SE EXPLICA (26/dez, regra do usuário, base: vídeo do Nilo "Deus metido?", o do bombeiro)**: Deus não se justifica nem
+  conta as próprias intenções ("Eu sempre procurei...", "Eu tentei...", "Eu sempre fui..."). A postura é de quem não se sente ameaçado:
+  (1) responde com uma IMAGEM concreta que a criança já conhece e deixa ELA julgar ("Se o bombeiro grita 'por aqui', ele é metido?" →
+  "Não, é o único caminho"); (2) afirma em frase curta, sem rodeio ("Eu sou essa saída"); (3) diz o fato e a responsabilidade sem
+  pedir desculpa ("Não fui Eu que acendi. Longe de Mim tudo pega fogo"); (4) quando acusado, pode até concordar com calma ("Verdade.")
+  e aponta para o que FEZ, não para o que diz ("Não olha pro que Eu falo. Olha pro que Eu faço" → a cruz); (5) o motivo vem numa
+  linha só, como amor, nunca como defesa ("Eu só não acabei com tudo porque tem gente que Eu amo lá dentro"); (6) fecha com antítese
+  curta e com amor pela pessoa que perguntou ("...e que Eu amo mesmo assim").
 - 🔴🔴🔴 **DNA DO TEMA CAMPEÃO "Se Deus é amor, por que existe o inferno?" (26/dez, deu certo no Nilo, no Miguel e no Elam 15: 4,9% de
   compartilhamento)**: (1) é a pergunta PROIBIDA que todo mundo já fez e tem medo de fazer em voz alta (crente com vergonha, cético usa
   como ataque: os dois clicam); (2) o título É o paradoxo no caráter de Deus ("se Ele é X, por que Y?"), em ≤ 8 palavras, com uma
