@@ -404,6 +404,9 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   verdade, OUTRA coisa que Deus fez e OUTRA coisa que Deus é." Todo roteiro: pega a dúvida mais ácida (Deus cruel? injusto? ausente?
   metido?) e revela, com fatos e ações de Deus (não com explicação), que aquilo era outra coisa — e essa outra coisa é o mais lindo dEle.
   Referências: "Deus metido?" (bombeiro) e "Deus maldoso" do Nilo (transcrição a receber).
+- 🔴🔴🔴 **QUEM É QUEM NA PARÁBOLA (26/dez, regra do usuário, como no "Deus maldoso")**: Deus conta primeiro com os ELEMENTOS da imagem;
+  depois que o Elam ENTENDE o conceito, Deus revela com clareza quem é quem (quem é a ovelha, quem é o lobo, o campo, o dono…), diz a
+  VONTADE real dEle para cada um, e mostra o PODER dEle sobre o mal que precisa ser combatido. Nada fica subentendido.
 - 🔴🔴🔴 **NADA PREVISÍVEL (26/dez, regra do usuário, junto com as regras antigas + a essência + os 8 pilares)**: o espectador NUNCA consegue
   prever o que Deus vai falar. Informação nova e inesperada o tempo todo (um fato curioso e verdadeiro sobre a imagem bíblica, uma virada,
   o Elam começando uma frase e Deus terminando de um jeito que ninguém esperava). Se um trecho dá pra adivinhar, trocar. O vídeo prende do

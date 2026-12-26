@@ -114,7 +114,7 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v7 (26/dez, regras antigas + essência + 8 pilares + nada previsível)
+## D) "Pai, se o Senhor é bom, por que não arranca logo o diabo?" — v8 (26/dez, + quem é quem na parábola, vontade e poder de Deus)
 
 **Gancho na tela:** Por que Deus não acaba com o *diabo*? (Why doesn't God just destroy the *devil*?)
 **Frase clara:** "Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém."
@@ -141,6 +141,12 @@ Deus: Sabe o que acontece com quem come o grão do joio? Fica tonto. Enxerga tud
 Deus: É isso que o diabo faz com o mundo. Deixa as pessoas tontas… achando que longe de Mim é melhor.
 Elam: Então arranca logo!
 Deus: O dono do campo disse: "Não. Senão, junto com o joio, vocês arrancam o trigo."
+Elam (pensativo): Porque as raízes tão misturadas… Peraí. Quem é quem nessa história?
+Deus: O campo é o mundo. O trigo são os Meus filhos: todo mundo que confia em Mim.
+Deus: O joio é o que o diabo plantou: a mentira, o ódio, tudo que machuca.
+Deus: E os empregados apressados… são vocês, quando querem justiça na hora.
+Elam: E o dono do campo?
+Deus: Sou Eu. E Eu não perco nenhum trigo.
 
 [ciclo 3 — crítica → e eu?]
 Deus: Tem gente que quer que Eu arranque todo mundo que erra… e esquece que um dia também andou tonto.
@@ -153,6 +159,8 @@ Elam: E o que o Senhor fez enquanto isso?
 Deus: Eu desci na horta. Virei um grão de trigo. Caí na terra… e morri.
 Elam: Morreu?! Mas semente que morre…
 Deus: …é a única que dá fruto. Três dias depois, Eu brotei. E hoje tem trigo nascendo no mundo inteiro.
+Deus: E até quem hoje anda tonto, se voltar pra Mim, Eu transformo em trigo.
+Deus: Na colheita, Eu mesmo vou separar. O joio vai pro fogo. Nenhuma mentira dele fica de pé.
 [O Elam pega a cenoura do chão e planta de novo, com cuidado.]
 Deus: Eu não deixo o mal crescer porque sou fraco, filho. Eu espero porque não quero perder ninguém.
 
