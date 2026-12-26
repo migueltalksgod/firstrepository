@@ -384,6 +384,20 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   Regra: o 1º quadro já mostra AÇÃO acontecendo (movimento, som, algo dando errado ou prestes a dar) + uma TENSÃO/pergunta aberta,
   para quem chega sentir que algo vai acontecer e querer ver o resto. Nada de abrir com o personagem parado ou um plano bonito sem
   conflito. Teste: "se a pessoa visse só o 1º segundo, ela saberia que vem mais coisa?"
+- **Elam 15 "If God is love, why does hell exist?" (remontado, postado 26/dez ~11h20)**: 1.000 views em ~1h20, 35% ainda assistindo aos
+  10 s, salvamento 2,2% (bom), likes ok, reposts, mas **0 comentários e 0 compartilhamentos** → não sai da bolha.
+  Leitura: o tema gera SALVAMENTO (dúvida pra guardar), não ENVIO; quem tem um "Theo" não manda um vídeo de inferno pra ele (soa sermão);
+  a frase final era pra quem assiste, não um recado pra outra pessoa.
+- 🔴🔴 Regras que saem daqui (26/dez, pedido do usuário: buscar compartilhamento e comentário):
+  - **O vídeo tem que ser um RECADO que a pessoa manda pra alguém específico e que essa pessoa vai GOSTAR de receber** (honra,
+    consolo, "isso é você"), nunca algo que soe como sermão pra quem recebe. Teste: "eu mandaria isso pra minha mãe/amiga/irmão
+    sem parecer que estou cobrando?".
+  - **A frase final de Deus é dita SOBRE ou PARA uma 3ª pessoa da história** (mãe, avó, amigo), pra quem assiste poder repassar
+    exatamente pra essa pessoa ("ninguém aplaude ela; Eu vejo todo dia").
+  - **Gatilho de comentário**: a história deixa a pessoa com vontade de CONTAR a dela (ex.: "o que sua mãe fez que ninguém viu?")
+    — pergunta na legenda + comentário fixado com essa pergunta; nada de pedir share no vídeo.
+  - Temas de HONRA/GRATIDÃO a alguém real (mãe, avó, pai, professor, amigo) e de CONSOLO a quem está sofrendo têm mais envio que
+    dúvidas teológicas.
 - 🔴 **PREMISSA NO 1º SEGUNDO (22/dez, princípio do usuário tirado de um canal viral de Roblox, fora do nicho)**: o vídeo viraliza
   quando quem chega entende em 1–2 s O QUE vai assistir e tem motivo para querer ver o final ("uma criança se achando a protagonista"
   → quero ver o que acontece). O vídeo dela que NÃO viralizou demorou 6–8 s comentando coisas soltas antes de dizer a premissa.
