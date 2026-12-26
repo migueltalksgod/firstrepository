@@ -118,41 +118,42 @@ Deus: Saber não é mandar. Eu sei o seu caminho… e vou com você em qualquer 
 
 ---
 
-## E) "Pai, eu tô com dó das pessoas da aldeia" (quem nunca ouviu falar de Jesus) — v1 (26/dez, no ritmo dos textos do Nilo)
+## E) "Pai, quem nunca ouviu falar de Jesus vai pro inferno?" — v2 (26/dez, modelo do Elam 18)
 
 **Gancho na tela:** E quem *nunca* ouviu falar de Jesus? (What about those who *never* heard of Jesus?)
-**Frase final:** "Ninguém tá longe demais pra Mim, filho. Eu sempre chego primeiro."
-**Imagens bíblicas:** o céu que fala de Deus em todas as línguas (Sl 19) → o soldado romano que orava sem conhecer Jesus, e Deus mandou
-Pedro até a casa dele (At 10) → o missionário de domingo era Deus indo.
+**Frase final:** "Eu sempre chego primeiro, filho. E agora Eu quero chegar lá com você."
+**Destinatário:** quem já se perguntou isso (e quem ora por missões). **Comentário:** "Por qual lugar do mundo você vai orar hoje?"
 
-Elam: Pai, eu tô com dó das pessoas da aldeia.
-Deus: (risos) Do vídeo que o missionário mostrou domingo, né?
-Elam: É. Ele disse que lá ninguém nunca ouviu falar de Jesus. Nem uma vez.
-Deus: É verdade.
-Elam: Então eles vão pro inferno? Mas não é culpa deles, Pai.
-Deus: Sabe o céu de noite? Aquele que você fica olhando da janela?
-Elam: Sei.
-Deus: Lá na aldeia é o mesmo céu. E toda noite ele fala de Mim. Sem nenhuma palavra, em todas as línguas.
-Elam: O céu fala?
-Deus: Fala. Quem olha lá pra cima sabe que alguém acendeu tudo aquilo. E Eu escuto cada um que olha procurando quem foi.
-Elam: Mas olhar estrela não ensina sobre Jesus.
-Deus: Não. Por isso Eu vou atrás.
+[Cena: domingo, igreja. No telão, o missionário mostra fotos de uma aldeia no meio da floresta. O Elam, no banco, olha as crianças da foto.]
+
+Elam (preocupado): Pai, essas pessoas da aldeia nunca ouviram falar de Jesus… elas vão pro inferno?
+Deus: E o que você queria que Eu fizesse por elas?
+Elam: Ah… sei lá. Que alguém fosse lá contar.
+Deus: Alguém foi. Você tá vendo as fotos dele.
+Elam (pensativo): Mas e antes dele chegar? Ninguém contou nada pra eles.
+Deus: O céu contou. Toda noite, lá em cima da aldeia, as estrelas falam de Mim. Sem palavra nenhuma, em todas as línguas.
+Elam: E isso basta?
+Deus: Isso acorda. Quem olha pra cima e pergunta "quem fez isso?"… Eu escuto.
+
+[ciclo 2 — crítica → e eu?]
+Deus: Tem gente que passa a vida discutindo se Eu sou justo com quem tá longe… e nunca orou por ninguém de lá.
+Elam: Ah… eu nunca orei por eles.
 Deus: Uma vez, um soldado romano orava todo dia pra um Deus que ele nem conhecia direito.
-Elam: E o Senhor ouviu?
-Deus: Ouvi. Mandei um anjo na casa dele. E mandei o Pedro andar dois dias só pra contar de Jesus pra ele.
+Elam: E o Senhor ligou pra ele?
+Deus: Mandei um anjo dizer: "As tuas orações subiram como memorial diante de Deus."
+[versículo: Atos 10:4]
+Deus: E mandei o Pedro andar dois dias só pra contar de Jesus pra ele.
 Elam: Dois dias? Só pra ele?
 Deus: Só pra ele. E a casa inteira dele creu naquele dia.
-Elam: E pra aldeia, o Senhor manda alguém?
-Deus: Já mandei. Aquele missionário que você viu domingo… era Eu indo.
-Elam: Peraí. Era o Senhor?
-Deus: Cada pé que pisa naquela aldeia pra falar de Mim, sou Eu chegando.
-Elam: Mas e quem morreu antes de alguém chegar lá?
-Deus: Quem chegou primeiro naquela aldeia não foi o missionário, filho. Fui Eu.
-Deus: Eu tava lá em cada noite que alguém olhou pro céu e perguntou quem fez aquilo.
-Elam: Então… por que eu fiquei com tanto dó deles?
-Deus: Porque Eu coloquei esse dó em você. É assim que Eu chamo quem vai levar a notícia.
-Elam: Eu? Mas eu nem sei onde fica a aldeia.
-Deus: Começa orando por ela hoje. Eu cuido do caminho.
-Deus: Ninguém tá longe demais pra Mim, filho. Eu sempre chego primeiro.
 
-(~320 palavras)
+[final]
+Elam: Então o Senhor manda alguém pra todo mundo que procura?
+Deus: Eu chego antes de qualquer um. Eu já tava naquela aldeia em cada noite que alguém olhou pro céu.
+Elam: E o missionário?
+Deus: É o jeito que Eu escolhi de ter pés lá. Como Eu tive os pés do Pedro.
+Elam: E eu?
+Deus: Esse aperto que você sentiu olhando a foto… fui Eu que coloquei.
+[O Elam fecha os olhos e ora baixinho pela aldeia.]
+Deus: Eu sempre chego primeiro, filho. E agora Eu quero chegar lá com você.
+
+(~300 palavras)
