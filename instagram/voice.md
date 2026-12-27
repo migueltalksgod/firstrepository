@@ -245,7 +245,7 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
 ## 🔴🔴 TUDO FAZ SENTIDO NA HORA + DEUS NÃO SE DEFENDE (27/dez, regra do usuário)
 - Toda fala é entendida NO MOMENTO em que é dita (como no Nilo: "Pai, eu sumi, mas preciso de ajuda" → "a feira de ciências é
   amanhã…"). NADA plantado no começo que só faz sentido no final (ex.: "casaco emprestado, grandão" só explicado no fim): nem todo
-  mundo chega ao final. Início, meio e fim são COMPLETOS em si; o fechamento acha outras formas de voltar ao começo.
+  mundo chega ao final.
 - Deus NUNCA se defende ("não fui Eu que acendi aquele fogo", "Eu fiz perfeito e o homem estragou"): soa defensivo e gera revolta
   nos comentários. Como no vídeo do bombeiro do Nilo, Deus fala do sofrimento mostrando o que Ele FAZ e SENTE, sem se justificar.
 
