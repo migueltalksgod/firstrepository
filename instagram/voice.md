@@ -242,6 +242,13 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     sofrer antes de acontecer; prosperidade; só lembrar de Deus na crise; oração sem resposta. A RESPOSTA que eles encontram é quase
     sempre a mesma: Deus vê a história inteira, está presente e agindo, ama antes de qualquer mérito, e a pessoa é FILHO dEle.
 
+## 🔴🔴 TUDO FAZ SENTIDO NA HORA + DEUS NÃO SE DEFENDE (27/dez, regra do usuário)
+- Toda fala é entendida NO MOMENTO em que é dita (como no Nilo: "Pai, eu sumi, mas preciso de ajuda" → "a feira de ciências é
+  amanhã…"). NADA plantado no começo que só faz sentido no final (ex.: "casaco emprestado, grandão" só explicado no fim): nem todo
+  mundo chega ao final. Início, meio e fim são COMPLETOS em si; o fechamento acha outras formas de voltar ao começo.
+- Deus NUNCA se defende ("não fui Eu que acendi aquele fogo", "Eu fiz perfeito e o homem estragou"): soa defensivo e gera revolta
+  nos comentários. Como no vídeo do bombeiro do Nilo, Deus fala do sofrimento mostrando o que Ele FAZ e SENTE, sem se justificar.
+
 ## Regras de produção do usuário (não vêm dos vídeos de referência)
 - **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, cozinha…) e esse lugar
   ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.

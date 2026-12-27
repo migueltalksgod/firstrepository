@@ -39,3 +39,40 @@ Deus: Sua mãe levou pra doação da igreja semana passada. Uma semana antes do 
 Deus: Antes de a dor bater na porta dele, Eu já tinha mandado alguém pra esquentar ele. E esse alguém era você.
 
 (~320 palavras · Bíblia: Gn 3, 2Pe 3:9, Jo 11:35–44, Ap 21:5)
+
+---
+
+## 1) Por que Deus permite o sofrimento? — v2 (PT; tudo entendido na hora, Deus sem se defender)
+
+**Gancho na tela (provisório):** Por que Deus não *impede*? (Why doesn't God *stop* it?)
+
+[INÍCIO]
+Elam (curioso): Pai, se o Senhor pode tudo, por que deixa a gente sofrer?
+Deus: Você tá pensando no irmãozinho do Mateo, né?
+Elam (preocupacao): Tô. Ele tá no hospital faz duas semanas. Hoje o Mateo nem quis brincar no recreio.
+Deus: Eu sei. Eu tô naquele quarto agora, do lado da cama dele.
+Elam (confuso): Então por que o Senhor não cura ele logo?
+Deus: Eu cuido de cada respiração dele. E essa história não termina sem Mim.
+
+[MEIO]
+Elam (curioso): Mas por que o Senhor não acaba com toda doença de uma vez?
+Deus: Eu vou. Já marquei o dia. Não vai ter mais hospital, nem choro, nem dor. Nunca mais.
+Elam (curioso): E por que não hoje?
+Deus: Porque nesse dia esse mundo acaba e começa o novo. E ainda tem muita gente que Eu tô esperando voltar pra casa antes disso.
+Elam (pensativo): Se eu fosse o Senhor, eu fazia hoje.
+Deus: (risos) Eu sei. Esse coração apressado pra ver todo mundo bem… fui Eu que coloquei aí. É um pedacinho do Meu.
+Elam (tristeza): Mas até lá o Mateo vai sofrer sozinho?
+Deus: Sozinho, nunca. Uma vez, Jesus, o Meu Filho, chegou na casa de duas irmãs que tinham perdido o irmão, o Lázaro.
+Elam (curioso): E Ele fez o quê?
+Deus: Ele sabia que ia trazer o Lázaro de volta naquele mesmo dia. E mesmo assim, chorou com elas.
+Elam (surpresa): Chorou sabendo que ia dar tudo certo?
+Deus: Chorou. Porque a dor de quem Eu amo dói em Mim. Depois Ele chamou: "Lázaro, sai pra fora!" E ele saiu vivo.
+
+[FIM]
+Elam (curioso): E eu? O que eu faço?
+Deus: Você já tá fazendo.
+Elam (surpresa): Eu?
+Deus: O Mateo tá cansado demais pra orar hoje. Então Eu coloquei essa pergunta no seu coração.
+Deus: Você achou que tava Me perguntando por quê. Mas você tava orando por ele. E Eu ouvi cada palavra.
+
+(~300 palavras · Bíblia: 2Pe 3:9, Jo 11:33–44, Ap 21:4)
