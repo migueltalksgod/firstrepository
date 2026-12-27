@@ -1,23 +1,3 @@
-🔴🔴🔴🔴 **ESTRUTURA DO TEXTO — INÍCIO, MEIO E FIM (26/dez, explicação do usuário vendo um vídeo do Nilo; é o que mais pesa)**
-O texto é uma conversa SIMPLES com início, meio e fim. O erro dos nossos roteiros recentes: começar "com o pé no meio" (pergunta
-elaborada do Elam + resposta aleatória de Deus que ninguém entende, tipo "torradeira, alarme").
-1. **Gancho na tela** (criado por último): um pouco diferente da 1ª fala, mais curto, lido em milissegundos, antes do Elam terminar.
-2. **Introdução**: a 1ª fala do Elam é a pergunta/pedido mais SIMPLES possível, de criança, com a dor de muita gente. Deus responde
-   leve (risinho), mostrando que já sabe o que aconteceu, e INTRODUZ a pessoa na história. Ex. do Nilo: "Pai, eu sumi, mas preciso de
-   ajuda." → (risos) "Deixa eu adivinhar: a feira de ciências é amanhã." → "Como o Senhor sabe?" → "O trabalho era plantar uma semente."
-   Quem chega entende a situação sem esforço.
-3. **Meio**: depois da introdução, Deus vai dando indícios da lição AOS POUCOS (progressivo, nunca tudo de uma vez); o Elam vai
-   compreendendo. Deus usa exemplos, explica o que acontece e mostra o propósito dEle no meio de uma lição sobre o agir do Elam
-   (o Elam = o público). Reflexões profundas.
-   No meio, Deus mostra CAMINHOS MELHORES (o caminho dEle), com exemplos do dia a dia das pessoas E da Bíblia quando se encaixam
-   perfeitamente. Nada raso; mas sempre CLARO: nada complexo, nada que obrigue a pessoa a ligar uma analogia na outra ou conectar
-   muitos pontos. Simples, edificante, inteligente.
-4. **Finalização**: Deus TIRA O PESO do Elam (do público) e completa ainda mais: diz algo que, sem usar essas palavras, chama a
-   pessoa a mergulhar mais fundo no amor e no cuidado dEle (nada de "quero que você mergulhe mais fundo"; as próprias palavras de Deus
-   transparecem isso).
-5. **Final**: o fecho de tudo, que pode ligar o final com algo do meio, pro arrepio.
-6. **Tema**: qualquer dor de ALTA demanda (as mais pesquisadas/perguntadas); só de se identificar com a dor a pessoa já fica.
-
 # voice.md — ELAM & GOD (perfil atual)
 
 > Lido por todas as skills /ig-*. Elas procuram em `~/.claude/instagram/voice.md`;

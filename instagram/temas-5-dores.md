@@ -1,27 +1,4 @@
 # Elam — temas por dor (20/dez/2026)
-
-## 📋 FILA ATUAL (26/dez, escolhida pelo usuário)
-1. "Pai, por que Deus permite o sofrimento?" (com um PROBLEMA concreto do Elam)
-2. "Pai, por que eu me escondo do Senhor quando erro?"
-3. "Pai, eu preciso me consertar antes de ir até o Senhor?"
-4. "Pai, por que Jesus teve que morrer se o Senhor podia só perdoar?"
-5. (já escolhidos antes) "Quem criou o Senhor?" · "Ansiedade é pecado?" · "Se o Senhor tá sempre comigo, por que eu me sinto tão sozinho?"
-🔴 Regra do usuário: a pergunta sempre traz um PROBLEMA vivido (não só uma dúvida teórica).
-
-## 🎯 GOSTO DO USUÁRIO EM TEMAS (registro vivo — atualizar a cada escolha)
-- ✅ ESCOLHIDOS: "Quem criou o Senhor?" · "Ansiedade é pecado?" · "Se o Senhor tá sempre comigo, por que eu me sinto tão sozinho?" · (antes) "Se o Senhor perdoa tudo, por que eu ainda me sinto
-  culpado?" · "Se o Senhor já sabe meu futuro, tanto faz o que eu escolho?" · campeão "Se Deus é amor, por que existe o inferno?"
-- ❌ RECUSADOS: temas de situação específica (vovó doente, cachorro, pai morrer); temas de "comunidade" (milagre pro tio crer,
-  orar anos pela mãe, gente ruim na igreja, vergonha de falar de Jesus, amigos largando a fé); "por que criou o diabo", "Bíblia
-  escrita por homens", "ser cristão é só regra", "tantas religiões", "o que fazia antes de criar o mundo", "é pecado ter dúvida",
-  "eu sou um robô?", "cansa de perdoar", "tem ciúme", "medo de morrer", "tem mesmo um plano pra mim?", "remédio pra ansiedade é falta de fé?", "ainda fala com as pessoas hoje?", "como é a cara do Senhor?".
-- Critério do usuário (26/dez): perguntas que se aplicam a situações VIVIDAS — DIRETAS ("eu não sinto Deus") ou INDIRETAS (pergunta
-  sobre Deus que atinge uma situação real, ex.: "por que criou quem nunca vai crer?" → quem falou de Jesus e foi rejeitado), sempre com
-  fundamento bíblico de sermão/edificação.
-- Leitura: gosta de pergunta GRANDE e universal, curtíssima, que soa como criança e toca (a) um ESTIGMA atual entre fé e emoção
-  ("ansiedade é pecado?") ou (b) a curiosidade mais básica sobre Deus ("quem criou o Senhor?"); e de paradoxos "se Deus X, por que Y"
-  ligados a uma dor do dia a dia (culpa, decisão).
-
 Uma DOR = um produto futuro. Cada SUBTEMA = um vídeo (e, depois, uma série dentro do produto).
 Para cada um: a 1ª PERGUNTA do Elam (a essência do vídeo), a MENSAGEM que Deus quer passar, e sugestões de história bíblica
 e de imagem do dia a dia. Cuidado sempre: nada de prometer cura nem substituir tratamento; Deus pode lembrar que médico,
