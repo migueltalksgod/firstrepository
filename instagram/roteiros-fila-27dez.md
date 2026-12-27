@@ -76,3 +76,74 @@ Deus: O Mateo tá cansado demais pra orar hoje. Então Eu coloquei essa pergunta
 Deus: Você achou que tava Me perguntando por quê. Mas você tava orando por ele. E Eu ouvi cada palavra.
 
 (~300 palavras · Bíblia: 2Pe 3:9, Jo 11:33–44, Ap 21:4)
+
+---
+
+## 2) "Pai, ela vai pro inferno?" — v1 (PT; amiga boa, de outra religião)
+
+**Gancho na tela (provisório):** E quem segue *outra* religião? (What about people of *another* religion?)
+
+[INÍCIO]
+Elam (preocupacao): Pai, a Amira vai pro inferno?
+Deus: A Amira da sua sala, que divide o lanche com todo mundo?
+Elam (preocupacao): É. Ela é a pessoa mais boa que eu conheço. Ela ora cinco vezes por dia… mas ela não acredita em Jesus.
+Deus: Eu sei. Eu escuto cada uma dessas orações.
+Elam (confuso): Escuta? Mas ela nem conhece Jesus.
+Deus: Mas Eu conheço ela. Desde antes de ela nascer. Sei o nome dela… e sei do que ela tem medo à noite.
+
+[MEIO]
+Elam (curioso): Então ser bom não basta?
+Deus: Ninguém chega até Mim por ser bom, filho. Nem ela, nem você. Chega porque Jesus abriu o caminho.
+Elam (preocupacao): E se ela nunca ouvir direito sobre Ele?
+Deus: Teve um soldado romano, o Cornélio. Ele não era do Meu povo, mas orava e ajudava os pobres. Um dia Eu mandei um anjo dizer: "Suas orações chegaram até Mim."
+Elam (curioso): E aí?
+Deus: Aí Eu mandei o Pedro, um dos discípulos de Jesus, até a casa dele, pra contar tudo sobre Jesus. Cornélio ouviu e creu, com a família inteira.
+Elam (surpresa): O Senhor mandou alguém até ele?
+Deus: Mandei. Eu não fico esperando as pessoas Me acharem. Eu vou atrás.
+Elam (curioso): Então o Senhor quer a Amira no céu?
+Deus: Eu não quero que ninguém se perca. Nem um.
+
+[FIM]
+Elam (vergonha): Ah… mas eu tenho vergonha de falar de Jesus com ela.
+Deus: Não precisa de discurso. Quando ela perguntar por que você é assim, conta o que Jesus fez por você. Só isso.
+Elam (preocupacao): E se ela não quiser ouvir?
+Deus: Continua sendo amigo dela. O resto é comigo.
+Deus: Pro Cornélio, Eu mandei o Pedro. Pra Amira… Eu coloquei você na carteira do lado dela, no primeiro dia de aula.
+
+(~300 palavras · Bíblia: Jo 14:6, At 10, 2Pe 3:9, 1Tm 2:4)
+
+---
+
+## 3) "Eu preciso me consertar antes de ir até Deus?" — v1 (PT)
+
+**Gancho na tela (provisório):** Preciso *mudar* antes de voltar pra Deus? (Do I have to *fix* myself first?)
+
+[INÍCIO]
+Elam (vergonha): Pai… posso falar com o Senhor amanhã? Hoje eu não tô bem pra isso.
+Deus: (risos) Você tá falando comigo agora.
+Elam (vergonha): É que eu gritei com a minha mãe hoje. Bati a porta. Aí pensei: primeiro eu fico bonzinho uma semana… depois eu volto a orar.
+Deus: Uma semana inteira longe de Mim, pra chegar arrumado?
+Elam (preocupacao): É. Senão o Senhor vai ficar bravo.
+Deus: Quando você ralou o joelho na rua, você esperou sarar pra voltar pra casa?
+Elam (sorriso): Não, né. Corri pra minha mãe pôr curativo.
+Deus: Então. Casa é pra onde a gente corre machucado.
+
+[MEIO]
+Elam (pensativo): Mas eu errei. Não é igual cair.
+Deus: Teve um homem com lepra, uma doença que deixava a pele cheia de feridas. Ninguém podia chegar perto dele.
+Elam (surpresa): Ninguém?
+Deus: Ninguém. Mas ele foi até Jesus do jeito que tava e disse: "Se o Senhor quiser, pode me limpar."
+Elam (curioso): E Jesus?
+Deus: Jesus encostou a mão nele. Antes de curar. Tocou primeiro.
+Elam (surpresa): Nas feridas?
+Deus: Nas feridas. Ele não esperou o homem ficar limpo pra chegar perto. Ele chegou perto pra deixar limpo.
+Elam (curioso): Então eu não preciso consertar nada antes?
+Deus: Consertar é comigo. A sua parte é vir.
+
+[FIM]
+Elam (preocupacao): E a minha mãe?
+Deus: Vai lá e pede desculpa. Não pra Eu te aceitar… porque Eu já aceitei.
+Elam (comovido): Pai… desculpa.
+Deus: Hoje você bateu uma porta. E Eu passei a tarde inteira com a Minha aberta, esperando você.
+
+(~280 palavras · Bíblia: Mc 1:40–42, Lc 15:20)
