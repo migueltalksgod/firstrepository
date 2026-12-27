@@ -238,3 +238,33 @@ Deus: Nunca esteve. Antes da dor, Eu já estava lá. Durante a dor, Eu estou. E 
 Deus: A dor tem fim, filho. Eu não.
 
 (~300 palavras · Bíblia: Jó 1–2, Jó 42:5, 2Co 12:7–9, Ap 21:4)
+
+---
+
+## 1) Por que Deus permite o sofrimento? — v6 (PT; regras de texto do 1º roteiro do Elam 18)
+
+**Gancho na tela:** Por que Deus deixa a gente *sofrer*? (Why does God let us *suffer*?)
+
+Elam (preocupacao): Pai, se o Senhor pode tudo, por que deixa a gente sofrer?
+Deus: Você voltou do hospital com essa pergunta, né? A tia Grace, a quimioterapia… e o desenho que você levou pra ela.
+Elam (tristeza): Ela tava tão fraquinha, Pai. E ela é a pessoa mais boa que eu conheço.
+Deus: Eu sei. E hoje aconteceu uma coisa naquele quarto que você ainda não sabe. Já te conto.
+Elam (curioso): Mas por que o Senhor não tira a doença dela?
+Deus: Quando você quebrou o braço, a sua mãe conseguiu tirar a dor?
+Elam (pensativo): Não… mas ela dormiu na cadeira do lado da minha cama a noite toda.
+Deus: E ajudou?
+Elam (pensativo): Ajudou. Doía menos com ela ali.
+Deus: No quarto da tia Grace tem uma cadeira assim. Quem tá sentado nela sou Eu.
+Elam (curioso): Mas o Senhor pode mais que a minha mãe. Por que não cura de uma vez?
+Deus: Esse mundo quebrou quando o homem soltou a Minha mão. E Eu não vou remendar um pedaço. Eu vou fazer tudo novo, sem doença, sem choro, sem hospital. Já marquei o dia.
+Elam (preocupacao): E se ela não melhorar até lá?
+Deus: Uma vez, Jesus chegou na casa de duas irmãs que tinham acabado de perder o irmão, o Lázaro. Ele sabia que ia trazer o Lázaro de volta naquele mesmo dia.
+Elam (curioso): E aí?
+Deus: Mesmo assim, Ele chorou com elas. A dor de quem Eu amo dói em Mim. E quem é Meu, a morte não consegue levar pra longe de Mim.
+Elam (comovido): Então ela nunca tá sozinha.
+Deus: Nunca. E agora o que Eu ia te contar. Hoje de manhã, antes de você chegar, a tia Grace Me pediu: "Pai, não me deixa passar esse dia sozinha."
+Elam (surpresa): E aí eu cheguei…
+Deus: Com um desenho dela de capa de super-heroína. (risos) Ela riu pela primeira vez na semana.
+Deus: Ela pediu. Eu respondi. Só usei as suas mãos. Eu não vejo um menino que não pode fazer nada… Eu vejo o jeito que Eu escolhi pra abraçar a tia Grace hoje.
+
+(~330 palavras · Bíblia: Gn 3, Jo 11:33–44, Ap 21:4–5, Rm 8:38–39)
