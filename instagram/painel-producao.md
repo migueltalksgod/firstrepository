@@ -8,7 +8,7 @@ Créditos ElevenLabs (27/dez): ~69.800 restantes, renovam 5/jan 01h06 (Brasília
 
 | # | Tema (pergunta essencial) | Roteiro | Aprovado | Vozes | Cenas | Render | Entregue |
 |---|---|---|---|---|---|---|---|
-| 1 | Por que Deus permite o sofrimento? (Mateo, irmão no hospital) | v3 | — | — | — | — | — |
+| 1 | Por que Deus permite o sofrimento? (Mateo, irmão no hospital) | v4 (alternativa à v3) | — | — | — | — | — |
 | 2 | "Pai, ela vai pro inferno?" (Amira, outra religião) | v1 | — | — | — | — | — |
 | 3 | Preciso me consertar antes de ir até Deus? (porta batida) | v1 | — | — | — | — | — |
 | 4 | Por que Jesus teve que morrer se Deus podia só perdoar? | — | — | — | — | — | — |

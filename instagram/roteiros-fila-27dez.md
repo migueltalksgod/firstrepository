@@ -179,3 +179,34 @@ Deus: Amanhã, no recreio, fica perto dele. Você não precisa tirar a dor dele.
 Deus: Eu nunca saio da cadeira do lado de quem sofre. Nem do lado dele… nem do seu.
 
 (~310 palavras · Bíblia: 2Pe 3:9, Jo 11:33–44, Ap 21:4)
+
+---
+
+## 1) Por que Deus permite o sofrimento? — v4 (PT; versão diferente: Leo + colcha de retalhos + José)
+
+**Gancho na tela (provisório):** Por que Deus deixa coisa *ruim* acontecer? (Why does God let *bad* things happen?)
+
+Elam (preocupacao): Pai, por que o Senhor deixa coisa ruim acontecer com quem não fez nada?
+Deus: É sobre o Leo, né?
+Elam (tristeza): É… o pai dele foi embora de casa. Hoje o Leo nem abriu o lanche. Ele não fez nada pra merecer isso.
+Deus: Não fez. E Eu tô com ele agora, no quarto dele, enquanto ele abraça o travesseiro.
+Elam (curioso): Mas por que o Senhor não impediu?
+Deus: Olha essa colcha que tá na sua cama. Quem fez?
+Elam (sorriso): Minha vó. Com um monte de roupa velha. Até a calça que eu rasguei caindo da árvore tá aqui.
+Deus: E a calça rasgada foi pro lixo?
+Elam (pensativo): Não… virou o pedaço que me esquenta.
+Deus: É assim que Eu trabalho com quem é Meu. Nada do que rasga vai pro lixo.
+Elam (curioso): Então o Senhor vai costurar a dor do Leo?
+Deus: Teve um menino, José, que os próprios irmãos jogaram num buraco e venderam como escravo.
+Elam (surpresa): Os irmãos?!
+Deus: Os irmãos. Depois ele foi preso sem ter feito nada. Ficou anos esquecido.
+Elam (preocupacao): E o Senhor deixou?
+Deus: Eu tava com ele em cada lugar. E no fim, foi o José que salvou da fome a família inteira, os mesmos irmãos. Ele disse: "Vocês pensaram o mal contra mim, mas Deus transformou em bem."
+Elam (pensativo): Mas não era melhor nada disso acontecer?
+Deus: Um dia não vai acontecer mais. Eu vou fazer tudo novo, sem dor nenhuma. Até lá, nenhum pedaço rasgado de quem é Meu se perde.
+Elam (curioso): E o que eu faço pelo Leo?
+Deus: Amanhã, divide o seu lanche com ele. Às vezes o primeiro ponto da costura é você.
+Elam (comovido): Pai… e quando o que rasgar for eu?
+Deus: Eu já tô com a agulha na mão, filho. Nada do que te rasgou vai ser jogado fora.
+
+(~300 palavras · Bíblia: Gn 37–50, Gn 50:20, Rm 8:28, Ap 21:5)
