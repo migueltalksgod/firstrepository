@@ -12,84 +12,6 @@
 
 # PARTE 1 — ELAM (VALE AGORA)
 
-## 🏆🏆🏆 NOSSOS 3 VÍDEOS DE REFERÊNCIA (27/dez, regra do usuário — 100% NOSSOS, referência PRINCIPAL, acima do Nilo)
-O usuário assistiu e aprovou como "extraordinários": são os que mais trazem views, comentários de identificação e envios.
-Todo novo tema e roteiro se baseia NELES (mesma estrutura e tom; ver "MODELO DOS 3 VENCEDORES" abaixo), com melhorias, sem repetir frases.
-Animação aprovada neles: mostra mais a CENA do que Deus conta e menos o Elam; o Elam aparece quando faz a pergunta, em poucos
-momentos e no final, ouvindo o resto da explicação; final forte em Deus ("I AM" no Elam 18).
-
-### Elam 15 — "If God is love, why does hell exist?" (campeão) — `episodes/elam15-campeao/`
-```
-Elam: Dad, if You knew some people would never believe in You… why did You make them?
-God: Is this about Theo?
-Elam: Yeah… I tried to tell him about You yesterday, but he said You're not real and didn't want to hear any more. Did You know he'd be like this?
-God: I knew.
-Elam: Then why did You make him?
-God: Tell Me something. The first day Theo sat next to you on the bus, did you already know he didn't believe in Me?
-Elam: Yeah, he said he didn't believe in God. But we laughed the whole ride and became friends. I like him.
-God: Then you already know the answer. I made Theo because I love him… even knowing he might never love Me back.
-Elam: But Dad… is he going to hell?
-God: That's not My will, Elam. On the cross, I paid for your place… and for Theo's too. That ache you feel in your chest is the same one I feel for Theo. And his story isn't over yet.
-Elam: Will he ever miss You?
-God: He already does. Every person has an emptiness in their heart that's My size. They try to put other things there, but nothing fills it the way I do.
-Elam: But You can do anything. Why don't You make everyone believe and take everyone to heaven?
-God: Could you grab Theo by the arm and make him sit next to you?
-Elam: I mean… I could.
-God: And would that make him your friend?
-Elam: No.
-God: Exactly. Once, Jesus looked at a whole city that didn't want Him, and He cried. He said, "How often I wanted to gather you like a hen gathers her chicks under her wings… and you would not."
-God: He could have forced them. He didn't. Love that forces isn't love.
-Elam: But Theo has never seen You. How is he going to believe?
-God: Theo has never seen My face. But he sees yours, son.
-God: His place with Me has been saved since before he was born. And until he gets there… you're My face for him.
-```
-### Elam 14 — "If God knows everything, why pray?" — `episodes/elam14-orar/`
-```
-Elam: Dad… if You already know everything, why do I have to pray?
-God: Is this about the phone call today?
-Elam: …Yeah. I heard my mom on the phone. She doesn't know how she's going to pay the rent this month. I was going to tell You… but You already heard it. So why tell You again?
-God: (risos) Answer Me something. When you get home from school, what's the first thing you do?
-Elam: I yell, "I'm home!"
-God: But your mom heard the door open. And you yelled anyway. Why?
-Elam: …So she'll come see me.
-God: That's what prayer is. You're not giving Me the news. You're coming home.
-Elam: But does it change anything? Or did You already decide everything?
-God: One day, a blind man by the side of the road started shouting Jesus' name. Jesus stopped, came close, and asked him, "What do you want Me to do for you?"
-Elam: But that's obvious! He was blind!
-God: (risos) It was. Jesus knew. And He asked anyway, because He wanted to hear his voice asking. And then He healed him.
-Elam: So that's it? He just wanted to hear his voice?
-God: Look closer. When his eyes opened, the first thing he saw was Jesus, looking at him, right up close. He started out shouting from far away… and ended up face to face. That's what prayer does. You think you're asking Me for something. And I'm bringing you close.
-Elam: And when I don't know what to say?
-God: Just say "Dad." I understand the rest. Tonight, when you started with "Dad…", I was already here before you finished. And what you heard on the phone, that fear in your chest, you don't have to carry it alone until tomorrow. You can leave it with Me. You don't tire Me out, son. I love hearing your voice.
-Elam: Dad… I'm home.
-God: I heard the door, son. And I already came to see you.
-```
-### Elam 18 — "Why can't I feel God?" — `episodes/elam18-sentir/`
-```
-Elam: Dad, why does everyone here feel You… and I don't feel anything?
-God: And what did you want to feel?
-Elam: Ah… the lady next to me is crying. The pastor too. So I closed my eyes really tight… and nothing.
-God: Tears aren't proof, son. The ones who have Me are the ones who want Me. And I never turn away a heart that says yes to Me, even without a single tear.
-Elam: But it looks like everyone feels something, Dad. Except me.
-God: Once, two men went to pray in the temple. One stood right at the front and talked about all the good things he did.
-Elam: And the other one?
-God: The other one stayed way in the back. He wouldn't even lift his eyes. He just beat his chest and said, "God, be merciful to me, a sinner."
-Elam: And did You hear them both?
-God: I did. But the one in the back was the one who went home forgiven.
-Elam: What if I feel like I don't even deserve to come close?
-God: A Roman soldier said the same thing when Jesus was on His way to his house to heal his servant. He said, "Lord, I am not worthy that thou shouldest come into my house: but speak the word only, and my servant shall be healed." And Jesus said He had never seen such great faith.
-Elam: Even though he thought he didn't deserve it?
-God: That's exactly why. He didn't look at himself. He looked at Jesus. Whoever thinks they need a lot of emotion to come close to Me is looking at themselves. Whoever comes saying "I need You" is looking at Me.
-Elam: So I can come just like this… without crying or anything?
-God: You can. That's how most of My children come. And I've never shut the door on any of them.
-Elam: But how will I know You're here, if I can't feel You?
-God: When you were still in your mother's womb, I formed your heart, your hands… and I put life in you. You didn't feel a thing. And I was there the whole time.
-Elam: So You were with me… before I even knew You existed?
-God: Before you knew, before you felt, before you even had a name. A lot of people think I show up when they feel Me. But I was already there.
-God: Feelings come and go, son. I don't. I AM.
-```
-
-
 ## Quem é o perfil
 - **ELAM & GOD**: animações curtas verticais (3D, cenários lisos) em que o menino **Elam** conversa com **Deus** (só voz).
 - **Vídeos 100% em inglês** (falas, vozes, legendas, gancho). Roteiros podem ser discutidos em português.
@@ -320,13 +242,6 @@ regra rígida: são as escolhas que esses vídeos fazem com frequência. Cada co
     sofrer antes de acontecer; prosperidade; só lembrar de Deus na crise; oração sem resposta. A RESPOSTA que eles encontram é quase
     sempre a mesma: Deus vê a história inteira, está presente e agindo, ama antes de qualquer mérito, e a pessoa é FILHO dEle.
 
-## 🔴🔴 TUDO FAZ SENTIDO NA HORA + DEUS NÃO SE DEFENDE (27/dez, regra do usuário)
-- Toda fala é entendida NO MOMENTO em que é dita (como no Nilo: "Pai, eu sumi, mas preciso de ajuda" → "a feira de ciências é
-  amanhã…"). NADA plantado no começo que só faz sentido no final (ex.: "casaco emprestado, grandão" só explicado no fim): nem todo
-  mundo chega ao final.
-- Deus NUNCA se defende ("não fui Eu que acendi aquele fogo", "Eu fiz perfeito e o homem estragou"): soa defensivo e gera revolta
-  nos comentários. Como no vídeo do bombeiro do Nilo, Deus fala do sofrimento mostrando o que Ele FAZ e SENTE, sem se justificar.
-
 ## Regras de produção do usuário (não vêm dos vídeos de referência)
 - **Lugar da conversa**: não é obrigatório começar na ilha. Se o tema pede um lugar (quarto, escola, cozinha…) e esse lugar
   ajuda a contar a história, a conversa acontece lá do começo ao fim, sem ir para a ilha.
@@ -379,20 +294,18 @@ Elam, cada uma resolvendo UMA situação específica (não é curso/aula).
   sorrir por fora e estar mal por dentro; sentir que é um peso para os outros; não ver sentido / vazio; dias em que não consegue nem
   orar; culpa por estar triste "sem motivo"; solidão no meio de gente; recaída depois de melhorar.
 
-## 🔴🔴 CICLO "CRÍTICA → E EU? → LIÇÃO" (25/dez, regra do usuário, Elam 18)
-Cada parte do vídeo: (1) Deus descreve/critica um comportamento humano SEM acusar ninguém, sempre com "tem gente que…", "quem…",
-"alguém…" (quem assiste se inclui); (2) o Elam faz uma pergunta PESSOAL, pra ele mesmo ("E eu?"); (3) Deus responde com a lição.
-🔴 (25/dez, usuário) DEUS NEM SEMPRE CONCORDA COM A PERGUNTA: Ele já sabe que o Elam não precisa do que pede, então muitas vezes
-responde perguntando o que o Elam QUER ("E o que você queria sentir?"). Usar esse tipo de linguagem.
-O Elam não tira conclusões precipitadas (nada de "então ela tem o Senhor e eu não?" logo de cara); ele mostra o incômodo aos poucos.
-Respostas curtas e envergonhadas do Elam começam com "Ah…" ("Ah… só fome, né") + coçar a cabeça, gota de suor e bochechas vermelhas.
-
-## 🔴🔴 LIÇÃO VISUAL QUE A PESSOA LEVA PRO DIA (26/dez, ideia do usuário para vídeos futuros)
-Referência de outro nicho: um homem numa passarela corta um monstro preto ao meio e ele vira 2, depois 4, depois 8 (quanto mais
-luta, mais monstros); a reflexão: "não lute contra os pensamentos, deixe-os passar" — corta pro homem deixando o monstro passar, e
-ele vai embora sem se multiplicar. É uma imagem SIMPLES, que a pessoa guarda e lembra durante o dia, e que ensina uma ação prática.
-No Elam: quando o tema permitir, Deus usa uma IMAGEM-AÇÃO assim (mostrada em cena, com o "errado" acontecendo primeiro e o "certo"
-depois), adaptada ao nosso mundo e ligada à verdade de Deus. Nunca copiar a cena da referência (passarela, monstro preto, espada).
+## 🔴🔴🔴 ROTEIRO EM CICLOS (24/dez, regra do usuário, aprovado no Elam 12 — vale para TODOS os roteiros)
+- O vídeo é uma sequência de CICLOS. Cada ciclo ABRE com uma pergunta-gancho do Elam: algo que a pessoa ouve e PRECISA ouvir
+  Deus responder (como ouvir alguém perguntar algo a uma pessoa muito importante). O ciclo FECHA com uma resposta COMPLETA de Deus,
+  que satisfaz e não deixa espaço para debate ou crítica (Deus mostra a visão completa dEle, perfeita). Ao fechar, já abre outro
+  com informação nova e interessante. Cada pergunta é MAIS PROFUNDA que a anterior (ex.: por que não esqueço → e se todos lembrarem
+  → Deus lembra dos meus erros de verdade? → como paro de voltar lá).
+- O gancho na tela = a 1ª pergunta do Elam.
+- Um MISTÉRIO plantado cedo atravessa o vídeo e só fecha no fim ("aconteceu uma coisa depois que você saiu da fila… que você ainda
+  não sabe" / "Já te conto"), com uma pista visual sem explicação no começo.
+- O vexame/erro do Elam tem que ser uma frase claramente inadequada e universal (ex.: "Te amo, mãe!" pra moça da cantina), não só educação.
+- Frase final que convida a voltar no vídeo (salvar): "sempre que a sua cabeça te puxar de volta praquele dia… volta pra esta conversa. Eu te digo tudo de novo."
+- Na cena, objetos de cena escondem o que não pode aparecer (ex.: carrinho de bandejas na frente das pernas do Elam no plano de lado).
 
 ## 🔴🔴🔴 COMO DEUS EXPLICA — técnica dos vídeos do Nilo (24/dez, regra do usuário, vale para TODOS os vídeos)
 Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e repetida nos outros:
@@ -404,31 +317,7 @@ Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e
 Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar que sabe). SEM frases de explicação de como as coisas funcionam ("a morte não apaga quem a pessoa é") e SEM frases prontas/doutrinárias ("chorar não é falta de fé"): Deus fala da criança e da relação com ela.
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
-## 🔴🔴🔴 MODELO DOS 3 VENCEDORES (27/dez, regra do usuário — base para TODOS os novos temas e roteiros)
-Elam 15 (campeão: "se Deus sabia, por que criou quem nunca vai crer?" / Theo) · Elam 14 ("se Deus sabe tudo, por que orar?" /
-ligação do aluguel) · Elam 18 ("por que eu não sinto Deus?" / louvor na igreja). DNA em comum:
-1. TEMA = pergunta grande de fé que quase todo mundo já fez, presa a uma dor do dia a dia (alguém querido que não crê; dinheiro
-   apertado e oração; não sentir nada no culto).
-2. 1ª fala: "Pai," + a pergunta grande, curta e direta.
-3. 1ª resposta de Deus: curtíssima, mostra que sabe o contexto ("É por causa do Theo?", "É sobre a ligação de hoje?") ou devolve
-   ("E o que você queria sentir?").
-4. O Elam conta o detalhe concreto (o Theo disse que Deus não existe; a mãe ao telefone; a moça chorando do lado).
-5. Deus explica com uma situação simples do dia a dia do Elam, por perguntas curtas, e o ELAM tira a conclusão ("pra ela vir me ver").
-6. Uma história bíblica contada simples em 3–5 falas, com o Elam reagindo no meio ("E o outro?", "Mas era óbvio! Ele era cego!").
-7. Uma objeção mais funda do Elam ("Mas o Senhor pode tudo, por que não obriga todo mundo?") e Deus fecha com imagem + frase curta.
-8. Final volta ao começo com a revelação de Deus que serve ao adulto ("você é o Meu rosto pra ele", "Eu ouvi a porta… e já vim te
-   ver", "Eu já estava lá… EU SOU").
-9. 250–330 palavras, falas curtas, tom puro e terno, pouco humor.
-Para novos temas: buscar perguntas com o mesmo DNA (pergunta grande + dor diária + alguém/um momento concreto). Os roteiros
-podem ser semelhantes a esses três (mesma estrutura), com as alterações e melhorias necessárias, sem repetir frases.
-
 ## Aprendizados com números reais (Elam)
-- 🔴 (27/dez, análise do usuário) **O que mais pesa é o TEMA e o ROTEIRO**; a animação prende, mas depende do que é dito.
-  Elam 15 (campeão, modelado no "If God is love, why does hell exist?" do Miguel: amigo que não crê → inferno?): ~36% retidos em
-  1 min, >4% de compartilhamento (~115 envios), reposts ~2%, salvamentos ~3%, skip < 30%, quase sem comentários.
-  Elam 14 ("se Deus sabe tudo, por que orar?", o melhor não modelado no Nilo): ~2.700 views, ~28% em 1 min, 335 likes, 22 envios.
-  → Tema que mexe com quem a pessoa AMA (destino de alguém querido) gera ~5× mais envios que uma dúvida de fé individual.
-
 - **Vídeo 13 "Can people in heaven see us down here?"** (abertura com o grito do vovô "I SEE YOU!"; publicado 24/dez): leitura do usuário —
   o grito no 1º segundo pode ter DESQUALIFICADO um pouco o público (quem viu o título + o grito e não entendeu do que era o vídeo saiu),
   mas a retenção DEPOIS disso ficou bem interessante. Regra: a abertura de impacto tem que deixar claro, já no 1º segundo, do que é o
