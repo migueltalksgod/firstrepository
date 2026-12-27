@@ -318,6 +318,12 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🏆 (27/dez, análise do usuário) **POR QUE O ELAM 18 ("Why can't I feel God?") ESCAPOU (10 mil+)**: dor real e muito comum (a pessoa vai
+  à igreja e NÃO SENTE NADA, enquanto vê todo mundo sentindo: a moça do lado, o pastor) contada com exemplos práticos; verdade do
+  início ao fim; a lição NÃO é sobre sentir, é sobre QUEM DEUS É e O QUE DEUS QUER ("sentimento não é prova", "Eu nunca digo não ao
+  coração que diz sim pra Mim", "quem se aproxima de Mim não olha pra si, olha pra Mim", "o sentimento passa, mas EU SOU").
+  → Buscar temas com o mesmo DNA: insegurança espiritual escondida + comparação com quem parece ter mais fé + verdade sobre Deus que vira o jogo.
+
 - **Vídeo 13 "Can people in heaven see us down here?"** (abertura com o grito do vovô "I SEE YOU!"; publicado 24/dez): leitura do usuário —
   o grito no 1º segundo pode ter DESQUALIFICADO um pouco o público (quem viu o título + o grito e não entendeu do que era o vídeo saiu),
   mas a retenção DEPOIS disso ficou bem interessante. Regra: a abertura de impacto tem que deixar claro, já no 1º segundo, do que é o
