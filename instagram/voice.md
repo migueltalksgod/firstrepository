@@ -340,6 +340,12 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🔴 (27/dez, análise do usuário) **O que mais pesa é o TEMA e o ROTEIRO**; a animação prende, mas depende do que é dito.
+  Elam 15 (campeão, modelado no "If God is love, why does hell exist?" do Miguel: amigo que não crê → inferno?): ~36% retidos em
+  1 min, >4% de compartilhamento (~115 envios), reposts ~2%, salvamentos ~3%, skip < 30%, quase sem comentários.
+  Elam 14 ("se Deus sabe tudo, por que orar?", o melhor não modelado no Nilo): ~2.700 views, ~28% em 1 min, 335 likes, 22 envios.
+  → Tema que mexe com quem a pessoa AMA (destino de alguém querido) gera ~5× mais envios que uma dúvida de fé individual.
+
 - **Vídeo 13 "Can people in heaven see us down here?"** (abertura com o grito do vovô "I SEE YOU!"; publicado 24/dez): leitura do usuário —
   o grito no 1º segundo pode ter DESQUALIFICADO um pouco o público (quem viu o título + o grito e não entendeu do que era o vídeo saiu),
   mas a retenção DEPOIS disso ficou bem interessante. Regra: a abertura de impacto tem que deixar claro, já no 1º segundo, do que é o
