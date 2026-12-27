@@ -1,0 +1,15 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    }
+  },
+  "fala01": "[cheerful] Hi! I'm Elam.",
+  "fala02": "[warmly] [excited] Here, I ask God your questions... and God answers.",
+  "fala03": "[playfully] Hard questions, funny questions... [softer] and the ones we never had the courage to ask out loud.",
+  "fala04": "[curious] [cheerful] Got a question for God? Leave it here in the comments. Maybe I'll ask Him in the next video!",
+  "fala05": "[sincerely] I hope I can help you. [excited] A new video every day. See you tomorrow!"
+}
