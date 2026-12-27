@@ -210,3 +210,31 @@ Elam (comovido): Pai… e quando o que rasgar for eu?
 Deus: Eu já tô com a agulha na mão, filho. Nada do que te rasgou vai ser jogado fora.
 
 (~300 palavras · Bíblia: Gn 37–50, Gn 50:20, Rm 8:28, Ap 21:5)
+
+---
+
+## 1) Por que Deus permite o sofrimento? — v5 (PT; no DNA do Elam 18, que escapou com 10 mil views)
+
+**Gancho na tela (provisório):** Por que Deus deixa a gente *sofrer*? (Why does God let us *suffer*?)
+
+Elam (curioso): Pai, por que o Senhor deixa a gente sofrer… se o Senhor pode impedir?
+Deus: E o que você queria que Eu impedisse?
+Elam (tristeza): A doença da tia Grace. Ela é a pessoa mais boa da família. Ela ora todo dia… e mesmo assim tá fazendo quimioterapia.
+Deus: Sofrimento não é sinal de que Eu fui embora, filho. Eu tô com ela em cada sessão, segurando a mão dela quando ninguém tá vendo.
+Elam (preocupacao): Mas parece que o Senhor esqueceu dela.
+Deus: Teve um homem, Jó, que perdeu tudo num dia só: os bens, os filhos, a saúde.
+Elam (surpresa): Tudo?
+Deus: Tudo. E os amigos dele diziam: "Você deve ter feito alguma coisa errada."
+Elam (curioso): E tinha feito?
+Deus: Não. E ele Me perguntou exatamente o que você tá perguntando: "Por quê?"
+Elam (curioso): E o Senhor explicou?
+Deus: Eu fiz uma coisa maior. Eu fui até ele. E no fim ele disse: "Antes eu Te conhecia só de ouvir falar. Agora os meus olhos Te veem."
+Elam (pensativo): Então às vezes o Senhor não explica… o Senhor chega.
+Deus: Isso. Muita gente acha que, se Eu deixei doer, é porque não Me importo. Mas é justamente na dor que Eu chego mais perto.
+Elam (preocupacao): E se ela não melhorar?
+Deus: O Paulo, um homem que Me amava muito, Me pediu três vezes pra tirar uma dor dele. E Eu respondi: "A Minha graça te basta. O Meu poder se aperfeiçoa na fraqueza."
+Elam (comovido): Então mesmo fraca… ela não tá sozinha.
+Deus: Nunca esteve. Antes da dor, Eu já estava lá. Durante a dor, Eu estou. E quando ela acabar… ainda vou ser Eu ali.
+Deus: A dor tem fim, filho. Eu não.
+
+(~300 palavras · Bíblia: Jó 1–2, Jó 42:5, 2Co 12:7–9, Ap 21:4)
