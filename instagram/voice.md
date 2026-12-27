@@ -326,6 +326,24 @@ Tirada do vídeo da semente ("Por que eu lembro de Deus só quando dá ruim?") e
 Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar que sabe). SEM frases de explicação de como as coisas funcionam ("a morte não apaga quem a pessoa é") e SEM frases prontas/doutrinárias ("chorar não é falta de fé"): Deus fala da criança e da relação com ela.
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
+## 🔴🔴🔴 MODELO DOS 3 VENCEDORES (27/dez, regra do usuário — base para TODOS os novos temas e roteiros)
+Elam 15 (campeão: "se Deus sabia, por que criou quem nunca vai crer?" / Theo) · Elam 14 ("se Deus sabe tudo, por que orar?" /
+ligação do aluguel) · Elam 18 ("por que eu não sinto Deus?" / louvor na igreja). DNA em comum:
+1. TEMA = pergunta grande de fé que quase todo mundo já fez, presa a uma dor do dia a dia (alguém querido que não crê; dinheiro
+   apertado e oração; não sentir nada no culto).
+2. 1ª fala: "Pai," + a pergunta grande, curta e direta.
+3. 1ª resposta de Deus: curtíssima, mostra que sabe o contexto ("É por causa do Theo?", "É sobre a ligação de hoje?") ou devolve
+   ("E o que você queria sentir?").
+4. O Elam conta o detalhe concreto (o Theo disse que Deus não existe; a mãe ao telefone; a moça chorando do lado).
+5. Deus explica com uma situação simples do dia a dia do Elam, por perguntas curtas, e o ELAM tira a conclusão ("pra ela vir me ver").
+6. Uma história bíblica contada simples em 3–5 falas, com o Elam reagindo no meio ("E o outro?", "Mas era óbvio! Ele era cego!").
+7. Uma objeção mais funda do Elam ("Mas o Senhor pode tudo, por que não obriga todo mundo?") e Deus fecha com imagem + frase curta.
+8. Final volta ao começo com a revelação de Deus que serve ao adulto ("você é o Meu rosto pra ele", "Eu ouvi a porta… e já vim te
+   ver", "Eu já estava lá… EU SOU").
+9. 250–330 palavras, falas curtas, tom puro e terno, pouco humor.
+Para novos temas: buscar perguntas com o mesmo DNA (pergunta grande + dor diária + alguém/um momento concreto). Os roteiros
+podem ser semelhantes a esses três (mesma estrutura), com as alterações e melhorias necessárias, sem repetir frases.
+
 ## Aprendizados com números reais (Elam)
 - 🔴 (27/dez, análise do usuário) **O que mais pesa é o TEMA e o ROTEIRO**; a animação prende, mas depende do que é dito.
   Elam 15 (campeão, modelado no "If God is love, why does hell exist?" do Miguel: amigo que não crê → inferno?): ~36% retidos em

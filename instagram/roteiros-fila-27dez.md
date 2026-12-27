@@ -147,3 +147,35 @@ Elam (comovido): Pai… desculpa.
 Deus: Hoje você bateu uma porta. E Eu passei a tarde inteira com a Minha aberta, esperando você.
 
 (~280 palavras · Bíblia: Mc 1:40–42, Lc 15:20)
+
+---
+
+## 1) Por que Deus permite o sofrimento? — v3 (PT; modelo dos 3 vencedores)
+
+**Gancho na tela (provisório):** Por que Deus não *impede*? (Why doesn't God *stop* it?)
+
+Elam (curioso): Pai, se o Senhor ama a gente, por que deixa a gente sofrer?
+Deus: É por causa do irmãozinho do Mateo?
+Elam (tristeza): É… ele tá no hospital faz duas semanas. Hoje o Mateo chorou no recreio. Por que o Senhor não cura ele?
+Deus: Me conta uma coisa. Quando você quebrou o braço, sua mãe conseguiu tirar a sua dor?
+Elam (pensativo): Não… mas ela dormiu na cadeira do lado da minha cama a noite inteira.
+Deus: E ajudou?
+Elam (pensativo): Ajudou. Doía menos com ela ali.
+Deus: Naquele quarto de hospital tem uma cadeira assim. E quem tá sentado nela sou Eu.
+Elam (curioso): Mas o Senhor pode mais que a minha mãe. Pode tirar a dor.
+Deus: Posso. E um dia Eu vou tirar toda dor, de todo mundo, pra sempre. Já marquei o dia.
+Elam (curioso): E por que não hoje?
+Deus: Porque nesse dia esse mundo acaba e começa o novo. E ainda tem muita gente que Eu tô esperando voltar pra casa antes disso.
+Elam (preocupacao): E até lá?
+Deus: Até lá, Eu não fico longe. Uma vez, Jesus, o Meu Filho, chegou na casa de duas irmãs que tinham perdido o irmão, o Lázaro. Ele sabia que ia trazer o Lázaro de volta naquele mesmo dia.
+Elam (curioso): E mesmo assim?
+Deus: Mesmo assim, Ele chorou com elas.
+Elam (surpresa): Chorou sabendo que ia dar tudo certo?
+Deus: Chorou. Porque a dor de quem Eu amo dói em Mim. Depois chamou: "Lázaro, sai pra fora!" E ele saiu vivo.
+Elam (comovido): Então o Senhor sofre junto?
+Deus: Sofro junto. E nunca deixo a dor ter a última palavra.
+Elam (curioso): E o que eu faço pelo Mateo?
+Deus: Amanhã, no recreio, fica perto dele. Você não precisa tirar a dor dele. Só precisa estar ali, como a sua mãe esteve com você.
+Deus: Eu nunca saio da cadeira do lado de quem sofre. Nem do lado dele… nem do seu.
+
+(~310 palavras · Bíblia: 2Pe 3:9, Jo 11:33–44, Ap 21:4)
