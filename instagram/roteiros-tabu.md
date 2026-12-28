@@ -800,3 +800,18 @@ Elam (curioso): Quem?
 Deus: Um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
 Elam (curioso): E ele ficou com esse nome pra sempre?
 Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+
+## BLOCO 1 APROVADO (28/dez) — roteiro fechado até aqui
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus: Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela.
+Elam (pensativo): Mas e se eu ficar assim pra sempre?
+Deus: Teve um homem que era mentiroso de verdade. Enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+
+## PARTE 4 — reação do Elam + resposta (opções)
+A) Elam: Mas ele já tinha mudado? / Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
+B) Elam: O Senhor trocou o nome dele assim, do nada? / Deus: Do nada, não. Eu já sabia o que ia fazer com ele. O nome só chegou antes.
+C) Elam: E ele virou outra pessoa na hora? / Deus: Não. Ele ainda errou muito depois daquela noite. Mas Eu nunca mais chamei ele pelo nome velho.
