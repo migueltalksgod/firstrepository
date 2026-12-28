@@ -853,3 +853,14 @@ Deus: Você não tá tentando sozinho. Lembra quando você ia responder a sua m�
 Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
 Deus: Naquela noite, Eu olhei pro enganador e já via o velhinho que, no fim da vida, ia abençoar os netos dizendo: "Deus foi o meu pastor a vida inteira."
 Deus: E é por isso que Eu chamo você de filho.
+
+## PARTE 5 — v4 (sem "Deus de Jacó"; Deus diz o princípio; final do usuário)
+Elam (preocupacao): Mas lá na igreja ninguém parece ser assim. Só eu.
+Deus: Porque ninguém conta. Cada um entra com o seu erro escondido no bolso. Eu vejo todos. E não tem um só ali que Eu não esteja segurando.
+Elam (curioso): Mas por que o Senhor deu o nome novo pro Jacó antes dele mudar?
+Deus: Porque Eu chamo as pessoas pelo que Eu vou transformar nelas. Primeiro vem o nome. Depois Eu faço a pessoa crescer até caber nele.
+Elam (tristeza): Mas eu tento… e caio de novo.
+Deus: O Jacó também caiu muitas vezes depois daquela noite. E quem foi mudando ele, aos pouquinhos, a vida inteira, não foi ele. Fui Eu.
+Elam (comovido): E o Senhor faria isso… com alguém como eu?
+Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
+Deus: E é por isso que Eu chamo você de filho.
