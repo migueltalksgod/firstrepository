@@ -405,3 +405,34 @@ Deus: Quando o Meu Filho carregava a cruz, era em você que Ele pensava. Foi por
 
 (~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Is 49:15–16; Lc 15:18–24; Ef 2:8; Hb 12:2)
 Nota: o Pai fala de Jesus em 3ª pessoa ("o Meu Filho"), regra do Elam. Base: Hb 12:2 — "pela alegria que Lhe estava proposta, suportou a cruz".
+
+---
+
+## T3) — v6 (ajustes do usuário sobre a v4/v5)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Domingo eu disse na igreja que amava o Senhor. Na segunda eu fiquei no celular até tarde e nem orei. E hoje eu falei pra minha mãe que tinha estudado pra prova… e eu tava jogando.
+Deus: Se o Meu amor dependesse do seu domingo, filho, ele tinha acabado na segunda. Ele nunca dependeu de você.
+Elam (preocupacao): Mas eu menti pra ela. Eu sou um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, Eu fiquei com ele até o amanhecer, sem soltar. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Eu chamo as pessoas pelo que Eu faço nelas, não pelo que elas fizeram.
+Elam (pensativo): Mas o Jacó mudou. Eu continuo mentindo.
+Deus: O Jacó também não mudou numa noite. Com nome novo e tudo, ele ainda errou muitas vezes. E mesmo assim, Eu passei a Me apresentar como "o Deus de Jacó". Eu nunca tive vergonha de colocar o Meu nome do lado do dele.
+Elam (preocupacao): E se eu continuar errando? Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso: "Eu não mereço mais ser chamado de seu filho."
+Elam (curioso): E o pai?
+Deus: Correu, abraçou… e nem deixou ele terminar a frase. Mandou trazer roupa nova e anel, e disse pra todo mundo ouvir: "Esse é o meu filho."
+Elam (comovido): Ele chamou de filho… mesmo assim?
+Deus: Mesmo assim.
+Elam (curioso): Então… como o Senhor me chama?
+Deus: Você se chamou de mentiroso. De "alguém como eu".
+Deus: Mas quando o Meu Filho carregava a cruz, não era em "alguém como eu" que Ele pensava. Era num filho. E esse é o seu nome.
+
+(~340 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Êx 3:6; Hb 11:16; Lc 15:18–24; Hb 12:2)
