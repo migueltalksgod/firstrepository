@@ -578,3 +578,32 @@ Deus: Quando Eu chamei Jacó de Israel, Eu queria que ele fosse Meu. Tanto que, 
 Deus: E é por isso que Eu chamo você de filho.
 
 (~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Lc 15:18–20; Êx 4:22)
+
+---
+
+## T3) — v12 (confissão mais leve; final "príncipe Meu")
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Na igreja todo mundo acha que eu sou o menino bonzinho. Eu canto, eu oro alto… Mas em casa eu sou outro. Ninguém sabe quem eu sou de verdade.
+Deus: Eu sei. Eu vi as duas versões. E fingir é errado.
+Elam (vergonha): Então eu sou um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu sou assim?
+Deus: Ninguém levanta a mão pra mostrar o próprio erro. Mas Eu conheço os de cada um. E não tem nenhuma pessoa lá que não precise de Mim.
+Elam (preocupacao): E se eu continuar errando? Uma hora o Senhor cansa. Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (pensativo): E o que eu faço agora?
+Deus: Começa por casa. Seja lá o mesmo menino que você é na igreja. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Quando Eu chamei Jacó de Israel, ele ainda tinha cara de enganador. Mas Eu não chamei ele do que ele era naquela manhã. Chamei do que Eu já via nele: um príncipe Meu.
+Deus: E é por isso que Eu chamo você de filho.
+
+(~320 palavras · Bíblia: Gn 27:36; Gn 32:24–28 (KJV: "as a prince hast thou power with God"); Rm 3:23; Lc 15:18–20)
