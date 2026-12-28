@@ -492,3 +492,31 @@ Deus: Você se chamou de mentiroso. Mas Eu chamei um enganador de Israel.
 Deus: É por isso que Eu chamo você de Meu filho.
 
 (~330 palavras · Bíblia: Gn 27:36; Gn 32:24–31; Hb 12:6; Lc 15:18–20)
+
+---
+
+## T3) — v9 (domingo → segunda → terça; "filho" só na última frase)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Domingo eu cantei na igreja que amava o Senhor. Na segunda eu falei mal do meu melhor amigo pro pessoal da sala. E na terça, quando ele me perguntou se tinha sido eu… eu disse que não.
+Deus: Eu vi. E foi errado.
+Deus: E o que ele disse quando acreditou em você?
+Elam (vergonha): Ele me agradeceu… por ser amigo dele. Eu sou um mentiroso, Pai.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Elam (preocupacao): Mas e se eu continuar errando? Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (pensativo): E o que eu faço agora?
+Deus: Amanhã você conta a verdade pro seu amigo. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mesmo eu sendo… isso?
+Deus: Quando Eu olho pra você, Eu não vejo a sua terça-feira. Eu vejo o que Eu vou fazer em você.
+Deus: É por isso que Eu chamo você de filho.
+
+(~300 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Lc 15:18–20)
