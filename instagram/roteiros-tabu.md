@@ -312,3 +312,33 @@ Elam (curioso): Mas por quê, Pai? Por que alguém como eu?
 Deus: Porque Eu nunca vi "alguém como você". Só existe um. E ele é Meu.
 
 (~300 palavras · Bíblia: Gn 27; Gn 32:24–28; Is 49:15–16; Jo 20:27; Sf 3:17)
+
+---
+
+## T3) — v3 (fio único e em ordem: os NOMES — "enganador" → Israel; "alguém como eu" → filho)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Ah… alguém que diz que ama o Senhor no domingo e na segunda já esqueceu. Hoje eu nem orei. Ontem eu menti pra minha mãe. Eu sou um mentiroso, Pai.
+Deus: Você tá sendo honesto comigo, e Eu gosto disso. Mas você falou do Meu amor como se fosse um prêmio pra quem se comporta. Ele nunca foi.
+Elam (preocupacao): Mas eu sou isso aí. Um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. E o nome dele, Jacó, queria dizer exatamente isso: "enganador". Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, Eu fiquei com ele até o amanhecer, sem soltar. E de manhã Eu dei um nome novo pra ele: Israel. Até hoje um povo inteiro carrega o nome que Eu dei pra um enganador.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Eu chamo as pessoas pelo que Eu vou fazer nelas, não pelo que elas fizeram.
+Elam (pensativo): Mas ele era importante. Eu sou só um menino que esquece do Senhor.
+Deus: Uma mãe consegue esquecer o bebê que ela amamenta? Mesmo que ela esqueça, Eu não esqueço de você. Eu gravei você na palma das Minhas mãos.
+Elam (preocupacao): E se eu continuar errando? Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso: "Eu não mereço mais ser chamado de seu filho."
+Elam (curioso): E o pai?
+Deus: Correu, abraçou… e nem deixou ele terminar a frase. Mandou trazer roupa nova e anel, e disse pra todo mundo ouvir: "Esse é o meu filho."
+Elam (comovido): Ele chamou de filho… mesmo assim?
+Deus: Mesmo assim.
+Elam (curioso): Então… como o Senhor me chama?
+Deus: Você se chamou de mentiroso. De "alguém como eu". Eu te chamo de filho. Não pelo que você fez… pelo que Eu vou fazer em você.
+
+(~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Is 49:15–16; Lc 15:18–24)
