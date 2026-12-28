@@ -709,3 +709,12 @@ Elam (surpresa): O Senhor trocou o nome dele?
 Deus (A): Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
 Deus (B): Troquei. Ele chegou naquela noite como enganador. E saiu com o nome que Eu escolhi.
 Deus (C): Troquei. Ele ainda era o mesmo homem. Mas o nome já era o que Eu ia fazer dele.
+
+## Ajustes (28/dez)
+- "E o Senhor também chamava ele assim?" → Deus agora RESPONDE: "Não. Eu esperei. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel."
+- Opções para a 1ª resposta de Deus (no lugar de "Alguém como você?"):
+  1. Alguém como você?
+  2. Como assim, "alguém como você"?
+  3. E quem disse que é difícil te amar?
+  4. E como é que você acha que você é?
+  5. O que você acha que Eu não sei sobre você?
