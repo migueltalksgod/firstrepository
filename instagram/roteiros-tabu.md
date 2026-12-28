@@ -757,3 +757,13 @@ Opções da resposta de Deus (curta e certeira):
 3) Tropeçar não te faz falso. Falso é quem nem liga. E você liga.
 4) Isso tem nome, e não é mentiroso. É um filho que ainda tá aprendendo a andar.   (⚠ usa "filho" antes do fim)
 5) Ninguém fica triste por não parecer com quem não ama. Você fica triste porque Me ama.
+
+## Mais opções da resposta de Deus (Elam sincero)
+6) Hipócrita esconde. Você tá Me contando. Isso é bem diferente.
+7) Eu não te salvei porque você era santo. Eu te salvei pra te fazer santo.
+8) O seu domingo não é mentira. A sua semana é que ainda não alcançou ele.
+9) Santo não é quem nunca cai. É quem volta pra Mim toda vez que cai.
+10) Quem te mostrou essa diferença fui Eu. E Eu não mostro o caminho pra quem Eu não vou levar.
+11) Uma semente não vira árvore no dia em que é plantada. Mas ela já é árvore por dentro.
+12) Você não tá mentindo pra Mim. Você tá crescendo. E crescer dói.
+13) Isso que você sente não é culpa de quem finge. É saudade de quem você foi feito pra ser.
