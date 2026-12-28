@@ -520,3 +520,32 @@ Deus: Quando Eu olho pra você, Eu não vejo a sua terça-feira. Eu vejo o que E
 Deus: É por isso que Eu chamo você de filho.
 
 (~300 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Lc 15:18–20)
+
+---
+
+## T3) — v10 (novo exemplo: irmão levou a culpa; perguntas genuínas; final com Jacó)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Domingo eu cantei na igreja que amava o Senhor. Na segunda eu quebrei a tela do celular do meu pai. E na terça, quando ele perguntou quem foi… eu deixei meu irmão levar a culpa.
+Deus: Eu vi. E foi errado. E o seu irmão?
+Elam (vergonha): Ficou de castigo no meu lugar. E nem falou nada. Eu sou um mentiroso, Pai.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu continuo fazendo essas coisas?
+Deus: Ninguém levanta a mão no culto pra contar a terça-feira dele. Mas Eu vejo a de cada um. Não tem uma pessoa naquela igreja que não precise de Mim. É exatamente por isso que elas estão lá.
+Elam (preocupacao): E se eu continuar errando? Uma hora o Senhor cansa. Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (pensativo): E o que eu faço com o meu irmão?
+Deus: Amanhã você conta a verdade pro seu pai e tira o castigo das costas dele. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Quando Eu chamei Jacó de Israel, Eu não quis ele como um enganador que Eu aguentava por perto. Eu quis ele como Meu.
+Deus: E é por isso que Eu chamo você de filho.
+
+(~340 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Lc 15:18–20)
