@@ -318,6 +318,15 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🏆🏆 (28/dez, FÓRMULA do usuário, tirada do Elam 18) **A PERGUNTA SE EXPLICA PELO LUGAR**: a 1ª pergunta, junto com o lugar onde o Elam está e
+  o que acontece ao redor, já entrega tudo ("por que todo mundo AQUI sente o Senhor, menos eu?" dentro da igreja). Se a pergunta não precisa de
+  lugar, ela tem que ser muito mais discutida e incômoda. Temas de curiosidade (ex.: "quem está no céu vê a gente?", 1.600 views) perdem para
+  temas de APROXIMAÇÃO DE DEUS: o desejo de se adaptar ao ambiente, tentar e não conseguir, gera a dor mais forte.
+  Sequência: (1) pergunta + lugar; (2) Deus VALIDA e pergunta mais (não corrige de cara); (3) o Elam aponta e explica o que está acontecendo,
+  simples e comum; (4) Deus mostra a verdade sobre a aproximação até Ele e o que Ele vê nisso; (5) aplica em exemplos bíblicos que encaixam
+  perfeitamente (2 no Elam 18); (6) lições uma atrás da outra, desmontando a visão errada; (7) acolhimento: Ele não rejeita quem vem querendo
+  Ele, o caminho está livre; (8) fecho em QUEM DEUS É ("Ele sempre esteve, porque Ele é"). Verdade completa, com graça, misericórdia e sabedoria.
+
 - 🔴🔴 (28/dez, REGRA do usuário, tirada do início do Elam 18) **DEUS CONSIDERA O QUE O ELAM FALA**: não descarta a pergunta logo de cara
   ("você não precisa sentir nada"); acolhe e pergunta ("E o que você queria sentir?"). O Elam expõe o problema DIRETO e dá a PROVA REAL do
   incômodo, na situação em que está (os outros ao redor + ele TENTA, entra em ação, e não consegue). Só depois Deus diz O QUE É e O QUE NÃO É
