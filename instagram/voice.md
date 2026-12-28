@@ -318,6 +318,9 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🔴 (28/dez, regra do usuário) Quando o usuário diz **"crie outro"**, não é que o texto seja ruim: escrever uma versão NOVA, mantendo só o que ele
+  apontou como certo (ex.: gancho, 1ª pergunta, 1ª resposta de Deus) e mudando todo o resto.
+
 - 🏆🏆 (28/dez, FÓRMULA do usuário, tirada do Elam 18) **A PERGUNTA SE EXPLICA PELO LUGAR**: a 1ª pergunta, junto com o lugar onde o Elam está e
   o que acontece ao redor, já entrega tudo ("por que todo mundo AQUI sente o Senhor, menos eu?" dentro da igreja). Se a pergunta não precisa de
   lugar, ela tem que ser muito mais discutida e incômoda. Temas de curiosidade (ex.: "quem está no céu vê a gente?", 1.600 views) perdem para

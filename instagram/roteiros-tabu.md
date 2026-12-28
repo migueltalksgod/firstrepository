@@ -282,3 +282,33 @@ Elam (curioso): Mas por quê, Pai? Por que o Senhor me ama?
 Deus: Porque Eu sou amor, filho. E Eu nunca deixo de ser o que Eu sou.
 
 (~330 palavras · Bíblia: 2Sm 9:1–13; Rm 5:8; Lc 15:20; Rm 8:38–39; 1Jo 4:8, 19)
+
+---
+
+## T3) "Pai, por que o Senhor ama alguém como eu?" — v2 (mantidos: gancho, 1ª pergunta, "Alguém como você?"; resto novo)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite; a Bíblia fechada na mesinha, empoeirada.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Ah… alguém que diz que ama o Senhor no domingo e na segunda já esqueceu. Hoje eu nem orei. Ontem eu menti. O Senhor é perfeito… e eu sou isso aí.
+Deus: Você tá sendo honesto comigo, e Eu gosto disso. Mas você falou do Meu amor como se ele fosse um prêmio. Ele nunca foi.
+Elam (curioso): Então o que ele é?
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele, Jacó, queria dizer "enganador".
+Elam (preocupacao): E o Senhor desistiu dele?
+Deus: Eu fiquei com ele uma noite inteira, sem soltar. E de manhã dei um nome novo: Israel. Até hoje um povo inteiro carrega o nome que Eu dei pra um enganador.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Eu chamo as pessoas pelo que Eu vou fazer nelas, não pelo que elas fizeram.
+Elam (pensativo): Mas e quando eu esqueço do Senhor o dia inteiro?
+Deus: Uma mãe consegue esquecer o bebê que ela amamenta? Mesmo que ela esqueça, Eu não esqueço de você. Eu gravei você na palma das Minhas mãos.
+Elam (surpresa): Na palma?
+Deus: Quando Jesus ressuscitou, mostrou as mãos com as marcas dos pregos. Aquelas marcas têm o seu nome.
+Elam (comovido): E o Senhor fica feliz comigo? Mesmo assim?
+Deus: Tá escrito que Eu Me alegro em você com cânticos.
+Elam (surpresa): O Senhor canta?!
+Deus: (risos) Canto. E é sobre você.
+Elam (curioso): Mas por quê, Pai? Por que alguém como eu?
+Deus: Porque Eu nunca vi "alguém como você". Só existe um. E ele é Meu.
+
+(~300 palavras · Bíblia: Gn 27; Gn 32:24–28; Is 49:15–16; Jo 20:27; Sf 3:17)
