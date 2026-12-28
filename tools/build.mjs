@@ -380,10 +380,12 @@ if (sons.length) {
     fil.push(`[${i}:a]atrim=${s.mediaInicio}:${s.mediaInicio + s.dur},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,volume=${s.vol},adelay=${ms}|${ms}[s${i}]`); });
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...ent, "-filter_complex", `${fil.join(";")};${sons.map((_, i) => `[s${i}]`).join("")}amix=inputs=${sons.length}:normalize=0,apad,atrim=0:${duracao}[out]`, "-map", "[out]", "-ar", "48000", sfxWav]);
 } else execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `anullsrc=r=48000:cl=stereo`, "-t", String(duracao), sfxWav]);
+// musica_inicio: pula o começo da faixa e já entra no 1º tom forte (Serene Drift: 1,95 s por padrão)
+const musIni = parseFloat(meta.musica_inicio ?? (/serene-drift/.test(musicaSrc) ? "1.95" : "0")) || 0;
 execFileSync("ffmpeg", [
   "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"), "-i", sfxWav,
   "-filter_complex",
-  `[0:a]atrim=0:${duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=1.2,afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6[m];` +
+  `[0:a]atrim=${musIni}:${musIni + duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=${musIni > 0 ? 0.12 : 1.2},afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6[m];` +
     `[1:a]asplit=2[sc][vz];[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=80:release=900:makeup=1[md];` +
     `[md]asplit=2[mo][mm];[mm][vz][2:a]amix=inputs=3:normalize=0[mix]`,
   "-map", "[mo]", path.join(OUT, "assets/audio/musica.wav"),
