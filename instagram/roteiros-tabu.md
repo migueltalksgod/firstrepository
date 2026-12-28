@@ -733,3 +733,17 @@ Deus (C): Troquei. Ele ainda era o mesmo homem. Mas o nome já era o que Eu ia f
 A) Elam: E ele ficou com esse nome pra sempre? / Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
 B) Elam: E o que o Senhor fez com ele? / Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
 C) Elam: E o Senhor deixou ele ficar com esse nome? / Deus: Só até a noite em que ele lutou comigo e não Me soltou. De manhã, Eu dei um nome novo pra ele: Israel.
+
+## Abertura atualizada pelo usuário (28/dez)
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+
+## Opções do trecho até Jacó
+1) Deus: Mentir é errado. Mas quem só mente não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
+   Elam: Querer eu quero. Mas eu acho que eu nunca vou ser outra coisa.
+2) Deus: Mentir é errado. Mas quem só mente não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
+   Elam: Mas todo mundo que me conhece de verdade ia me chamar assim.
+3) Deus: Mentir é errado. Mas quem só mente não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
+   Elam: Mas é isso que eu sou. Se fosse pra ter um nome, seria esse.
+→ Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó…
