@@ -240,3 +240,45 @@ E) "Você escreveu 'nunca mais'. Eu escrevi 'pra sempre'."
     Deus: "As Minhas misericórdias se renovam a cada manhã. Amanhã você acorda com tudo novo."
 16. Elam: "E o que eu faço com a minha mãe?"
     Deus: "Vai lá e conta a verdade. O erro machuca quem a gente ama. Não pra Eu te aceitar… porque Eu já aceitei. Mas pra consertar com ela."
+
+---
+
+## T3) "Pai, por que o Senhor ama alguém como eu?" — v1 (28/dez, liberdade total)
+
+**Lições de Deus:**
+1. O amor de Deus não é salário pelo bom comportamento: Cristo morreu por nós quando ainda éramos pecadores (Rm 5:8).
+2. O amor veio primeiro: nós amamos porque Ele nos amou primeiro (1Jo 4:19).
+3. Quem se acha "um cão morto" é exatamente quem o Rei manda buscar: Mefibosete (2Sm 9) fez a mesma pergunta do Elam e ganhou lugar fixo na mesa do rei, como filho.
+4. O Pai corre antes do discurso: o filho pródigo ensaiou "não sou digno", e o pai correu, abraçou e beijou antes de ouvir (Lc 15:20).
+5. A pessoa se olha pelo pior dia; Deus a olha pela cruz.
+6. Nada separa do amor dEle, nem o erro de amanhã (Rm 8:38–39).
+7. Ser amado não apaga o erro: o caminho é voltar e consertar com quem foi ferido.
+8. Fecho em quem Deus é: Ele ama porque Ele É amor (1Jo 4:8). Não depende do Elam; depende de quem Ele é.
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o corredor de casa, de noite. Pela porta entreaberta, a irmãzinha (Lily) chorando no quarto.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Ah… eu gritei com a Lily. Ela só pegou meu fone, e eu gritei tão alto que ela começou a chorar. Eu sou ruim, Pai.
+Deus: Você gritou, e doeu nela. Isso é verdade. Mas "ruim" não é o seu nome.
+Elam (preocupacao): Mas o Senhor viu. Como o Senhor ainda gosta de mim?
+Deus: Teve um homem, Mefibosete, que não conseguia andar. Ele vivia escondido num lugar esquecido, achando que ninguém lembrava dele.
+Elam (curioso): E alguém lembrou?
+Deus: O rei. O rei mandou buscar ele. E quando ele chegou, se jogou no chão e disse: "Quem sou eu pra você olhar pra um cão morto como eu?"
+Elam (surpresa): Ele disse isso? Igual eu?
+Deus: Igualzinho. E o rei respondeu: "Você vai comer na minha mesa todos os dias, como um dos meus filhos."
+Elam (pensativo): Mas o rei não sabia de tudo que ele tinha feito.
+Deus: Eu sei de tudo que você fez. E mesmo assim, Jesus foi pra cruz por você antes de você fazer qualquer coisa certa.
+Elam (preocupacao): E se eu gritar de novo amanhã?
+Deus: Um filho saiu de casa, gastou tudo, e voltou ensaiando: "Eu não sou digno de ser chamado de filho." Sabe o que o pai fez?
+Elam (curioso): Brigou?
+Deus: Correu. Abraçou e beijou antes de ouvir a primeira palavra.
+Elam (comovido): Antes?
+Deus: Você se olha pelo seu pior dia. Eu te olho pela cruz. E nada do que você fizer amanhã vai te separar do Meu amor.
+Elam (pensativo): Então eu vou lá pedir desculpa pra Lily.
+Deus: Vai. Não pra Eu te amar… porque isso Eu já faço.
+Elam (curioso): Mas por quê, Pai? Por que o Senhor me ama?
+Deus: Porque Eu sou amor, filho. E Eu nunca deixo de ser o que Eu sou.
+
+(~330 palavras · Bíblia: 2Sm 9:1–13; Rm 5:8; Lc 15:20; Rm 8:38–39; 1Jo 4:8, 19)
