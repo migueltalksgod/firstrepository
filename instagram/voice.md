@@ -322,7 +322,7 @@ Tom: conversa normal de criança com Deus, edificante; serve a adultos, a crist�
   TABU entre cristãos (e que muitas vezes também atingem quem não é cristão), que a pessoa sente e tem vergonha de dizer, e que têm uma
   resposta VERDADEIRA de Deus que QUEBRA o tabu. Modelo: Elam 18 ("por que eu não sinto Deus?" → Deus não pede sentimento pra chegar até
   Ele; quem olha demais pro sentimento olha pra si, não pra Ele; Ele deu vida antes de a pessoa sentir qualquer coisa). Fazer isso em
-  dezenas/milhares de vídeos.
+  dezenas/milhares de vídeos. Objetivo: EDIFICAR cristãos em edificação, que estão na busca pelo Senhor (é para eles que se escreve).
 
 - 🏆 (27/dez, análise do usuário) **POR QUE O ELAM 18 ("Why can't I feel God?") ESCAPOU (10 mil+)**: dor real e muito comum (a pessoa vai
   à igreja e NÃO SENTE NADA, enquanto vê todo mundo sentindo: a moça do lado, o pastor) contada com exemplos práticos; verdade do
