@@ -342,3 +342,34 @@ Elam (curioso): Então… como o Senhor me chama?
 Deus: Você se chamou de mentiroso. De "alguém como eu". Eu te chamo de filho. Não pelo que você fez… pelo que Eu vou fazer em você.
 
 (~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Is 49:15–16; Lc 15:18–24)
+
+---
+
+## T3) — v4 (ajustes do usuário sobre a v3)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Domingo eu disse que amava o Senhor. Na segunda eu nem orei. E ontem eu menti pra minha mãe duas vezes.
+Deus: O Meu amor não é prêmio pra quem se comporta, filho. É presente. E presente ninguém merece… só recebe.
+Elam (preocupacao): Mas eu sou isso aí. Um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, Eu fiquei com ele até o amanhecer, sem soltar. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Eu chamo as pessoas pelo que Eu faço nelas, não pelo que elas fizeram.
+Elam (pensativo): Mas ele era importante. Eu sou só um menino que esquece do Senhor.
+Deus: Uma mãe consegue esquecer o bebê que ela amamenta? Mesmo que ela esqueça, Eu não esqueço de você. Eu gravei você na palma das Minhas mãos.
+Elam (preocupacao): E se eu continuar errando? Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso: "Eu não mereço mais ser chamado de seu filho."
+Elam (curioso): E o pai?
+Deus: Correu, abraçou… e nem deixou ele terminar a frase. Mandou trazer roupa nova e anel, e disse pra todo mundo ouvir: "Esse é o meu filho."
+Elam (comovido): Ele chamou de filho… mesmo assim?
+Deus: Mesmo assim.
+Elam (curioso): Então… como o Senhor me chama?
+Deus: Você se chamou de mentiroso. De "alguém como eu". Eu te chamo de filho. Não pelo que você fez… pelo que Eu fiz por você.
+
+(~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Is 49:15–16; Lc 15:18–24; Ef 2:8)
+Nota teológica: "pelo que Eu fiz por você" (a cruz) em vez de "pelo que Eu vou fazer em você", porque o Elam já é filho; a filiação vem da obra de Jesus, não de uma promessa futura. Por coerência, a frase sobre Jacó virou "pelo que Eu faço nelas".
