@@ -929,3 +929,14 @@ Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
 Deus: E é por isso que Eu chamo você de filho.
 
 (297 palavras ≈ 2 min · Bíblia: Gn 27:36; Gn 32:24–28; Rm 2:4; Jr 31:3)
+
+## v3 = v2 com o começo da versão anterior de volta (pedido do usuário)
+Deus: Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela.
+Elam: Mas e se eu ficar assim pra sempre?   ← (usuário achou pouco genuína; opções abaixo, só se quiser trocar)
+Deus: Teve um homem que era mentiroso de verdade. Enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+(o resto igual à v2: bolso, bondade, final)
+
+Opções para a pergunta do Elam (encaixam com "mentiroso de verdade"):
+1) Mas eu minto todo dia, Pai. Isso não me faz um?
+2) Então por que eu não consigo parar?
+3) Mas se o pessoal da igreja soubesse, ia me chamar assim.
