@@ -318,6 +318,12 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🔴🔴 (28/dez, regra do usuário) **TEMAS-TABU DO MEIO CRISTÃO**: o foco é o nicho cristão (é quem compra os produtos). Buscar perguntas que são
+  TABU entre cristãos (e que muitas vezes também atingem quem não é cristão), que a pessoa sente e tem vergonha de dizer, e que têm uma
+  resposta VERDADEIRA de Deus que QUEBRA o tabu. Modelo: Elam 18 ("por que eu não sinto Deus?" → Deus não pede sentimento pra chegar até
+  Ele; quem olha demais pro sentimento olha pra si, não pra Ele; Ele deu vida antes de a pessoa sentir qualquer coisa). Fazer isso em
+  dezenas/milhares de vídeos.
+
 - 🏆 (27/dez, análise do usuário) **POR QUE O ELAM 18 ("Why can't I feel God?") ESCAPOU (10 mil+)**: dor real e muito comum (a pessoa vai
   à igreja e NÃO SENTE NADA, enquanto vê todo mundo sentindo: a moça do lado, o pastor) contada com exemplos práticos; verdade do
   início ao fim; a lição NÃO é sobre sentir, é sobre QUEM DEUS É e O QUE DEUS QUER ("sentimento não é prova", "Eu nunca digo não ao
