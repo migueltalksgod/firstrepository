@@ -9,8 +9,8 @@ Grupos:
 4. Buscadores com dúvida (~6%): "This answer my question tho.. ngl", "This answered my life long question. This is the answer."
 5. Identificação com a dor: "That's me".
 
-Perfil provável (pelos @, fotos e gírias "ngl", "shii", "_16", "09"): 
-e afro-americano. Poder de compra baixo → produto barato, digital ou vestuário.
+Perfil provável (pelos @ e gírias "ngl", "shii", "_16", "09"): parece haver muitos adolescentes e jovens (15–25). CONFIRMAR em Insights > Público (idade, gênero, país); não tirar conclusões por fotos de perfil.
+Se confirmado, poder de compra baixo → produto barato, digital ou vestuário.
 
 Produtos que combinam:
 A) Pack de wallpapers de celular com as frases do Elam & God (US$ 3–5) — teste rápido de compra.
