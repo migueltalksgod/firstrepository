@@ -681,3 +681,20 @@ Deus (opção 3): Fingir é errado. Mas você não engana a Mim. E mesmo vendo t
 6. Eu nunca amei o seu canto. Eu amo quem canta. Mesmo quando ele desafina em casa.
 7. Você acha que Eu só vejo o domingo? Eu vejo a semana inteira. E continuo aqui. Mas não quero que você continue assim.
 8. Fingir cansa, né? Na igreja você precisa parecer alguém. Comigo, não. Eu conheço o de casa… e foi pra ele que Eu vim.
+
+---
+
+## T3) — PARTE 1 APROVADA (28/dez)
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
+Deus: Fingir é errado. Mas quem só finge não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
+
+## PARTE 2 — ponte para Jacó (opções de fala do Elam)
+
+A) Elam (vergonha): Querer eu quero. Mas amanhã eu finjo de novo. Eu sou um fingido, Pai.
+B) Elam (vergonha): Mas se alguém descobrisse quem eu sou em casa, ia me chamar de mentiroso.
+C) Elam (tristeza): Eu sou um mentiroso, Pai. Se fosse pra ter um nome, seria esse.
+
+Deus (segue a v13): Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
