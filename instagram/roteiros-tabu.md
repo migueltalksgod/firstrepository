@@ -1038,3 +1038,34 @@ Deus: E é por isso que Eu chamo você de filho.
 Outras opções para a pergunta nova (resposta direta, sem exemplo):
 - Elam: Por que o Senhor não desistiu dele? / Deus: Porque Eu não desisto do que é Meu. Nem quando ele mesmo desiste.
 - Elam: Mas o Senhor não ficava bravo com ele? / Deus: Ficava triste. Mas bravo não é o contrário de amor. Eu nunca parei de querer ele perto.
+
+---
+
+## T3) — v7 (texto todo reformulado; só o final mantido)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus: Mentiroso não Me conta isso. Você acabou de Me falar a verdade.
+Elam (pensativo): Será que o Senhor já conheceu alguém pior que eu?
+Deus: (risos) Conheci um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó. Sabe o que significa? Enganador.
+Elam (surpresa): O nome dele era enganador?
+Deus: Cada vez que alguém chamava ele, lembrava o que ele tinha feito.
+Elam (curioso): E ele conseguiu mudar?
+Deus: Sozinho, não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (curioso): Mas ele já tava diferente?
+Deus: Ainda não. Eu dei o nome antes. Porque Eu chamo as pessoas pelo que Eu vou transformar nelas.
+Elam (preocupacao): Mas lá na igreja todo mundo parece que já tá transformado. Só eu não.
+Deus: Ninguém ali chegou pronto. Cada um entra com o próprio erro escondido no bolso. E Eu tô mudando cada um, devagar, do mesmo jeito.
+Elam (tristeza): E se comigo não der certo?
+Deus: Não depende de você dar certo. Depende de Eu ser fiel. E Eu sempre termino o que começo.
+Elam (curioso): O Senhor já começou comigo?
+Deus: Já. Por que você acha que mentir tá doendo tanto hoje? Antes não doía. Isso sou Eu mexendo em você.
+Elam (comovido): E o Senhor faria isso… com alguém como eu?
+Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
+Deus: E é por isso que Eu chamo você de filho.
+
+(271 palavras ≈ 1 min 50 s · Bíblia: Gn 27:36; Gn 32:24–28; Fp 1:6)
