@@ -16,7 +16,7 @@
 - **ELAM & GOD**: animações curtas verticais (3D, cenários lisos) em que o menino **Elam** conversa com **Deus** (só voz).
 - **Vídeos 100% em inglês** (falas, vozes, legendas, gancho). Roteiros podem ser discutidos em português.
 - **Duração:** 180 a 320 palavras (~1min20 a 1min50).
-- **Voz:** Elam = Christopher; Deus = Will. Música de fundo = a trilha dos vídeos do Miguel (`musica-tema-suave.mp3`).
+- **Voz:** Elam = Christopher; Deus = Will. Música de fundo = "Serene Drift" (`assets/musica/serene-drift.mp3`, 28/dez; a do Miguel não se usa mais).
 
 ## PÚBLICO: ADULTOS DE 18 A 35 ANOS (19/dez/2026 — regra do usuário)
 Não é uma historinha de criança. É uma conversa simples e pura de uma criança com Deus em que um ADULTO se reconhece e
