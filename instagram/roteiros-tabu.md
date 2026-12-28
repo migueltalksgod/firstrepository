@@ -869,3 +869,32 @@ Deus: E é por isso que Eu chamo você de filho.
 A) O Jacó também caiu muitas vezes depois daquela noite. Só que agora ele não caía mais sozinho. Ele caía… e Eu tava lá pra levantar ele.
 B) O Jacó também caiu muitas vezes depois daquela noite. A diferença é que, dali pra frente, ele não andava mais sozinho. Ele andava comigo. E quem anda comigo cai… mas não fica no chão.
 C) O Jacó também caiu muitas vezes depois daquela noite. Mas antes ele fugia de Mim. Depois daquela noite, ele corria pra Mim.
+
+---
+
+## T3) — ROTEIRO COMPLETO (montado parte por parte com o usuário, 28/dez)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus: Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela.
+Elam (pensativo): Mas e se eu ficar assim pra sempre?
+Deus: Teve um homem que era mentiroso de verdade. Enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (curioso): Mas ele já tinha mudado?
+Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
+Elam (preocupacao): Mas lá na igreja ninguém parece ser assim. Só eu.
+Deus: Porque ninguém conta. Cada um entra com o seu erro escondido no bolso. Eu vejo todos. E não tem um só ali que Eu não esteja segurando.
+Elam (curioso): Mas por que o Senhor deu o nome novo pro Jacó antes dele mudar?
+Deus: Porque Eu chamo as pessoas pelo que Eu vou transformar nelas. Primeiro vem o nome. Depois Eu faço a pessoa crescer até caber nele.
+Elam (tristeza): Mas eu tento… e caio de novo.
+Deus: O Jacó também caiu muitas vezes depois daquela noite. Mas antes ele fugia de Mim. Depois daquela noite, ele corria pra Mim.
+Elam (comovido): E o Senhor faria isso… com alguém como eu?
+Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
+Deus: E é por isso que Eu chamo você de filho.
+
+(276 palavras ≈ 1 min 50 s · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Fp 1:6)
