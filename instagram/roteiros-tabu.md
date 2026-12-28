@@ -831,3 +831,14 @@ Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
 Deus (final A): Quando Eu chamei Jacó de Israel, Eu já via o velhinho que, no fim da vida, ia dizer: "Deus foi o meu pastor a vida inteira."
 Deus (final B): Quando Eu chamei Jacó de Israel, Eu não via o enganador daquela noite. Eu via o homem que ia andar comigo até o fim.
 Deus: E é por isso que Eu chamo você de filho.
+
+## PARTE 5 — versão revisada (sem repetir o "não mudei", que o Jacó já respondeu)
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu sou assim?
+Deus: Ninguém levanta a mão pra mostrar o próprio erro. Mas Eu conheço os de cada um. E não tem nenhuma pessoa lá que não precise de Mim.
+Elam (vergonha): E o Senhor não tem vergonha de mim?
+Deus: Vergonha? Até hoje Eu sou chamado de "o Deus de Jacó". Eu coloquei o Meu nome do lado do dele.
+Elam (pensativo): Mas eu não consigo mudar sozinho.
+Deus: E quem disse que você tá sozinho? Semana passada você ia responder a sua mãe e engoliu a palavra. Você achou que foi sorte. Foi a Minha mão.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Quando Eu chamei Jacó de Israel, Eu já via o velhinho que, no fim da vida, ia dizer: "Deus foi o meu pastor a vida inteira."
+Deus: E é por isso que Eu chamo você de filho.
