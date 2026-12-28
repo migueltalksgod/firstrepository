@@ -142,3 +142,35 @@ Deus: Pode. Você contou dez vezes que caiu. Eu contei dez vezes que você volto
 
 (~330 palavras · Bíblia: Rm 7:19, 24–25; Jo 10:28; 1Jo 1:9; Fp 1:6)
 Lições usadas: 1 (cair não prova que não é filho), 2 (o incômodo é sinal de vida), 3 (lutar × se entregar), 4 (Rm 7 é lamento de cristão), 5 (segurança na mão de Deus, não na nossa), 6–7 (não é nunca cair; culpa não mede), 8 (não é licença).
+
+---
+
+## T2 — v3 (28/dez; Deus considera o que o Elam fala + prova real + "e se eu parar de lutar?")
+
+**Gancho na tela:** Será que eu sou *salvo* mesmo? (Am I even *saved*?)
+**Lugar:** o quarto do Elam, de madrugada. No espelho, um bilhete colado: "NUNCA MAIS".
+
+Elam (preocupacao): Pai, eu fiz de novo. Será que eu sou Seu filho mesmo?
+Deus: E o que te faz pensar que não é?
+Elam (tristeza): Ah… eu prometi pro Senhor que não ia mais mentir pra minha mãe. Escrevi "nunca mais" e colei no espelho. Hoje ela perguntou da nota… e eu menti de novo. É a décima vez.
+Deus: Você tá contando.
+Elam (tristeza): Tô. E já passou da meia-noite e eu não consigo dormir.
+Deus: Cair de novo não é o que diz se você é Meu, filho. Quem não é Meu não perde o sono por Me magoar. Esse aperto no seu peito é de um coração que já é Meu e não aceita mais o que antes aceitava.
+Elam (curioso): Mas se eu fosse Seu de verdade, eu não ia cair.
+Deus: O Paulo, o homem que mais espalhou o Meu nome pelo mundo, escreveu numa carta: "O bem que eu quero, esse eu não faço. E o mal que eu não quero, esse eu faço."
+Elam (surpresa): Ele escreveu isso numa carta? Pra todo mundo ler?
+Deus: Pra todo mundo ler. E logo depois escreveu de quem é a vitória: "Graças a Deus, por Jesus."
+Elam (pensativo): Então tanto faz? Eu caio e o Senhor perdoa?
+Deus: (risos) Você tá acordado até agora porque caiu. Isso parece "tanto faz"?
+Elam (vergonha): Ah… não.
+Deus: Quem se entrega ao erro não liga. Quem é Meu briga com ele. E Eu brigo junto.
+Elam (preocupacao): E se um dia eu cansar? E se eu parar de lutar?
+Deus: Essa luta não começou com você. Fui Eu que comecei a boa obra no seu coração. E Eu não deixo nada que Eu começo pela metade.
+Elam (curioso): Nem se eu desistir?
+Deus: Quando um dos Meus filhos se cansa, Eu não fico esperando ele voltar sozinho. Eu vou buscar. Foi assim que Jesus contou: o pastor deixa as noventa e nove e vai atrás da que se perdeu… e volta com ela nos ombros.
+Elam (comovido): Nos ombros…
+Deus: A sua segurança nunca esteve na força da sua mão segurando a Minha. Tá na Minha mão segurando a sua. E dessa mão ninguém te arranca.
+Elam (comovido): Então hoje eu posso dormir?
+Deus: Pode. Você contou dez vezes que caiu. Eu contei dez vezes que você voltou.
+
+(~350 palavras · Bíblia: Rm 7:19, 24–25; Fp 1:6; Lc 15:4–5; Jo 10:28)

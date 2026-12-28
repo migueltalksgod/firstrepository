@@ -318,6 +318,11 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🔴🔴 (28/dez, REGRA do usuário, tirada do início do Elam 18) **DEUS CONSIDERA O QUE O ELAM FALA**: não descarta a pergunta logo de cara
+  ("você não precisa sentir nada"); acolhe e pergunta ("E o que você queria sentir?"). O Elam expõe o problema DIRETO e dá a PROVA REAL do
+  incômodo, na situação em que está (os outros ao redor + ele TENTA, entra em ação, e não consegue). Só depois Deus diz O QUE É e O QUE NÃO É
+  (não "o que importa": a verdade de fundo, mais profunda).
+
 - 🔴🔴 (28/dez, regra do usuário) **TEMAS-TABU DO MEIO CRISTÃO**: o foco é o nicho cristão (é quem compra os produtos). Buscar perguntas que são
   TABU entre cristãos (e que muitas vezes também atingem quem não é cristão), que a pessoa sente e tem vergonha de dizer, e que têm uma
   resposta VERDADEIRA de Deus que QUEBRA o tabu. Modelo: Elam 18 ("por que eu não sinto Deus?" → Deus não pede sentimento pra chegar até
