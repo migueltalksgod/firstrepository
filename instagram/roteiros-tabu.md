@@ -1069,3 +1069,35 @@ Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
 Deus: E é por isso que Eu chamo você de filho.
 
 (271 palavras ≈ 1 min 50 s · Bíblia: Gn 27:36; Gn 32:24–28; Fp 1:6)
+
+---
+
+## T3) — v8 (mescla: base = v5 + melhorias do material da pesquisa)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite (ele chega da igreja, ainda de camisa social).
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus: Um mentiroso não sofre com essa diferença. Você sofreu. E foi ela que te trouxe até Mim.
+Elam (tristeza): Mas então por que eu não consigo parar?
+Deus: Teve um homem que também não conseguia parar. Ele já nasceu segurando o calcanhar do irmão. Depois enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (curioso): Mas ele já tinha mudado?
+Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
+Elam (preocupacao): Mas lá na igreja ninguém parece ser assim. Só eu.
+Deus: Cada um entra com o próprio erro escondido no bolso. E não tem um só ali que Eu não esteja segurando.
+Elam (curioso): Mas por que o Senhor deu o nome novo pro Jacó antes dele mudar?
+Deus: Porque Eu chamo as pessoas pelo que Eu vou transformar nelas. Primeiro vem o nome. Depois Eu faço a pessoa crescer até caber nele.
+Elam (tristeza): Mas eu tento… e caio de novo.
+Deus: O Jacó também caiu muitas vezes depois daquela noite. Mas antes ele fugia de Mim. Depois daquela noite, ele corria pra Mim.
+Elam (curioso): E o que fez ele correr pro Senhor?
+Deus: Toda vez que ele caía, Eu não gritava. Eu chamava. Não é o Meu grito que traz alguém de volta. É a Minha bondade.
+Elam (comovido): E o Senhor faria isso… com alguém como eu?
+Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
+Deus: E é por isso que Eu chamo você de filho.
+
+(313 palavras ≈ 2 min · Bíblia: Gn 25:26; Gn 27:36; Gn 32:24–28; Rm 2:4)
+Opcional (se couber): Elam: E se comigo não der certo? / Deus: Não depende de você dar certo. Depende de Eu ser fiel. E Eu sempre termino o que começo. (Fp 1:6)
