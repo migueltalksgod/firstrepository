@@ -436,3 +436,30 @@ Deus: Você se chamou de mentiroso. De "alguém como eu".
 Deus: Mas quando o Meu Filho carregava a cruz, não era em "alguém como eu" que Ele pensava. Era num filho. E esse é o seu nome.
 
 (~340 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Êx 3:6; Hb 11:16; Lc 15:18–24; Hb 12:2)
+
+---
+
+## T3) — v7 (ajustes do usuário sobre a v6)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Domingo eu disse na igreja que amava o Senhor. Na terça eu falei mal do meu melhor amigo pelas costas. E hoje eu menti pra minha mãe… olhando no olho dela.
+Deus: O Meu amor não é prêmio pra quem se comporta, filho. É presente. E presente ninguém merece… só recebe.
+Elam (preocupacao): Mas eu não mereço nem presente. Eu sou um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Eu chamo as pessoas pelo que Eu vou fazer nelas, não pelo que elas fizeram.
+Elam (preocupacao): Mas e se eu continuar errando? Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (comovido): Nem deixou terminar…
+Deus: Você olha pro que você fez e decide quem você é. Eu olho pro que Eu vou fazer em você e já sei quem você é.
+Elam (curioso): Então… como o Senhor me chama?
+Deus: Você se chamou de mentiroso. Mas Eu chamei um enganador de Israel.
+Deus: É por isso que Eu chamo você de Meu filho.
+
+(~290 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Lc 15:18–20)
