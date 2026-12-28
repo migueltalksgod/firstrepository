@@ -1005,3 +1005,36 @@ Deus: Toda vez que ele caía, Eu não gritava. Eu chamava. Não é o Meu grito q
 Elam (comovido): E o Senhor faria isso… com alguém como eu?
 Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
 Deus: E é por isso que Eu chamo você de filho.
+
+---
+
+## T3) — ROTEIRO COMPLETO v6 (Jacó logo após "mentiroso" + pergunta nova com resposta direta)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus: Teve um homem que carregava isso no próprio nome. Ele enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E o Senhor amava ele mesmo assim?
+Deus: Amava. Antes dele mudar. Antes dele pedir perdão. Eu não espero ninguém ficar bom pra começar a amar.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (curioso): Mas ele já tinha mudado?
+Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
+Elam (preocupacao): Mas lá na igreja ninguém parece ser assim. Só eu.
+Deus: Cada um entra com o próprio erro escondido no bolso. E não tem um só ali que Eu não esteja segurando.
+Elam (curioso): Mas por que o Senhor deu o nome novo pro Jacó antes dele mudar?
+Deus: Porque Eu chamo as pessoas pelo que Eu vou transformar nelas. Primeiro vem o nome. Depois Eu faço a pessoa crescer até caber nele.
+Elam (tristeza): Mas eu tento… e caio de novo.
+Deus: O Jacó também caiu muitas vezes depois daquela noite. Mas antes ele fugia de Mim. Depois daquela noite, ele corria pra Mim.
+Elam (curioso): E o que fez ele correr pro Senhor?
+Deus: Toda vez que ele caía, Eu não gritava. Eu chamava. Não é o Meu grito que traz alguém de volta. É a Minha bondade.
+Elam (comovido): E o Senhor faria isso… com alguém como eu?
+Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
+Deus: E é por isso que Eu chamo você de filho.
+
+Outras opções para a pergunta nova (resposta direta, sem exemplo):
+- Elam: Por que o Senhor não desistiu dele? / Deus: Porque Eu não desisto do que é Meu. Nem quando ele mesmo desiste.
+- Elam: Mas o Senhor não ficava bravo com ele? / Deus: Ficava triste. Mas bravo não é o contrário de amor. Eu nunca parei de querer ele perto.
