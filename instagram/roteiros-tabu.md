@@ -814,4 +814,4 @@ Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de 
 ## PARTE 4 — reação do Elam + resposta (opções)
 A) Elam: Mas ele já tinha mudado? / Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
 B) Elam: O Senhor trocou o nome dele assim, do nada? / Deus: Do nada, não. Eu já sabia o que ia fazer com ele. O nome só chegou antes.
-C) Elam: E ele virou outra pessoa na hora? / Deus: Não. Ele ainda errou muito depois daquela noite. Mas Eu nunca mais chamei ele pelo nome velho.
+C) Elam: E ele virou outra pessoa na hora? / Deus: Não. Ele ainda errou muito depois daquela noite. Mas o nome novo já tava dado. E Eu não volto atrás.
