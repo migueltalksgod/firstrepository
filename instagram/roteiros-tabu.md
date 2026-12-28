@@ -698,3 +698,14 @@ B) Elam (vergonha): Mas se alguém descobrisse quem eu sou em casa, ia me chamar
 C) Elam (tristeza): Eu sou um mentiroso, Pai. Se fosse pra ter um nome, seria esse.
 
 Deus (segue a v13): Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+
+## PARTE 2 APROVADA: C — Elam (tristeza): Eu sou um mentiroso, Pai. Se fosse pra ter um nome, seria esse.
+
+## PARTE 3 — Jacó (proposta = o bloco da v13)
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus (A): Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Deus (B): Troquei. Ele chegou naquela noite como enganador. E saiu com o nome que Eu escolhi.
+Deus (C): Troquei. Ele ainda era o mesmo homem. Mas o nome já era o que Eu ia fazer dele.
