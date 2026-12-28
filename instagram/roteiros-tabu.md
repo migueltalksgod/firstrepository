@@ -864,3 +864,8 @@ Deus: O Jacó também caiu muitas vezes depois daquela noite. E quem foi mudando
 Elam (comovido): E o Senhor faria isso… com alguém como eu?
 Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
 Deus: E é por isso que Eu chamo você de filho.
+
+## Resposta para "Mas eu tento… e caio de novo." (opções)
+A) O Jacó também caiu muitas vezes depois daquela noite. Só que agora ele não caía mais sozinho. Ele caía… e Eu tava lá pra levantar ele.
+B) O Jacó também caiu muitas vezes depois daquela noite. A diferença é que, dali pra frente, ele não andava mais sozinho. Ele andava comigo. E quem anda comigo cai… mas não fica no chão.
+C) O Jacó também caiu muitas vezes depois daquela noite. Mas antes ele fugia de Mim. Depois daquela noite, ele corria pra Mim.
