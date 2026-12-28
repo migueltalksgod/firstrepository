@@ -967,3 +967,12 @@ Deus: Toda vez que ele caía, Eu não gritava. Eu chamava. Não é o Meu grito q
 Elam (comovido): E o Senhor faria isso… com alguém como eu?
 Deus: Eu chamei Jacó de Israel. E transformei ele em Israel.
 Deus: E é por isso que Eu chamo você de filho.
+
+## v5 — volta a frase da "diferença", melhorada
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+Deus (A): Um mentiroso não sofre com essa diferença. Você sofre. E foi ela que te trouxe até Mim.
+Deus (B): Quem só mente nem enxerga essa diferença. Você enxerga. E foi ela que te trouxe aqui.
+Deus (C): Mentiroso não perde o sono com isso. E você tá aqui, acordado, falando comigo.
+Elam (tristeza): Mas então por que eu não consigo parar?
+Deus: Teve um homem que também não conseguia parar. Enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+(o resto igual à v4)
