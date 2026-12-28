@@ -842,3 +842,14 @@ Deus: E quem disse que você tá sozinho? Semana passada você ia responder a su
 Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
 Deus: Quando Eu chamei Jacó de Israel, Eu já via o velhinho que, no fim da vida, ia dizer: "Deus foi o meu pastor a vida inteira."
 Deus: E é por isso que Eu chamo você de filho.
+
+## PARTE 5 — v3 (mesmo sentido, palavras novas)
+Elam (preocupacao): Mas lá na igreja ninguém parece ser assim. Só eu.
+Deus: Porque ninguém conta. Cada um entra com o seu erro escondido no bolso. Eu vejo todos. E não tem um só ali que Eu não esteja segurando.
+Elam (vergonha): E o Senhor não tem vergonha de ser o meu Deus?
+Deus: Eu deixei Me chamarem de "o Deus de Jacó". Do enganador. Se Eu tivesse vergonha, tinha escolhido outro nome.
+Elam (pensativo): Mas eu tento… e não consigo.
+Deus: Você não tá tentando sozinho. Lembra quando você ia responder a sua mãe e a palavra travou? Não foi sorte. Era Eu segurando a sua língua.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Naquela noite, Eu olhei pro enganador e já via o velhinho que, no fim da vida, ia abençoar os netos dizendo: "Deus foi o meu pastor a vida inteira."
+Deus: E é por isso que Eu chamo você de filho.
