@@ -1,0 +1,1 @@
+{"texto":"[warmly] Justamente por isso. Ele não olhou pra si mesmo. Olhou pra Jesus. [calmly] Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si. [tenderly] Quem chega dizendo \"eu preciso do Senhor\" tá olhando pra Mim.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

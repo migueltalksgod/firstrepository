@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] Lágrima não é prova, filho. Quem Me tem é quem Me quer. [with gentle, confident strength] E Eu nunca viro as costas pra um coração que diz sim pra Mim, mesmo sem uma lágrima.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

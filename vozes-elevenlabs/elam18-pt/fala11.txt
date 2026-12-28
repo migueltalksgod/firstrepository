@@ -1,0 +1,1 @@
+{"texto":"[worried] E se eu sentir que nem mereço chegar perto?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

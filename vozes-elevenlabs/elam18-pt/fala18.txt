@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] Quando você ainda estava na barriga da sua mãe, Eu formei o seu coração, as suas mãos… e coloquei vida em você. [calmly] Você não sentiu nada. [with gentle, confident strength] E Eu estava lá o tempo todo.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

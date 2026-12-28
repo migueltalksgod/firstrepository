@@ -1,0 +1,1 @@
+{"texto":"[amazed] [moved] Então o Senhor tava comigo… antes de eu saber que o Senhor existia?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

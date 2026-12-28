@@ -1,0 +1,1 @@
+{"texto":"[warmly] Pode. É assim que a maioria dos Meus filhos chega. [with gentle, confident strength] E Eu nunca fechei a porta pra nenhum deles.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

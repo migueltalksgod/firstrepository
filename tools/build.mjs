@@ -489,7 +489,7 @@ falas.forEach((f) => {
   }
 });
 const versosHtml = versos.map((v, i) =>
-  `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vr">${esc(v.ref)} (KJV)</span></div></div>`
+  `<div id="verso${i}" class="clip verso" data-start="${v.inicio.toFixed(2)}" data-duration="${(v.fim - v.inicio).toFixed(2)}" data-track-index="7"><div class="caixa"><span class="vr">${esc(v.ref)}${/^nenhuma$/i.test(meta.versao||"") ? "" : ` (${meta.versao || "KJV"})`}</span></div></div>`
 ).join("\n    ");
 
 // letreiro: palavra "digitada" bem rápido no meio da tela, com fundo escurecido, e depois volta pra cena

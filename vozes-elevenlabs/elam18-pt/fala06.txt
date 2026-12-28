@@ -1,0 +1,1 @@
+{"texto":"[warmly] Uma vez, dois homens foram orar no templo. Um ficou bem na frente e falou de todas as coisas boas que ele fazia.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

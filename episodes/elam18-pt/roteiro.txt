@@ -1,0 +1,77 @@
+titulo: Por que eu não sinto Deus?
+idioma: pt
+cenario: elam-igreja
+musica: assets/musica/musica-tema-suave.mp3
+gancho: Por que eu não *sinto* Deus?
+gancho_fim: 3
+marca: ELAM & GOD
+versao: nenhuma
+sem_livros: sim
+frente: sim
+abertura: frGanchoRapido
+expressivo: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+# Elam 18 em PORTUGUÊS (28/dez/2026): mesma animação do elam18-sentir, falas e legenda em PT
+
+[cena: elam-igreja]
+Elam (curioso): Pai, por que todo mundo aqui sente o Senhor… e eu não sinto nada?
+Deus: E o que você queria sentir?
+[cena: elam-igreja-moca]
+[cena2: elam-igreja-olhos @pastor]
+[acao: fecha @fechei]
+Elam (preocupacao): Ah… a moça do meu lado tá chorando. O pastor também. Aí eu fechei o olho bem forte… e nada.
+[cena: elam-igreja-quieto]
+[cena2: elam-igreja-sim @nunca]
+Deus: Lágrima não é prova, filho. Quem Me tem é quem Me quer. E Eu nunca viro as costas pra um coração que diz sim pra Mim, mesmo sem uma lágrima.
+[cena: elam-igreja]
+Elam (tristeza): Mas parece que todo mundo sente alguma coisa, Pai. Menos eu.
+[cena: elam-templo-geral]
+[cena2: elam-templo-fariseu @Um]
+Deus: Uma vez, dois homens foram orar no templo. Um ficou bem na frente e falou de todas as coisas boas que ele fazia.
+Elam (curioso): E o outro?
+[cena: elam-templo-publicano]
+[cena2: elam-templo-peito @batia]
+[acao: peito @batia]
+[versiculo: Lucas 18:13 | Deus, tem misericórdia de mim, pecador @Deus,]
+[acao: fundo @ficou]
+Deus: O outro ficou lá no fundo. Nem levantava os olhos. Só batia no peito e dizia: "Deus, tem misericórdia de mim, que sou pecador."
+[cena: elam-templo-ambos]
+Elam (curioso): E o Senhor ouviu os dois?
+[cena2: elam-templo-sai @Mas]
+[acao: sai @voltou]
+Deus: Ouvi. Mas foi o lá do fundo que voltou pra casa perdoado.
+[cena: elam-igreja]
+Elam (preocupacao): E se eu sentir que nem mereço chegar perto?
+[cena: elam-centuriao-chega]
+[cena2: elam-centuriao-curva @Ele]
+[cena3: elam-servo @dize]
+[cena4: elam-centuriao-cura @curado +1.0]
+[acao: fala @Senhor,]
+[versiculo: Mateus 8:8 | Senhor, eu não sou digno @Senhor,]
+Deus: Um soldado romano disse a mesma coisa, quando Jesus estava indo pra casa dele curar o seu servo. Ele disse: "Senhor, eu não sou digno de que entres em minha casa; mas dize somente uma palavra, e o meu servo será curado." E Jesus disse que nunca tinha visto uma fé tão grande.
+[cena: elam-igreja]
+Elam (surpresa): Mesmo ele achando que não merecia?
+[cena2: elam-centuriao-olha @Ele]
+[cena3: elam-templo-fariseu2 @Quem]
+[cena4: elam-templo-olhacima @dizendo]
+Deus: Justamente por isso. Ele não olhou pra si mesmo. Olhou pra Jesus. Quem acha que precisa de muita emoção pra chegar perto de Mim tá olhando pra si. Quem chega dizendo "eu preciso do Senhor" tá olhando pra Mim.
+[cena: elam-igreja]
+Elam (pensativo): Então eu posso chegar assim mesmo… sem chorar nem nada?
+[cena: elam-igreja-porta]
+Deus: Pode. É assim que a maioria dos Meus filhos chega. E Eu nunca fechei a porta pra nenhum deles.
+[cena: elam-igreja]
+Elam (curioso): Mas como eu vou saber que o Senhor tá aqui, se eu não sinto o Senhor?
+[cena: elam-ventre]
+[cena2: elam-mae-barriga @sentiu]
+[acao: maos @mãos…]
+[acao: vida @vida]
+Deus: Quando você ainda estava na barriga da sua mãe, Eu formei o seu coração, as suas mãos… e coloquei vida em você. Você não sentiu nada. E Eu estava lá o tempo todo.
+[cena: elam-igreja]
+Elam (comovido): Então o Senhor tava comigo… antes de eu saber que o Senhor existia?
+[cena: elam-ventre2]
+[cena2: elam-igreja-alto @Muita]
+Deus: Antes de você saber, antes de você sentir, antes até de você ter um nome. Muita gente acha que Eu apareço quando sente alguma coisa. Mas Eu já estava lá.
+[cena: elam-igreja-final]
+Deus: O sentimento vem e vai, filho. Eu não. EU SOU.

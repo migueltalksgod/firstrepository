@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] Então eu posso chegar assim mesmo… sem chorar nem nada?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
