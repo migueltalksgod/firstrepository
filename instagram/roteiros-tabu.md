@@ -767,3 +767,14 @@ Opções da resposta de Deus (curta e certeira):
 11) Uma semente não vira árvore no dia em que é plantada. Mas ela já é árvore por dentro.
 12) Você não tá mentindo pra Mim. Você tá crescendo. E crescer dói.
 13) Isso que você sente não é culpa de quem finge. É saudade de quem você foi feito pra ser.
+
+## Esclarecimento do usuário: o Elam DIZ "Eu sou um mentiroso, Pai." — e Deus corrige o rótulo
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja. Eu sou um mentiroso, Pai.
+
+Opções de Deus:
+A) Mentiroso canta sem querer. Você canta querendo. Só ainda não tá conseguindo viver o que canta.
+B) Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela.
+C) Mentiroso esconde. Você tá Me contando. Você não é mentiroso… você ainda não anda do jeito que quer andar.
+D) Não. Mentiroso não sente o que você tá sentindo. Isso que dói em você é vontade de ser santo.
+E) Mentir é errado. Mas você não canta mentira. Você canta o que ainda quer viver.
+F) Mentiroso não perde o sono com isso. Você não é mentiroso. Você é alguém que quer ser santo… e ainda tá aprendendo.
