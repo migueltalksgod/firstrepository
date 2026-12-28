@@ -174,3 +174,32 @@ Elam (comovido): Então hoje eu posso dormir?
 Deus: Pode. Você contou dez vezes que caiu. Eu contei dez vezes que você voltou.
 
 (~350 palavras · Bíblia: Rm 7:19, 24–25; Fp 1:6; Lc 15:4–5; Jo 10:28)
+
+---
+
+## T2 — LIÇÕES (lista ampliada, 28/dez) + opções de FECHO
+
+Lições (pesquisa em sites cristãos + Bíblia):
+1. Cair de novo não prova que a pessoa não é de Deus (GotQuestions, Ligonier).
+2. Quem está morto espiritualmente nem percebe o pecado; o aperto no peito é sinal de vida (Providence, Compelling Truth).
+3. Lutar contra o erro ≠ se entregar a ele (Bible With Belle).
+4. Rm 7 é o lamento de um cristão que ama a Deus, não de quem não liga (Ligonier).
+5. A segurança está na mão de Deus segurando a pessoa, não na mão dela segurando a Deus (Jo 10:28; Pristine Grace).
+6. A marca do cristão é continuar lutando, não nunca cair (Desiring God).
+7. A culpa que a pessoa sente não mede a posição dela diante de Deus (GotQuestions).
+8. O perdão não é licença; quem é de Deus briga com o erro (Millennium Ministries).
+9. "Sete vezes cai o justo, e se levanta" (Pv 24:16): o justo não é o que nunca cai, é o que levanta (Crosswalk, Ligonier "the fall and rise of the righteous").
+10. "Ainda que caia, não ficará prostrado, porque o Senhor o segura pela mão" (Sl 37:24) (Bible Truth Publishers).
+11. "Nenhuma condenação há para os que estão em Cristo Jesus" (Rm 8:1).
+12. Quem começou a boa obra vai completá-la (Fp 1:6): a luta não começou na pessoa.
+13. Quando a pessoa se cansa, Deus vai buscar: o pastor e a ovelha nos ombros (Lc 15:4–5).
+14. A confissão sincera recebe perdão sempre: "fiel e justo para nos perdoar" (1Jo 1:9).
+15. As misericórdias dEle se renovam a cada manhã (Lm 3:22–23).
+16. Cair tem consequência e machuca quem a gente ama (a mãe); o caminho é voltar e consertar, não se esconder.
+
+Opções de fecho (no espírito do "O sentimento passa. Eu não. EU SOU."):
+A) "A sua promessa falhou, filho. A Minha, nunca." (liga com o bilhete "NUNCA MAIS" no espelho) ← recomendada
+B) "Você cai e levanta, filho. Eu nunca solto. Você é Meu."
+C) "Você contou dez vezes que caiu. Eu contei dez vezes que você voltou."
+D) "Filho antes da queda, filho depois dela. Isso não muda, porque Eu não mudo."
+E) "Você escreveu 'nunca mais'. Eu escrevi 'pra sempre'."
