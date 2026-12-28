@@ -718,3 +718,11 @@ Deus (C): Troquei. Ele ainda era o mesmo homem. Mas o nome já era o que Eu ia f
   3. E quem disse que é difícil te amar?
   4. E como é que você acha que você é?
   5. O que você acha que Eu não sei sobre você?
+
+## Novas opções para a 1ª resposta de Deus (28/dez)
+1. Você tá falando do menino da igreja… ou do menino de casa?
+2. Hoje de manhã você cantou tão alto. O que mudou de lá pra cá?
+3. Quem foi que te convenceu de que é difícil te amar?
+4. Você fala como se Eu não te conhecesse.
+5. Isso é por causa do que aconteceu hoje?
+6. Me conta. Como é alguém como você?
