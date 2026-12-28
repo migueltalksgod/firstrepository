@@ -607,3 +607,36 @@ Deus: Quando Eu chamei Jacó de Israel, ele ainda tinha cara de enganador. Mas E
 Deus: E é por isso que Eu chamo você de filho.
 
 (~320 palavras · Bíblia: Gn 27:36; Gn 32:24–28 (KJV: "as a prince hast thou power with God"); Rm 3:23; Lc 15:18–20)
+
+---
+
+## T3) — v13 (Deus mostra o erro e não para ali; mais respostas diretas; final "quem ele ia ser")
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
+Deus: Eu conheço os dois. E fingir é errado. Mas esse incômodo não é à toa. Fui Eu que coloquei ele aí.
+Elam (vergonha): Então eu sou um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu sou assim?
+Deus: Ninguém levanta a mão pra mostrar o próprio erro. Mas Eu conheço os de cada um. E não tem nenhuma pessoa lá que não precise de Mim.
+Elam (tristeza): Mas eu já pedi perdão um monte de vezes… e continuo igual.
+Deus: Igual, não. Semana passada você ia responder a sua mãe e engoliu a palavra. Você achou que foi sorte. Foi a Minha mão.
+Elam (surpresa): Era o Senhor?
+Deus: Era. Eu nunca saí de perto. Nem nos dias em que você fingiu que Eu não tava vendo.
+Elam (preocupacao): E se eu continuar errando? Uma hora o Senhor cansa. Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (pensativo): E o que eu faço agora?
+Deus: Começa por casa. Seja lá o mesmo menino da igreja. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Quando Eu chamei Jacó de Israel, ele ainda não tinha mudado nada. Eu não tava dizendo quem ele era. Eu tava dizendo quem ele ia ser… comigo.
+Deus: E é por isso que Eu chamo você de filho.
+
+(~355 palavras ≈ 2 min 15 s — acima do limite de 2 min; cortes possíveis indicados na conversa · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Fp 2:13; Lc 15:18–20)
