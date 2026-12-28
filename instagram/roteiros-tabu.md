@@ -78,3 +78,32 @@ Deus: Você cai, filho. Eu não solto. Você é Meu.
 18. Imagem do nascimento: antes de qualquer coisa, já era (ventre → nasceu filho antes de acertar ou errar)
 19. Revelação comovida ("estava comigo antes de eu saber?" → "sabia das quedas e me quis?")
 20–21. Fecho forte em Deus ("sentimento vem e vai… EU SOU" → "você cai… Eu não solto. Você é Meu.")
+
+---
+
+## T2 — BASE PARA O USUÁRIO ESCREVER (28/dez): estrutura + lições principais (pesquisa em sites cristãos)
+
+**Pergunta:** "Pai, eu fiz de novo. Será que eu sou Seu filho mesmo?"
+**Situação do dia a dia:** a pessoa promete a Deus que não vai mais fazer, cai no mesmo erro, e na igreja todo mundo parece bem.
+**O engano (tabu):** "se eu fosse salvo de verdade, eu não cairia mais" / "a minha culpa mostra que Deus desistiu de mim".
+
+**Lições de Deus (o que os sites cristãos ensinam):**
+1. Cair de novo não prova que a pessoa não é de Deus — o cristão continua lutando contra o pecado depois de salvo (GotQuestions; Ligonier).
+2. Quem está morto espiritualmente nem percebe o pecado; o incômodo e a luta são sinal de vida (Providence; Compelling Truth).
+3. A diferença é LUTAR contra o pecado × se ENTREGAR a ele (Bible With Belle; Compelling Truth).
+4. Romanos 7 não é o grito de alguém que não liga, é o lamento de um cristão que ama a Deus; Paulo descansava nas promessas de Deus, não no próprio desempenho (Ligonier).
+5. A segurança está na obra de Jesus, não nas ações da pessoa (Pristine Grace).
+6. A marca do cristão não é nunca cair, é continuar lutando até a vitória prometida (Desiring God).
+7. A culpa não é a medida da posição da pessoa diante de Deus (GotQuestions); a queda pode arrastar para o desespero ou a raiva de Deus — o caminho é olhar para Jesus (sermões sobre Rm 7).
+8. Arrependimento verdadeiro não exige nunca mais cair (Bible With Belle) — mas não é licença: a rebeldia deliberada e sem arrependimento é outra coisa (Millennium Ministries).
+
+**Estrutura sugerida (no ritmo do Elam 18):**
+1. Pergunta + comparação com quem parece perfeito.
+2. Deus devolve uma pergunta (ex.: "E quem te disse que filho não cai?").
+3. Detalhe concreto: a promessa quebrada e o que ele vê nos outros.
+4. Verdade curta que quebra o tabu (lições 1–2).
+5. Insegurança que sobra → 1º exemplo bíblico: Paulo em Rm 7 ("o bem que quero não faço… graças a Deus, por Jesus") (lição 4).
+6. Insegurança mais funda ("e se Ele cansar de mim?") → 2º exemplo: Pedro negou 3× e foi restaurado 3× (Jo 21).
+7. Princípio: olhar pra própria queda × olhar pra Jesus (lições 5–7).
+8. Objeção honesta ("então tanto faz cair?") → lutar × se entregar (lições 3 e 8).
+9. Fecho: filho é filho antes de acertar ou errar; frase curta de Deus que vira print.
