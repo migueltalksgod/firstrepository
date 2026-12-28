@@ -549,3 +549,32 @@ Deus: Quando Eu chamei Jacó de Israel, Eu não quis ele como um enganador que E
 Deus: E é por isso que Eu chamo você de filho.
 
 (~340 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Lc 15:18–20)
+
+---
+
+## T3) — v11 (Elam finge ser outro na igreja; final Êx 4:22)
+
+**Gancho na tela:** Deus ama alguém *como eu*? (Could God love someone *like me*?)
+**Lugar:** o quarto do Elam, de noite.
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): É. Na igreja todo mundo acha que eu sou o menino bonzinho. Eu canto, eu oro alto… Mas em casa eu sou outro. Eu grito com a minha mãe, eu minto pro meu pai… Eu finjo, Pai.
+Deus: Eu vi. As duas versões. E fingir é errado.
+Elam (vergonha): Então eu sou um mentiroso.
+Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador. Todo mundo que chamava ele, chamava pelo erro dele.
+Elam (curioso): E o Senhor também chamava ele assim?
+Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel. E até hoje um povo inteiro carrega esse nome.
+Elam (surpresa): O Senhor trocou o nome dele?
+Deus: Troquei. O nome velho falava do que ele fez. O nome novo falava do que Eu ia fazer nele.
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu sou assim?
+Deus: Ninguém levanta a mão no culto pra confessar os próprios pecados. Mas Eu conheço os de cada um. Não tem uma pessoa naquela igreja que não precise de Mim. É exatamente por isso que elas estão lá.
+Elam (preocupacao): E se eu continuar errando? Uma hora o Senhor cansa. Eu nem mereço ser chamado de Seu.
+Deus: Teve um filho que voltou pra casa ensaiando exatamente isso pra dizer ao pai: "Eu não mereço mais ser chamado de seu filho." E o pai correu, abraçou… e nem deixou ele terminar a frase.
+Elam (pensativo): E o que eu faço agora?
+Deus: Começa por casa. Pede perdão pra sua mãe e conta a verdade pro seu pai. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus: Quando Eu chamei Jacó de Israel, Eu queria que ele fosse Meu. Tanto que, anos depois, Eu mandei dizer ao rei mais poderoso da terra: "Israel é o Meu filho. O Meu primogênito."
+Deus: E é por isso que Eu chamo você de filho.
+
+(~330 palavras · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Lc 15:18–20; Êx 4:22)
