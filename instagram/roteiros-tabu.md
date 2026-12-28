@@ -747,3 +747,13 @@ Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escol
 3) Deus: Mentir é errado. Mas quem só mente não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
    Elam: Mas é isso que eu sou. Se fosse pra ter um nome, seria esse.
 → Deus: Teve um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó…
+
+## Correção de rumo (28/dez): o Elam NÃO é mentiroso — é um cristão sincero que não anda na santidade que queria
+Elam (vergonha): Ah… Na igreja eu canto, eu oro alto… Mas em casa e na escola, nem parece que eu fui na igreja.
+
+Opções da resposta de Deus (curta e certeira):
+1) Isso não é mentira. É luta. E só luta quem já é Meu.
+2) Quem não Me ama não sofre com isso. Essa dor que você sente é de quem quer andar comigo.
+3) Tropeçar não te faz falso. Falso é quem nem liga. E você liga.
+4) Isso tem nome, e não é mentiroso. É um filho que ainda tá aprendendo a andar.   (⚠ usa "filho" antes do fim)
+5) Ninguém fica triste por não parecer com quem não ama. Você fica triste porque Me ama.
