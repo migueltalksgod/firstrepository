@@ -640,3 +640,19 @@ Deus: Quando Eu chamei Jacó de Israel, ele ainda não tinha mudado nada. Eu nã
 Deus: E é por isso que Eu chamo você de filho.
 
 (~355 palavras ≈ 2 min 15 s — acima do limite de 2 min; cortes possíveis indicados na conversa · Bíblia: Gn 27:36; Gn 32:24–28; Rm 3:23; Fp 2:13; Lc 15:18–20)
+
+---
+
+## T3) — v14, PARTE 1 (abertura: Deus acolhe e diz a verdade inteira, como no Elam 18)
+
+Opção A
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E como é alguém como você?
+Elam (tristeza): Na igreja eu canto, eu oro alto… Mas em casa eu sou outro. Ninguém lá sabe disso.
+Deus: Eu sei. E fingir é errado, Eu não vou passar por cima disso. Mas o Meu amor nunca dependeu da versão da igreja. Eu te amei antes de você abrir a boca pra cantar. E quem fica incomodado com o próprio fingimento… já tá voltando pra Mim.
+
+Opção B
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: E por que você acha que não devia?
+Elam (tristeza): Porque na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
+Deus: Que bom que você trouxe isso pra Mim, em vez de esconder. Fingir é errado. Mas Eu não amo a versão que você mostra. Eu amo você. O de casa também. Foi por esse que Eu vim.
