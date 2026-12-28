@@ -656,3 +656,15 @@ Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
 Deus: E por que você acha que não devia?
 Elam (tristeza): Porque na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
 Deus: Que bom que você trouxe isso pra Mim, em vez de esconder. Fingir é errado. Mas Eu não amo a versão que você mostra. Eu amo você. O de casa também. Foi por esse que Eu vim.
+
+---
+
+## T3) — v15, PARTE 1 (resposta de Deus curta e certeira, como "Lágrimas não são prova")
+
+Elam (tristeza): Pai, por que o Senhor ama alguém como eu?
+Deus: Alguém como você?
+Elam (tristeza): Na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
+
+Deus (opção 1): Fingir é errado. Mas o Meu amor nunca dependeu de você ser bom. Depende de Eu ser bom. E isso não muda.
+Deus (opção 2): Fingir é errado. Mas Eu nunca amei a versão da igreja. Eu amo o de casa. E é com esse que Eu quero falar.
+Deus (opção 3): Fingir é errado. Mas você não engana a Mim. E mesmo vendo tudo, Eu fiquei.
