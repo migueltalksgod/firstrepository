@@ -815,3 +815,19 @@ Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de 
 A) Elam: Mas ele já tinha mudado? / Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
 B) Elam: O Senhor trocou o nome dele assim, do nada? / Deus: Do nada, não. Eu já sabia o que ia fazer com ele. O nome só chegou antes.
 C) Elam: E ele virou outra pessoa na hora? / Deus: Não. Ele ainda errou muito depois daquela noite. Mas o nome novo já tava dado. E Eu não volto atrás.
+
+## PARTE 4 APROVADA: A
+Elam (curioso): Mas ele já tinha mudado?
+Deus: Ainda não. Ele saiu dali o mesmo homem. Só que com o nome que Eu escolhi.
+
+## PARTE 5 — proposta do resto (sem o pródigo, pra caber em 2 min)
+Elam (preocupacao): Mas na igreja todo mundo parece tão certinho. Por que só eu sou assim?
+Deus: Ninguém levanta a mão pra mostrar o próprio erro. Mas Eu conheço os de cada um. E não tem nenhuma pessoa lá que não precise de Mim.
+Elam (tristeza): Mas eu já pedi perdão um monte de vezes… e continuo igual.
+Deus: Igual, não. Semana passada você ia responder a sua mãe e engoliu a palavra. Você achou que foi sorte. Foi a Minha mão.
+Elam (pensativo): E o que eu faço agora?
+Deus: Amanhã, em casa e na escola, vive o que você canta. E quando cair, volta aqui. Não pra Eu te amar… isso Eu já faço.
+Elam (comovido): Mas por que o Senhor faz tudo isso… por alguém como eu?
+Deus (final A): Quando Eu chamei Jacó de Israel, Eu já via o velhinho que, no fim da vida, ia dizer: "Deus foi o meu pastor a vida inteira."
+Deus (final B): Quando Eu chamei Jacó de Israel, Eu não via o enganador daquela noite. Eu via o homem que ia andar comigo até o fim.
+Deus: E é por isso que Eu chamo você de filho.
