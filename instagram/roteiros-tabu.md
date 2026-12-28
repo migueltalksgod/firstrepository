@@ -778,3 +778,25 @@ C) Mentiroso esconde. Você tá Me contando. Você não é mentiroso… você ai
 D) Não. Mentiroso não sente o que você tá sentindo. Isso que dói em você é vontade de ser santo.
 E) Mentir é errado. Mas você não canta mentira. Você canta o que ainda quer viver.
 F) Mentiroso não perde o sono com isso. Você não é mentiroso. Você é alguém que quer ser santo… e ainda tá aprendendo.
+
+## Blocos completos: correção do rótulo → Jacó
+Bloco 1
+Deus: Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela.
+Elam (pensativo): Mas e se eu ficar assim pra sempre?
+Deus: Teve um homem que era mentiroso de verdade. Enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+
+Bloco 2
+Deus: Mentiroso canta sem querer. Você canta querendo. Só ainda não tá conseguindo viver o que canta.
+Elam (tristeza): Mas é assim que eu me vejo.
+Deus: Teve um homem que todo mundo via assim. E com razão: ele enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+
+Bloco 3 (direto, sem fala do Elam no meio)
+Deus: Errado, sim. Mentiroso, não. Mentiroso não liga pra diferença. Você tá aqui por causa dela. Agora… quer conhecer um mentiroso de verdade?
+Elam (curioso): Quem?
+Deus: Um homem que enganou o próprio irmão e o próprio pai. O nome dele era Jacó, que significava exatamente isso: enganador.
+Elam (curioso): E ele ficou com esse nome pra sempre?
+Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
