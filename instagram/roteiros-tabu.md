@@ -668,3 +668,16 @@ Elam (tristeza): Na igreja eu canto, eu oro alto… Mas em casa eu sou outro.
 Deus (opção 1): Fingir é errado. Mas o Meu amor nunca dependeu de você ser bom. Depende de Eu ser bom. E isso não muda.
 Deus (opção 2): Fingir é errado. Mas Eu nunca amei a versão da igreja. Eu amo o de casa. E é com esse que Eu quero falar.
 Deus (opção 3): Fingir é errado. Mas você não engana a Mim. E mesmo vendo tudo, Eu fiquei.
+
+---
+
+## T3) — v16, PARTE 1: 8 respostas de Deus (depois de "Mas em casa eu sou outro.")
+
+1. Errado é fingir. Não é ser amado. Você misturou as duas coisas.
+2. Fingir é errado. Mas quem só finge não faz essa pergunta. Quem pergunta isso já quer ser de verdade.
+3. Máscara engana gente. Não engana a Mim. E Eu nunca precisei dela pra te amar.
+4. Um amor que depende de quem você é no domingo acaba na segunda. O Meu não acaba. Mas o fingimento… esse tem que acabar.
+5. Eu não amo você porque você é bom. Eu amo porque Eu sou bom. Agora, fingir… isso não é bom.
+6. Eu nunca amei o seu canto. Eu amo quem canta. Mesmo quando ele desafina em casa.
+7. Você acha que Eu só vejo o domingo? Eu vejo a semana inteira. E continuo aqui. Mas não quero que você continue assim.
+8. Fingir cansa, né? Na igreja você precisa parecer alguém. Comigo, não. Eu conheço o de casa… e foi pra ele que Eu vim.
