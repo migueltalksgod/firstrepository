@@ -726,3 +726,10 @@ Deus (C): Troquei. Ele ainda era o mesmo homem. Mas o nome já era o que Eu ia f
 4. Você fala como se Eu não te conhecesse.
 5. Isso é por causa do que aconteceu hoje?
 6. Me conta. Como é alguém como você?
+
+## 1ª resposta de Deus APROVADA: "E como é alguém como você?"
+
+## Jacó — opções para a pergunta do Elam + resposta (sem o "Não. Eu esperei")
+A) Elam: E ele ficou com esse nome pra sempre? / Deus: Não. Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+B) Elam: E o que o Senhor fez com ele? / Deus: Uma noite, ele lutou comigo até o amanhecer e não Me soltou. E de manhã Eu dei um nome novo pra ele: Israel.
+C) Elam: E o Senhor deixou ele ficar com esse nome? / Deus: Só até a noite em que ele lutou comigo e não Me soltou. De manhã, Eu dei um nome novo pra ele: Israel.
