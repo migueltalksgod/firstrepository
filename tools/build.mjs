@@ -380,8 +380,17 @@ if (sons.length) {
     fil.push(`[${i}:a]atrim=${s.mediaInicio}:${s.mediaInicio + s.dur},asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,volume=${s.vol},adelay=${ms}|${ms}[s${i}]`); });
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...ent, "-filter_complex", `${fil.join(";")};${sons.map((_, i) => `[s${i}]`).join("")}amix=inputs=${sons.length}:normalize=0,apad,atrim=0:${duracao}[out]`, "-map", "[out]", "-ar", "48000", sfxWav]);
 } else execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `anullsrc=r=48000:cl=stereo`, "-t", String(duracao), sfxWav]);
-// musica_inicio: pula o começo da faixa e já entra no 1º tom forte (Serene Drift: 1,95 s por padrão)
-const musIni = parseFloat(meta.musica_inicio ?? (/serene-drift/.test(musicaSrc) ? "1.95" : "0")) || 0;
+// musica_inicio: segundos a pular no começo da faixa (sem isso, detecta o 1º tom forte sozinho)
+const musIni = meta.musica_inicio !== undefined ? (parseFloat(meta.musica_inicio) || 0) : (() => {
+  // padrão (regra do usuário, 29/dez): cortar o silêncio/fade do começo e entrar direto no 1º tom forte da música
+  const pcm = execFileSync("ffmpeg", ["-loglevel", "error", "-i", musicaSrc, "-t", "12", "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], { maxBuffer: 1 << 26 });
+  const w = 400, db = [];
+  for (let i = 0; i + w * 2 <= pcm.length; i += w * 2) { let q = 0; for (let j = 0; j < w; j++) { const x = pcm.readInt16LE(i + j * 2); q += x * x; } db.push(20 * Math.log10(Math.sqrt(q / w) / 32768 + 1e-9)); }
+  const resto = db.slice(Math.floor(db.length / 3)).sort((x, y) => x - y), plato = resto[Math.floor(resto.length / 2)];
+  const k = db.findIndex(v => v >= plato - 3);
+  return k > 0 ? +(k * 0.05).toFixed(2) : 0;
+})();
+if (musIni) console.log(`▸ Música entra no 1º tom forte: pulando ${musIni}s do começo`);
 execFileSync("ffmpeg", [
   "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"), "-i", sfxWav,
   "-filter_complex",
