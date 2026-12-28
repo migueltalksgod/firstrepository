@@ -107,3 +107,38 @@ Deus: Você cai, filho. Eu não solto. Você é Meu.
 7. Princípio: olhar pra própria queda × olhar pra Jesus (lições 5–7).
 8. Objeção honesta ("então tanto faz cair?") → lutar × se entregar (lições 3 e 8).
 9. Fecho: filho é filho antes de acertar ou errar; frase curta de Deus que vira print.
+
+---
+
+## T2 — v2 ORIGINAL (28/dez; não espelha o Elam 18)
+
+**Gancho na tela:** Será que eu sou *salvo* mesmo? (Am I even *saved*?)
+**Lugar:** o quarto do Elam, de noite, sem conseguir dormir, contando nos dedos.
+
+Elam (preocupacao): Pai, essa é a décima vez que eu Te peço perdão pela mesma coisa. Será que eu sou Seu filho mesmo?
+Deus: Você tá contando?
+Elam (tristeza): Tô. E o pior é que eu prometi que não ia fazer de novo.
+Deus: Eu sei. E sabe o que Eu reparei? Já passou da meia-noite e você não consegue dormir por causa disso.
+Elam (confuso): E isso é bom?
+Deus: Quem não é Meu não perde o sono por Me magoar. Esse aperto no seu peito mostra que o seu coração já é Meu. Ele não aceita mais o que antes aceitava.
+Elam (curioso): Mas se eu fosse Seu de verdade, eu não ia cair.
+Deus: O Paulo, o homem que mais espalhou o Meu nome pelo mundo, escreveu numa carta: "O bem que eu quero, esse eu não faço. E o mal que eu não quero, esse eu faço."
+Elam (surpresa): Ele escreveu isso numa carta? Pra todo mundo ler?
+Deus: Pra todo mundo ler. Pra que ninguém achasse que cai sozinho. E logo depois ele escreveu de quem é a vitória: "Graças a Deus, por Jesus."
+Elam (pensativo): Então tanto faz? Eu caio e o Senhor perdoa?
+Deus: (risos) Você tá acordado até agora porque caiu. Isso parece "tanto faz" pra você?
+Elam (vergonha): Ah… não.
+Deus: Quem se entrega ao erro não liga. Quem é Meu briga com ele. E Eu brigo junto.
+Elam (curioso): E quando eu vou parar de cair?
+Deus: Quando você aprendeu a andar, caiu quantas vezes?
+Elam (sorriso): Sei lá… um monte?
+Deus: Centenas. E a cada tombo a sua mãe batia palma, porque você tinha tentado. Ela nunca pensou: "Acho que ele não é meu filho."
+Elam (sorriso): (risos) Não, né.
+Deus: Eu não conto as suas quedas pra te mandar embora. Eu tô te ensinando a andar.
+Elam (preocupacao): E se um dia eu cair e não conseguir voltar?
+Deus: A sua segurança nunca esteve na força da sua mão segurando a Minha. Tá na força da Minha mão segurando a sua. E dessa mão ninguém te arranca.
+Elam (comovido): Então hoje eu posso dormir?
+Deus: Pode. Você contou dez vezes que caiu. Eu contei dez vezes que você voltou.
+
+(~330 palavras · Bíblia: Rm 7:19, 24–25; Jo 10:28; 1Jo 1:9; Fp 1:6)
+Lições usadas: 1 (cair não prova que não é filho), 2 (o incômodo é sinal de vida), 3 (lutar × se entregar), 4 (Rm 7 é lamento de cristão), 5 (segurança na mão de Deus, não na nossa), 6–7 (não é nunca cair; culpa não mede), 8 (não é licença).
