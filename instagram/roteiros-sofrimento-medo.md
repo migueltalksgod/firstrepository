@@ -286,3 +286,41 @@ Elam (sorriso): Posso tirar a toalha do quadro?
 Deus: (risos) Pode. E da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ainda bem.
 
 (Bíblia: Sl 139; 1Jo 4:18; Is 53:5; Hb 12:5–10; Gn 16:6–13)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v3 "Por que eu tenho medo de Deus?" — ângulo APOCALIPSE (direção do usuário, 29/dez)
+Mesma direção do vídeo do Nilo (Deus parece rígido → elemento simples → natureza de Deus), mas com o Apocalipse no lugar de Gênesis.
+Cadeia de problemas (como no Elam 18): medo do Deus do Apocalipse → "o Senhor vai destruir tudo?" → "e quem não ouvir?" →
+"e se eu ficar do lado errado?" → "quem vai julgar?" → "como termina?". Cada resposta mostra a natureza de Deus: amor, justiça, salvação.
+Gancho na tela: Por que eu tenho *medo* de Deus? (Why am I *scared* of God?)
+Lugar: quarto, de noite; o Elam com a Bíblia aberta no Apocalipse, a lanterna do celular acesa.
+
+Elam (preocupacao): Pai, posso pular o último livro da Bíblia?
+Deus: (risos) Chegou na parte dos cavalos, né?
+Elam (medo): Cavalo, fogo, terremoto, o mundo acabando… Eu fiquei com medo do Senhor.
+Deus: Medo de Mim… ou do que você leu sem terminar?
+Elam (preocupacao): Mas é o Senhor que manda tudo aquilo.
+Deus: O mal vai acabar, sim. Isso é justiça. Mas Eu não acabo com o mal pra assustar os Meus filhos. Acabo pra proteger eles.
+Elam (curioso): Como assim?
+Deus: Sabe o salva-vidas da praia? Quando alguém nada pra parte perigosa, ele apita bem alto.
+Elam (pensativo): Aquele apito dá um susto.
+Deus: Dá. Ele tá bravo com a pessoa?
+Elam (pensativo): Não… ele tá tentando salvar ela.
+Deus: O Apocalipse é o Meu apito. Alto assim porque Eu não quero perder ninguém.
+Elam (preocupacao): E quem não ouvir o apito?
+Deus: Eu respeito quem nunca quis voltar. Mas Eu espero até o último minuto. Eu não tenho prazer na morte de ninguém.
+Elam (medo): E se eu ficar do lado errado?
+Deus: Quem já nadou de volta pra Mim não precisa ter medo do fim. Sabe quem abre o livro do julgamento no Apocalipse? Um Cordeiro com marcas de quem foi morto.
+Elam (surpresa): Peraí. É o Jesus?
+Deus: É. O Juiz tem cicatriz nas mãos. Ele foi ferido por você antes de julgar qualquer pessoa.
+Elam (curioso): Então quem é do Senhor…
+Deus: Não chega no fim pra ser condenado. Chega já perdoado.
+Elam (pensativo): E como termina o livro?
+Deus: Lê o último capítulo: Eu mesmo vou enxugar cada lágrima e morar com vocês. Sem morte, sem choro, sem dor.
+Elam (comovido): Então o Apocalipse termina bem?
+Deus: Termina Comigo. É a melhor parte.
+Elam (sorriso): Então eu posso ler o último livro?
+Deus: (risos) Pode. Só não para no meio. No final, sou Eu de braços abertos.
+
+(Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 5:24; Rm 8:1; Ap 21:3–4)
