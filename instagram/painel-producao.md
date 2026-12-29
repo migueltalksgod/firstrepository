@@ -22,4 +22,5 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ Tradução EN: episodes/elam20-apocalipse/roteiro.txt + falado-elevenlabs.json
 - ✅ Vozes geradas (21 falas, flow pGjZgwjeHQ8RhRch1kzH, ~1.400 créditos) + tempos das palavras
 - ✅ Prompt da thumb: entregas/elam20-prompt-thumb.md
-- ⏳ Cenas (quarto, salva-vidas na praia, porta/Ap 3:20, arca de Noé, céu novo) → snapshots → render
+- ✅ Cenas prontas: conversa na ILHA; Bíblia, visão (cavalos de fogo), mal indo embora, salva-vidas (apito, volta, toalha), porta/Ap 3:20, arca (porta e obra/7 dias), casa do Pai, amanhecer
+- ⏳ Render em fatias (iniciado 29/dez)
