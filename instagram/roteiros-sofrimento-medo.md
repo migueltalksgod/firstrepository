@@ -250,3 +250,39 @@ Elam: E se eu errar amanhã?
 Deus: Amanhã você vem aqui de novo. E vai Me encontrar do mesmo jeito: de braços abertos.
 
 (Bíblia: Lc 1:13, 1:30, 2:10 "não temas"; Hb 12:5–10; Mt 14:28–31; 1Jo 4:18)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v2 "Por que eu tenho medo de Deus?" (escrito a partir do estudo dos 20 vídeos do Nilo + Elam 18)
+Ângulo NOVO (o Nilo tratou o medo do "Deus do dilúvio"; este trata o medo PESSOAL: o "Deus tá vendo" usado como ameaça e o medo de castigo).
+Gancho na tela: Por que eu tenho *medo* de Deus? (Why am I *scared* of God?)
+Lugar: quarto, de noite. Na parede, o quadrinho da vó "God is watching". O Elam joga uma toalha por cima dele.
+
+Elam (preocupacao): Pai, o Senhor pode parar de olhar pra mim só hoje?
+Deus: Por isso a toalha no quadro da vó?
+Elam (vergonha): É. Hoje eu respondi a minha mãe. E a vó sempre diz: "Cuidado, Deus tá vendo."
+Deus: (risos) A toalha não funciona, filho.
+Elam (preocupacao): Eu sabia. Então o Senhor tá anotando tudo pra me castigar?
+Deus: Quando você aprendeu a andar de bicicleta, quem ficava olhando você o tempo todo?
+Elam (pensativo): A minha mãe. Correndo do lado.
+Deus: Ela olhava pra te pegar errando?
+Elam (pensativo): Não… pra me segurar se eu caísse.
+Deus: É assim que Eu olho pra você.
+Elam (surpresa): Então o Senhor não fica bravo?
+Deus: Fico triste quando você machuca alguém. Responder a sua mãe foi errado. Mas castigo não. O castigo que os seus erros mereciam já caiu em Jesus, na cruz. Pra você sobrou o resto: o amor.
+Elam (curioso): Então eu posso fazer o que eu quiser?
+Deus: Não. Eu ainda te corrijo. Mas corrigir não é castigar. É segurar o guidão quando você tá indo pro buraco.
+Elam (pensativo): Mas a vó fala como se fosse ameaça.
+Deus: Teve uma moça que fugiu sozinha pro deserto. Grávida, sem ninguém, achando que ninguém se importava com ela.
+Elam (curioso): E o Senhor viu?
+Deus: Fui até ela e chamei pelo nome. Ela ficou tão aliviada que Me deu um nome novo: "o Deus que me vê."
+Elam (surpresa): Ela ficou feliz de ser vista?
+Deus: Feliz de alguém ter visto a dor dela. Hoje Eu também vi a sua: depois da briga, você ficou no quarto com vontade de pedir desculpa e sem coragem.
+Elam (comovido): O Senhor viu isso também?
+Deus: Eu vejo tudo. Inclusive o que ninguém aplaude.
+Elam (curioso): E se amanhã eu errar de novo?
+Deus: Amanhã Eu tô olhando de novo. Do mesmo jeito. Correndo do lado.
+Elam (sorriso): Posso tirar a toalha do quadro?
+Deus: (risos) Pode. E da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ainda bem.
+
+(Bíblia: Sl 139; 1Jo 4:18; Is 53:5; Hb 12:5–10; Gn 16:6–13)
