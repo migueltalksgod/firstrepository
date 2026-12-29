@@ -318,6 +318,10 @@ Deus soa humano numa conversa normal ("Deixa Eu adivinhar…" antes de mostrar q
 Tom: conversa normal de criança com Deus, edificante; serve a adultos, a cristãos de muitos anos e a quem só ama Jesus. Nada infantil.
 
 ## Aprendizados com números reais (Elam)
+- 🔴🔴 (29/dez, regra do usuário) **A RESPOSTA DE DEUS TEM QUE SER COMPLETA**: Deus não pode "fugir" da pergunta com frases bonitas
+  (ex.: "Eu não saí daquele quarto"). A pessoa tem que sair do vídeo com a dúvida RESOLVIDA, uma resposta inteira que ela posta no story.
+  Responder exatamente o que a pessoa quer saber (ex.: no sofrimento, a criança inocente: POR QUÊ e o que Deus faz por ela).
+
 - 🔴🔴 (28/dez, regra do usuário) **DEUS NÃO CONDIZ COM O PECADO**: não é da natureza dEle passar por cima do erro. Quando o Elam erra,
   Deus diz com clareza que ERROU (dá nome ao pecado e ao estrago que causou), com misericórdia e amor, mas também CORREÇÃO e REPREENSÃO,
   e aponta o caminho de consertar. Amor sem fingir que não viu.

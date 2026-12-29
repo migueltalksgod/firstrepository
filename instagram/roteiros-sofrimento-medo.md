@@ -186,3 +186,36 @@ Fontes: seanmcdowell.org/blog/why-doesnt-god-stop-suffering · gotquestions.org/
 crosswalk.com/popular-christianity-qa/why-does-god-allow-children-to-die.html · denisonforum.org/resources/why-does-god-allow-innocent-suffering ·
 crossway.org/articles/the-unresolved-why-of-suffering · archive.gci.org/articles/the-suffering-god · christianity.com/wiki/mental-health/why-does-a-good-god-allow-suffering.html ·
 scottsauls.substack.com (If God is good, why is there so much suffering?)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v1 completo "Por que eu tenho medo de Deus?" (base 2C + Abba da 2A; resposta COMPLETA)
+Perguntas reais por trás (pesquisa): "Is God angry with me?", "Will God punish me?", "Should Christians fear God?", "Why am I scared of God?"
+Respostas das fontes: pavor ≠ reverência (Michael Reeves/Crossway); "God is not angry at you" (Crosswalk); o medo de castigo foi tirado
+na cruz (1Jo 4:18); filhos, não escravos com medo (Rm 8:15).
+
+Gancho na tela: Por que eu tenho *medo* de Deus? (Why am I *scared* of God?)
+Lugar: quarto do Elam, de noite; na parede, um quadrinho da vó escrito "God is watching". Ele vira o quadro pra parede antes de deitar.
+
+Elam (preocupacao): Pai, por que eu tenho medo do Senhor?
+Deus: E do que exatamente você tem medo?
+Elam (vergonha): Ah… a minha vó sempre falava: "Cuidado, Deus tá vendo." Aí toda vez que eu erro, eu acho que o Senhor tá anotando tudo pra me castigar.
+Deus: Eu vejo tudo, sim. Mas Eu não te vigio pra te pegar. Eu te olho porque não tiro os olhos de quem Eu amo.
+Elam (curioso): Mas o Senhor vê até as coisas ruins que eu faço.
+Deus: Vejo. E não finjo que não vi. Errado continua sendo errado, e Eu te corrijo. Mas como um pai. Não como um juiz esperando pra bater o martelo.
+Elam (preocupacao): Então o Senhor não tá bravo comigo?
+Deus: O castigo que os seus erros mereciam já caiu em alguém: em Jesus, na cruz. Por isso está escrito: "No amor não existe medo, porque o medo tem a ver com castigo." O castigo já foi pago. O que sobrou pra você foi o amor.
+Elam (curioso): Mas a Bíblia não manda temer a Deus?
+Deus: Manda. Temer a Deus é saber que Eu sou grande. Não é achar que Eu sou mau.
+Elam (pensativo): E quando o Senhor me vê sozinho, sem ninguém olhando?
+Deus: Teve uma moça, Agar, que fugiu sozinha pro deserto achando que ninguém se importava. Eu fui até ela e chamei pelo nome. E ela Me deu um nome que ninguém tinha dado: "o Deus que me vê."
+Elam (surpresa): Ela ficou com medo?
+Deus: Ficou aliviada. Porque alguém tinha visto a dor dela. Eu vejo os seus erros, sim. Mas também vejo o choro que ninguém vê.
+Elam (curioso): Então como eu devo falar com o Senhor?
+Deus: Sabe como Jesus Me chamava? "Abba." A palavra que um filho usava pro pai dentro de casa. E Eu te dei esse mesmo direito.
+Elam (comovido): Então quando o Senhor me olha…
+Deus: Eu não tô procurando o que você fez de errado. Tô cuidando de você.
+Deus: Da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ainda bem.
+
+(Bíblia: Sl 139; Hb 12:5–10; 1Jo 4:18; Is 53:5; Pv 9:10; Gn 16:6–13; Mc 14:36; Rm 8:15)
+(322 palavras ≈ 2 min)
