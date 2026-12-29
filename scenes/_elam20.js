@@ -229,12 +229,12 @@ export function praiaSalva(THREE, kit, modo = "apito") {
   const root = new THREE.Group(); const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const { rb, em, bola, cil } = pecas(THREE, kit);
   ceuSol(THREE, root, { baixo: [0.9, 0.92, 0.96], alto: [0.3, 0.58, 0.92], sol: [-0.5, 0.45, -0.75], corSol: [1.0, 0.95, 0.82] });
-  const areia = new THREE.Mesh(new THREE.PlaneGeometry(140, 60), matTex(THREE, "areia", [34, 15], { corTex: "#ecd6a8" })); areia.rotation.x = -Math.PI / 2; areia.position.z = 22; areia.receiveShadow = true; root.add(areia);
-  const marM = new THREE.MeshStandardMaterial({ color: 0x3aa0c8, roughness: 0.12, metalness: 0.15, transparent: true, opacity: 0.93 });
-  const mar = new THREE.Mesh(new THREE.PlaneGeometry(220, 140, 70, 40), marM); mar.rotation.x = -Math.PI / 2; mar.position.set(0, 0.0, -62); root.add(mar);
+  const areia = new THREE.Mesh(new THREE.PlaneGeometry(140, 60), matTex(THREE, "areia", [34, 15], { corTex: "#ecd6a8" })); areia.rotation.x = -Math.PI / 2; areia.position.set(0, 0.04, 36.5); areia.receiveShadow = true; root.add(areia);
+  const marM = new THREE.MeshStandardMaterial({ color: 0x3aa0c8, roughness: 0.12, metalness: 0.15 });   // opaco: o que está debaixo d'água não aparece
+  const mar = new THREE.Mesh(new THREE.PlaneGeometry(220, 140, 70, 40), marM); mar.rotation.x = -Math.PI / 2; mar.position.set(0, -0.12, -62.5); root.add(mar);
   const posMar = mar.geometry.attributes.position, base = posMar.array.slice();
-  root.add(em(rb(140, 0.01, 2.2, 0xd8bc8a, 0.005), 0, 0.012, 7.2));
-  const espuma = em(rb(140, 0.03, 0.4, 0xffffff, 0.01), 0, 0.03, 8.0); root.add(espuma);
+  root.add(em(rb(140, 0.01, 1.6, 0xd8bc8a, 0.005), 0, 0.05, 7.3));
+  const espuma = em(rb(140, 0.03, 0.4, 0xffffff, 0.01), 0, 0.03, 6.4); root.add(espuma);
   // a torre do salva-vidas (vermelha e branca), a bandeira, guarda-sóis e toalhas na areia
   const torre = new THREE.Group(); torre.position.set(4.2, 0, 13); root.add(torre);
   for (const [x, z] of [[-0.9, -0.9], [0.9, -0.9], [-0.9, 0.9], [0.9, 0.9]]) torre.add(em(cil(0.08, 0.08, 3.2, 0xf2efe8), x, 1.6, z));
@@ -271,7 +271,7 @@ export function praiaSalva(THREE, kit, modo = "apito") {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tt = t - C0.inicio, d = Math.max(2, C0.fim - C0.inicio);
     for (let i = 0; i < posMar.count; i++) { const x = base[i * 3], y = base[i * 3 + 1]; posMar.array[i * 3 + 2] = Math.sin(x * 0.22 + t * 1.4) * 0.14 + Math.cos(y * 0.28 + t * 1.1) * 0.12; } posMar.needsUpdate = true;
-    espuma.position.z = 8.0 + 0.35 * Math.sin(t * 1.2); band.rotation.y = 0.3 * Math.sin(t * 3); ps.atualizar(t);
+    espuma.position.z = 6.3 + 0.25 * Math.sin(t * 1.2); band.rotation.y = 0.3 * Math.sin(t * 3); ps.atualizar(t);
     apito.visible = false; toalha.visible = false; boiaMao.visible = false;
     if (modo === "apito") {
       const tA = M.apito ?? C0.inicio + d * 0.45, ap = sm(kit, tA - 0.35, tA, t);
@@ -286,22 +286,22 @@ export function praiaSalva(THREE, kit, modo = "apito") {
       banh.forEach((c, i) => { c.root.position.set(-9 + i * 4.5, 0, 12 + (i % 2) * 2); c.root.rotation.y = Math.PI * 0.9; c.pose(t, { andar: 0, lean: 0.02, bracos: { lx: -0.2, lz: 0.1, le: 0.3, rx: -0.2, rz: -0.1, re: 0.3 }, cabeca: { yaw: 0.3 * ap * Math.sin(i + 1), pitch: -0.05 }, expr: { smile: 0.4 } }); });
     } else if (modo === "volta") {
       // todos ouviram o apito: nadam de volta pra areia; o salva-vidas na beira com a boia estendida
-      salva.root.position.set(1.2, 0, 8.6); salva.root.rotation.y = Math.PI;
+      salva.root.position.set(9.5, 0, 9.0); salva.root.rotation.y = Math.PI + 0.5;
       salva.pose(t, { lean: 0.1, bracos: { lx: -1.5, lz: 0.2, le: 0.3, rx: -0.4 - 1.6 * Math.max(0, Math.sin(t * 5)), rz: -0.5, re: 0.2 }, cabeca: { yaw: 0.1 * Math.sin(t), pitch: 0.05 }, expr: { smile: 0.5 } });
-      boiaMao.visible = true; boiaMao.position.set(0.6, 1.9, 7.6); boiaMao.rotation.set(Math.PI / 2, 0, 0);
+      boiaMao.visible = true; boiaMao.position.set(8.7, 1.9, 7.9); boiaMao.rotation.set(Math.PI / 2, 0, 0);
       const quem = [menino, ...banh];
-      quem.forEach((c, i) => { const u = kit.clamp01((tt - i * 0.35) / (d * 0.85)), e = S(u); const x = -5 + i * 3.2, z0 = -12 - i * 1.5, z = z0 + (6 - z0) * e;
-        if (z < 5.6) nada(c, t, x, z, 0.0, i * 1.3, c === menino ? 0.8 : 1);
-        else { c.root.rotation.set(0, 0.0, 0); c.root.position.set(x, -0.6 * kit.clamp01((7.0 - z) / 1.4), z); c.pose(t, { andar: 1, fase: t * 2.2 + i, cabeca: { yaw: 0, pitch: 0 }, expr: { smile: 0.6 } }); } });
+      quem.forEach((c, i) => { const u = kit.clamp01((tt - i * 0.35) / (d * 0.85)), e = S(u); const x = -5 + i * 3.2, z0 = -12 - i * 1.5, z = z0 + (10 - z0) * e;
+        if (z < 4.2) nada(c, t, x, z, 0.0, i * 1.3, c === menino ? 0.8 : 1);
+        else { c.root.rotation.set(0, 0.0, 0); c.root.position.set(x, -0.9 * kit.clamp01((6.5 - z) / 2.3), z); c.pose(t, { andar: 1, fase: t * 2.2 + i, cabeca: { yaw: 0, pitch: 0 }, expr: { smile: 0.6 } }); } });
     } else {
       // "toalha": o salva-vidas sai da água andando AO LADO do menino (2,2 de distância, nunca se encostam); na areia o menino
       // já está com a toalha nas costas (presa no tronco dele) e o salva-vidas acena, sorrindo
       const u = kit.clamp01(tt / (d * 0.6)), e = S(u);
-      const z = 1.0 + 8.4 * e, y = -0.9 * kit.clamp01((6.4 - z) / 4), anda = u > 0 && u < 1 ? 1 : 0;
+      const z = 1.0 + 8.4 * e, y = -1.7 * kit.clamp01((6.4 - z) / 4.6), anda = u > 0 && u < 1 ? 1 : 0;
       const fim = sm(kit, C0.inicio + d * 0.62, C0.inicio + d * 0.75, t);
       salva.root.position.set(0.9, y, z); salva.root.rotation.set(0, -0.12 * fim, 0);
       salva.pose(t, { andar: anda, fase: t * 1.8, lean: 0.04, bracos: { lx: -0.2, lz: 0.12, le: 0.3, rx: -0.2 - 2.3 * fim, rz: -0.15 - 0.35 * fim + 0.25 * Math.sin(t * 7) * fim, re: 0.2 }, cabeca: { yaw: 0.35, pitch: 0.1 }, expr: { smile: 0.5 + 0.3 * fim } });
-      menino.root.position.set(-1.4, y * 0.8, z + 0.3); menino.root.rotation.set(0, 0.15 * fim, 0);
+      menino.root.position.set(-1.4, -1.35 * kit.clamp01((6.4 - z - 0.3) / 4.6), z + 0.3); menino.root.rotation.set(0, 0.15 * fim, 0);
       menino.pose(t, { andar: anda, fase: t * 2.2 + 1, lean: 0.02, bracos: { lx: -0.35, lz: 0.2, le: 1.3, rx: -0.35, rz: -0.2, re: 1.3 }, cabeca: { yaw: -0.3 * fim, pitch: 0.05 }, expr: { smile: 0.35 + 0.45 * fim } });
       toalha.visible = z > 6.2;
       banh.forEach((c, i) => { const [bx, bz, ry] = [[-12, 3, 0.5], [10, 2.5, -0.6], [13, 7, -0.8]][i]; c.root.position.set(bx, 0, bz); c.root.rotation.y = ry; c.pose(t, { bracos: { lx: -0.3, lz: 0.1, le: 0.4, rx: -0.3, rz: -0.1, re: 0.4 }, cabeca: { pitch: 0 }, expr: { smile: 0.6 } }); });
@@ -367,7 +367,7 @@ export function arca(THREE, kit, modo = "porta") {
   for (const [x, z] of [[-30, -30], [10, -40], [40, -25]]) root.add(em(bola(18, 7, 10, 0x8aa86a), x, 0, z));      // morros
   const A = arcaObj(THREE, kit, root, { pronta: modo === "porta" }); A.g.position.set(0, 0, -4);
   const noe = criar(THREE, kit, "noeElam"); root.add(noe.root);
-  const pares = [["elefante", 0], ["elefante", 1.2], ["girafa", 3.4], ["girafa", 4.4], ["ovelha", 6.2], ["ovelha", 6.8]].map(([tp, atraso]) => { const b = bicho(THREE, kit, tp); root.add(b.g); return { ...b, atraso }; });
+  const pares = [["elefante", 0], ["elefante", 1.2], ["ovelha", 3.6], ["ovelha", 4.2]].map(([tp, atraso]) => { const b = bicho(THREE, kit, tp); root.add(b.g); return { ...b, atraso }; });
   // chuva (riscos)
   const chuva = []; const r = kit.rng(51);
   if (modo === "porta") for (let i = 0; i < 160; i++) { const c = em(cil(0.012, 0.012, 0.9, 0xc8d8f0, { transparent: true, opacity: 0.55 }), 0, 0, 0); c.userData = { x: -20 + r() * 40, z: -14 + r() * 32, s: r() * 20 }; root.add(c); chuva.push(c); }
