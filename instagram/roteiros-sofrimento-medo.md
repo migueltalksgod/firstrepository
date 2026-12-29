@@ -359,3 +359,35 @@ Elam (sorriso): Então eu posso ler o último livro?
 Deus: (risos) Pode. Só não para no meio. No final, sou Eu de braços abertos.
 
 (Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; 1Tm 2:4; Jo 10:28; Jo 5:24; Rm 8:1; Ap 21:3–4)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v5 (v4 com o início encurtado, pedido do usuário)
+Gancho na tela: Por que eu tenho *medo* de Deus? (Why am I *scared* of God?)
+Lugar: quarto, de noite; o Elam com a Bíblia aberta no Apocalipse, a lanterna do celular acesa.
+
+Elam (medo): Pai, posso pular o último livro da Bíblia? Eu fiquei com medo do Senhor.
+Deus: Medo de Mim… ou do que você leu sem terminar?
+Elam (preocupacao): Cavalo, fogo, terremoto, o mundo acabando… E é o Senhor que manda tudo isso. O Senhor é bravo desse jeito?
+Deus: Eu sou justo. Um dia o mal vai acabar de vez. Mas Eu não acabo com o mal pra assustar os Meus filhos. Acabo pra proteger eles.
+Elam (curioso): Como assim?
+Deus: Sabe o salva-vidas da praia? Quando alguém nada pra parte perigosa, ele apita bem alto.
+Elam (pensativo): Aquele apito dá um susto.
+Deus: Dá. Ele tá bravo com a pessoa?
+Elam (pensativo): Não… ele tá tentando salvar ela.
+Deus: O Apocalipse é o Meu apito. Por isso ele é tão alto. Cada aviso ali sou Eu gritando "volta!" pra alguém que Eu não quero perder.
+Elam (preocupacao): E quem não ouvir o apito?
+Deus: Eu continuo apitando. Faz séculos que Eu adio o fim pra dar tempo de mais gente voltar. Eu não tenho prazer na perdição de ninguém. Mas quem passou a vida inteira dizendo "não" pra Mim… no fim, Eu respeito essa escolha.
+Elam (medo): Mas eu já sou do Senhor… E se mesmo assim eu acabar do lado errado? Às vezes eu erro tanto.
+Deus: Quem já nadou de volta pra Mim não precisa ter medo do fim. Sabe quem abre o livro do julgamento no Apocalipse? Um Cordeiro com marcas de quem foi morto.
+Elam (surpresa): Peraí. É o Jesus?
+Deus: É. O Juiz tem cicatriz nas mãos. Antes de julgar, Ele morreu por todos. Quem aceitou, já foi salvo. Quem recusou, teve a mesma chance até o fim. Por isso quem é Meu não chega no fim pra ser condenado. Chega já perdoado.
+Elam (pensativo): E como termina o livro?
+Deus: Lê o último capítulo: Eu mesmo vou enxugar cada lágrima e morar com vocês. Sem morte, sem choro, sem dor.
+Elam (comovido): Então o Apocalipse termina bem?
+Deus: Termina Comigo. É a melhor parte.
+Elam (sorriso): Então eu posso ler o último livro?
+Deus: (risos) Pode. Só não para no meio. No final, sou Eu de braços abertos.
+
+(Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; 1Tm 2:4; Jo 10:28; Jo 5:24; Rm 8:1; Ap 21:3–4)
+(333 palavras)
