@@ -391,3 +391,35 @@ Deus: (risos) Pode. Só não para no meio. No final, sou Eu de braços abertos.
 
 (Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; 1Tm 2:4; Jo 10:28; Jo 5:24; Rm 8:1; Ap 21:3–4)
 (333 palavras)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v6 (base escrita pelo usuário, 29/dez; trechos marcados melhorados + continuação nova)
+Gancho na tela: Tenho medo do *Apocalipse* (I'm scared of *Revelation*)
+
+Elam (medo): Pai, eu acho que tenho medo do Senhor.
+Deus: Medo de Mim… ou do que você leu sem terminar?
+Elam (preocupacao): Ah… Cavalo de fogo, estrela caindo do céu, o mundo acabando… E é o Senhor que destrói tudo.
+Deus: Sou Eu, sim. Mas Eu não venho acabar com o mundo. Venho acabar com o mal que tá nele. E não faço isso pra assustar quem tá aqui. Faço pra proteger.
+Elam (curioso): Como assim?
+Deus: Sabe o salva-vidas da praia? Quando alguém nada pra parte perigosa, ele apita bem alto.
+Elam (pensativo): Aquele apito dá um susto.
+Deus: Dá. Mas ele apita porque odeia a pessoa?
+Elam (pensativo): Não… ele tá tentando salvar ela.
+Deus: O Apocalipse é o Meu apito. Quando você lê ele na Bíblia, ele fala alto, porque Eu não quero perder ninguém.
+Elam (preocupacao): E quem não quiser ouvir o apito?
+Deus: Eu continuo apitando até o último minuto. Se o fim ainda não chegou, é porque ainda tem gente que vai Me ouvir. Talvez alguém que você ama. Mas quem passa a vida inteira dizendo "não"… no fim, Eu respeito essa escolha: ficar longe de Mim.
+Elam (medo): E se eu ficar do lado errado?
+Deus: Quem já nadou de volta pra Mim não precisa ter medo do fim. E sabe quem abre aquele livro de onde saem os cavalos? Um Cordeiro com marcas de quem foi morto.
+Elam (surpresa): Peraí. É o Jesus?
+Deus: É. Quem julga é o mesmo que morreu por você. Ele já te tirou da água. Não vai te jogar de volta.
+Elam (curioso): Então o Apocalipse não é só fogo?
+Deus: (risos) Você parou no meio. O final é a parte mais linda da Bíblia inteira. Tem uma festa de casamento. Tem um rio de água limpa e uma árvore que cura. E Eu mesmo enxugo cada lágrima… e venho morar com vocês.
+Elam (surpresa): Morar com a gente?
+Deus: Pra sempre. Sem morte, sem choro, sem dor. E sabe qual é a última frase da Bíblia? "A graça do Senhor Jesus seja com todos."
+Elam (comovido): Então o Apocalipse termina bem?
+Deus: Termina Comigo. É a melhor parte.
+Elam (sorriso): Então eu posso ler até o fim?
+Deus: (risos) Pode. Quem voltou pra Mim não lê o Apocalipse com medo. Lê contando os dias.
+
+(Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 10:28; Ap 19:7–9; Ap 21:3–5; Ap 22:1–2; Ap 22:20–21)
