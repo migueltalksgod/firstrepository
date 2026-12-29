@@ -143,3 +143,46 @@ learn.ligonier.org/articles/fear-and-sovereignty-god · cru.org/us/en/fear-god.h
 ## ⭐ Anotação do usuário (29/dez)
 Tema 2: o usuário GOSTOU MUITO do final da 2C — "Da próxima vez que alguém disser 'Deus tá vendo', você pode sorrir. Ainda bem." Usar quando for trabalhar o tema 2.
 Tema 1: refazer com mais QUESTIONAMENTO respeitoso do Elam (ex.: "se o Senhor pode acabar com todo sofrimento, por que não acaba e pronto?"), baseado em 6–8 perguntas reais pesquisadas na internet + respostas bíblicas encontradas nas mesmas fontes.
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 1 — v7 (perguntas reais da internet, Elam questionando com respeito)
+
+Perguntas reais encontradas (e de onde):
+1. "Se Deus pode acabar com o sofrimento, por que não acaba de uma vez?" (Sean McDowell "Why doesn't God stop suffering?"; "Why doesn't God fix things?"; "Why won't God stop evil and suffering?")
+2. "Se Deus é bom, por que existe tanto sofrimento?" (Scott Sauls; Christianity.com "Why does a good God allow suffering?")
+3. "Por que crianças inocentes sofrem?" (GotQuestions "innocent suffer"; Bible Hub "Why do bad things happen to kids?"; Crosswalk "Why does God allow children to die?")
+4. "A doença é castigo de Deus pelo pecado?" (Bible Hub / Christian Answers: a raiz é o pecado no mundo, não o pecado da pessoa — Jo 9:3)
+5. "Deus causa o sofrimento?" (Denison Forum: "God does not cause innocent suffering")
+6. "Por que Deus não responde/cura quando eu oro?" (listas de perguntas: "Why doesn't God answer every prayer?", "Why does God seem silent?")
+7. "Deus sente alguma coisa quando a gente sofre?" (GCI "The suffering God"; Crossway: "It isn't because God doesn't care")
+8. "Isso vai acabar um dia?" (Christianity.com: o sofrimento "isn't the end of the story")
+
+Gancho na tela: Por que Deus não *acaba* com o sofrimento? (Why doesn't God just *end* suffering?)
+Lugar: corredor do hospital, de noite; o Elam acabou de sair do quarto da tia Grace.
+
+Elam (preocupacao): Pai, se o Senhor pode acabar com todo sofrimento, por que não acaba de uma vez?
+Deus: E o que você viu lá dentro?
+Elam (tristeza): A tia Grace nem conseguia abrir os olhos. E no quarto do lado tinha um menino menor que eu, cheio de fio. Ele não fez nada, Pai.
+Deus: Eu sei. E pode Me perguntar tudo. Pergunta sincera não Me ofende.
+Elam (preocupacao): Então por que o Senhor não acaba com isso agora? E pronto.
+Deus: Se Eu acabasse com todo o mal hoje, teria que acabar com todo mundo que carrega um pouco dele. Inclusive quem ainda não voltou pra Mim. Cada dia que Eu espero é mais alguém tendo tempo de voltar.
+Elam (curioso): Mas aquele menino tá sendo castigado?
+Deus: Não. Uma vez perguntaram a Jesus se um homem tinha nascido cego por causa do pecado dele ou dos pais. Jesus respondeu: "Nem ele, nem os pais." Doença não é castigo. É o mundo quebrado desde que o homem soltou a Minha mão.
+Elam (curioso): Então não foi o Senhor que mandou a doença?
+Deus: Não. Eu não mando a dor. Mas Eu não deixo ela ter a última palavra.
+Elam (tristeza): E se eu orar e o Senhor não curar?
+Deus: Paulo Me pediu três vezes pra tirar uma dor dele. Eu respondi: "A Minha graça te basta." Às vezes Eu não tiro a dor. Eu entro nela junto.
+Elam (curioso): E o Senhor sente alguma coisa quando vê isso?
+Deus: Quando Jesus viu duas irmãs chorando pelo irmão, Ele chorou. Mesmo sabendo que ia trazer ele de volta minutos depois. A dor de vocês dói em Mim.
+Elam (pensativo): Isso vai acabar um dia?
+Deus: Já tem dia marcado. Eu mesmo vou enxugar cada lágrima. Não vai ter mais morte, nem choro, nem hospital.
+Elam (comovido): E até lá?
+Deus: Até lá, você não precisa entender todo porquê pra confiar em Mim.
+Deus: Só precisa saber disso: Eu não saí daquele quarto. Nem do quarto do lado.
+
+(Bíblia: 2Pe 3:9; Jo 9:1–3; Gn 3; 2Co 12:8–9; Jo 11:33–35; Ap 21:4)
+Fontes: seanmcdowell.org/blog/why-doesnt-god-stop-suffering · gotquestions.org/innocent-suffer.html · biblehub.com/faq/Why_do_terrible_things_happen_to_children.htm ·
+crosswalk.com/popular-christianity-qa/why-does-god-allow-children-to-die.html · denisonforum.org/resources/why-does-god-allow-innocent-suffering ·
+crossway.org/articles/the-unresolved-why-of-suffering · archive.gci.org/articles/the-suffering-god · christianity.com/wiki/mental-health/why-does-a-good-god-allow-suffering.html ·
+scottsauls.substack.com (If God is good, why is there so much suffering?)
