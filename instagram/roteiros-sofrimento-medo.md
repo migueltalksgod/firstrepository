@@ -1,0 +1,141 @@
+# 3 variações de cada (29/dez) — no estilo do Elam 18
+Molde do Elam 18: pergunta curta que o LUGAR já explica → Deus valida com uma pergunta → Elam explica com prova real →
+Deus responde certeiro (uma frase que derruba a premissa) → 1–2 histórias bíblicas que encaixam → lições diretas → acolhimento →
+final em QUEM DEUS É. ~250–300 palavras (≈ 2 min).
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 1 — "Por que Deus permite o sofrimento?" (Why does God let us suffer?)
+
+## 1A — O hospital e a cadeira (Jesus chora com Marta e Maria)
+Lugar: corredor do hospital, o Elam sentado num banco, com um desenho na mão.
+
+Elam: Pai, por que o Senhor deixa a tia Grace sofrer, se o Senhor pode curar?
+Deus: E o que você queria que Eu fizesse?
+Elam: Que tirasse a doença. Ela ora todo dia, Pai. É a pessoa mais boa da família. E agora nem consegue levantar da cama.
+Deus: Sofrer não é prova de que Eu fui embora. Às vezes é onde Eu chego mais perto.
+Elam: Mas parece que o Senhor não tá fazendo nada.
+Deus: Quando você quebrou o braço, a sua mãe conseguiu tirar a dor?
+Elam: Não. Mas ela dormiu na cadeira do lado da minha cama a noite inteira.
+Deus: No quarto da tia Grace tem uma cadeira assim. Quem tá sentado nela sou Eu.
+Elam: Mas o Senhor pode mais que a minha mãe.
+Deus: Uma vez, Jesus chegou na casa de duas irmãs que tinham perdido o irmão. Ele sabia que ia trazer o irmão delas de volta naquele mesmo dia.
+Elam: E aí?
+Deus: Mesmo assim, Ele chorou com elas. Eu não olho a dor de longe. A dor de quem Eu amo dói em Mim.
+Elam: Então por que o Senhor não acaba com toda doença de uma vez?
+Deus: Eu vou. Já marquei o dia em que não vai ter mais doença, nem choro, nem hospital. Até lá, Eu não vou deixar ninguém Meu atravessar isso sozinho.
+Elam: E se ela não melhorar?
+Deus: Então ela vai sair desse quarto direto pros Meus braços. Pra quem é Meu, nem a morte consegue separar de Mim.
+Deus: A dor é real, filho. Mas ela não tem a última palavra. Eu tenho.
+(Bíblia: Jo 11:33–44; Ap 21:4; Rm 8:38–39)
+
+## 1B — A mãe chorando na cozinha (José: "o mal virou bem")
+Lugar: de noite, o Elam na escada vê a mãe chorando na mesa da cozinha, com contas espalhadas.
+
+Elam: Pai, por que a minha mãe tá sofrendo assim? Ela não fez nada de errado.
+Deus: O que você viu ali na cozinha?
+Elam: Ela perdeu o emprego. Ela tava chorando baixinho pra eu não ouvir. E ela ainda orou antes de dormir.
+Deus: Quem ora chorando não tá sendo esquecido. Tá sendo ouvido.
+Elam: Mas o Senhor deixou isso acontecer.
+Deus: Teve um rapaz chamado José. Os irmãos venderam ele como escravo. Depois ele foi preso por uma coisa que não fez.
+Elam: E o Senhor deixou?
+Deus: Deixei. E Eu estava com ele no poço, na casa do patrão e na prisão. Anos depois, aquele rapaz salvou o país inteiro da fome, inclusive os irmãos que venderam ele.
+Elam: E ele ficou com raiva deles?
+Deus: Ele disse: "Vocês planejaram o mal. Mas Deus transformou em bem."
+Elam: Então o Senhor faz o sofrimento virar coisa boa?
+Deus: Eu não chamo a dor de boa. Mas Eu não desperdiço nenhuma lágrima de quem é Meu. Eu guardo cada uma.
+Elam: E agora? O que eu faço?
+Deus: Desce e dá um abraço nela. Às vezes Eu respondo uma oração com um abraço que chega pelas mãos de outra pessoa.
+Deus: Ela não tá sozinha nessa cozinha. Eu nunca saí de lá.
+(Bíblia: Gn 37–50; Gn 50:20; Sl 56:8)
+
+## 1C — O jornal na TV (Deus não assistiu de longe: a cruz)
+Lugar: sala, a TV mostra uma notícia de tragédia; o Elam desliga e fica olhando a tela preta.
+
+Elam: Pai, se o Senhor é bom, por que existe tanto sofrimento no mundo?
+Deus: Foi a notícia de agora, né?
+Elam: Tinha gente chorando, casa destruída, criança perdida… E o Senhor viu tudo e não fez nada?
+Deus: Eu vi. E Eu fiz mais do que você imagina.
+Elam: O quê?
+Deus: Esse mundo quebrou quando o homem soltou a Minha mão. Eu podia ter ficado lá no céu, longe da dor. Mas Eu desci.
+Elam: Desceu?
+Deus: Em Jesus. Ele sentiu fome, frio, cansaço. Foi traído por um amigo. Chorou. E na cruz sentiu a pior dor de todas.
+Elam: O Senhor sofreu também?
+Deus: Eu não assisti o sofrimento de longe. Eu entrei nele. Por isso ninguém sofre num lugar onde Eu nunca estive.
+Elam: Mas por que o Senhor não acaba com tudo agora?
+Deus: Porque cada dia que Eu espero é mais uma pessoa que tem tempo de voltar pra Mim. E o dia de acabar já está marcado: sem morte, sem choro, sem dor.
+Elam: E até lá?
+Deus: Até lá, quando você vir alguém sofrendo, olha bem. Eu tô ali. E às vezes Eu tô esperando você chegar com as mãos.
+Deus: A cruz é a prova de que Eu nunca vou dizer pra alguém: "A sua dor não é problema Meu."
+(Bíblia: Hb 4:15; Is 53:3–5; 2Pe 3:9; Ap 21:4)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — "Por que eu tenho medo de Deus?" (Why am I scared of God?)
+
+## 2A — A tempestade depois do culto (Pedro "afasta-te" + Abba)
+Lugar: quarto, de noite, trovoada; o Elam debaixo do cobertor depois de um culto em que o pregador gritou sobre castigo.
+
+Elam: Pai, por que eu tenho medo do Senhor?
+Deus: E do que exatamente você tem medo?
+Elam: O pregador disse que o Senhor vê tudo. E eu já fiz muita coisa errada. Toda vez que troveja, eu acho que é o Senhor bravo comigo. (trovão)
+Deus: Eu vejo tudo, sim. Foi por isso que Eu vim te buscar… não te pegar.
+Elam: Mas a Bíblia não fala pra temer a Deus?
+Deus: Fala. Temer a Deus é saber que Eu sou grande. Não é achar que Eu sou mau.
+Elam: E se eu errar de novo?
+Deus: Um pescador chamado Pedro, quando viu quem Jesus era de verdade, caiu de joelhos e disse: "Se afasta de mim, porque eu sou um pecador."
+Elam: E Jesus se afastou?
+Deus: Chegou mais perto. E disse: "Não tenha medo." Depois chamou ele pra andar junto.
+Elam: Então o Senhor não quer que eu tenha medo?
+Deus: Errado continua sendo errado. Mas Eu corrijo como um pai, não como um carrasco. Sabe como Jesus Me chamava quando orava?
+Elam: Como?
+Deus: "Abba." É a palavra que um filho usava pro pai dentro de casa. E Eu dei esse mesmo direito pra você.
+Elam: Igual eu chamo o Senhor de Pai?
+Deus: Igualzinho. (trovão) Trovão é só barulho do céu. A voz que Eu uso com você é outra.
+(Bíblia: Lc 5:8–10; Mc 14:36; Rm 8:15; 1Jo 4:18; Pv 9:10)
+
+## 2B — As pedras no chão (a mulher que ia ser apedrejada)
+Lugar: o Elam no quintal, escondendo o vaso quebrado da mãe atrás das costas.
+
+Elam: Pai, o Senhor vai me castigar?
+Deus: Por causa do vaso atrás das suas costas?
+Elam: Não é só o vaso. Eu sempre acho que o Senhor tá esperando eu errar pra me punir. Até quando eu oro, eu fico com medo.
+Deus: Quem tem medo de Mim é porque ainda não Me conhece direito.
+Elam: Mas o Senhor é santo. E eu não sou.
+Deus: Uma vez, trouxeram uma mulher até Jesus. Ela tinha errado de verdade. Os homens já estavam com pedras na mão.
+Elam: E Jesus?
+Deus: Disse: "Quem nunca errou, que jogue a primeira pedra." E um por um, todos foram embora.
+Elam: E ela?
+Deus: Ficou sozinha com o único que podia condenar ela. E Ele disse: "Eu também não te condeno. Vai, e não peque mais."
+Elam: Ele não brigou com ela?
+Deus: Ele chamou o erro de erro. E salvou a vida dela. As duas coisas no mesmo dia.
+Elam: Então eu não preciso ter medo do Senhor?
+Deus: Precisa Me respeitar. Mas medo de castigo, não. Esse Eu tirei na cruz.
+Elam: E o vaso?
+Deus: Conta pra sua mãe. E vê se ela não faz igual a Mim: te abraça primeiro.
+Deus: Eu não tô do lado das pedras. Eu tô do lado de quem ia apanhar.
+(Bíblia: Jo 8:3–11; 1Jo 4:18; Rm 8:1)
+
+## 2C — "Deus tá vendo" (Agar e o Deus que vê)
+Lugar: o Elam na cama, olhando o teto; a vó sempre dizia "cuidado, Deus tá vendo" como ameaça.
+
+Elam: Pai, por que eu tenho medo de o Senhor estar me vendo?
+Deus: Quem te ensinou a ter medo disso?
+Elam: A minha vó. Toda vez que eu fazia alguma coisa, ela falava: "Cuidado, Deus tá vendo." Parece que o Senhor é uma câmera esperando eu errar.
+Deus: Eu vejo tudo. Mas Eu não te vigio pra te pegar. Eu te olho porque não consigo tirar os olhos de quem Eu amo.
+Elam: Mas o Senhor vê até as coisas ruins.
+Deus: Teve uma moça chamada Agar. Ela fugiu de casa, sozinha, grávida, e foi parar no deserto achando que ninguém se importava com ela.
+Elam: E aí?
+Deus: Eu fui até ela, perto de uma fonte. Chamei pelo nome e perguntei: "De onde você vem? Pra onde você vai?"
+Elam: O Senhor foi atrás dela?
+Deus: Fui. E ela deu um nome pra Mim que ninguém tinha dado antes: "o Deus que me vê." Ela não disse isso com medo. Disse aliviada.
+Elam: Aliviada por ser vista?
+Deus: Por saber que alguém viu a dor dela. Eu vejo os seus erros, sim. Mas Eu também vejo o choro que ninguém vê, o medo que você não conta, o esforço que ninguém aplaude.
+Elam: Então quando o Senhor me olha…
+Deus: Eu não tô procurando o que você fez de errado. Tô cuidando de você.
+Deus: Da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ainda bem.
+(Bíblia: Gn 16:6–13; Sl 139:1–12; 2Cr 16:9)
+
+Fontes da pesquisa (medo de Deus: pavor × reverência; "God is not angry at you"):
+crossway.org/articles/podcast-should-christians-fear-god-michael-reeves · crosswalk.com/faith/spiritual-life/why-is-god-mad-at-me.html ·
+learn.ligonier.org/articles/fear-and-sovereignty-god · cru.org/us/en/fear-god.html · renew.org (anxiety interfering in your relationship with God)
