@@ -619,7 +619,7 @@ Deus: Eu bato na porta de cada um, mas nunca abro ela sozinho. Quem nunca abrir�
 Elam (medo): Mas e se eu ficar pra trás?
 Deus: Quem já nadou de volta pra Mim não fica pra trás, filho. Eu mesmo venho buscar. Num piscar de olhos, os Meus sobem pra Me encontrar. Ninguém que é Meu fica.
 Elam (preocupacao): E o Senhor vai estar bravo nesse dia?
-Deus: Nesse dia, quem tá no trono tem cicatriz nas mãos. É Jesus. Ele morreu por todos antes de julgar qualquer um. Quem for condenado, é porque recusou essas mãos… as mesmas que, naquele dia, vão julgar.
+Deus: Nesse dia, quem tá no trono tem cicatriz nas mãos. É Jesus. Ele morreu por todos antes de julgar qualquer um. Ninguém chega lá sem ter sido chamado. Quem for condenado, é porque recusou essas mãos… as mesmas que, naquele dia, vão julgar.
 Elam (curioso): Então o Apocalipse não é só fogo?
 Deus: Você parou no meio. O final é a parte mais linda da Bíblia. Tem uma festa de casamento. E Eu mesmo enxugo cada lágrima… e venho morar com vocês.
 Elam (surpresa): Morar com a gente?
@@ -629,4 +629,4 @@ Deus: (risos) Pode. Quem voltou pra Mim não lê o Apocalipse com medo. Lê cont
 Deus: O fim não é uma coisa, filho. O fim sou Eu. Eu sou o Alfa e o Ômega, o princípio e o fim. E o fim que Eu trago é o começo de tudo novo.
 
 (Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 10:28; Ap 19:7–9; Ap 21:3–5; Ap 22:1–2; Ap 22:13, 20–21; 1Tm 2:4; Ap 3:20; 1Ts 4:16–17; 1Co 15:52)
-(350 palavras ≈ 2 min 15 s)
+(358 palavras ≈ 2 min 20 s)
