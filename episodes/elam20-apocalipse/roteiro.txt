@@ -1,7 +1,7 @@
 titulo: I'm scared of Revelation
 idioma: en
 cenario: ilha-elam
-musica: assets/musica/serene-drift.mp3
+musica: assets/musica/cosmic-drift-loop.mp3
 gancho: I'm scared of *Revelation*
 gancho_fim: 3
 marca: ELAM & GOD
