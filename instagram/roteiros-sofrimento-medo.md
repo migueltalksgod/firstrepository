@@ -522,7 +522,7 @@ Deus: Quem já nadou de volta pra Mim não fica pra trás, filho. Eu mesmo venho
 Elam (preocupacao): E o Senhor vai estar bravo nesse dia?
 Deus: Nesse dia, quem tá no trono tem cicatriz nas mãos. É Jesus. Ele morreu por todos antes de julgar qualquer um. Ninguém chega lá sem ter sido chamado. Quem for condenado, é porque recusou essas mãos… as mesmas mãos que, naquele dia, vão julgar.
 Elam (curioso): Então o Apocalipse não é só fogo?
-Deus: (risos) Você parou no meio. O final é a parte mais linda da Bíblia inteira. Tem uma festa de casamento. Tem um rio de água limpa e uma árvore que cura. E Eu mesmo enxugo cada lágrima… e venho morar com vocês.
+Deus: Você parou no meio. O final é a parte mais linda da Bíblia inteira. Tem uma festa de casamento. Tem um rio de água limpa e uma árvore que cura. E Eu mesmo enxugo cada lágrima… e venho morar com vocês.
 Elam (surpresa): Morar com a gente?
 Deus: Pra sempre. Sem morte, sem choro, sem dor. E sabe qual é a última frase da Bíblia? "A graça do Senhor Jesus seja com todos."
 Elam (comovido): Então o Apocalipse termina bem?
