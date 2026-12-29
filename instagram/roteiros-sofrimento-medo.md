@@ -662,3 +662,35 @@ Deus: O fim não é uma coisa, filho. O fim sou Eu. Eu sou o Alfa e o Ômega, o 
 
 (Bíblia: Ap 3:20; Ap 5:6; Ap 6; Gn 6–7 (7:16 "o Senhor o fechou dentro"); Mt 24:37–39; 2Pe 2:5; 2Pe 3:9; Jo 10:28; 1Ts 4:16–17; Ap 19:7–9; Ap 21:3–5; Ap 22:13)
 (409 palavras)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v15 (ajustes do usuário)
+Gancho na tela: Tenho medo do *Apocalipse* (I'm scared of *Revelation*)
+
+Elam (medo): Pai, eu tenho medo do Senhor.
+Deus: Medo de Mim… ou do que você leu sem terminar?
+[som: paginas +0.3]
+Elam (preocupacao): Ah… Cavalo de fogo, estrela caindo do céu, o mundo acabando… E é o Senhor que destrói tudo.   (ele abre a Bíblia e folheia)
+Deus: Sim, mas Eu não venho acabar com o mundo. Venho acabar com o mal que tá nele.
+Elam (preocupacao): Mas por que esse livro é tão assustador? Parece que ele tá gritando comigo.
+Deus: Sabe o salva-vidas da praia? Quando alguém nada pra parte perigosa, ele apita bem alto. Ele faz isso porque odeia a pessoa?
+Elam (pensativo): Não… ele tá tentando salvar ela.
+Deus: O Apocalipse é o Meu apito. Ele fala alto porque Eu aviso todos que estou indo. E Eu não quero perder ninguém.
+Elam (preocupacao): E quem não quiser ouvir o apito?
+Deus: Eu bato na porta de cada um, mas nunca abro ela sozinho. Quem nunca abrir… fica do lado de fora depois, não por vontade Minha, mas porque escolheu.
+Elam (medo): Mas e se eu ficar aqui quando o Senhor destruir tudo?
+Deus: Quem já nadou de volta pra Mim não fica pra trás, filho. Eu mesmo venho buscar. É promessa Minha.
+Elam (preocupacao): Mas e se eu errar? Como o Senhor tem tanta certeza?
+Deus: Lembra da arca do Noé? Quando a chuva começou, quem fechou a porta não foi o Noé. Fui Eu. Quem tava lá dentro não precisava segurar a porta. Só precisava estar dentro.
+Elam (curioso): E quem ficou do lado de fora? Não é injusto?
+Deus: O Noé passou anos construindo aquela arca na frente de todo mundo, avisando. A porta ficou aberta o tempo todo. E mesmo com a arca pronta, Eu ainda esperei mais sete dias antes da primeira gota cair.
+Elam (pensativo): Então o Senhor não é um destruidor bravo?
+Deus: Eu não sou um Deus que quer te ver com medo. Eu sou um Pai que quer te ver em casa.
+Elam (sorriso): Então eu posso ler até o fim?
+Deus: Pode. Quem é Meu não lê o Apocalipse com medo. Lê contando os dias.
+Elam (curioso): Mas o que vem depois do fim de tudo?
+Deus: Eu sou o Alfa e o Ômega, o princípio e o fim. A morte fica no meio da história… e a história termina em Mim.
+
+(Bíblia: Ap 6; Ap 3:20; Jo 14:3; Gn 6–7 (7:4, 7:10 sete dias; 7:16 "o Senhor o fechou dentro"); 2Pe 2:5; 2Pe 3:9; Ap 21:4; Ap 22:13)
+(354 palavras)
