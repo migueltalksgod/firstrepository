@@ -492,3 +492,10 @@ Deus: O fim não é uma coisa, filho. O fim é Alguém. Eu sou o princípio e o 
 
 (Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 10:28; Ap 19:7–9; Ap 21:3–5; Ap 22:1–2; Ap 22:13, 20–21; 1Tm 2:4; Ap 3:20; 1Ts 4:16–17; 1Co 15:52)
 (382 palavras ≈ 2 min 35 s)
+
+## v9 — ajustes do usuário (29/dez)
+Deus: Quem já nadou de volta pra Mim não fica pra trás, filho. Eu mesmo venho buscar. Num piscar de olhos, os Meus sobem pra Me encontrar.   (sai o "na praia")
+Bloco do Cordeiro — opções novas:
+A) Elam: Mas e os cavalos de fogo? É o Senhor que solta? / Deus: Sabe quem abre o livro de onde eles saem? Jesus. Com as marcas da cruz nas mãos. / Elam: O mesmo que morreu na cruz? / Deus: O mesmo. Antes de abrir aquele livro, Ele abriu os braços pra todo mundo. Até pra quem nunca quis abraçar.
+B) Elam: E quem vai julgar o mundo? / Deus: Alguém que você conhece. Jesus. / Elam: Jesus? / Deus: Quem vai julgar é Quem morreu por todos. Ninguém vai poder dizer que não foi amado.
+C) Elam: E o Senhor vai estar bravo nesse dia? / Deus: Nesse dia, quem tá no trono tem cicatriz nas mãos. É Jesus. Ele morreu por todos antes de julgar qualquer um. Ninguém chega lá sem ter sido chamado.
