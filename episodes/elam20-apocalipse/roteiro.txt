@@ -1,0 +1,38 @@
+titulo: I'm scared of Revelation
+idioma: en
+cenario: ilha-elam
+musica: assets/musica/serene-drift.mp3
+gancho: I'm scared of *Revelation*
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+abertura: frGanchoRapido
+expressivo: sim
+expressao_inicial: preocupacao
+expressao_final: comovido
+cauda: 4
+# Elam 20 (29/dez/2026): medo do Apocalipse — roteiro PT v20 aprovado (instagram/roteiros-sofrimento-medo.md). Cenas a definir.
+
+Elam (medo): Dad, I'm scared of You.
+Deus: Scared of Me… or of what you read?
+Elam (preocupacao): Ah… Fiery horses, stars falling from the sky, the world ending… And You're the One who destroys everything.
+Deus: I'm not coming to end the world, son. I'm coming to end the evil in it.
+Elam (preocupacao): Okay, but why is this book so scary? It feels like it's yelling at me.
+Deus: You know the lifeguard at the beach? When someone swims out too far, he blows his whistle really loud. Does he do it to scare them?
+Elam (pensativo): No… he's trying to save them.
+Deus: Revelation is My whistle. It's loud because I want everyone to hear that I'm coming. And My will is for everyone to get out of the water.
+Elam (preocupacao): And what if someone doesn't want to listen?
+[versiculo: Revelation 3:20 | Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me. @door]
+Deus: I knock on everyone's door, but I never open it by Myself. Whoever never opens it… stays outside, not because I wanted it, but because they chose to.
+Elam (medo): But what if I'm still here when You destroy everything?
+Deus: Whoever has already swum back to Me doesn't get left behind, son. I'm coming to get you Myself. And until then, I keep you with Me.
+Elam (preocupacao): But I still mess up, Dad. What if the door closes with me on the outside?
+Deus: Remember Noah's ark? When the rain started, it wasn't Noah who shut the door. It was Me. Whoever was inside didn't have to hold the door. They just had to be inside.
+Elam (curioso): And what about the ones left outside? Isn't that unfair?
+Deus: Noah spent years building that ark in front of everyone, warning them. The door was open the whole time. And even with the ark finished, I still waited seven more days before the first drop fell.
+Elam (pensativo): So You're not just waiting to punish us?
+Deus: A lot of people think that, but I'm not a God who wants to see you scared. I'm a Father who wants to see you home.
+Elam (sorriso): So I can read Revelation without being scared?
+Deus: You can. Those who are Mine don't read Revelation in fear. They read it counting the days.
+Deus: For whoever gives their life to Me today, the end is only the beginning with Me. Because I am the Alpha and the Omega, the beginning and the end.

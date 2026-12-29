@@ -1,0 +1,1 @@
+{"texto":"[warmly] [clear, full voice] Remember Noah's ark? When the rain started, it wasn't Noah who shut the door. [short pause] It was Me. [tenderly] Whoever was inside didn't have to hold the door. They just had to be inside.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

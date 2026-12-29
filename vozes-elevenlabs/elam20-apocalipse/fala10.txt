@@ -1,0 +1,1 @@
+{"texto":"[warmly] [calmly] [reassuring] I knock on everyone's door, but I never open it by Myself. [short pause] Whoever never opens it… stays outside, not because I wanted it, but because they chose to.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

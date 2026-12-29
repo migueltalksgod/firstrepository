@@ -1,0 +1,1 @@
+{"texto":"[hesitant] [worried] Ah… Fiery horses, stars falling from the sky, the world ending… And You're the One who destroys everything.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

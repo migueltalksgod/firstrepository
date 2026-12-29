@@ -15,3 +15,11 @@ Créditos ElevenLabs (27/dez): ~69.800 restantes, renovam 5/jan 01h06 (Brasília
 | 5 | Quem criou o Senhor? | — | — | — | — | — | — |
 
 Roteiros: `instagram/roteiros-fila-27dez.md`.
+
+
+## Elam 20 — "I'm scared of Revelation" (29/dez)
+- ✅ Roteiro PT v20 APROVADO (instagram/roteiros-sofrimento-medo.md)
+- ✅ Tradução EN: episodes/elam20-apocalipse/roteiro.txt + falado-elevenlabs.json
+- ✅ Vozes geradas (21 falas, flow pGjZgwjeHQ8RhRch1kzH, ~1.400 créditos) + tempos das palavras
+- ✅ Prompt da thumb: entregas/elam20-prompt-thumb.md
+- ⏳ Cenas (quarto, salva-vidas na praia, porta/Ap 3:20, arca de Noé, céu novo) → snapshots → render

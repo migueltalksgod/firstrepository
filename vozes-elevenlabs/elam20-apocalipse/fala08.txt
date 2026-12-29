@@ -1,0 +1,1 @@
+{"texto":"[warmly] [with gentle, confident strength] Revelation is My whistle. It's loud because I want everyone to hear that I'm coming. [tenderly] And My will is for everyone to get out of the water.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

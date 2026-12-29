@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] Whoever has already swum back to Me doesn't get left behind, son. [with gentle, confident strength] I'm coming to get you Myself. [tenderly] And until then, I keep you with Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

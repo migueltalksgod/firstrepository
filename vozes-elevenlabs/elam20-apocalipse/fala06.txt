@@ -1,0 +1,1 @@
+{"texto":"[warmly] [clear, full voice] You know the lifeguard at the beach? When someone swims out too far, he blows his whistle really loud. [short pause] Does he do it to scare them?","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

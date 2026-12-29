@@ -1,0 +1,1 @@
+{"texto":"[hesitant] [a little sad] But I still mess up, Dad. What if the door closes with me on the outside?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

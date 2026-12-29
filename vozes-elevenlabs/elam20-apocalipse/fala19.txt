@@ -1,0 +1,1 @@
+{"texto":"[relieved] [small smile] So I can read Revelation without being scared?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

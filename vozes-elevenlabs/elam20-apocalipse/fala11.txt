@@ -1,0 +1,1 @@
+{"texto":"[scared] [hesitant] But what if I'm still here when You destroy everything?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[tenderly] [like a merciful, loving father] For whoever gives their life to Me today, the end is only the beginning with Me. [with gentle, confident strength] Because I am the Alpha and the Omega, the beginning and the end.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

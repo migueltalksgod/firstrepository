@@ -1,0 +1,28 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+  },
+  "fala01": "[nervous] [honestly] Dad, I'm scared of You.",
+  "fala02": "[warmly] [like a merciful, loving father] [clear, full voice] Scared of Me… or of what you read?",
+  "fala03": "[hesitant] [worried] Ah… Fiery horses, stars falling from the sky, the world ending… And You're the One who destroys everything.",
+  "fala04": "[warmly] [like a merciful, loving father] [with gentle, confident strength] I'm not coming to end the world, son. I'm coming to end the evil in it.",
+  "fala05": "[worried] [curious] Okay, but why is this book so scary? It feels like it's yelling at me.",
+  "fala06": "[warmly] [clear, full voice] You know the lifeguard at the beach? When someone swims out too far, he blows his whistle really loud. [short pause] Does he do it to scare them?",
+  "fala07": "[thoughtful] No… he's trying to save them.",
+  "fala08": "[warmly] [with gentle, confident strength] Revelation is My whistle. It's loud because I want everyone to hear that I'm coming. [tenderly] And My will is for everyone to get out of the water.",
+  "fala09": "[worried] And what if someone doesn't want to listen?",
+  "fala10": "[warmly] [calmly] [reassuring] I knock on everyone's door, but I never open it by Myself. [short pause] Whoever never opens it… stays outside, not because I wanted it, but because they chose to.",
+  "fala11": "[scared] [hesitant] But what if I'm still here when You destroy everything?",
+  "fala12": "[tenderly] [like a merciful, loving father] Whoever has already swum back to Me doesn't get left behind, son. [with gentle, confident strength] I'm coming to get you Myself. [tenderly] And until then, I keep you with Me.",
+  "fala13": "[hesitant] [a little sad] But I still mess up, Dad. What if the door closes with me on the outside?",
+  "fala14": "[warmly] [clear, full voice] Remember Noah's ark? When the rain started, it wasn't Noah who shut the door. [short pause] It was Me. [tenderly] Whoever was inside didn't have to hold the door. They just had to be inside.",
+  "fala15": "[curious] [respectfully] And what about the ones left outside? Isn't that unfair?",
+  "fala16": "[warmly] [calmly] Noah spent years building that ark in front of everyone, warning them. The door was open the whole time. [with gentle, confident strength] And even with the ark finished, I still waited seven more days before the first drop fell.",
+  "fala17": "[thoughtful] [hopeful] So You're not just waiting to punish us?",
+  "fala18": "[warmly] [like a merciful, loving father] A lot of people think that, but I'm not a God who wants to see you scared. [tenderly] I'm a Father who wants to see you home.",
+  "fala19": "[relieved] [small smile] So I can read Revelation without being scared?",
+  "fala20": "[warmly] [smiling] You can. Those who are Mine don't read Revelation in fear. [tenderly] They read it counting the days.",
+  "fala21": "[tenderly] [like a merciful, loving father] For whoever gives their life to Me today, the end is only the beginning with Me. [with gentle, confident strength] Because I am the Alpha and the Omega, the beginning and the end."
+}

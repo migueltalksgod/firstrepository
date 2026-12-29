@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] [hopeful] So You're not just waiting to punish us?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

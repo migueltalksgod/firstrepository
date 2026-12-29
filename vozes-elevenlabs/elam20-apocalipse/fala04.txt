@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] [with gentle, confident strength] I'm not coming to end the world, son. I'm coming to end the evil in it.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

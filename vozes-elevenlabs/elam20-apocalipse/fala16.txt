@@ -1,0 +1,1 @@
+{"texto":"[warmly] [calmly] Noah spent years building that ark in front of everyone, warning them. The door was open the whole time. [with gentle, confident strength] And even with the ark finished, I still waited seven more days before the first drop fell.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}
