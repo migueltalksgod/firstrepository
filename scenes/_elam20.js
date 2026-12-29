@@ -252,7 +252,14 @@ export function praiaSalva(THREE, kit, modo = "apito") {
   const apito = em(bola(0.07, 0.05, 0.1, 0xf2c230), 0, 0, 0); root.add(apito);
   const menino = criar(THREE, kit, "nadadorElam"); root.add(menino.root);
   const banh = ["banhista1", "banhista2", "fielF"].map((n, i) => { const c = criar(THREE, kit, n, n === "fielF" ? { semente: 411 } : {}); root.add(c.root); return c; });
-  const toalha = em(rb(1.1, 1.4, 0.12, 0xf28a3a, 0.08), 0, 0, 0); toalha.visible = false; root.add(toalha);
+  const toalha = new THREE.Group(); toalha.visible = false;
+  { menino.root.updateMatrixWorld(true); const b = new THREE.Box3(), inv = new THREE.Matrix4().copy(menino.tronco.matrixWorld).invert();
+    for (const ch of menino.tronco.children) if (ch.isMesh) { ch.geometry.computeBoundingBox(); b.union(ch.geometry.boundingBox.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, ch.matrixWorld))); }
+    const tw = b.max.x - b.min.x, th = b.max.y - b.min.y, cz = b.min.z;
+    toalha.add(em(rb(tw * 1.12, th * 0.9, 0.08, 0xf28a3a, 0.03), 0, b.min.y + th * 0.52, cz - 0.06));                    // nas costas
+    toalha.add(em(rb(tw * 1.16, 0.1, (b.max.z - b.min.z) * 0.55, 0xf28a3a, 0.04), 0, b.max.y + 0.03, cz + (b.max.z - b.min.z) * 0.22));   // dobrada por cima dos ombros
+    for (const sx of [-1, 1]) toalha.add(em(rb(tw * 0.24, th * 0.62, 0.07, 0xf28a3a, 0.03), sx * tw * 0.42, b.min.y + th * 0.62, b.max.z + 0.05));   // as pontas caindo na frente
+    menino.tronco.add(toalha); }
   const boiaMao = boiaM(0, 0, 0); boiaMao.visible = false; root.add(boiaMao);
   const ps = passaros(THREE, kit, root, { n: 4, y: 10, z: -24, dur: 13, cor: 0xffffff, esc: 0.8 });
   luzCinema(THREE, root, { sol: 2.4, pos: [-8, 12, 10], hemi: 0.95, contra: 0.7, corSol: 0xfff0d8 });
@@ -287,16 +294,17 @@ export function praiaSalva(THREE, kit, modo = "apito") {
         if (z < 5.6) nada(c, t, x, z, 0.0, i * 1.3, c === menino ? 0.8 : 1);
         else { c.root.rotation.set(0, 0.0, 0); c.root.position.set(x, -0.6 * kit.clamp01((7.0 - z) / 1.4), z); c.pose(t, { andar: 1, fase: t * 2.2 + i, cabeca: { yaw: 0, pitch: 0 }, expr: { smile: 0.6 } }); } });
     } else {
-      // "toalha": o salva-vidas sai da água com o menino no colo, enrola na toalha e abraça
-      const u = kit.clamp01(tt / (d * 0.55)), e = S(u);
-      const z = 1.0 + 8.4 * e, y = -0.9 * kit.clamp01((6.4 - z) / 4);
-      salva.root.position.set(-0.6, y, z); salva.root.rotation.set(0, 0, 0);
-      const abraca = sm(kit, C0.inicio + d * 0.6, C0.inicio + d * 0.75, t);
-      salva.pose(t, { andar: u < 1 ? 1 : 0, fase: t * 1.8, lean: 0.06, bracos: { lx: -1.2, lz: 0.55 + 0.15 * abraca, le: 1.1, rx: -1.2, rz: -0.55 - 0.15 * abraca, re: 1.1 }, cabeca: { yaw: 0.25 * abraca, pitch: 0.25 }, expr: { smile: 0.4 + 0.4 * abraca } });
-      menino.root.position.set(-0.75, y + 1.45, z + 1.15); menino.root.rotation.set(0, Math.PI * 0.0, 0);
-      menino.pose(t, { sentado: true, lean: -0.1, bracos: { lx: -1.6, lz: 0.6, le: 0.6, rx: -1.6, rz: -0.6, re: 0.6 }, cabeca: { yaw: 0.2 + 0.3 * abraca, pitch: 0.1 - 0.15 * abraca }, expr: { smile: 0.3 + 0.5 * abraca, fechados: 0.6 * abraca } });
-      toalha.visible = u > 0.75; toalha.position.set(-0.75, y + 1.9, z + 1.5); toalha.rotation.set(0.15, 0, 0); toalha.scale.setScalar(0.6 + 0.4 * sm(kit, C0.inicio + d * 0.4, C0.inicio + d * 0.55, t));
-      banh.forEach((c, i) => { c.root.position.set(-13 + i * 10.5, 0, 4 + i * 1.5); c.root.rotation.y = (i - 1) * -0.5; c.pose(t, { bracos: { lx: -0.3, lz: 0.1, le: 0.4, rx: -0.3, rz: -0.1, re: 0.4 }, cabeca: { pitch: 0 }, expr: { smile: 0.6 } }); });
+      // "toalha": o salva-vidas sai da água andando AO LADO do menino (2,2 de distância, nunca se encostam); na areia o menino
+      // já está com a toalha nas costas (presa no tronco dele) e o salva-vidas acena, sorrindo
+      const u = kit.clamp01(tt / (d * 0.6)), e = S(u);
+      const z = 1.0 + 8.4 * e, y = -0.9 * kit.clamp01((6.4 - z) / 4), anda = u > 0 && u < 1 ? 1 : 0;
+      const fim = sm(kit, C0.inicio + d * 0.62, C0.inicio + d * 0.75, t);
+      salva.root.position.set(0.9, y, z); salva.root.rotation.set(0, -0.12 * fim, 0);
+      salva.pose(t, { andar: anda, fase: t * 1.8, lean: 0.04, bracos: { lx: -0.2, lz: 0.12, le: 0.3, rx: -0.2 - 2.3 * fim, rz: -0.15 - 0.35 * fim + 0.25 * Math.sin(t * 7) * fim, re: 0.2 }, cabeca: { yaw: 0.35, pitch: 0.1 }, expr: { smile: 0.5 + 0.3 * fim } });
+      menino.root.position.set(-1.4, y * 0.8, z + 0.3); menino.root.rotation.set(0, 0.15 * fim, 0);
+      menino.pose(t, { andar: anda, fase: t * 2.2 + 1, lean: 0.02, bracos: { lx: -0.35, lz: 0.2, le: 1.3, rx: -0.35, rz: -0.2, re: 1.3 }, cabeca: { yaw: -0.3 * fim, pitch: 0.05 }, expr: { smile: 0.35 + 0.45 * fim } });
+      toalha.visible = z > 6.2;
+      banh.forEach((c, i) => { const [bx, bz, ry] = [[-12, 3, 0.5], [10, 2.5, -0.6], [13, 7, -0.8]][i]; c.root.position.set(bx, 0, bz); c.root.rotation.y = ry; c.pose(t, { bracos: { lx: -0.3, lz: 0.1, le: 0.4, rx: -0.3, rz: -0.1, re: 0.4 }, cabeca: { pitch: 0 }, expr: { smile: 0.6 } }); });
     }
     return { miguel: { visivel: false } };
   }
@@ -308,8 +316,8 @@ export function praiaSalva(THREE, kit, modo = "apito") {
     if (modo === "volta") return [
       { inicio, fim, fn: (tt, u) => ({ pos: v3(-6 + 1.2 * u, 6.0, 24 - 2.5 * u), alvo: v3(-1, 0.6, -4 + 6 * u), fov: 46 }) } ];                        // todo mundo nadando de volta
     return [
-      { inicio, fim: inicio + d * 0.55, fn: (tt, u) => ({ pos: v3(-9.0 + 0.8 * u, 4.2, 17.5 - 1 * u), alvo: v3(-0.6, 2.6, 1 + 8 * S(u)), fov: 44 }) },  // saindo da água com o menino
-      { inicio: inicio + d * 0.55, fim, fn: (tt, u) => ({ pos: v3(-6.5 + 0.6 * u, 4.0, 18.5 - 0.8 * u), alvo: v3(-0.6, 3.2, 9.6), fov: 40 }) } ];     // a toalha e o abraço
+      { inicio, fim: inicio + d * 0.55, fn: (tt, u) => ({ pos: v3(-2.5 + 0.8 * u, 4.4, 19.5 - 1 * u), alvo: v3(-0.2, 2.6, 1 + 8 * S(u)), fov: 44 }) },  // saindo da água com o menino
+      { inicio: inicio + d * 0.55, fim, fn: (tt, u) => ({ pos: v3(-3.0 + 0.6 * u, 4.0, 19.0 - 0.8 * u), alvo: v3(-0.2, 3.0, 9.6), fov: 40 }) } ];     // a toalha e o abraço
   };
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xd8e8f2, densidade: 0.006 } };
 }
@@ -374,8 +382,8 @@ export function arca(THREE, kit, modo = "porta") {
     dentro.add(new THREE.HemisphereLight(0xffd8a0, 0x3a2418, 0.5));
     dentro.userData.lamp = lamp; dentro.userData.pl = pl;
   }
-  const familia = modo === "porta" ? [["esposaNoe", -1.6, -1.2, 0.3], ["filhoNoe", 1.7, -1.4, -0.3], ["noeElam", 0.1, -0.6, 0], ["vizinhaRi", -3.6, -2.0, 0.6]].map(([n, x, z, ry], i) => { const c = criar(THREE, kit, n, n === "vizinhaRi" ? { semente: 412 } : {}); c.root.position.set(200 + x, 0.15, z); c.root.rotation.y = ry; root.add(c.root); return c; }) : [];
-  const ovelhaDentro = modo === "porta" ? bicho(THREE, kit, "ovelha") : null; if (ovelhaDentro) { ovelhaDentro.g.position.set(203.6, 0.15, -1.6); ovelhaDentro.g.rotation.y = -2.2; root.add(ovelhaDentro.g); }
+  const familia = modo === "porta" ? [["esposaNoe", -2.3, -1.2, 0.3], ["filhoNoe", 2.4, -1.4, -0.3], ["noeElam", 0.05, -0.5, 0], ["vizinhaRi", -4.8, -2.0, 0.6]].map(([n, x, z, ry], i) => { const c = criar(THREE, kit, n, n === "vizinhaRi" ? { semente: 412 } : {}); c.root.position.set(200 + x, 0.15, z); c.root.rotation.y = ry; root.add(c.root); return c; }) : [];
+  const ovelhaDentro = modo === "porta" ? bicho(THREE, kit, "ovelha") : null; if (ovelhaDentro) { ovelhaDentro.g.position.set(204.6, 0.15, -2.6); ovelhaDentro.g.rotation.y = -2.2; root.add(ovelhaDentro.g); }
   // vizinhos que passam e riem (obra)
   const viz = modo === "obra" ? [["vizinhoRi", 0], ["vizinhaRi", 1], ["fielF", 2]].map(([n, i]) => { const c = criar(THREE, kit, n, n === "fielF" ? { semente: 413 } : {}); root.add(c.root); return { c, i }; }) : [];
   const sol3 = new THREE.Mesh(new THREE.SphereGeometry(4, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff0b0, fog: false })); sol3.visible = modo === "obra"; root.add(sol3);
@@ -391,9 +399,9 @@ export function arca(THREE, kit, modo = "porta") {
       const tF = M.fecha ?? C0.inicio + d * 0.45, fk = S(kit.clamp01((t - tF) / 1.6));
       A.piv.rotation.x = (Math.PI / 2 - 0.22) * (1 - fk);                                       // a porta sobe sozinha
       const gl = Math.sin(Math.PI * kit.clamp01((t - tF) / 2.2)); A.brilho.material.opacity = 0.75 * gl; luzPorta.intensity = 40 * gl;
-      pares.forEach((b, i) => { const u = kit.clamp01((tt - b.atraso * 0.35) / 3.2), e = u; const x = 4.5 + (i % 2 ? 0.7 : -0.7), z = 14 - 11.5 * e, y = z < 6.5 ? (6.5 - z) * 0.32 : 0;
-        b.g.position.set(x, y, z); b.g.rotation.y = Math.PI / 2; b.g.visible = u < 0.98 && t < tF + 0.4; b.anda(t, i); });
-      noe.root.position.set(1.6, 0, 5.2); noe.root.rotation.y = 0.9; noe.root.visible = t < tF - 0.2;
+      pares.forEach((b, i) => { const u = kit.clamp01((tt - b.atraso * 0.35) / 3.2), e = u; const x = 4.5 + (i % 2 ? 1.1 : -1.1), z = 14 - 11.5 * e, y = z < 6.5 ? (6.5 - z) * 0.32 : 0;
+        b.g.position.set(x, y, z); b.g.rotation.y = Math.PI / 2; b.g.visible = z > 4.6 && t < tF + 0.4; b.anda(t, i); });
+      noe.root.position.set(0.2, 0, 5.6); noe.root.rotation.y = 0.9; noe.root.visible = t < tF - 0.2;
       noe.pose(t, { bracos: { lx: -1.0, lz: 0.4, le: 0.3, rx: -0.5, rz: -0.2, re: 0.3 }, cabeca: { yaw: -0.3, pitch: -0.15 }, expr: { smile: 0.5 } });
       const chov = sm(kit, C0.inicio + 0.6, C0.inicio + 2.4, t);
       chuva.forEach((c) => { const u = c.userData; c.visible = chov > 0.05 && ((u.s * 13) % 1) < chov; c.position.set(u.x, 16 - ((t * 22 + u.s * 10) % 16), u.z); });
@@ -452,8 +460,8 @@ export function casaPai(THREE, kit) {
   const luzC = new THREE.PointLight(0xffc070, 9, 18, 1.4); luzC.position.set(0, 3.4, 1.0); luzC.castShadow = true; root.add(luzC);
   for (const [x, z] of [[-9, -2], [9, -4], [-13, 6], [12, 7]]) { root.add(em(cil(0.25, 0.35, 2.6, 0x5a3a22), x, 1.3, z)); root.add(em(bola(1.8, 1.6, 1.8, 0x2f5a3a), x, 3.4, z)); }
   // o Pai na varanda, olhando a estrada, de braços que se abrem
-  const frenteP = new THREE.PointLight(0xffe2c0, 12, 9, 1.6); frenteP.position.set(0.9, 3.8, 5.0); root.add(frenteP);
-  const pai = criar(THREE, kit, "paiCasa"); pai.root.position.set(0.9, 0.62, 1.8); root.add(pai.root);
+  const frenteP = new THREE.PointLight(0xffe2c0, 12, 9, 1.6); frenteP.position.set(0.6, 4.0, 7.8); root.add(frenteP);
+  const pai = criar(THREE, kit, "paiCasa"); pai.root.position.set(0.6, 0, 3.9); root.add(pai.root);
   // vaga-lumes e estrelas
   const vg = []; const r = kit.rng(61);
   for (let i = 0; i < 30; i++) { const p = em(bola(0.05, 0.05, 0.05, 0xfff2a0, { emissive: 0xffe060, emissiveIntensity: 2.2 }), 0, 0, 0); p.userData = { x: -6 + r() * 12, y: 0.4 + r() * 2.2, z: 2 + r() * 14, s: r() * 9 }; root.add(p); vg.push(p); }
