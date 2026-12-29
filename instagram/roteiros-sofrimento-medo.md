@@ -139,3 +139,7 @@ Deus: Da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ai
 Fontes da pesquisa (medo de Deus: pavor × reverência; "God is not angry at you"):
 crossway.org/articles/podcast-should-christians-fear-god-michael-reeves · crosswalk.com/faith/spiritual-life/why-is-god-mad-at-me.html ·
 learn.ligonier.org/articles/fear-and-sovereignty-god · cru.org/us/en/fear-god.html · renew.org (anxiety interfering in your relationship with God)
+
+## ⭐ Anotação do usuário (29/dez)
+Tema 2: o usuário GOSTOU MUITO do final da 2C — "Da próxima vez que alguém disser 'Deus tá vendo', você pode sorrir. Ainda bem." Usar quando for trabalhar o tema 2.
+Tema 1: refazer com mais QUESTIONAMENTO respeitoso do Elam (ex.: "se o Senhor pode acabar com todo sofrimento, por que não acaba e pronto?"), baseado em 6–8 perguntas reais pesquisadas na internet + respostas bíblicas encontradas nas mesmas fontes.
