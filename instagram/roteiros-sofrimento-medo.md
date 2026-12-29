@@ -219,3 +219,34 @@ Deus: Da próxima vez que alguém disser "Deus tá vendo", você pode sorrir. Ai
 
 (Bíblia: Sl 139; Hb 12:5–10; 1Jo 4:18; Is 53:5; Pv 9:10; Gn 16:6–13; Mc 14:36; Rm 8:15)
 (322 palavras ≈ 2 min)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — versão LIVRE (pedido do usuário: sem as regras de roteiro, só neste vídeo)
+
+Elam: Pai… posso Te contar um segredo?
+Deus: Pode. Eu já sei qual é. (risos) Mas conta mesmo assim.
+Elam: Eu tenho medo do Senhor.
+Deus: Eu sei. Você fala comigo como quem anda pisando em vidro.
+Elam: É que o Senhor é tão grande. E eu faço tanta coisa errada. Eu fico achando que uma hora o Senhor vai cansar e…
+Deus: E o quê?
+Elam: Sei lá. Me deixar de lado.
+Deus: Sabe qual era a primeira coisa que os Meus anjos diziam quando apareciam pra alguém? Quase sempre: "Não tenha medo." Eu sei o tamanho que Eu tenho. Por isso Eu mando dizer isso primeiro.
+Elam: Mas por quê?
+Deus: Porque Eu não quero que você Me obedeça tremendo. O medo faz a pessoa se esconder. O amor faz ela voltar.
+Elam: Mas o Senhor não fica bravo quando eu erro?
+Deus: Fico triste. E às vezes Eu te corrijo. Mas Eu nunca corrijo pra te afastar. Corrijo pra te trazer de volta.
+Elam: Lembra quando eu aprendi a nadar e tive medo da parte funda?
+Deus: Lembro. Você agarrou no pescoço do seu tio e não soltava por nada.
+Elam: E ele não me soltou.
+Deus: Pois é. Temer a Deus de verdade é isso: saber que a água é funda… e se agarrar em Mim. Não é fugir de Mim. É correr pra Mim.
+Elam: Então eu posso ter medo… e mesmo assim chegar perto?
+Deus: Pode. Pedro começou a afundar de medo no meio do mar. Sabe o que ele fez? Gritou: "Senhor, me salva!" E Jesus estendeu a mão na hora. Não deu bronca primeiro. Segurou primeiro.
+Elam: E depois?
+Deus: (risos) Depois perguntou por que ele duvidou. Mas já com ele seguro no braço.
+Elam: Pai… acho que o medo diminuiu um pouquinho.
+Deus: Vai diminuir mais. Quanto mais você Me conhecer, menos medo vai ter. Ninguém tem medo de quem conhece de verdade.
+Elam: E se eu errar amanhã?
+Deus: Amanhã você vem aqui de novo. E vai Me encontrar do mesmo jeito: de braços abertos.
+
+(Bíblia: Lc 1:13, 1:30, 2:10 "não temas"; Hb 12:5–10; Mt 14:28–31; 1Jo 4:18)
