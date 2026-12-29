@@ -533,3 +533,37 @@ Deus: O fim não é uma coisa, filho. O fim é Alguém. Eu sou o princípio e o 
 
 (Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 10:28; Ap 19:7–9; Ap 21:3–5; Ap 22:1–2; Ap 22:13, 20–21; 1Tm 2:4; Ap 3:20; 1Ts 4:16–17; 1Co 15:52)
 (385 palavras)
+
+---------------------------------------------------------------------------------------------------
+
+# TEMA 2 — v11 (porta com "o que Eu mais queria" + final A Alfa e Ômega)
+Gancho na tela: Tenho medo do *Apocalipse* (I'm scared of *Revelation*)
+
+Elam (medo): Pai, eu acho que tenho medo do Senhor.
+Deus: Medo de Mim… ou do que você leu sem terminar?
+Elam (preocupacao): Ah… Cavalo de fogo, estrela caindo do céu, o mundo acabando… E é o Senhor que destrói tudo.
+Deus: Sou Eu, sim. Mas Eu não venho acabar com o mundo. Venho acabar com o mal que tá nele. E não faço isso pra assustar quem tá aqui. Faço pra proteger.
+Elam (curioso): Como assim?
+Deus: Sabe o salva-vidas da praia? Quando alguém nada pra parte perigosa, ele apita bem alto.
+Elam (pensativo): Aquele apito dá um susto.
+Deus: Dá. Mas ele apita porque odeia a pessoa?
+Elam (pensativo): Não… ele tá tentando salvar ela.
+Deus: O Apocalipse é o Meu apito. Quando você lê ele na Bíblia, ele fala alto, porque Eu aviso todos que estou indo, e Eu não quero perder ninguém.
+Elam (preocupacao): E quem não quiser ouvir o apito?
+Deus: Eu bato na porta de cada um até o último minuto. Mas Eu não arrombo porta nenhuma. Quem nunca abrir… fica do lado de fora porque escolheu. Mas o que Eu mais queria era ele aqui dentro, comigo.
+Elam (medo): Mas e se eu ficar pra trás?
+Deus: Quem já nadou de volta pra Mim não fica pra trás, filho. Eu mesmo venho buscar. Num piscar de olhos, os Meus sobem pra Me encontrar. Ninguém que é Meu fica.
+Elam (preocupacao): E o Senhor vai estar bravo nesse dia?
+Deus: Nesse dia, quem tá no trono tem cicatriz nas mãos. É Jesus. Ele morreu por todos antes de julgar qualquer um. Ninguém chega lá sem ter sido chamado. Quem for condenado, é porque recusou essas mãos… as mesmas mãos que, naquele dia, vão julgar.
+Elam (curioso): Então o Apocalipse não é só fogo?
+Deus: Você parou no meio. O final é a parte mais linda da Bíblia inteira. Tem uma festa de casamento. Tem um rio de água limpa e uma árvore que cura. E Eu mesmo enxugo cada lágrima… e venho morar com vocês.
+Elam (surpresa): Morar com a gente?
+Deus: Pra sempre. Sem morte, sem choro, sem dor. E sabe qual é a última frase da Bíblia? "A graça do Senhor Jesus seja com todos."
+Elam (comovido): Então o Apocalipse termina bem?
+Deus: Termina Comigo. É a melhor parte.
+Elam (sorriso): Então eu posso ler até o fim?
+Deus: (risos) Pode. Quem voltou pra Mim não lê o Apocalipse com medo. Lê contando os dias.
+Deus: O fim não é uma coisa, filho. O fim sou Eu. Eu sou o Alfa e o Ômega, o princípio e o fim. E o fim que Eu trago é o começo de tudo novo.
+
+(Bíblia: Ap 6; Ap 5:5–9; 2Pe 3:9; Ez 33:11; Jo 10:28; Ap 19:7–9; Ap 21:3–5; Ap 22:1–2; Ap 22:13, 20–21; 1Tm 2:4; Ap 3:20; 1Ts 4:16–17; 1Co 15:52)
+(412 palavras)
