@@ -212,6 +212,17 @@ Object.assign(FIGURINOS, {
   centuriaoElam: { arred: 1.5, adulto: true, pele: "clara", semente: 363, cabelo: { estilo: "careca" }, barba: [0x3a2618, 0x4a3020], roupa: { tunica: true, tronco: 0xb02a2a, cinto: 0x5a3a20, sandalia: 0x6a4022 } },
   servoElam: { arred: 1.5, adulto: true, escala: 0.92, pele: "morena", semente: 364, cabelo: { estilo: "cacheado", cor: [0x1e1410] }, roupa: { tunica: true, tronco: 0xe8dcc0, cinto: 0x8a5a34, sandalia: 0x7a4a26 }, expr: { smile: 0.9 } },
   bebeElam: { arred: 1.7, escala: 0.46, pele: "clara", semente: 365, cabelo: { estilo: "careca" }, roupa: { tronco: 0xf2b88c, calca: 0xf2b88c, sapato: 0xf2b88c }, expr: { smile: 0.3, fechados: 1 } },
+  // (29/dez) Elam 20 "I'm scared of Revelation": o SALVA-VIDAS da praia, o menino nadando longe, Noé e a família, o pai esperando em casa
+  salvaVidas: { arred: 1.5, adulto: true, pele: "morena", semente: 401, cabelo: { estilo: "curto", cor: [0x2a1d16, 0x3a2618] }, roupa: { tronco: 0xe0302a, mangaCurta: true, calca: 0xf2c230, shorts: true, sapato: 0xc89a6a }, expr: { smile: 0.3 } },
+  nadadorElam: { arred: 1.5, escala: 0.95, pele: "clara", semente: 402, cabelo: { estilo: "curto", cor: [0x8a5a30, 0x9a6a3a] }, roupa: { tronco: 0xf2b88c, calca: 0x2f8ad8, shorts: true, sapato: 0xf2b88c }, expr: { smile: 0.2 } },
+  banhista1: { arred: 1.5, adulto: true, pele: "clara", semente: 403, cabelo: { estilo: "rabo", cor: [0xc8934a, 0xb5823a] }, roupa: { tronco: 0x3fc0b0, mangaCurta: true, calca: 0x3fc0b0, shorts: true, sapato: 0xf2b88c } },
+  banhista2: { arred: 1.5, adulto: true, pele: "escura", semente: 404, cabelo: { estilo: "cacheado", cor: [0x1e1410] }, roupa: { tronco: 0x5a4a8a, mangaCurta: true, calca: 0xe8a04a, shorts: true, sapato: 0x6a4a3a } },
+  noeElam: { arred: 1.5, adulto: true, pele: "media", semente: 405, cabelo: { estilo: "volumoso", cor: [0xd8d4cc, 0xc8c4bc] }, barba: [0xe0dcd4, 0xccc8c0], sobrancelha: 0xc0b8b0, roupa: { tunica: true, tronco: 0xc8a878, colete: 0x6a4a2a, cinto: 0x3e2a18, sandalia: 0x6a4a2a }, expr: { smile: 0.45 } },
+  esposaNoe: { arred: 1.5, adulto: true, pele: "media", semente: 406, cabelo: { estilo: "veu" }, veu: 0x8a6a9a, roupa: { tunica: true, tronco: 0xe0d0b0, colete: 0x7a5a8a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.5 } },
+  filhoNoe: { arred: 1.5, adulto: true, pele: "media", semente: 407, cabelo: { estilo: "cacheado", cor: [0x2a1d16] }, barba: [0x2a1d16], roupa: { tunica: true, tronco: 0x8a9a6a, cinto: 0x4a3420, sandalia: 0x6a4a2a } },
+  vizinhoRi: { arred: 1.5, adulto: true, pele: "media", semente: 408, cabelo: { estilo: "veu" }, veu: 0xb05a3a, barba: [0x3a2618], roupa: { tunica: true, tronco: 0xc87a4a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.8 } },
+  vizinhaRi: { arred: 1.5, adulto: true, pele: "media", semente: 409, cabelo: { estilo: "veu" }, veu: 0x4a8a7a, roupa: { tunica: true, tronco: 0xe8d8b0, colete: 0x3a7a6a, cinto: 0x5a3a20, sandalia: 0x7a4a26 }, expr: { smile: 0.8 } },
+  paiCasa: { arred: 1.5, adulto: true, pele: "clara", semente: 410, cabelo: { estilo: "curto", cor: [0xb8b4ac, 0xa8a49c] }, barba: [0xc8c4bc, 0xb8b4ac], roupa: { tronco: 0x8a5a3a, calca: 0x4a4a5a, sapato: 0x4a3020 }, expr: { smile: 0.55 } },
   filhoElam: { arred: 1.5, escala: 0.9, pele: "escura", semente: 307, cabelo: { estilo: "cacheado", cor: [0x1e1612, 0x2a1d16] }, roupa: { tronco: 0xd85a5a, calca: 0x3a4a7a, sapato: 0xffffff } },
 });
 

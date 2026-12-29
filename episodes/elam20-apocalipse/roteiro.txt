@@ -12,27 +12,59 @@ expressivo: sim
 expressao_inicial: preocupacao
 expressao_final: comovido
 cauda: 4
-# Elam 20 (29/dez/2026): medo do Apocalipse — roteiro PT v20 aprovado (instagram/roteiros-sofrimento-medo.md). Cenas a definir.
+# Elam 20 (29/dez/2026): medo do Apocalipse — roteiro PT v20 aprovado (instagram/roteiros-sofrimento-medo.md). Conversa na ilha; cenas encenadas nas falas de Deus.
 
+[cena: ilha-elam]
 Elam (medo): Dad, I'm scared of You.
+[cena2: elam20-biblia @what]
 Deus: Scared of Me… or of what you read?
+[cena: elam20-biblia]
+[cena2: elam20-visao @Fiery]
+[acao: estrelas @stars]
+[acao: mundo @world]
+[cena3: ilha-elam @And]
 Elam (preocupacao): Ah… Fiery horses, stars falling from the sky, the world ending… And You're the One who destroys everything.
+[cena: elam20-mal]
 Deus: I'm not coming to end the world, son. I'm coming to end the evil in it.
+[cena: ilha-elam]
 Elam (preocupacao): Okay, but why is this book so scary? It feels like it's yelling at me.
+[cena: elam20-praia-apito]
+[acao: apito @whistle]
 Deus: You know the lifeguard at the beach? When someone swims out too far, he blows his whistle really loud. Does he do it to scare them?
+[cena: ilha-elam]
 Elam (pensativo): No… he's trying to save them.
+[cena: elam20-biblia-manha]
+[cena2: elam20-praia-volta @It's]
 Deus: Revelation is My whistle. It's loud because I want everyone to hear that I'm coming. And My will is for everyone to get out of the water.
+[cena: ilha-elam]
 Elam (preocupacao): And what if someone doesn't want to listen?
+[cena: elam-porta]
 [versiculo: Revelation 3:20 | Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me. @door]
 Deus: I knock on everyone's door, but I never open it by Myself. Whoever never opens it… stays outside, not because I wanted it, but because they chose to.
+[cena: ilha-elam]
 Elam (medo): But what if I'm still here when You destroy everything?
+[cena: elam20-praia-toalha]
 Deus: Whoever has already swum back to Me doesn't get left behind, son. I'm coming to get you Myself. And until then, I keep you with Me.
+[cena: ilha-elam]
 Elam (preocupacao): But I still mess up, Dad. What if the door closes with me on the outside?
+[cena: elam20-arca-porta]
+[acao: fecha @Me.]
+[acao: dentro @Whoever]
 Deus: Remember Noah's ark? When the rain started, it wasn't Noah who shut the door. It was Me. Whoever was inside didn't have to hold the door. They just had to be inside.
+[cena: ilha-elam]
 Elam (curioso): And what about the ones left outside? Isn't that unfair?
+[cena: elam20-arca-obra]
+[acao: aberta @door]
+[acao: sete @seven]
 Deus: Noah spent years building that ark in front of everyone, warning them. The door was open the whole time. And even with the ark finished, I still waited seven more days before the first drop fell.
+[cena: ilha-elam]
 Elam (pensativo): So You're not just waiting to punish us?
+[cena: elam20-casa]
 Deus: A lot of people think that, but I'm not a God who wants to see you scared. I'm a Father who wants to see you home.
+[cena: ilha-elam]
 Elam (sorriso): So I can read Revelation without being scared?
+[cena: elam20-biblia-manha]
 Deus: You can. Those who are Mine don't read Revelation in fear. They read it counting the days.
+[cena: elam20-amanhecer]
+[cena2: ilha-elam @Because]
 Deus: For whoever gives their life to Me today, the end is only the beginning with Me. Because I am the Alpha and the Omega, the beginning and the end.
