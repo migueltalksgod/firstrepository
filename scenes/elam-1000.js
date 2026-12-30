@@ -12,7 +12,7 @@ export function sons(m, c) {
   if (!c) return [];
   const mil = m?.mil ?? c.inicio + 5;
   return [
-    { som: "rufar", t: mil - 3.0, vol: 0.55 },
+    { som: "rufar1", t: mil - 1.7, vol: 0.55 },
     { som: "confete", t: mil - 0.05, vol: 0.75 },
     { som: "festa", t: mil + 0.1, vol: 0.4, dur: 5 },
     { som: "passaro", t: c.inicio + 0.5, vol: 0.18 },
@@ -20,7 +20,7 @@ export function sons(m, c) {
 }
 export function expressoes(m, c) {
   const i = c?.inicio ?? 0, mil = m?.mil ?? i + 8, obg = m?.obrigado ?? mil + 8, tch = m?.tchau ?? obg + 6;
-  return [{ t: 0, expr: "sorriso" }, { t: mil - 3.0, expr: "surpresa" }, { t: mil, expr: "alegria" }, { t: mil + 3.4, expr: "sorriso" }, { t: obg, expr: "comovido" }, { t: tch, expr: "sorriso" }];
+  return [{ t: 0, expr: "sorriso" }, { t: mil - 1.7, expr: "surpresa" }, { t: mil, expr: "alegria" }, { t: mil + 3.4, expr: "sorriso" }, { t: obg, expr: "comovido" }, { t: tch, expr: "sorriso" }];
 }
 
 const EM_PE = [{ coxa: Math.PI / 2, joelho: -Math.PI / 2 }, { coxa: Math.PI / 2, joelho: -Math.PI / 2 }];
@@ -153,17 +153,21 @@ export function construir(THREE, kit) {
 
   let C0 = { inicio: 0, fim: 30 }, Mk = {};
   const marco = (n, d) => Mk[n] ?? d;
+  // DRONE: começa perto (na frente e um pouco acima da turma) e vai se afastando pra trás e subindo; no finzinho inclina pro céu
+  function droneCam(t, dr) { const u = Math.min(1, Math.max(0, (t - dr) / Math.max(1, C0.fim - dr))), b = sm(0, 0.8, u), s = sm(0.78, 1, u);
+    const pos = v3(0, 4.8 + 34 * b, 7.5 + 26 * b), alvo = v3(0, 2.2, 0).lerp(v3(0, pos.y + 18, pos.z - 60), s); return { pos, alvo, fov: 48 + 4 * b }; }
+  const olhaDrone = (t, dr, x, yCab, z) => { const c = droneCam(t, dr).pos; return -Math.min(1.0, Math.atan2(c.y - yCab, Math.max(0.5, c.z - z))); };
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) Mk = { ...Mk, ...marcos };
     const mil = marco("mil", C0.inicio + 5.5), obg = marco("obrigado", mil + 7), tch = marco("tchau", obg + 6), dr = marco("drone", tch + 1.6);
-    const tens = sm(mil - 3.0, mil - 0.3, t) * (t < mil ? 1 : 0);                 // tensão (a tela treme)
+    const tens = sm(mil - 1.7, mil - 0.25, t) * (t < mil ? 1 : 0);                 // tensão (a tela treme)
     const pul = t >= mil ? Math.max(0, 1 - Math.max(0, t - mil - 3.0) / 0.8) : 0;    // pulando (~3 s)
     const acena = sm(tch - 0.2, tch + 0.3, t);
     andarNuvens(nv, t, 0.25);
     { const sc = root.parent; if (sc && sc.fog) { const kd = sm(dr + 0.8, dr + 3.0, t); sc.fog.density = 0.004 * (1 - kd); } }   // no drone a névoa some: céu azul ps.atualizar(t); bb.atualizar(t); balanco.rotation.x = 0.18 * Math.sin(t * 1.3);
     // contagem
-    const n = t < mil - 3.6 ? 998 : t < mil ? 999 : 1000;
-    const k = t < mil - 3.6 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 3.0, mil - 0.05, t) : 1;
+    const n = t < mil - 2.4 ? 998 : t < mil ? 999 : 1000;
+    const k = t < mil - 2.4 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 1.7, mil - 0.05, t) : 1;
     pain.desenhar(n, k, t >= mil);
     pain.m.visible = !(t > mil + 4.2 && t < tch - 0.25);
     pain.m.scale.setScalar(1 + (t >= mil ? 0.12 * Math.max(0, 1 - (t - mil) / 0.5) : 0) + 0.02 * tens * Math.sin(t * 40));
@@ -185,7 +189,7 @@ export function construir(THREE, kit) {
     turma.forEach(({ c, x, z, f, adulto }, i) => {
       const tremo = tens * 0.05; const jy = pul * Math.abs(Math.sin(t * 6.2 + f)) * (adulto ? 0.55 : 0.75);
       c.root.position.set(x + tremo * Math.sin(t * 43 + i), jy, z + tremo * Math.cos(t * 39 + i));
-      const olhaPainel = t > mil - 3.4 && t < mil + 0.6;
+      const olhaPainel = t > mil - 2.0 && t < mil + 0.6;
       const pitchCam = adulto ? 0.06 : -0.02;
       const braEq = { lx: -0.4, lz: 0.95, le: 0.2, rx: -0.4, rz: -0.95, re: 0.2 };                            // braços abertos se equilibrando
       const braCima = { lx: -2.75, lz: 0.4 + 0.1 * Math.sin(t * 8 + f), le: 0.15, rx: -2.75, rz: -0.4 - 0.1 * Math.sin(t * 8 + f), re: 0.15 };
@@ -196,7 +200,7 @@ export function construir(THREE, kit) {
       if (tens > 0.05) bracos = braEq; else if (pul > 0.05) bracos = braCima; else if (acena > 0.5) bracos = braAcena;
       else if (t > mil && t < mil + 5.2) bracos = braPalma;
       c.pose(t, { lean: 0.02 * Math.sin(t * 1.3 + f) - 0.06 * pul, bracos,
-        cabeca: { yaw: olhaPainel ? 0.15 * Math.sin(f) : 0.06 * Math.sin(t * 0.7 + f), pitch: olhaPainel ? -0.55 : pitchCam + 0.03 * Math.sin(t * 0.9 + f) },
+        cabeca: { yaw: olhaPainel ? 0.15 * Math.sin(f) : t > dr ? -x * 0.02 : 0.06 * Math.sin(t * 0.7 + f), pitch: olhaPainel ? -0.55 : t > dr ? olhaDrone(t, dr, x, adulto ? 3.3 : 2.5, z) : pitchCam + 0.03 * Math.sin(t * 0.9 + f) },
         expr: { smile: tens > 0.05 ? 0.1 : 0.85, surpresa: tens * 0.8 + pul * 0.3, aberta: pul * 0.7 + tens * 0.3 } });
     });
     // Elam (no meio, olhando pra câmera)
@@ -207,11 +211,11 @@ export function construir(THREE, kit) {
     else if (pul > 0.05) bE = { lx: -2.75, lz: 0.4, le: 0.12, rx: -2.75, rz: -0.4, re: 0.12 };
     else if (acena > 0.5) bE = { lx: -0.15, lz: 0.12, le: 0.15, rx: -2.55, rz: -0.3 - 0.35 * Math.sin(t * 8), re: 0.15, soUm: 1 };
     else if (ob > 0.5) bE = undefined;                                                                                   // mão no peito: gesto do roteiro (el_coracao)
-    else if (t < mil - 3.0) bE = { lx: -0.3, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.9 };                               // mãos juntinhas, ansioso
-    const olhaPainelE = t > mil - 3.4 && t < mil + 0.4;
+    else if (t < mil - 1.7) bE = { lx: -0.3, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.9 };                               // mãos juntinhas, ansioso
+    const olhaPainelE = t > mil - 2.0 && t < mil + 0.4;
     return { miguel: { visivel: true, pos: v3(0.05 * tens * Math.sin(t * 41), 0.98 + jyE, 0.2), rot: [0, 0, 0],
       pose: bE ? { pernas: EM_PE, lean: 0.02 * Math.sin(t * 1.1) - 0.05 * pul, bracos: bE } : { pernas: EM_PE },
-      olhar: olhaPainelE ? { yaw: 0.0, pitch: -0.55 } : { yaw: 0.04 * Math.sin(t * 0.6), pitch: -0.06 } } };
+      olhar: olhaPainelE ? { yaw: 0.0, pitch: -0.55 } : t > dr ? { yaw: 0, pitch: olhaDrone(t, dr, 0, 2.8, 0.2) } : { yaw: 0.04 * Math.sin(t * 0.6), pitch: -0.06 } } };
   }
   atualizar(0);
 
@@ -221,9 +225,9 @@ export function construir(THREE, kit) {
     const treme = (t, a) => v3(Math.sin(t * 47) * a, Math.sin(t * 53 + 1) * a, 0);
     return [
       // 998… 999…: a turma de frente, a câmera chegando devagar
-      { inicio, fim: mil - 3.0, fn: (tt, u) => ({ pos: v3(0, 3.6, 17 - 2.5 * u), alvo: v3(0, 3.3, -0.5), fov: 50 }) },
+      { inicio, fim: mil - 1.7, fn: (tt, u) => ({ pos: v3(0, 3.6, 17 - 2.5 * u), alvo: v3(0, 3.3, -0.5), fov: 50 }) },
       // tensão: todos + o painel, a tela tremendo cada vez mais
-      { inicio: mil - 3.0, fim: mil, fn: (tt, u) => { const a = 0.04 + 0.16 * u; return { pos: v3(0, 3.4, 13.5 - 1.5 * u).add(treme(tt, a)), alvo: v3(0, 4.2, -0.8).add(treme(tt + 0.3, a * 0.6)), fov: 50 }; } },
+      { inicio: mil - 1.7, fim: mil, fn: (tt, u) => { const a = 0.04 + 0.16 * u; return { pos: v3(0, 3.4, 13.5 - 1.5 * u).add(treme(tt, a)), alvo: v3(0, 4.2, -0.8).add(treme(tt + 0.3, a * 0.6)), fov: 50 }; } },
       // 1.000!: confete e todo mundo pulando
       { inicio: mil, fim: mil + 4.2, fn: (tt, u) => ({ pos: v3(0, 3.0 + 0.6 * u, 16 - 2 * u), alvo: v3(0, 3.6, 0), fov: 52 }) },
       // "We just hit…": o Elam mais perto, com a turma em volta
@@ -233,8 +237,7 @@ export function construir(THREE, kit) {
       // "See you…": todos acenando
       { inicio: tch - 0.2, fim: dr, fn: (tt, u) => ({ pos: v3(0, 3.6, 15 - 1.5 * u), alvo: v3(0, 3.2, -0.5), fov: 50 }) },
       // DRONE: de cima, e sobe rápido até o céu de dia
-      { inicio: dr, fim, fn: (tt, u) => { const a = sm(0, 0.3, u), b = sm(0.25, 0.85, u);
-        return { pos: v3(0, 14 + 22 * a + 30 * b, 4 + 6 * b), alvo: v3(0, 72 * b, -0.1 - 90 * b), fov: 50 + 6 * b }; } },
+      { inicio: dr, fim, fn: (tt) => droneCam(tt, dr) },
     ];
   }
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xdbe8f4, densidade: 0.004 },
