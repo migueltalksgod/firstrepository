@@ -57,3 +57,39 @@ Deus: Muita gente acha que Eu só apareço quando as coisas dão certo. Mas Eu e
 Deus: O resultado diz como foi o seu dia, filho. Eu digo quem você é. E nada do que você faz comigo se perde.
 
 ~250 palavras, ~1:50. Cenas: Elam no quarto (prova, mochila do treino) + Lucas 5 (barco vazio, Jesus entra, rede rasgando, dois barcos cheios) + José (vendido, prisão com luz, copeiro indo embora, palácio).
+
+---
+## v3 (30/dez) — pergunta escondida "o Senhor tá bravo comigo?" + Jó (quem dizia "é castigo" eram os amigos)
+
+Pesquisa da dor: perguntas escondidas = "o Senhor me odeia/tá bravo?", "tô sendo castigado?", "esqueceu de mim?", "vai acabar?".
+Espera ouvir: não te odeio / não é castigo / não esqueci / não é o fim. Afasta: "você pecou", "outros sofrem mais", "aprenda a lição".
+Ideias das fontes usadas: "sofrimento não é castigo / nem todo problema é castigo" (Billy Graham, Core Christianity, Psalm Wisdom);
+"o silêncio de Deus não é ausência" (Crosswalk); o perto de quem tem o coração quebrado (Sl 34:18).
+
+Lugar do Elam: o quarto dele à noite, no fim de um dia ruim (prova com nota baixa na mesa, chuteira jogada, a coleira e o pote de ração do Max vazio perto da porta).
+Cenas bíblicas: Jó sentado nas cinzas; os amigos apontando; a tempestade de onde Deus fala; Jó com a família de novo e os rebanhos.
+
+Gancho na tela: O Senhor tá *bravo* comigo? (Are You *mad* at me?)
+
+Elam (preocupacao): Pai, o Senhor tá bravo comigo?
+Deus: Bravo com você? Por que você acha isso?
+Elam (tristeza): Porque tá dando tudo errado. Primeiro a nota, depois o time… hoje até o Max fugiu. Parece que o Senhor não gosta de mim.
+Deus: Eu não tô bravo com você, filho. Eu tô do seu lado desde que esse dia ruim começou.
+Elam (preocupacao): Então por que tá acontecendo tanta coisa? Eu tô sendo castigado?
+Deus: Sabe quem disse isso pra um homem que tava sofrendo muito? Não fui Eu. Foram os amigos dele.   [Jó 4:7–8; 8:4–6]
+Elam (curioso): Que homem?
+Deus: Jó. Ele perdeu quase tudo de uma vez. Os amigos sentaram do lado dele e disseram: você deve ter feito alguma coisa errada.   [Jó 1:13–19; 2:13; 4:7–8]
+Elam (curioso): E era verdade?
+Deus: Não. No final, Eu disse pra eles: vocês não falaram de Mim o que é certo. Nem todo problema é castigo, filho. E quem te diz isso sem Me ouvir tá falando por conta própria.   [Jó 42:7]
+Elam (pensativo): Mas o Senhor explicou pro Jó por que aconteceu tudo aquilo?
+Deus: Não expliquei tudo. Mas Eu falei com ele do meio da tempestade, pessoalmente. Ele não recebeu uma explicação. Ele recebeu a Mim.   [Jó 38:1; 42:5]
+Elam (curioso): E depois?
+Deus: Depois, Eu abençoei o final da vida dele mais do que o começo.   [Jó 42:12]
+Elam (preocupacao): E o meu dia ruim… vai acabar?
+Deus: Vai. E Eu não vou embora quando ele acabar. Nem antes. Eu não te vejo como o menino que dá tudo errado. Eu te vejo como Meu filho num dia difícil.
+(sugestão de som, você decide: arranhado na porta)
+Elam (surpresa): Pai… o Max! Ele voltou!
+Deus: (risos) Nem todo dia termina do jeito que começou.
+Deus: Problema não é sinal de que Eu te larguei, filho. É onde Eu fico mais perto.   [Sl 34:18]
+
+~250 palavras, ~1:50.
