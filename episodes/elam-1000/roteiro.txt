@@ -14,7 +14,7 @@ cauda: 3.5
 # Story dos 1.000 seguidores (30/dez/2026): quintal da casa do Elam de dia, todos os personagens, contagem com tensão, confete, drone até o céu de dia
 
 Elam (curioso): Nine hundred ninety-eight… nine hundred ninety-nine…
-[pausa: 0.9]
+[pausa: 0.6]
 [acao: mil @ONE]
 Elam (alegria): ONE THOUSAND!
 Elam (sorriso): We just hit one thousand followers on Elam & God. That's a thousand people who paused their day to talk to God.

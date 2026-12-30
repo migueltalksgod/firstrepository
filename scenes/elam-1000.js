@@ -167,8 +167,8 @@ export function construir(THREE, kit) {
     andarNuvens(nv, t, 0.25);
     { const sc = root.parent; if (sc && sc.fog) { const kd = sm(dr + 0.8, dr + 3.0, t); sc.fog.density = 0.004 * (1 - kd); } }   // no drone a névoa some: céu azul ps.atualizar(t); bb.atualizar(t); balanco.rotation.x = 0.18 * Math.sin(t * 1.3);
     // contagem
-    const n = t < mil - 2.4 ? 998 : t < mil ? 999 : 1000;
-    const k = t < mil - 2.4 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 1.7, mil - 0.05, t) : 1;
+    const n = t < mil - 2.9 ? 998 : t < mil ? 999 : 1000;
+    const k = t < mil - 2.9 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 1.7, mil - 0.05, t) : 1;
     pain.desenhar(n, k, t >= mil);
     pain.m.visible = !(t > mil + 4.2 && t < tch - 0.25);
     pain.m.scale.setScalar(1 + (t >= mil ? 0.12 * Math.max(0, 1 - (t - mil) / 0.5) : 0) + 0.02 * tens * Math.sin(t * 40));
