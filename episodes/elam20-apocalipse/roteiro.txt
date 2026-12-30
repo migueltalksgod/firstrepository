@@ -12,7 +12,6 @@ expressivo: sim
 expressao_inicial: preocupacao
 expressao_final: comovido
 cauda: 4
-cabeca_fixa: sim
 transicao_unica: sim
 # Elam 20 (29/dez/2026): medo do Apocalipse — roteiro PT v20 aprovado (instagram/roteiros-sofrimento-medo.md). Conversa na ilha; cenas encenadas nas falas de Deus.
 
@@ -60,10 +59,12 @@ Elam (curioso): And what about the ones left outside? Isn't that unfair?
 [acao: sete @seven]
 Deus: Noah spent years building that ark in front of everyone, warning them. The door was open the whole time. And even with the ark finished, I still waited seven more days before the first drop fell.
 [cena: ilha-elam]
+[olhar: deus]
 Elam (pensativo): So You're not just waiting to punish us?
 [cena: elam20-casa]
 Deus: A lot of people think that, but I'm not a God who wants to see you scared. I'm a Father who wants to see you home.
 [cena: ilha-elam]
+[olhar: deus]
 Elam (sorriso): So I can read Revelation without being scared?
 [cena: elam20-biblia-manha]
 Deus: You can. Those who are Mine don't read Revelation in fear. They read it counting the days.
