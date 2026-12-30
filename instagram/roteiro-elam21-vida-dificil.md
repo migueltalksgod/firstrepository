@@ -328,3 +328,38 @@ Deus: [OPÇÕES p/ melhorar "Quem chama todo problema de castigo…"]
    B) Nem toda dor é castigo. Às vezes é o lugar exato onde Jesus vai parar.
    C) Problema nem sempre é castigo, filho. Às vezes é onde a Minha obra vai aparecer.   [Jo 9:3]
    ✅ ESCOLHIDA (30/dez): A) "Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer."
+
+---
+## v11 (30/dez) — texto inteiro com os 3 ajustes da pesquisa (cansaço; Jonas achou que Deus o esqueceu, Jn 2:4; "Eu ouvi cada vez que você perguntou")
+
+Gancho na tela: Por que minha vida é tão *difícil*? (Why is my life so *hard*?)
+
+Elam (preocupacao): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam (tristeza): Ah… primeiro a nota, depois o time… hoje até o Max fugiu. Tá tudo dando errado. E eu tô cansado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam (preocupacao): Então por que tudo dá errado comigo? Parece até que eu nasci pra isso… é castigo por algum erro meu?
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta pra Jesus, sobre um homem que tinha nascido cego: quem pecou pra ele nascer assim?   [Jo 9:1–2]
+Elam (curioso): E o que Jesus respondeu?
+Deus: Nem ele, nem os pais dele. Não era castigo.   [Jo 9:3]
+Elam (pensativo): Então por que ele nasceu assim?
+Deus: Jesus disse: pra que as obras de Deus aparecessem na vida dele. E naquele mesmo dia, Jesus parou, passou barro nos olhos dele e mandou ele se lavar. Ele voltou enxergando.   [Jo 9:3, 6–7]
+Elam (preocupacao): Mas ele passou a vida inteira no escuro…
+Deus: Passou. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:35–38]
+Deus: Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.   [Jo 9:3]
+Elam (vergonha): Mas… e se no meu caso a culpa for minha?
+Deus: Aí Eu te conto de outro homem. Jonas. Ele fugiu de Mim de propósito, pegou um barco pro lado contrário… e Eu mandei uma tempestade. Ele acabou jogado no mar.   [Jn 1:3–4, 15]
+Elam (preocupacao): E ele afundou?
+Deus: Não. Eu já tinha preparado um peixe enorme pra engolir ele. O peixe não veio pra acabar com o Jonas. Veio pra segurar ele vivo.   [Jn 1:17]
+   (cena: tempestade, Jonas no mar, o peixe engole; corte: o ELAM sentado dentro do peixe, no escuro, com um fio de luz)
+Elam (tristeza): Deve ter sido o pior lugar do mundo.
+Deus: Escuro, sozinho, longe de tudo. E foi a escolha dele que levou ele até lá. Lá no fundo, ele achou que Eu tinha esquecido dele. Mas ele orou… e Eu ouvi.   [Jn 1:12; 2:2, 4]
+Deus: Quando a culpa é sua, Eu posso até mandar a tempestade pra te trazer de volta. Mas Eu sempre mando o peixe também. Não foge de Mim, filho. Corre pra Mim.   [Jn 1:4, 17; Hb 12:6, 10–11]
+Elam (pensativo): Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E sabe o que você acabou de fazer? O mesmo que o Jonas: em vez de fugir, veio falar comigo.
+Deus: Aí Eu falei com o peixe… e ele deixou o Jonas na praia. O peixe não foi o fim do Jonas. Foi o caminho de volta.   [Jn 2:10]
+   (cena: o peixe abre a boca, a luz entra, o Elam sai andando pra praia ao amanhecer)
+Deus: Você achou que Eu não tava vendo. Eu tava. E Eu ouvi cada vez que você perguntou por quê.   [Sl 34:15, 18; Jn 2:2]
+Deus: O dia ruim não é o fim da sua história, filho. Muitas vezes, é onde você Me encontra de verdade.   [Jo 9:38; Jn 2:10]
+
+~390 palavras (~2:25).
