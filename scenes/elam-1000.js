@@ -33,8 +33,7 @@ export function expressoes(m, c) {
     { t: obg + 3.3, expr: "el_fechados_sorri", transicao: f }, // "…every video you sent"
     { t: tch, expr: "alegria", transicao: f },             // "See you…"
     { t: tch + 0.9, expr: "el_piscadinha", transicao: f }, // "…next video" (piscadinha)
-    { t: tch + 2.3, expr: "comovido", transicao: f },      // "grace of the Lord Jesus"
-    { t: dr, expr: "el_vitoria", transicao: f },           // drone: olhando pra cima, acenando
+    { t: tch + 2.0, expr: "alegria", transicao: 0.3 },     // depois da piscadinha: sorriso aberto até o fim (sem brilho rápido)
   ];
 }
 
