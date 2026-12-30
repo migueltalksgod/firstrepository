@@ -548,3 +548,33 @@ Elam: Então… eu tô dentro do peixe agora?
 Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, veio falar comigo.
 Deus: Eu vi a dívida. Vi a prova. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v18 (30/dez) — REFEITO do zero após pesquisa (modelo Elam 18/20): só Jó e Jonas + falas diretas. ~380 palavras (~2:35)
+Local: o QUARTO do Elam à noite (prova com nota vermelha na escrivaninha, camisa do time na cadeira, lancheira fechada). Cenas bíblicas: Jó (perdas, amigos sentados, Deus vindo na tempestade); Jonas (barco na tempestade, peixe, Elam dentro do peixe, praia, Deus chamando de novo).
+Gancho na tela: Por que minha vida é tão *difícil*?
+
+Elam (voz cansada): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Ah… primeiro a nota, depois o time… e no almoço ninguém quis sentar comigo. Tá tudo dando errado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam: Então por que tudo dá errado comigo? É castigo?
+Deus: Teve um homem chamado Jó que perdeu quase tudo num dia só. E os amigos dele disseram exatamente isso: é castigo, você fez alguma coisa.   [Jó 1:13–19; 4:7–8]
+Elam: E era?
+Deus: Não. Antes de tudo começar, Eu olhava pra ele e dizia: não tem ninguém como ele na terra. Ele não tava sendo castigado. Ele tava sendo amado.   [Jó 1:8; 42:7]
+Elam: Mas se o Senhor amava tanto ele… por que deixou?
+Deus: O inimigo teve que Me pedir. E Eu coloquei o limite: até aqui, e não mais. Nada tocou no Jó sem passar pelas Minhas mãos primeiro.   [Jó 1:12; 2:6]
+Elam: E o Senhor explicou pra ele o porquê?
+Deus: Não. Eu fiz uma coisa melhor: Eu fui até ele. E no fim ele disse: antes eu só tinha ouvido falar de Ti… agora os meus olhos Te veem.   [Jó 38:1; 42:5]
+Deus (direta): Uma explicação não te segura no dia ruim, filho. Eu seguro.   [Is 41:10]
+Elam: E se no meu caso a culpa for minha?
+Deus: Aí você lembra do Jonas. Ele fugiu de Mim de propósito, Eu mandei uma tempestade… e ele foi parar no fundo do mar.   [Jn 1:3–4, 15]
+Elam: E aí?
+Deus: Eu já tinha preparado um peixe pra segurar ele vivo. E lá dentro, no escuro, ele disse: fui lançado pra longe dos Teus olhos… mas eu vou olhar pra Ti de novo.   [Jn 1:17; 2:4]
+Elam: E o Senhor ouviu?
+Deus: Ouvi. Falei com o peixe, e ele deixou o Jonas na praia. E sabe o que Eu fiz depois? Chamei ele de novo. Pela segunda vez.   [Jn 2:10; 3:1]
+Deus (direta): O seu erro não cancela o Meu chamado, filho. Nem quando a culpa é sua Eu desisto de você.   [Rm 11:29; 1Jo 1:9]
+Elam: Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, olhou pra Mim de novo.
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
