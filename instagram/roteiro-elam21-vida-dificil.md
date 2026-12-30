@@ -770,3 +770,32 @@ Elam (comovido): Mesmo num dia como hoje?
 Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
 Deus: Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado. Nas duas vezes.   [Sl 34:18; Hb 13:5]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v26 (30/dez) — refeito após nova pesquisa: sem 'tô cansado'; 'ganhou Jesus' no cego; Jonas = vontade de fugir até de Deus (Jn 1:3–4; Sl 139:7–10); propósito (Jr 1:5; Sl 139:16; Jn 4:11; Jo 9 contado até hoje; Ef 2:10)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus… o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam (tristeza): Primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Tudo tá dando errado.
+Deus: Eu vi cada parte desse dia, filho. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Então por que tá tão difícil?
+Deus: Eu nunca prometi uma vida fácil, filho. Jesus disse: no mundo vocês vão ter aflições. Mas tenham bom ânimo: Eu venci o mundo. Eu não prometi um caminho sem tempestade. Prometi que você nunca ia atravessar sozinho.   [Jo 16:33; Is 43:2]  (tela: John 16:33 (KJV))
+Elam (medo): Mas e se for castigo? Se eu fiz alguma coisa errada?
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta, olhando pra um homem que nasceu cego: quem pecou, ele ou os pais?   [Jo 9:1–2]
+Elam (curioso): E quem foi?
+Deus: Ninguém. Não era castigo, filho. Era pra obra de Deus aparecer na vida dele. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:3, 6–7, 35–38]
+Elam (vergonha): Mas hoje eu nem quis orar… deu vontade de sumir de tudo. Até do Senhor.
+Deus: O Jonas também fugiu de Mim. Pegou um barco pro outro lado do mundo. Eu mandei uma tempestade pra trazer ele de volta… e ele foi parar no fundo do mar.   [Jn 1:3–4, 15]
+Elam (medo): E o Senhor deixou ele lá?
+Deus: Não. Eu já tinha preparado um peixe enorme pra segurar ele vivo. E lá do fundo ele orou: fui lançado pra longe dos Teus olhos… mas eu vou olhar pra Ti de novo. E Eu ouvi.   [Jn 1:17; 2:1–2, 4]
+Deus (direta): Você pode fugir de Mim, filho. Mas Eu não fujo de você. Até no fundo do mar, Eu chego primeiro.   [Sl 139:7–10]
+Elam (tristeza): Mas às vezes eu penso… pra que eu nasci?
+Deus: Antes de você nascer, Eu já te conhecia. Eu escrevi cada um dos seus dias no Meu livro antes de existir um só deles.   [Jr 1:5; Sl 139:16]
+Elam (dúvida): Até os dias ruins?
+Deus: Até os dias ruins. Sabe por que Eu fui buscar o Jonas lá no fundo? Do outro lado do mar tinha uma cidade inteira esperando por ele. Mais de cento e vinte mil pessoas.   [Jn 2:10; 3:1–2; 4:11]
+Deus: E aquele homem que nasceu cego? A história dele é contada até hoje… inclusive pra você, agora.   [Jo 9:25; 20:31]
+Deus (direta): Você não nasceu por acaso, filho. Você é uma resposta que Eu preparei pra alguém.   [Ef 2:10]
+Elam (comovido): Mesmo num dia como hoje?
+Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
+Deus: Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado. Nas duas vezes.   [Sl 34:18; Hb 13:5]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
