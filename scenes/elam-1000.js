@@ -13,14 +13,29 @@ export function sons(m, c) {
   const mil = m?.mil ?? c.inicio + 5;
   return [
     { som: "rufar1", t: mil - 1.7, vol: 0.55 },
-    { som: "linguasogra", t: mil - 0.05, vol: 0.45 },
-    { som: "festa", t: mil + 0.1, vol: 0.3, dur: 6 },
+    { som: "linguasogra2", t: mil - 0.05, vol: 0.45, dur: 2.6 },
+    { som: "festa2", t: mil + 0.1, vol: 0.3, dur: 3.2 },
     { som: "passaro", t: c.inicio + 0.5, vol: 0.18 },
   ];
 }
 export function expressoes(m, c) {
   const i = c?.inicio ?? 0, mil = m?.mil ?? i + 8, obg = m?.obrigado ?? mil + 8, tch = m?.tchau ?? obg + 6;
-  return [{ t: 0, expr: "sorriso" }, { t: mil - 1.0, expr: "surpresa" }, { t: mil, expr: "alegria" }, { t: mil + 3.4, expr: "sorriso" }, { t: obg, expr: "comovido" }, { t: tch, expr: "sorriso" }];
+  const dr = m?.drone ?? tch + 2.6, f = 0.15;   // modo expressivo: troca rápida, uma expressão por frase
+  return [
+    { t: 0, expr: "el_pedindo", transicao: f },            // 998…: ansioso, mãos juntinhas
+    { t: mil - 2.9, expr: "surpresa", transicao: f },      // 999!
+    { t: mil - 1.0, expr: "admirado", transicao: f },      // tremor: quase lá
+    { t: mil, expr: "el_vitoria", transicao: f },          // ONE THOUSAND!
+    { t: mil + 1.5, expr: "risada", transicao: f },        // pulando
+    { t: obg - 7.6, expr: "alegria", transicao: f },       // "We just hit…"
+    { t: obg - 3.7, expr: "comovido", transicao: f },      // "a thousand people who paused…"
+    { t: obg, expr: "el_coracao", transicao: f },          // "Thank you…"
+    { t: obg + 3.3, expr: "el_fechados_sorri", transicao: f }, // "…every video you sent"
+    { t: tch, expr: "alegria", transicao: f },             // "See you…"
+    { t: tch + 0.9, expr: "el_piscadinha", transicao: f }, // "…next video" (piscadinha)
+    { t: tch + 2.3, expr: "comovido", transicao: f },      // "grace of the Lord Jesus"
+    { t: dr, expr: "el_vitoria", transicao: f },           // drone: olhando pra cima, acenando
+  ];
 }
 
 const EM_PE = [{ coxa: Math.PI / 2, joelho: -Math.PI / 2 }, { coxa: Math.PI / 2, joelho: -Math.PI / 2 }];
@@ -170,7 +185,7 @@ export function construir(THREE, kit) {
     const n = t < mil - 2.9 ? 998 : t < mil ? 999 : 1000;
     const k = t < mil - 2.9 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 1.7, mil - 0.05, t) : 1;
     pain.desenhar(n, k, t >= mil);
-    pain.m.visible = !(t > mil + 4.2 && t < tch - 0.25);
+    pain.m.visible = !(t > mil + 4.2 && t < tch - 0.25) && !(t > dr && t < dr + 2.0);   // no começo do drone ele ficaria cortado no topo
     pain.m.scale.setScalar(1 + (t >= mil ? 0.12 * Math.max(0, 1 - (t - mil) / 0.5) : 0) + 0.02 * tens * Math.sin(t * 40));
     pain.m.position.x = 0.05 * tens * Math.sin(t * 47);
     // canhões: tranco no estouro
