@@ -1,0 +1,26 @@
+titulo: 1,000 followers
+idioma: en
+cenario: elam-1000
+musica: assets/musica/cosmic-drift-loop.mp3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+olha_camera: sim
+expressivo: sim
+sem_costas: sim
+expressao_inicial: curioso
+expressao_final: alegria
+cauda: 3.5
+# Story dos 1.000 seguidores (30/dez/2026): quintal da casa do Elam de dia, todos os personagens, contagem com tensão, confete, drone até o céu de dia
+
+Elam (curioso): Nine hundred ninety-eight… nine hundred ninety-nine…
+[pausa: 2.8]
+[acao: mil @ONE]
+Elam (alegria): ONE THOUSAND!
+Elam (sorriso): We just hit one thousand followers on Elam & God. That's a thousand people who paused their day to talk to God.
+[acao: obrigado @Thank]
+[gesto: el_coracao]
+Elam (comovido): Thank you for every comment, every question, and every video you sent to someone who needed it.
+[acao: tchau @See]
+[acao: drone @grace]
+Elam (sorriso): See you in the next video… and may the grace of the Lord Jesus be with you all.

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[nervous excitement] [counting slowly] Nine hundred ninety-eight… [short pause] nine hundred ninety-nine…",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-1000/fala01.mp3",
+    "assinatura": "{\"texto\":\"[nervous excitement] [counting slowly] Nine hundred ninety-eight… [short pause] nine hundred ninety-nine…\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "miguel",
+    "texto": "[shouting with joy] ONE THOUSAND!",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-1000/fala02.mp3",
+    "assinatura": "{\"texto\":\"[shouting with joy] ONE THOUSAND!\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala03",
+    "personagem": "miguel",
+    "texto": "[excited] [happy] We just hit one thousand followers on Eelaam and God! That's a thousand people who paused their day to talk to God.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-1000/fala03.mp3",
+    "assinatura": "{\"texto\":\"[excited] [happy] We just hit one thousand followers on Eelaam and God! That's a thousand people who paused their day to talk to God.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala04",
+    "personagem": "miguel",
+    "texto": "[warmly] [grateful] Thank you for every comment, every question, and every video you sent to someone who needed it.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-1000/fala04.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [grateful] Thank you for every comment, every question, and every video you sent to someone who needed it.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala05",
+    "personagem": "miguel",
+    "texto": "[cheerful] See you in the next video… [short pause] [warmly] and may the grace of the Lord Jesus be with you all.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-1000/fala05.mp3",
+    "assinatura": "{\"texto\":\"[cheerful] See you in the next video… [short pause] [warmly] and may the grace of the Lord Jesus be with you all.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  }
+]

@@ -1,0 +1,1 @@
+{"texto":"[cheerful] See you in the next video… [short pause] [warmly] and may the grace of the Lord Jesus be with you all.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
