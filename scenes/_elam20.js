@@ -47,18 +47,24 @@ export function bibliaAberta(THREE, kit, modo = "noite") {
   // a Bíblia: capa de couro marrom-escuro, miolo e as duas páginas abertas, levemente curvas
   const B = new THREE.Group(); B.position.set(0, 0.06, 0); B.rotation.y = -0.12; root.add(B);
   B.add(em(rb(3.3, 0.08, 2.3, 0x4a2a1c, 0.04), 0, 0.04, 0));
-  const mE = new THREE.MeshStandardMaterial({ map: texPagina(THREE, "REVELATION", "6"), roughness: 0.92 });
+  const mE = new THREE.MeshStandardMaterial({ map: texPagina(THREE, null, null), roughness: 0.92 });
   const mD = new THREE.MeshStandardMaterial({ map: texPagina(THREE, null, null), roughness: 0.92 });
   const folha = (mat, sx) => { const g = new THREE.PlaneGeometry(1.55, 2.12, 20, 1); const p = g.attributes.position;
-    for (let i = 0; i < p.count; i++) { const x = p.getX(i), u = (x + 0.775) / 1.55, k = sx > 0 ? u : 1 - u; p.setZ(i, 0.14 * Math.sin(Math.PI * Math.min(1, k * 1.15)) * (1 - k * 0.5)); }
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), u = (x + 0.775) / 1.55, k = sx > 0 ? u : 1 - u; p.setZ(i, 0.0 * k); }
     g.computeVertexNormals(); const m = new THREE.Mesh(g, mat); m.rotation.x = -Math.PI / 2; m.position.set(sx * 0.79, 0.19, 0); m.receiveShadow = true; m.castShadow = true; return m; };
   B.add(folha(mE, -1)); B.add(folha(mD, 1));
   B.add(em(rb(1.56, 0.1, 2.1, 0xf2ead4, 0.02), -0.79, 0.11, 0)); B.add(em(rb(1.56, 0.1, 2.1, 0xf2ead4, 0.02), 0.79, 0.11, 0));
   B.add(em(rb(0.04, 0.02, 1.4, 0xa82a2a, 0.01), 0.15, 0.2, 0.9, 0, 0.3, 0));                                   // a fitinha vermelha marcando
   // a folha que vira (de virada lenta, no começo da cena)
-  const piv = new THREE.Group(); piv.position.set(0, 0.17, 0); B.add(piv);
-  const fv = new THREE.Mesh(new THREE.PlaneGeometry(1.55, 2.12), new THREE.MeshStandardMaterial({ map: texPagina(THREE, null, null), roughness: 0.92, side: THREE.DoubleSide }));
-  fv.rotation.x = -Math.PI / 2; fv.position.x = 0.78; piv.add(fv);
+  // (30/dez) a folha que vira: frente lisa de texto e VERSO com "REVELATION 6"; cai inteira POR CIMA da página da esquerda
+  // (páginas planas: nada fica cortado nem some no canto)
+  const piv = new THREE.Group(); piv.position.set(0, 0.215, 0); B.add(piv);
+  const fv = new THREE.Group(); fv.position.x = 0.78; piv.add(fv);
+  const fFrente = new THREE.Mesh(new THREE.PlaneGeometry(1.55, 2.12), new THREE.MeshStandardMaterial({ map: texPagina(THREE, null, null), roughness: 0.92 }));
+  fFrente.rotation.x = -Math.PI / 2; fFrente.position.y = 0.002; fv.add(fFrente);
+  const txV = texPagina(THREE, "REVELATION", "6"); txV.wrapS = THREE.RepeatWrapping; txV.wrapT = THREE.RepeatWrapping; txV.repeat.set(-1, -1);
+  const fVerso = new THREE.Mesh(new THREE.PlaneGeometry(1.55, 2.12), new THREE.MeshStandardMaterial({ map: txV, roughness: 0.92 }));
+  fVerso.rotation.x = Math.PI / 2; fVerso.position.y = -0.002; fv.add(fVerso);
   // o celular de lanterna ligada, deitado ao lado
   const cel = new THREE.Group(); cel.position.set(2.5, 0.08, 0.9); cel.rotation.y = 0.6; root.add(cel);
   cel.add(em(rb(0.55, 0.06, 1.05, 0x1e1e26, 0.06), 0, 0, 0)); cel.add(em(bola(0.05, 0.02, 0.05, 0xffffff, { emissive: 0xffffff, emissiveIntensity: noite ? 3 : 0.3 }), 0.14, -0.03, -0.38));
@@ -81,7 +87,8 @@ export function bibliaAberta(THREE, kit, modo = "noite") {
   function atualizar(t, { inicio } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     const tt = t - C0.inicio;
-    piv.visible = false;                                                                                         // (30/dez) sem virar página
+    piv.rotation.z = Math.PI * S(kit.clamp01((tt - 0.3) / 1.4));                                                   // a folha vira devagar
+    fv.position.y = 0.12 * Math.sin(Math.PI * kit.clamp01((tt - 0.3) / 1.4));
     pts.forEach((p) => { const u = p.userData; p.position.set(u.x + Math.sin(t * 0.25 + u.s) * 0.3, u.y + Math.sin(t * 0.35 + u.s) * 0.2, u.z + Math.cos(t * 0.2 + u.s) * 0.3); });
     if (lanterna) lanterna.intensity = 16 + 1 * Math.sin(t * 7.3) * Math.sin(t * 2.1);
     return { miguel: { visivel: false } };
@@ -275,10 +282,7 @@ export function praiaSalva(THREE, kit, modo = "apito") {
     if (modo === "apito") {
       const tA = M.apito ?? C0.inicio + d * 0.45, ap = sm(kit, tA - 0.35, tA, t);
       // o menino bem longe, nadando pro fundo (e depois parado, olhando pra praia)
-      const vira = sm(kit, tA + 0.5, tA + 1.6, t), zM = -14 - 2.5 * S(kit.clamp01(Math.min(tt, tA - C0.inicio + 0.4) / (d * 0.6)));
-      nada(menino, t, -3.0 + 0.4 * Math.sin(t * 0.3) * (1 - vira), zM, Math.PI + 0.2 - (Math.PI + 0.2) * vira, 0.7);
-      menino.root.rotation.x = 0.55 * (1 - vira); menino.root.position.y += 0.35 * vira;   // boiando em pé, olhando pra praia
-      if (vira > 0.6) menino.pose(t, { lean: 0.1, bracos: { lx: -0.6, lz: 0.3, le: 0.3, rx: -2.6, rz: -0.3 - 0.25 * Math.sin(t * 8), re: 0.2 }, cabeca: { yaw: 0, pitch: -0.15 }, expr: { smile: 0.5 } });
+      nada(menino, t, -3.0 + 0.4 * Math.sin(t * 0.3), -14 - 2.5 * S(kit.clamp01(tt / (d * 0.6))), Math.PI + 0.2, 0.7);
       // o salva-vidas na torre: de pé, apita com a mão e acena com a outra
       salva.root.position.set(4.2, 3.28, 13.2); salva.root.rotation.y = Math.PI + 0.35;
       const ac = Math.sin(t * 9) * ap;
@@ -314,8 +318,7 @@ export function praiaSalva(THREE, kit, modo = "apito") {
   const planos = (m, fim, inicio) => { C0 = { inicio, fim }; M = { ...(m || {}) }; const d = fim - inicio;
     if (modo === "apito") { const tA = M.apito ?? inicio + d * 0.45; return [
       { inicio, fim: tA - 0.25, fn: (tt, u) => ({ pos: v3(9.5 - 1.5 * u, 6.0, 26 - 2 * u), alvo: v3(-2.6, 0.6, -12), fov: 44 }) },                     // a praia e o menino lá longe
-      { inicio: tA - 0.25, fim: tA + 1.9, fn: (tt, u) => ({ pos: v3(-1.5 + 0.6 * u, 4.8, 2.5 + 1.0 * u), alvo: v3(4.0, 5.0, 13.2), fov: 42 }) },
-      { inicio: tA + 1.9, fim, fn: (tt, u) => ({ pos: v3(-1.6 - 0.3 * u, 1.5, -6.5 - 1.0 * u), alvo: v3(-3.0, 0.9, -16.4), fov: 40 }) } ]; }   // o menino ouve, vira pra praia e acena        // o salva-vidas apitando
+      { inicio: tA - 0.25, fim, fn: (tt, u) => ({ pos: v3(-1.5 + 0.6 * u, 4.8, 2.5 + 1.0 * u), alvo: v3(4.0, 5.0, 13.2), fov: 42 }) } ]; }        // o salva-vidas apitando
     if (modo === "volta") return [
       { inicio, fim, fn: (tt, u) => ({ pos: v3(-6 + 1.2 * u, 6.0, 24 - 2.5 * u), alvo: v3(-1, 0.6, -4 + 6 * u), fov: 46 }) } ];                        // todo mundo nadando de volta
     return [
