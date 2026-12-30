@@ -169,3 +169,40 @@ Deus: O dia ruim não é o fim da sua história, filho. Muitas vezes, é onde vo
 
 ~330 palavras (~2:05; dá pra cortar 1–2 frases se passar de 2 min).
 Cenas: Elam no quarto (prova, chuteira, coleira do Max) + Jó (cinzas, amigos apontando, Deus elogiando Jó no céu = luz, limite, Jó orando pelos amigos, família de novo) + Jonas (barco fugindo, mar/peixe, Jonas orando no fundo, praia) + Jó diante da tempestade.
+
+---
+## v6 (30/dez) — início ajustado pelo usuário + Elam na posição de Jonas (dentro do grande peixe, simbolizando o dia ruim)
+
+Gancho na tela: Por que minha vida é tão *difícil*? (Why is my life so *hard*?)
+
+Elam (preocupacao): Pai, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam (tristeza): Primeiro a nota, depois o time… hoje até o Max fugiu. Tá tudo dando errado.
+Deus: [OPÇÕES] A) Dia ruim não muda o que Eu sinto por você, filho. Eu não tô bravo. Eu tô aqui.
+              B) Eu não fico bravo com você porque o seu dia pesou, filho. Nem o pior dia diminui o Meu amor por você.
+              C) Seu dia pode ter dado errado. O Meu amor por você, não. Eu não tô bravo, filho.
+Elam (preocupacao): Então por que tudo de errado acontece comigo? É castigo? Eu fiz algo errado?
+Deus: Sabe quem disse isso pra um homem que tava sofrendo muito?
+Deus: Não fui Eu. Foram os amigos dele.   [Jó 4:7–8]
+Elam (curioso): Que homem?
+Deus: Jó.
+Deus: Ele perdeu quase tudo de uma vez. Os amigos sentaram do lado dele e disseram: você deve ter feito alguma coisa errada.   [Jó 1–2]
+Elam (curioso): E era verdade?
+Deus: Não. Antes de tudo começar, Eu falava dele: não tem ninguém na terra como ele. Não era castigo.   [Jó 1:8; 2:3]
+Elam (surpresa): Então por que o Senhor deixou acontecer?
+Deus: Tinha um propósito que o Jó não via. E mesmo assim Eu coloquei um limite: até aqui, e não mais. Eu cuido de você muito mais do que você vê.   [Jó 1:12; 2:6; 1Co 10:13]
+Elam (vergonha): Mas… e se dessa vez a culpa for minha?
+Deus: Um homem chamado Jonas fugiu de Mim de propósito. Pegou um barco pro outro lado… e foi parar dentro de um peixe enorme, no fundo do mar.   [Jn 1:3, 15–17]
+   (cena: a história de Jonas; no fim da fala o PEIXE engole… e o corte mostra o ELAM sentado dentro do peixe, escuro, com um fio de luz)
+Elam (tristeza): Deve ter sido o pior dia da vida dele.
+Deus: Foi. Escuro, sozinho, longe de tudo. Parecido com o que você tá sentindo hoje.   [Jn 2:3–6]
+Elam (curioso): E o que ele fez?
+Deus: Parou de fugir e orou. Lá do fundo. E Eu ouvi.   [Jn 2:1–2]
+Deus: No dia ruim, não foge de Mim, filho. Corre pra Mim. Mesmo quando a culpa é sua.
+Elam (pensativo): Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E sabe o que você acabou de fazer? O mesmo que o Jonas: em vez de fugir, veio falar comigo.
+Deus: E o peixe não foi o fim do Jonas. Foi o caminho de volta.   [Jn 2:10]
+   (cena: o peixe abre a boca, a luz entra, o Elam sai andando pra praia ao amanhecer)
+Deus: O dia ruim não é o fim da sua história, filho. Muitas vezes, é onde você Me encontra de verdade.   [Jó 42:5; Sl 34:18]
+
+~300 palavras (~2:00).
