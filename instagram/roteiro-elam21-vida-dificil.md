@@ -318,3 +318,12 @@ Deus: Aí Eu falei com o peixe… e ele deixou o Jonas na praia. O peixe não fo
 Deus: O dia ruim não é o fim da sua história, filho. Muitas vezes, é onde você Me encontra de verdade.   [Jo 9:38; Sl 34:18]
 
 ~360 palavras (~2:20).
+
+---
+## v10 (30/dez) — ajustes do usuário no trecho do cego
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta pra Jesus, sobre um homem que tinha nascido cego: quem pecou pra ele nascer assim?   [Jo 9:1–2]  (ajuste bíblico: a pergunta foi feita a Jesus, não ao homem)
+Deus: Passou. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:35–38]  (do usuário)
+Deus: [OPÇÕES p/ melhorar "Quem chama todo problema de castigo…"]
+   A) Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+   B) Nem toda dor é castigo. Às vezes é o lugar exato onde Jesus vai parar.
+   C) Problema nem sempre é castigo, filho. Às vezes é onde a Minha obra vai aparecer.   [Jo 9:3]

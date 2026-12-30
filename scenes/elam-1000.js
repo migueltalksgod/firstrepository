@@ -188,7 +188,8 @@ export function construir(THREE, kit) {
     conf.instanceMatrix.needsUpdate = true; if (conf.instanceColor) conf.instanceColor.needsUpdate = true;
     // turma
     turma.forEach(({ c, x, z, f, adulto }, i) => {
-      const tremo = tens * 0.05; const jy = festa * Math.abs(Math.sin(t * 5.6 + f)) * (adulto ? 0.5 : 0.7);
+      const tremo = tens * 0.05, anima = t < mil && tens < 0.05 ? 1 : 0;
+      const jy = festa * Math.abs(Math.sin(t * 5.6 + f)) * (adulto ? 0.5 : 0.7) + anima * Math.abs(Math.sin(t * (6.5 + 0.9 * (i % 3)) + f * 2.3)) * (adulto ? 0.06 : 0.1);
       c.root.position.set(x + tremo * Math.sin(t * 43 + i), jy, z + tremo * Math.cos(t * 39 + i));
       const olhaPainel = t < mil + 0.6;
       const pitchCam = adulto ? 0.06 : -0.02;
@@ -198,20 +199,23 @@ export function construir(THREE, kit) {
       const braPalma = { lx: -1.25, lz: 0.25 + 0.2 * Math.max(0, Math.sin(t * 9 + f)), le: 0.9, rx: -1.25, rz: -0.25 - 0.2 * Math.max(0, Math.sin(t * 9 + f)), re: 0.9 };
       const braNeutro = { lx: -0.2, lz: 0.14, le: 0.25, rx: -0.2, rz: -0.14, re: 0.25 };
       let bracos = braNeutro;
-      if (tens > 0.05) bracos = braEq; else if (acena > 0.5) bracos = braAcena; else if (festa) bracos = braCima;
+      const sac = 0.12 * Math.sin(t * (9 + i) + f);                                                        // punhos sacudindo de empolgação
+      const braTorce = { lx: -1.05 + sac, lz: 0.32, le: 1.55, rx: -1.05 - sac, rz: -0.32, re: 1.55 };
+      if (tens > 0.05) bracos = braEq; else if (acena > 0.5) bracos = braAcena; else if (festa) bracos = braCima; else if (anima) bracos = braTorce;
       c.pose(t, { lean: 0.02 * Math.sin(t * 1.3 + f) - 0.05 * festa, bracos,
         cabeca: { yaw: olhaPainel ? 0.15 * Math.sin(f) : t > dr ? -x * 0.02 : 0.06 * Math.sin(t * 0.7 + f), pitch: olhaPainel ? -0.85 : t > dr ? olhaDrone(t, dr, x, adulto ? 3.3 : 2.5, z) : pitchCam + 0.03 * Math.sin(t * 0.9 + f) },
         expr: { smile: tens > 0.05 ? 0.1 : 0.9, surpresa: tens * 0.8, aberta: tens * 0.3 + (festa && t < mil + 1.2 ? 0.6 : 0), fechados: festa && t > mil + 1.2 && t < dr ? 1 : 0 } });
     });
     // Elam (no meio, olhando pra câmera)
-    const jyE = pul * Math.abs(Math.sin(t * 6.2 + 0.4)) * 0.8;
+    const animaE = t < mil && tens < 0.05 ? 1 : 0;
+    const jyE = pul * Math.abs(Math.sin(t * 6.2 + 0.4)) * 0.8 + animaE * Math.abs(Math.sin(t * 7.2 + 0.4)) * 0.09;
     const ob = sm(obg - 0.1, obg + 0.3, t) * (1 - sm(tch - 0.6, tch - 0.2, t));
     let bE = { lx: -0.15, lz: 0.12, le: 0.15, rx: -0.15, rz: -0.12, re: 0.15 };
     if (tens > 0.05) bE = { lx: -0.45, lz: 0.95, le: 0.15, rx: -0.45, rz: -0.95, re: 0.15 };
     else if (pul > 0.05) bE = { lx: -2.75, lz: 0.4, le: 0.12, rx: -2.75, rz: -0.4, re: 0.12 };
     else if (acena > 0.5) bE = { lx: -0.15, lz: 0.12, le: 0.15, rx: -2.55, rz: -0.3 - 0.35 * Math.sin(t * 8), re: 0.15, soUm: 1 };
     else if (ob > 0.5) bE = undefined;                                                                                   // mão no peito: gesto do roteiro (el_coracao)
-    else if (t < mil - 1.0) bE = { lx: -0.3, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.9 };                               // mãos juntinhas, ansioso
+    else if (t < mil - 1.0) { const sE = 0.12 * Math.sin(t * 9.5); bE = { lx: -1.05 + sE, lz: 0.32, le: 1.55, rx: -1.05 - sE, rz: -0.32, re: 1.55 }; }   // torcendo, punhos no peito                               // mãos juntinhas, ansioso
     const olhaPainelE = t < mil + 0.4;
     return { miguel: { visivel: true, pos: v3(0.05 * tens * Math.sin(t * 41), 0.98 + jyE, 0.2), rot: [0, 0, 0],
       pose: bE ? { pernas: EM_PE, lean: 0.02 * Math.sin(t * 1.1) - 0.05 * pul, bracos: bE } : { pernas: EM_PE },
