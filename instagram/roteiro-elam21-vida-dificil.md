@@ -496,3 +496,27 @@ Deus: E o peixe deixou o Jonas na praia. O lugar mais escuro da vida dele virou 
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a dívida. Vi o teste. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18; Mt 28:20]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
 ~520 palavras (~3:00).
+
+---
+## v16 (30/dez) — ENXUTO (~300 palavras, ~2:05), Deus mostrando mais quem Ele é; prova no lugar do time; sem "tô cansado" (só na voz)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (cansado, triste): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Tô devendo pro meu amigo, fui mal na prova de novo… e no almoço ninguém sentou comigo. Tá tudo dando errado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam: Então por que tudo dá errado comigo? É castigo por algum erro meu?
+Deus: Os discípulos de Jesus perguntaram a mesma coisa sobre um homem que nasceu cego: é castigo? Quem pecou? E Jesus disse: ninguém. E abriu os olhos dele.   [Jo 9:1–3, 6–7]
+Deus: Ele passou a vida inteira no escuro… e no dia em que saiu, não ganhou só os olhos. Ganhou Jesus.   [Jo 9:35–38]
+Deus: Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+Elam: Mas se o Senhor pode tudo… por que deixa acontecer?
+Deus: Sabe quando você pausa um filme na pior parte? Parece que o herói perdeu. Você tá vendo o seu dia pausado. Eu vejo o filme inteiro. E nada entra nele sem passar por Mim.   [1Co 13:12; Jó 1:12; Rm 8:28]
+Elam: Mas dói agora.
+Deus: Eu sei. Jesus sabia que ia trazer o amigo Dele de volta da morte… e mesmo assim chorou com quem chorava. Eu não olho a sua dor de longe. Eu choro junto.   [Jo 11:11, 33–35; Hb 4:15]
+Elam: E se a culpa for minha?
+Deus: Aí você tá igual ao Jonas. Ele fugiu de Mim, Eu mandei uma tempestade… e ele foi parar no fundo do mar, achando que Eu tinha esquecido dele.   [Jn 1:3–4, 15; 2:4]
+Elam: E o Senhor esqueceu?
+Deus: Eu já tinha preparado um peixe pra segurar ele vivo. Ele orou lá de dentro, e Eu ouvi. A tempestade era pra ele voltar. O peixe, pra ele não se perder. Os dois vieram de Mim.   [Jn 1:17; 2:1–2]
+Elam: Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, veio falar comigo.
+Deus: Eu vi a dívida. Vi a prova. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
