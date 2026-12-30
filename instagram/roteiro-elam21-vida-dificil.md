@@ -578,3 +578,31 @@ Elam: Então… eu tô dentro do peixe agora?
 Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, olhou pra Mim de novo.
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v19 (30/dez) — CORRENTE DO "MAS" (dúvida/medo/injustiça) + Jó reclamou e Deus aprovou (42:7) + fim abençoado (42:12) + direção "fala comigo do jeito que tá". ~420 palavras (~2:40)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Ah… primeiro a nota, depois o time… e no almoço ninguém quis sentar comigo. Tá tudo dando errado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Mas então por que tudo dá errado comigo? É castigo?
+Deus: Teve um homem chamado Jó que perdeu quase tudo num dia só. E os amigos dele disseram exatamente isso: é castigo, você fez alguma coisa.   [Jó 1:13–19; 4:7–8]
+Elam (medo): Mas… e se eles estavam certos?
+Deus: Não estavam. Antes de tudo começar, Eu olhava pra ele e dizia: não tem ninguém como ele na terra. Ele não tava sendo castigado. Ele tava sendo amado.   [Jó 1:8]
+Elam (injustiça): Mas isso não é justo… Se o Senhor amava ele, por que deixou?
+Deus: O inimigo teve que Me pedir. E Eu coloquei o limite: até aqui, e não mais. Nada tocou no Jó sem passar pelas Minhas mãos primeiro.   [Jó 1:12; 2:6]
+Elam (dúvida): Mas ele sabia disso? Porque eu ia reclamar muito.
+Deus: Ele reclamou. Chorou, Me fez um monte de perguntas. E no final Eu disse aos amigos dele: ele falou de Mim o que é certo. Vocês não.   [Jó 3; 42:7]
+Elam (surpresa): Mas o Senhor explicou o porquê pra ele?
+Deus: Não. Eu fiz uma coisa melhor: Eu fui até ele. E ele disse: antes eu só tinha ouvido falar de Ti… agora os meus olhos Te veem. E Eu abençoei o fim da vida dele mais do que o começo.   [Jó 38:1; 42:5, 12]
+Deus (direta): Uma explicação não te segura no dia ruim, filho. Eu seguro.   [Is 41:10]
+Elam (vergonha/medo): Mas e se no meu caso a culpa for minha?
+Deus: Aí você lembra do Jonas. Ele fugiu de Mim de propósito, Eu mandei uma tempestade… e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo.   [Jn 1:3–4, 15, 17]
+Elam (medo): Mas lá dentro ele deve ter achado que o Senhor tinha esquecido dele…
+Deus: Achou. Ele disse: fui lançado pra longe dos Teus olhos… mas eu vou olhar pra Ti de novo. Ele orou, Eu ouvi. E depois chamei ele de novo. Pela segunda vez.   [Jn 2:2, 4; 3:1]
+Deus (direta): O seu erro não cancela o Meu chamado, filho. Quando tudo dá errado, não foge de Mim. Fala comigo do jeito que tá.   [Rm 11:29; Rm 8:26]
+Elam: Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, olhou pra Mim de novo.
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]

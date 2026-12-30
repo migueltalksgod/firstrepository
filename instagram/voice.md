@@ -567,3 +567,6 @@ never says that literally: He shows it through the examples.
   ("Is this about the push, or the laughing?"). Not a statement, not a long line.
 - **Examples must be easy for anyone to understand.** No details the viewer can't picture without context
   (e.g. "the long way around Jake's locker" made people ask "what locker?"). Say plainly what happened.
+
+### 🔴 CORRENTE DO "MAS" (30/dez, regra do usuário — TODOS os roteiros do Elam)
+O Elam ouve a resposta de Deus e já devolve um "MAS…" — cada objeção válida carrega DÚVIDA, MEDO ou SENSAÇÃO DE INJUSTIÇA (sempre respeitoso). É como se quem assiste estivesse pensando o "mas" junto com ele: cada resposta abre a próxima pergunta, e isso prende a retenção. Evitar perguntas neutras ("E aí?", "E era?"): trocar por "Mas e se…?", "Mas isso não é justo…", "Mas ele deve ter achado…".
