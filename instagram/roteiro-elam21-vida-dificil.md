@@ -742,3 +742,31 @@ Elam (comovido): Mesmo num dia como hoje?
 Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
 Deus: E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v25 (30/dez) — ajustes do usuário (pais brigando, "filho", "E quem foi?") + "Ninguém…" melhorado + final ligado aos pais. Restante APROVADO pelo usuário. ~420 palavras (~2:40)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus… o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Tudo tá dando errado. Eu tô cansado.
+Deus: Eu vi cada parte desse dia, filho. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Então por que tá tão difícil?
+Deus: Eu nunca prometi uma vida fácil, filho. Jesus disse: no mundo vocês vão ter aflições. Mas tenham bom ânimo: Eu venci o mundo. Eu não prometi um caminho sem tempestade. Prometi que você nunca ia atravessar sozinho.   [Jo 16:33; Is 43:2]  (tela: John 16:33 (KJV))
+Elam (medo): Mas e se for castigo? Se eu fiz alguma coisa errada?
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta, olhando pra um homem que nasceu cego: quem pecou, ele ou os pais?   [Jo 9:1–2]
+Elam (curioso): E quem foi?
+Deus: Ninguém. Não era castigo, filho. A vida daquele homem ia ser o lugar onde todo mundo ia ver Deus agindo.   [Jo 9:3]
+Elam (dúvida): Mas e se no meu caso a culpa for minha?
+Deus: Aí você tá igual ao Jonas. Ele fugiu de Mim, Eu mandei uma tempestade… e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo. Ele orou lá de dentro… e Eu ouvi.   [Jn 1:3–4, 17; 2:1–2]
+Deus: Seja culpa sua ou não, filho, a resposta é a mesma: não foge de Mim. Corre pra Mim.
+Elam (tristeza): Mas às vezes eu penso… pra que eu nasci?
+Deus: Antes de você nascer, Eu já te conhecia. Eu escrevi cada um dos seus dias no Meu livro antes de existir um só deles.   [Jr 1:5; Sl 139:16]
+Elam (dúvida): Até os dias ruins?
+Deus: Até os dias ruins. Sabe por que Eu tirei o Jonas do peixe e chamei ele de novo? Do outro lado do mar tinha uma cidade inteira esperando por ele. Mais de cento e vinte mil pessoas.   [Jn 2:10; 3:1–2; 4:11]
+Elam (curioso): E o homem cego?
+Deus: Depois que ele enxergou, todo mundo perguntava, e ele contava: eu era cego, e agora vejo. A vida dele virou a prova de que Jesus tinha passado por ali.   [Jo 9:7, 25]
+Deus: Você não nasceu por acaso, filho. Você é uma resposta que Eu preparei pra alguém.   [Ef 2:10]
+Elam (comovido): Mesmo num dia como hoje?
+Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
+Deus: Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado. Nas duas vezes.   [Sl 34:18; Hb 13:5]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
