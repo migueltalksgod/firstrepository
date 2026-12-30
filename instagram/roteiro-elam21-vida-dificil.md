@@ -218,11 +218,7 @@ Deus: Por que você acha isso?
 Elam (tristeza): Primeiro a nota, depois o time… hoje até o Max fugiu. Tá tudo dando errado.
    (cenas rápidas: a prova com um "F" vermelho enorme; o Elam no banco de reserva de uniforme, vendo o time jogar sem ele;
     o portão aberto e a coleira do Max caída — o Max: filhote caramelo, orelhas grandes caídas, lenço vermelho no pescoço)
-Deus: [OPÇÕES] A) Dia ruim não muda o que Eu sinto por você, filho. Eu não tô bravo. Eu tô aqui.
-              B) Eu não fico bravo com você porque o seu dia pesou, filho. Nem o pior dia diminui o Meu amor por você.
-              C) Seu dia pode ter dado errado. O Meu amor por você, não. Eu não tô bravo, filho.
-              D) Não, filho. Você teve um dia ruim. Isso não muda nada do que Eu sinto por você.
-              E) Bravo? Não. Eu tô do seu lado desde a hora que você acordou hoje.
+Deus: Dia ruim não muda o que Eu sinto por você, filho.   (escolhida pelo usuário)
 Elam (preocupacao): Então por que tudo de errado acontece comigo? É castigo? Eu fiz algo errado?
 Deus: Essa pergunta é bem antiga, filho. Um homem chamado Jó perdeu quase tudo num dia só. E depois ainda ficou doente.   [Jó 1:13–19; 2:7]
 Elam (surpresa): Tudo num dia?
