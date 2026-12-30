@@ -13,14 +13,14 @@ export function sons(m, c) {
   const mil = m?.mil ?? c.inicio + 5;
   return [
     { som: "rufar1", t: mil - 1.7, vol: 0.55 },
-    { som: "confete", t: mil - 0.05, vol: 0.75 },
-    { som: "festa", t: mil + 0.1, vol: 0.4, dur: 5 },
+    { som: "linguasogra", t: mil - 0.05, vol: 0.45 },
+    { som: "festa", t: mil + 0.1, vol: 0.3, dur: 6 },
     { som: "passaro", t: c.inicio + 0.5, vol: 0.18 },
   ];
 }
 export function expressoes(m, c) {
   const i = c?.inicio ?? 0, mil = m?.mil ?? i + 8, obg = m?.obrigado ?? mil + 8, tch = m?.tchau ?? obg + 6;
-  return [{ t: 0, expr: "sorriso" }, { t: mil - 1.7, expr: "surpresa" }, { t: mil, expr: "alegria" }, { t: mil + 3.4, expr: "sorriso" }, { t: obg, expr: "comovido" }, { t: tch, expr: "sorriso" }];
+  return [{ t: 0, expr: "sorriso" }, { t: mil - 1.0, expr: "surpresa" }, { t: mil, expr: "alegria" }, { t: mil + 3.4, expr: "sorriso" }, { t: obg, expr: "comovido" }, { t: tch, expr: "sorriso" }];
 }
 
 const EM_PE = [{ coxa: Math.PI / 2, joelho: -Math.PI / 2 }, { coxa: Math.PI / 2, joelho: -Math.PI / 2 }];
@@ -160,8 +160,9 @@ export function construir(THREE, kit) {
   function atualizar(t, { inicio, marcos } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) Mk = { ...Mk, ...marcos };
     const mil = marco("mil", C0.inicio + 5.5), obg = marco("obrigado", mil + 7), tch = marco("tchau", obg + 6), dr = marco("drone", tch + 1.6);
-    const tens = sm(mil - 1.7, mil - 0.25, t) * (t < mil ? 1 : 0);                 // tensão (a tela treme)
-    const pul = t >= mil ? Math.max(0, 1 - Math.max(0, t - mil - 3.0) / 0.8) : 0;    // pulando (~3 s)
+    const tens = sm(mil - 1.0, mil - 0.6, t) * (t < mil ? 1 : 0);                 // tensão (a tela treme)
+    const pul = t >= mil ? Math.max(0, 1 - Math.max(0, t - mil - 3.0) / 0.8) : 0;    // o Elam pula ~3 s (depois fala)
+    const festa = t >= mil ? 1 : 0;                                                 // a turma pula o tempo todo depois da meta
     const acena = sm(tch - 0.2, tch + 0.3, t);
     andarNuvens(nv, t, 0.25);
     { const sc = root.parent; if (sc && sc.fog) { const kd = sm(dr + 0.8, dr + 3.0, t); sc.fog.density = 0.004 * (1 - kd); } }   // no drone a névoa some: céu azul ps.atualizar(t); bb.atualizar(t); balanco.rotation.x = 0.18 * Math.sin(t * 1.3);
@@ -187,9 +188,9 @@ export function construir(THREE, kit) {
     conf.instanceMatrix.needsUpdate = true; if (conf.instanceColor) conf.instanceColor.needsUpdate = true;
     // turma
     turma.forEach(({ c, x, z, f, adulto }, i) => {
-      const tremo = tens * 0.05; const jy = pul * Math.abs(Math.sin(t * 6.2 + f)) * (adulto ? 0.55 : 0.75);
+      const tremo = tens * 0.05; const jy = festa * Math.abs(Math.sin(t * 5.6 + f)) * (adulto ? 0.5 : 0.7);
       c.root.position.set(x + tremo * Math.sin(t * 43 + i), jy, z + tremo * Math.cos(t * 39 + i));
-      const olhaPainel = t > mil - 2.0 && t < mil + 0.6;
+      const olhaPainel = t < mil + 0.6;
       const pitchCam = adulto ? 0.06 : -0.02;
       const braEq = { lx: -0.4, lz: 0.95, le: 0.2, rx: -0.4, rz: -0.95, re: 0.2 };                            // braços abertos se equilibrando
       const braCima = { lx: -2.75, lz: 0.4 + 0.1 * Math.sin(t * 8 + f), le: 0.15, rx: -2.75, rz: -0.4 - 0.1 * Math.sin(t * 8 + f), re: 0.15 };
@@ -197,11 +198,10 @@ export function construir(THREE, kit) {
       const braPalma = { lx: -1.25, lz: 0.25 + 0.2 * Math.max(0, Math.sin(t * 9 + f)), le: 0.9, rx: -1.25, rz: -0.25 - 0.2 * Math.max(0, Math.sin(t * 9 + f)), re: 0.9 };
       const braNeutro = { lx: -0.2, lz: 0.14, le: 0.25, rx: -0.2, rz: -0.14, re: 0.25 };
       let bracos = braNeutro;
-      if (tens > 0.05) bracos = braEq; else if (pul > 0.05) bracos = braCima; else if (acena > 0.5) bracos = braAcena;
-      else if (t > mil && t < mil + 5.2) bracos = braPalma;
-      c.pose(t, { lean: 0.02 * Math.sin(t * 1.3 + f) - 0.06 * pul, bracos,
-        cabeca: { yaw: olhaPainel ? 0.15 * Math.sin(f) : t > dr ? -x * 0.02 : 0.06 * Math.sin(t * 0.7 + f), pitch: olhaPainel ? -0.55 : t > dr ? olhaDrone(t, dr, x, adulto ? 3.3 : 2.5, z) : pitchCam + 0.03 * Math.sin(t * 0.9 + f) },
-        expr: { smile: tens > 0.05 ? 0.1 : 0.85, surpresa: tens * 0.8 + pul * 0.3, aberta: pul * 0.7 + tens * 0.3 } });
+      if (tens > 0.05) bracos = braEq; else if (acena > 0.5) bracos = braAcena; else if (festa) bracos = braCima;
+      c.pose(t, { lean: 0.02 * Math.sin(t * 1.3 + f) - 0.05 * festa, bracos,
+        cabeca: { yaw: olhaPainel ? 0.15 * Math.sin(f) : t > dr ? -x * 0.02 : 0.06 * Math.sin(t * 0.7 + f), pitch: olhaPainel ? -0.85 : t > dr ? olhaDrone(t, dr, x, adulto ? 3.3 : 2.5, z) : pitchCam + 0.03 * Math.sin(t * 0.9 + f) },
+        expr: { smile: tens > 0.05 ? 0.1 : 0.9, surpresa: tens * 0.8, aberta: tens * 0.3 + (festa && t < mil + 1.2 ? 0.6 : 0), fechados: festa && t > mil + 1.2 && t < dr ? 1 : 0 } });
     });
     // Elam (no meio, olhando pra câmera)
     const jyE = pul * Math.abs(Math.sin(t * 6.2 + 0.4)) * 0.8;
@@ -211,11 +211,11 @@ export function construir(THREE, kit) {
     else if (pul > 0.05) bE = { lx: -2.75, lz: 0.4, le: 0.12, rx: -2.75, rz: -0.4, re: 0.12 };
     else if (acena > 0.5) bE = { lx: -0.15, lz: 0.12, le: 0.15, rx: -2.55, rz: -0.3 - 0.35 * Math.sin(t * 8), re: 0.15, soUm: 1 };
     else if (ob > 0.5) bE = undefined;                                                                                   // mão no peito: gesto do roteiro (el_coracao)
-    else if (t < mil - 1.7) bE = { lx: -0.3, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.9 };                               // mãos juntinhas, ansioso
-    const olhaPainelE = t > mil - 2.0 && t < mil + 0.4;
+    else if (t < mil - 1.0) bE = { lx: -0.3, lz: 0.2, le: 0.9, rx: -0.3, rz: -0.2, re: 0.9 };                               // mãos juntinhas, ansioso
+    const olhaPainelE = t < mil + 0.4;
     return { miguel: { visivel: true, pos: v3(0.05 * tens * Math.sin(t * 41), 0.98 + jyE, 0.2), rot: [0, 0, 0],
       pose: bE ? { pernas: EM_PE, lean: 0.02 * Math.sin(t * 1.1) - 0.05 * pul, bracos: bE } : { pernas: EM_PE },
-      olhar: olhaPainelE ? { yaw: 0.0, pitch: -0.55 } : t > dr ? { yaw: 0, pitch: olhaDrone(t, dr, 0, 2.8, 0.2) } : { yaw: 0.04 * Math.sin(t * 0.6), pitch: -0.06 } } };
+      olhar: olhaPainelE ? { yaw: 0.0, pitch: -0.75 } : t > dr ? { yaw: 0, pitch: olhaDrone(t, dr, 0, 2.8, 0.2) } : { yaw: 0.04 * Math.sin(t * 0.6), pitch: -0.06 } } };
   }
   atualizar(0);
 
@@ -224,16 +224,20 @@ export function construir(THREE, kit) {
     const mil = marco("mil", inicio + 5.5), obg = marco("obrigado", mil + 7), tch = marco("tchau", obg + 6), dr = marco("drone", tch + 1.6);
     const treme = (t, a) => v3(Math.sin(t * 47) * a, Math.sin(t * 53 + 1) * a, 0);
     return [
-      // 998… 999…: a turma de frente, a câmera chegando devagar
-      { inicio, fim: mil - 1.7, fn: (tt, u) => ({ pos: v3(0, 3.6, 17 - 2.5 * u), alvo: v3(0, 3.3, -0.5), fov: 50 }) },
-      // tensão: todos + o painel, a tela tremendo cada vez mais
-      { inicio: mil - 1.7, fim: mil, fn: (tt, u) => { const a = 0.04 + 0.16 * u; return { pos: v3(0, 3.4, 13.5 - 1.5 * u).add(treme(tt, a)), alvo: v3(0, 4.2, -0.8).add(treme(tt + 0.3, a * 0.6)), fov: 50 }; } },
+      // 998… 999…: todos olhando o painel; a câmera chegando devagar
+      { inicio, fim: mil - 1.0, fn: (tt, u) => ({ pos: v3(0, 3.4, 17 - 2.8 * u), alvo: v3(0, 4.0, -0.8), fov: 52 }) },
+      // ~1 s de tremor bem no 999 → 1.000
+      { inicio: mil - 1.0, fim: mil, fn: (tt, u) => { const a = 0.06 + 0.14 * u; return { pos: v3(0, 3.4, 13.8 - 0.8 * u).add(treme(tt, a)), alvo: v3(0, 4.1, -0.8).add(treme(tt + 0.3, a * 0.6)), fov: 50 }; } },
       // 1.000!: confete e todo mundo pulando
-      { inicio: mil, fim: mil + 4.2, fn: (tt, u) => ({ pos: v3(0, 3.0 + 0.6 * u, 16 - 2 * u), alvo: v3(0, 3.6, 0), fov: 52 }) },
-      // "We just hit…": o Elam mais perto, com a turma em volta
-      { inicio: mil + 4.2, fim: obg - 0.3, fn: (tt, u) => ({ pos: v3(0.2, 2.9, 10.5 - 1.6 * u), alvo: v3(0, 2.6, 0), fov: 46 }) },
-      // "Thank you…": de frente, um pouco mais perto
-      { inicio: obg - 0.3, fim: tch - 0.2, fn: (tt, u) => ({ pos: v3(-0.2, 2.8, 9.0 - 1.2 * u), alvo: v3(0, 2.6, 0), fov: 44 }) },
+      { inicio: mil, fim: mil + 3.4, fn: (tt, u) => ({ pos: v3(0, 3.0 + 0.6 * u, 16 - 2 * u), alvo: v3(0, 3.6, 0), fov: 52 }) },
+      // falas do Elam: perto dele, a turma pulando ao fundo; o ângulo muda a cada ~2,5 s e a câmera sempre se mexe
+      ...(() => { const ini = mil + 3.4, fimE = tch - 0.2, ang = [
+          (u) => ({ pos: v3(0.3 - 0.4 * u, 2.9, 8.6 - 1.0 * u), alvo: v3(0, 2.7, 0), fov: 46 }),            // de frente, chegando
+          (u) => ({ pos: v3(-1.4 + 0.5 * u, 1.7, 8.0 - 0.6 * u), alvo: v3(0, 3.1, 0), fov: 46 }),            // de baixo, um pouco à esquerda
+          (u) => ({ pos: v3(1.8 - 0.6 * u, 3.3, 8.4 - 0.5 * u), alvo: v3(0, 2.7, 0), fov: 45 }),             // à direita, deslizando
+          (u) => ({ pos: v3(-0.9 + 0.6 * u, 4.4, 10.2 - 1.0 * u), alvo: v3(0, 2.5, -0.5), fov: 47 }),        // um pouco de cima, mostrando a turma
+        ]; const n = Math.max(1, Math.round((fimE - ini) / 2.6)), d = (fimE - ini) / n;
+        return Array.from({ length: n }, (_, k) => ({ inicio: ini + k * d, fim: ini + (k + 1) * d, fn: (tt, u) => ang[k % 4](u) })); })(),
       // "See you…": todos acenando
       { inicio: tch - 0.2, fim: dr, fn: (tt, u) => ({ pos: v3(0, 3.6, 15 - 1.5 * u), alvo: v3(0, 3.2, -0.5), fov: 50 }) },
       // DRONE: de cima, e sobe rápido até o céu de dia
