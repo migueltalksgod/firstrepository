@@ -463,3 +463,36 @@ Deus: E o peixe deixou o Jonas na praia. O lugar mais escuro da vida dele virou 
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18; Mt 28:20]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
 ~500 palavras (~2:55).
+
+---
+## v15 (30/dez) — 3 dores dos americanos de 18–25 (dinheiro, rejeição, solidão); cego sem as falas intermediárias; ciclo novo (filme pausado + Lázaro) no lugar de Pedro
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam: Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Primeiro, eu tô devendo pro meu amigo e não tenho como pagar. Depois, não passei no teste do time… de novo. E no almoço, ninguém sentou comigo. Tá tudo dando errado. E eu tô cansado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam: Então por que tudo dá errado comigo? Parece até que eu nasci pra isso… é castigo por algum erro meu?
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta. Eles viram um homem que tinha nascido cego e perguntaram: é castigo? Quem pecou, ele ou os pais?   [Jo 9:1–2]
+Deus: E Jesus respondeu: nem ele, nem os pais. Aí passou barro nos olhos dele e mandou ele se lavar. Ele foi ainda sem enxergar nada… e voltou vendo.   [Jo 9:3, 6–7]
+Elam: Mas ele passou a vida inteira no escuro…
+Deus: Passou. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:35–38]
+Deus: Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+Elam: Mas se o Senhor pode tudo… por que deixa acontecer? Eu sou Seu filho.
+Deus: Sabe quando você pausa um filme na pior parte? Parece que o herói perdeu. Hoje você tá vendo o seu dia pausado. Eu vejo o filme inteiro.   [1Co 13:12]
+Elam: E no filme inteiro… isso serve pra alguma coisa?
+Deus: Serve. Nada entra na sua história sem passar por Mim primeiro. E o que Eu deixo passar, Eu não desperdiço. No final, Eu faço tudo trabalhar pro seu bem.   [Jó 1:12; 2:6; Rm 8:28]
+Elam: Mas dói agora.
+Deus: Eu sei. Quando um amigo de Jesus morreu, Ele sabia que ia trazer ele de volta logo depois… e mesmo assim chorou. Eu não olho a sua dor de longe, filho. Eu sinto junto com você.   [Jo 11:11, 35, 43; Hb 4:15]
+Elam: Mas… e se no meu caso a culpa for minha?
+Deus: Aí Eu te conto do Jonas. Eu pedi uma coisa pra ele, e ele fez o contrário: pegou um barco pro outro lado, só pra fugir de Mim. Eu mandei uma tempestade. E ele mesmo pediu: me joga no mar.   [Jn 1:2–4, 12]
+Elam: E ele afundou?
+Deus: Não. Eu já tinha preparado um peixe enorme pra engolir ele. O peixe não veio pra acabar com o Jonas. Veio pra segurar ele vivo.   [Jn 1:17]
+Elam: Deve ter sido o pior lugar do mundo.
+Deus: Escuro, sozinho, longe de tudo. Lá no fundo, ele achou que Eu tinha esquecido dele. Mas ele orou… e Eu ouvi.   [Jn 2:2, 4]
+Deus: A tempestade era pra ele voltar. O peixe era pra ele não se perder. As duas coisas vieram de Mim. Quando o erro é seu, não foge de Mim, filho. Eu sou o único lugar onde o seu erro tem conserto.   [Jn 1:4, 17; 1Jo 1:9]
+Elam: Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E sabe o que você acabou de fazer? O mesmo que o Jonas: em vez de fugir, veio falar comigo.
+Deus: E o peixe deixou o Jonas na praia. O lugar mais escuro da vida dele virou o caminho de volta.   [Jn 2:10]
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a dívida. Vi o teste. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18; Mt 28:20]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+~520 palavras (~3:00).

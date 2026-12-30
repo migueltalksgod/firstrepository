@@ -8,3 +8,9 @@ Dores mais frequentes (contagem aproximada de fontes que citam):
 6. "Quando isso acaba? Vai ter fim?" — ~3
 Ângulo bíblico novo: Jonas 2:4 — no fundo do mar ele disse "Lançado estou de diante dos teus olhos" (achou que Deus tinha esquecido dele) e logo depois "contudo tornarei a ver o teu santo templo"; Jn 2:2 "clamei… e tu ouviste a minha voz".
 Fontes: choosingtherapy.com/why-is-life-so-hard · telepsychhealth.com · drsneadpsych.com · christianpost.com (Is God out to get me) · crosswalk.com (Has God forgotten about me; ongoing suffering) · desiringgod.org (unanswered prayers) · thegospelcoalition.org (unanswered prayer; behind in life) · ligonier.org (why is life hard) · gotquestions.org · lcbcchurch.com · guideposts.org · finds.life.church (God, I hate my life) · faithgateway.com (what am I doing wrong)
+
+## Dores dos americanos de 18–25 (30/dez)
+1. Dinheiro: segurança financeira e contas do dia a dia (Deloitte 2025: 44–48% da Gen Z; APA 2026: 71% dos adultos) → versão criança: "tô devendo pro meu amigo e não tenho como pagar"
+2. Emprego/carreira: 100+ candidaturas sem entrevista, ghosting, só 12% com emprego na formatura (Fortune, NYT, CBS; 47% preocupados) → versão criança: "não passei no teste do time… de novo"
+3. Solidão: 67% da Gen Z se sente sozinha, a geração mais solitária (Cigna 2025); 46% de 18–24 se sentem excluídos → versão criança: "no almoço ninguém sentou comigo"
+Lacunas do tema e respostas: castigo? (Jo 9) · se Deus pode tudo, por que deixa? (filme pausado: 1Co 13:12; nada passa sem Ele: Jó 1:12; propósito: Rm 8:28) · Ele se importa com a minha dor? (Jesus chorou sabendo que ia ressuscitar Lázaro: Jo 11:11, 35, 43; Hb 4:15) · e se a culpa for minha? (Jonas) · Deus me esqueceu? (Jn 2:2, 4) · quem eu sou? (Sl 32:8)
