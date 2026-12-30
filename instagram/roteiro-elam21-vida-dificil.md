@@ -426,3 +426,40 @@ Deus: E o peixe deixou o Jonas na praia. O lugar mais escuro da vida dele virou 
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. Vi o portão aberto. E ouvi cada vez que você perguntou por quê.   [Sl 34:15, 18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
 ~440 palavras (~2:35).
+
+---
+## v14 (30/dez) — sem o Max (3º problema = almoço sozinho, fecha no final: "Eu tava sentado do seu lado"); NOVO ciclo "por que Deus deixa, se sou Seu filho?" (Pedro, Lc 22:31–32; Is 43:2)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam: Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Ah… primeiro a nota, depois o time… e no almoço ninguém quis sentar comigo. Tá tudo dando errado. E eu tô cansado.
+   [opções p/ o 3º problema: A) ninguém sentou comigo no almoço (recomendo) · B) perdi o ônibus e cheguei atrasado · C) derrubei o lanche na frente de todo mundo]
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam: Então por que tudo dá errado comigo? Parece até que eu nasci pra isso… é castigo por algum erro meu?
+Deus: Um dia, Jesus passou e viu um homem que tinha nascido cego. E os discípulos perguntaram pra Ele: quem pecou pra ele nascer assim?   [Jo 9:1–2]
+Elam: E o que Jesus respondeu?
+Deus: Nem ele, nem os pais dele. Não era castigo. Era pra que a obra de Deus aparecesse na vida dele.   [Jo 9:3]
+Elam: E apareceu?
+Deus: Naquele mesmo dia. Jesus passou barro nos olhos dele e disse: vai e se lava no tanque. E ele foi… ainda sem enxergar nada. Quando se lavou, voltou vendo.   [Jo 9:6–7]
+Elam: Mas ele passou a vida inteira no escuro…
+Deus: Passou. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:35–38]
+Deus: Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+Elam: Mas e as coisas ruins que machucam de verdade? Quem deixa elas chegarem em mim?
+Deus: Nada de ruim chega em você sem passar por Mim primeiro. Até o inimigo precisa pedir permissão. E o que Eu deixo passar, Eu não desperdiço. No final, Eu faço tudo trabalhar pro seu bem.   [Jó 1:12; 2:6; Lc 22:31; Rm 8:28]
+Elam: Mas por que o Senhor deixa? Eu sou Seu filho.
+Deus: Porque você vê esse dia. Eu vejo a história inteira. Quando o Pedro ia passar pela pior noite da vida dele, Jesus não tirou isso dele. Disse: Eu orei por você, pra sua fé não acabar. E quando você voltar, fortalece seus irmãos.   [Lc 22:31–32]
+Deus: Ele caiu, chorou… e voltou. E foi ele que levantou todo mundo depois.   [Lc 22:62; At 2:14]
+Deus: Eu nem sempre te conto o porquê. Mas Eu nunca deixo você atravessar isso sozinho.   [Is 43:2]
+Elam: Mas… e se no meu caso a culpa for minha?
+Deus: Aí Eu te conto do Jonas. Eu pedi uma coisa pra ele, e ele fez o contrário: pegou um barco pro outro lado, só pra fugir de Mim. Eu mandei uma tempestade. E ele mesmo pediu: me joga no mar.   [Jn 1:2–4, 12]
+Elam: E ele afundou?
+Deus: Não. Eu já tinha preparado um peixe enorme pra engolir ele. O peixe não veio pra acabar com o Jonas. Veio pra segurar ele vivo.   [Jn 1:17]
+Elam: Deve ter sido o pior lugar do mundo.
+Deus: Escuro, sozinho, longe de tudo. Lá no fundo, ele achou que Eu tinha esquecido dele. Mas ele orou… e Eu ouvi.   [Jn 2:2, 4]
+Deus: A tempestade era pra ele voltar. O peixe era pra ele não se perder. As duas coisas vieram de Mim. Quando o erro é seu, não foge de Mim, filho. Eu sou o único lugar onde o seu erro tem conserto.   [Jn 1:4, 17; 1Jo 1:9]
+Elam: Então… eu tô dentro do peixe agora?
+Deus: (risos) De certa forma, tá. E sabe o que você acabou de fazer? O mesmo que o Jonas: em vez de fugir, veio falar comigo.
+Deus: E o peixe deixou o Jonas na praia. O lugar mais escuro da vida dele virou o caminho de volta.   [Jn 2:10]
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. E no almoço, quando ninguém sentou com você… Eu tava sentado do seu lado.   [Sl 34:18; Mt 28:20]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+~500 palavras (~2:55).
