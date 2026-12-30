@@ -93,3 +93,46 @@ Deus: (risos) Nem todo dia termina do jeito que começou.
 Deus: Problema não é sinal de que Eu te larguei, filho. É onde Eu fico mais perto.   [Sl 34:18]
 
 ~250 palavras, ~1:50.
+
+---
+## v4 (30/dez) — mesma escada de profundidade do Elam 18
+
+Escada do Elam 18: sintoma → verdade central → inversão (quem parece mais é menos) → ferida mais funda (vergonha/merecimento) e o princípio
+→ permissão → prova pela própria vida de quem assiste → quem Deus é ("Sentimento vai e volta. Eu não. Eu sou.").
+Aplicada aqui: "tá bravo?" → "dia ruim não é Deus bravo" → Jó (quem disse "castigo" foram os amigos, e quem precisou de perdão foram eles)
+→ "e se for culpa minha?" (Jonas: até no erro, o que Deus manda é pra trazer de volta) → "vai acabar?" → "por que não explica?" (Jó 42:5: antes
+ouvia falar, depois VIU) → "o Senhor tava comigo o dia inteiro?" → Max volta → "Os dias mudam. Eu não."
+
+Gancho na tela: O Senhor tá *bravo* comigo? (Are You *mad* at me?)
+
+Elam (preocupacao): Pai, o Senhor tá bravo comigo?
+Deus: Bravo com você? Por que você acha isso?
+Elam (tristeza): Porque tá dando tudo errado. Primeiro a nota, depois o time… hoje até o Max fugiu. Parece que o Senhor não gosta de mim.
+Deus: Dia ruim não é Deus bravo, filho. Eu não tô bravo com você. E não saí do seu lado em nenhuma parte desse dia.
+Elam (preocupacao): Então por que acontece tanta coisa? Eu tô sendo castigado?
+Deus: Sabe quem disse isso pra um homem que tava sofrendo muito? Não fui Eu. Foram os amigos dele.   [Jó 4:7–8; 8:4–6]
+Elam (curioso): Que homem?
+Deus: Jó. Ele perdeu quase tudo de uma vez. Os amigos sentaram do lado dele e disseram: você deve ter feito alguma coisa errada.   [Jó 1:13–19; 2:13]
+Elam (curioso): E era verdade?
+Deus: Não. No final, quem precisou pedir perdão foram os amigos. E sabe quem orou por eles? O próprio Jó.   [Jó 42:7–8]
+Elam (surpresa): O Jó orou pelos amigos?
+Deus: Orou. E foi ali que Eu virei a vida dele. Quem chama todo dia ruim de castigo tá falando por conta própria, não por Mim.   [Jó 42:10]
+Elam (vergonha): Mas… e se dessa vez for culpa minha? Às vezes eu faço coisa errada.
+Deus: Um homem fugiu de Mim de propósito. Pegou um barco pro outro lado. E veio uma tempestade.   [Jn 1:3–4]
+Elam (preocupacao): Aí o Senhor castigou ele?
+Deus: Ele foi parar no mar. E Eu mandei um peixe enorme. Não pra acabar com ele. Pra levar ele de volta.   [Jn 1:15–17; 2:10]
+Elam (pensativo): Até quando a culpa era dele?
+Deus: Até quando a culpa é sua, filho. Quando Eu corrijo, é pra te trazer pra perto. Nunca pra te derrubar.   [Hb 12:6, 10–11]
+Elam (curioso): Mas por que o Senhor não explica por que tudo isso acontece?
+Deus: Eu não expliquei tudo nem pro Jó. Mas Eu falei com ele, pessoalmente. E ele disse: antes eu só tinha ouvido falar de Ti. Agora eu Te vejo.   [Jó 38:1; 42:5]
+Deus: Muita gente Me conhece de ouvir falar nos dias bons. É nos dias difíceis que Me vê de perto.
+Elam (comovido): Então o Senhor tava comigo o dia inteiro?
+Deus: Na nota, no banco do time, na rua procurando o Max. Muita gente acha que Eu sumo quando dá tudo errado. É quando Eu chego mais perto.   [Sl 34:18]
+(sugestão de som, você decide: arranhado na porta)
+Elam (surpresa): Pai… o Max! Ele voltou!
+Deus: (risos) Nem todo dia termina do jeito que começou.
+Deus: Os dias mudam, filho. Eu não.   [Ml 3:6; Hb 13:8]
+
+~310 palavras, ~2:00.
+Cenas bíblicas: Jó nas cinzas com os amigos apontando → amigos levando oferta, Jó orando por eles com as mãos pro céu → Jó com a família de novo;
+Jonas no barco fugindo → tempestade → peixe grande → Jonas na praia (praia bíblica, cena da história); Jó diante da tempestade (Deus falando).
