@@ -664,3 +664,30 @@ Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, v
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. Vi o portão aberto… e Eu sei exatamente onde o Max tá.   [Mt 10:29]
 Deus: Muita gente acha que Eu sumo quando a vida fica difícil. Mas é justamente aí que Eu chego mais perto.   [Sl 34:18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v22 (30/dez) — sai "por que deixa doer"/vacina/"não entendo"; entra a dor mais forte: "pra que eu nasci?" (propósito: Jr 1:5; Sl 139:13,16; Jn 3:1–2; 4:11; Ef 2:10). Primeiro resolve o "tá tudo dando errado", depois o propósito. ~400 palavras (~2:35)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Ah… primeiro a nota, depois o time… hoje até o Max fugiu. Tá tudo dando errado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam (medo): Mas então é castigo? Eu fiz alguma coisa errada?
+Deus: Às vezes o problema vem de uma escolha nossa. O Jonas fugiu de Mim de propósito. Eu mandei uma tempestade… e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo.   [Jn 1:3–4, 15, 17]
+Elam (medo): Mas lá dentro ele deve ter achado que o Senhor tinha esquecido dele…
+Deus: Achou. Ele disse: fui lançado pra longe dos Teus olhos… mas eu vou olhar pra Ti de novo. Ele orou, e Eu ouvi. E depois chamei ele de novo. Pela segunda vez.   [Jn 2:2, 4; 3:1]
+Deus (direta): O seu erro não cancela o Meu chamado, filho. Quando a culpa é sua, não foge de Mim. Corre pra Mim.   [Rm 11:29; 1Jo 1:9]
+Elam (dúvida): Mas eu não fugi de nada… e mesmo assim deu tudo errado.
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta. Eles viram um homem que tinha nascido cego e perguntaram: é castigo? Quem pecou, ele ou os pais?   [Jo 9:1–2]
+Elam (curioso): E de quem era a culpa?
+Deus: De ninguém. Jesus disse: não era castigo. Era pra obra de Deus aparecer na vida dele. E ali mesmo, Ele abriu os olhos daquele homem.   [Jo 9:3, 6–7]
+Deus (direta): Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+Elam (tristeza): Mas às vezes eu fico pensando… pra que eu nasci, então?
+Deus: Antes de você nascer, Eu já te conhecia. Eu formei você na barriga da sua mãe… e escrevi cada um dos seus dias no Meu livro antes de existir um só deles.   [Jr 1:5; Sl 139:13, 16]
+Elam (dúvida): Mas o que eu tenho de especial?
+Deus: Lembra do Jonas? Do outro lado do mar tinha uma cidade inteira esperando por ele. Mais de cento e vinte mil pessoas. Era por isso que Eu chamei ele de novo.   [Jn 3:1–2; 4:11]
+Deus (direta): Você não é um acidente, filho. Você é uma resposta que Eu preparei pra alguém.   [Ef 2:10]
+Elam (comovido): Mesmo num dia como hoje?
+Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. Vi o portão aberto… e Eu sei exatamente onde o Max tá.   [Mt 10:29]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
