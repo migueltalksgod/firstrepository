@@ -24,3 +24,6 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ Prompt da thumb: entregas/elam20-prompt-thumb.md
 - ✅ Cenas prontas: conversa na ILHA; Bíblia, visão (cavalos de fogo), mal indo embora, salva-vidas (apito, volta, toalha), porta/Ap 3:20, arca (porta e obra/7 dias), casa do Pai, amanhecer
 - ✅ v3 FINAL entregue (29/dez, 23:13): entregas/elam20-apocalipse-v3.mp4 (gancho "scared of God", Bíblia virando inteira, porta da arca calma, 1 apitada, 1 som de transição, cabeça vira só 1 vez)
+
+## Elam 21 — "Por que a minha vida é tão difícil?" (30/dez, tema da caixinha)
+- ⏳ Roteiro PT v1 em análise (instagram/roteiro-elam21-vida-dificil.md): varanda na chuva + cena bíblica do caminho longo no deserto
