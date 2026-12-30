@@ -374,11 +374,12 @@ export async function iniciar(ep, canvas, base) {
         const o = amostrar(td.to, t, 0.55);
         // (19/dez) ELAM DE FRENTE: todo olhar que não é pra Deus vai pro lado ESQUERDO da tela (longe das câmeras)
         if (window.ELAM_DEFRENTE) { if (o.yaw > 0) o.yaw = -o.yaw * 1.1 * (1 - (o.fica || 0)) + o.yaw * (o.fica || 0); o.ex = 0; o.ey = 0; o.vai = 0; } // (19/dez) olhos CENTRADOS no rosto: acompanham a cabeça (não escorregam)
+        if (window.ELAM_CABECA_FIXA) { o.deus = 1; o.vai = 0; } // (30/dez) cabeça parada olhando pra Deus (sem ir pro lado/baixo)
         const w = o.deus, nw = 1 - w;
         const vai = o.vai * nw * (Math.sin(t * 0.47) * 0.09 + Math.sin(t * 0.83 + 2) * 0.04); // cabeça de um lado pro outro
         olhar = {
-          yaw: w * m.yawLuz * k + nw * o.yaw + vai + Math.sin(t * 0.37) * 0.04,
-          pitch: w * m.pitchLuz * k * 0.75 + nw * o.pitch + Math.sin(t * 0.29 + 1) * 0.025,
+          yaw: w * m.yawLuz * k + nw * o.yaw + vai + Math.sin(t * 0.37) * (window.ELAM_CABECA_FIXA ? 0 : 0.04),
+          pitch: w * m.pitchLuz * k * 0.75 + nw * o.pitch + Math.sin(t * 0.29 + 1) * (window.ELAM_CABECA_FIXA ? 0 : 0.025),
           ex: o.ex + vai * 0.12, ey: o.ey, mao: o.mao,
         };
         // (25/dez) story de Natal: o Elam olha DIRETO pra pessoa (pra lente), com um leve balanço vivo

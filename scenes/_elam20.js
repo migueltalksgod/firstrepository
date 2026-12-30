@@ -51,7 +51,7 @@ export function bibliaAberta(THREE, kit, modo = "noite") {
   const mD = new THREE.MeshStandardMaterial({ map: texPagina(THREE, null, null), roughness: 0.92 });
   const folha = (mat, sx) => { const g = new THREE.PlaneGeometry(1.55, 2.12, 20, 1); const p = g.attributes.position;
     for (let i = 0; i < p.count; i++) { const x = p.getX(i), u = (x + 0.775) / 1.55, k = sx > 0 ? u : 1 - u; p.setZ(i, 0.14 * Math.sin(Math.PI * Math.min(1, k * 1.15)) * (1 - k * 0.5)); }
-    g.computeVertexNormals(); const m = new THREE.Mesh(g, mat); m.rotation.x = -Math.PI / 2; m.position.set(sx * 0.79, 0.16, 0); m.receiveShadow = true; m.castShadow = true; return m; };
+    g.computeVertexNormals(); const m = new THREE.Mesh(g, mat); m.rotation.x = -Math.PI / 2; m.position.set(sx * 0.79, 0.19, 0); m.receiveShadow = true; m.castShadow = true; return m; };
   B.add(folha(mE, -1)); B.add(folha(mD, 1));
   B.add(em(rb(1.56, 0.1, 2.1, 0xf2ead4, 0.02), -0.79, 0.11, 0)); B.add(em(rb(1.56, 0.1, 2.1, 0xf2ead4, 0.02), 0.79, 0.11, 0));
   B.add(em(rb(0.04, 0.02, 1.4, 0xa82a2a, 0.01), 0.15, 0.2, 0.9, 0, 0.3, 0));                                   // a fitinha vermelha marcando
@@ -81,8 +81,7 @@ export function bibliaAberta(THREE, kit, modo = "noite") {
   function atualizar(t, { inicio } = {}) {
     if (inicio !== undefined) C0 = { ...C0, inicio };
     const tt = t - C0.inicio;
-    piv.rotation.z = Math.PI * S(kit.clamp01((tt - 0.3) / 1.4));                                                   // a folha vira devagar
-    fv.position.y = 0.04 * Math.sin(Math.PI * kit.clamp01((tt - 0.3) / 1.4));
+    piv.visible = false;                                                                                         // (30/dez) sem virar página
     pts.forEach((p) => { const u = p.userData; p.position.set(u.x + Math.sin(t * 0.25 + u.s) * 0.3, u.y + Math.sin(t * 0.35 + u.s) * 0.2, u.z + Math.cos(t * 0.2 + u.s) * 0.3); });
     if (lanterna) lanterna.intensity = 16 + 1 * Math.sin(t * 7.3) * Math.sin(t * 2.1);
     return { miguel: { visivel: false } };
@@ -90,7 +89,7 @@ export function bibliaAberta(THREE, kit, modo = "noite") {
   atualizar(0);
   return { root, atualizar, estilo: noite ? ESTILO_NOITE : ESTILO_DIA, nevoa: noite ? { cor: 0x141428, densidade: 0.02 } : { cor: 0xf6e8d0, densidade: 0.01 },
     planos: (m, fim, inicio) => { C0 = { inicio, fim }; return [
-      { inicio, fim, fn: (tt, u) => ({ pos: v3(1.2 - 0.6 * u, 6.2 - 1.0 * u, 4.4 - 1.0 * u), alvo: v3(-0.2 + 0.1 * u, 0.15, -0.05), fov: 40 }) } ]; } };
+      { inicio, fim, fn: (tt, u) => ({ pos: v3(0.25, 8.6 - 0.9 * u, 3.4 - 0.5 * u), alvo: v3(0.0, 0.15, 0.0), fov: 40 }) } ]; } };
 }
 
 // ---------- a CIDADEZINHA (usada na visão e no "mal indo embora") ----------
@@ -276,7 +275,10 @@ export function praiaSalva(THREE, kit, modo = "apito") {
     if (modo === "apito") {
       const tA = M.apito ?? C0.inicio + d * 0.45, ap = sm(kit, tA - 0.35, tA, t);
       // o menino bem longe, nadando pro fundo (e depois parado, olhando pra praia)
-      nada(menino, t, -3.0 + 0.4 * Math.sin(t * 0.3), -14 - 2.5 * S(kit.clamp01(tt / (d * 0.6))), Math.PI + 0.2, 0.7);
+      const vira = sm(kit, tA + 0.5, tA + 1.6, t), zM = -14 - 2.5 * S(kit.clamp01(Math.min(tt, tA - C0.inicio + 0.4) / (d * 0.6)));
+      nada(menino, t, -3.0 + 0.4 * Math.sin(t * 0.3) * (1 - vira), zM, Math.PI + 0.2 - (Math.PI + 0.2) * vira, 0.7);
+      menino.root.rotation.x = 0.55 * (1 - vira); menino.root.position.y += 0.35 * vira;   // boiando em pé, olhando pra praia
+      if (vira > 0.6) menino.pose(t, { lean: 0.1, bracos: { lx: -0.6, lz: 0.3, le: 0.3, rx: -2.6, rz: -0.3 - 0.25 * Math.sin(t * 8), re: 0.2 }, cabeca: { yaw: 0, pitch: -0.15 }, expr: { smile: 0.5 } });
       // o salva-vidas na torre: de pé, apita com a mão e acena com a outra
       salva.root.position.set(4.2, 3.28, 13.2); salva.root.rotation.y = Math.PI + 0.35;
       const ac = Math.sin(t * 9) * ap;
@@ -312,7 +314,8 @@ export function praiaSalva(THREE, kit, modo = "apito") {
   const planos = (m, fim, inicio) => { C0 = { inicio, fim }; M = { ...(m || {}) }; const d = fim - inicio;
     if (modo === "apito") { const tA = M.apito ?? inicio + d * 0.45; return [
       { inicio, fim: tA - 0.25, fn: (tt, u) => ({ pos: v3(9.5 - 1.5 * u, 6.0, 26 - 2 * u), alvo: v3(-2.6, 0.6, -12), fov: 44 }) },                     // a praia e o menino lá longe
-      { inicio: tA - 0.25, fim, fn: (tt, u) => ({ pos: v3(-1.5 + 0.6 * u, 4.8, 2.5 + 1.0 * u), alvo: v3(4.0, 5.0, 13.2), fov: 42 }) } ]; }        // o salva-vidas apitando
+      { inicio: tA - 0.25, fim: tA + 1.9, fn: (tt, u) => ({ pos: v3(-1.5 + 0.6 * u, 4.8, 2.5 + 1.0 * u), alvo: v3(4.0, 5.0, 13.2), fov: 42 }) },
+      { inicio: tA + 1.9, fim, fn: (tt, u) => ({ pos: v3(-1.6 - 0.3 * u, 1.5, -6.5 - 1.0 * u), alvo: v3(-3.0, 0.9, -16.4), fov: 40 }) } ]; }   // o menino ouve, vira pra praia e acena        // o salva-vidas apitando
     if (modo === "volta") return [
       { inicio, fim, fn: (tt, u) => ({ pos: v3(-6 + 1.2 * u, 6.0, 24 - 2.5 * u), alvo: v3(-1, 0.6, -4 + 6 * u), fov: 46 }) } ];                        // todo mundo nadando de volta
     return [
@@ -332,13 +335,13 @@ function arcaObj(THREE, kit, root, { pronta = true } = {}) {
   const casa = new THREE.Mesh(new THREE.BoxGeometry(16, 3, 5.4), matTex(THREE, "madeira", [5, 1], { corTex: "#9a6a40" })); casa.position.y = 7.2; casa.castShadow = true; g.add(casa);
   const tel = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 3.9, 2.2, 4, 1), kit.mat(0x6a4a2a)); tel.scale.set(2.95, 1, 1); tel.position.y = 9.8; tel.rotation.y = Math.PI / 4; tel.castShadow = true; g.add(tel);
   for (let i = 0; i < 6; i++) g.add(em(rb(1.0, 0.7, 0.1, 0x2a1a10, 0.04), -6 + i * 2.4, 7.4, 2.72));
-  for (let i = 0; i < 9; i++) g.add(em(rb(22.2, 0.08, 0.1, 0x6a4024, 0.02), 0, 1.3 + i * 0.6, 3.52));
+  for (let i = 0; i < 9; i++) g.add(em(rb(22.2, 0.08, 0.1, 0x6a4024, 0.02), 0, 1.3 + i * 0.6, 3.56));
   // a PORTA lateral: dobradiça embaixo; aberta = rampa até o chão
-  const piv = new THREE.Group(); piv.position.set(4.5, 1.0, 3.55); g.add(piv);
+  const piv = new THREE.Group(); piv.position.set(4.5, 1.0, 3.78); g.add(piv);
   const porta = new THREE.Mesh(new THREE.BoxGeometry(3.4, 4.2, 0.25), matTex(THREE, "madeira", [1, 2], { corTex: "#7a4a2a" })); porta.position.y = 2.1; porta.castShadow = true; piv.add(porta);
   const brilho = new THREE.Mesh(new THREE.BoxGeometry(3.7, 4.5, 0.05), new THREE.MeshBasicMaterial({ color: 0xfff0b0, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
-  brilho.position.set(4.5, 3.1, 3.5); g.add(brilho);
-  const vao = em(rb(3.3, 4.1, 0.1, 0x1a0e08, 0.02), 4.5, 3.05, 3.45); g.add(vao);
+  brilho.position.set(4.5, 3.1, 3.98); g.add(brilho);
+  const vao = em(rb(3.3, 4.1, 0.06, 0x1a0e08, 0.02), 4.5, 3.05, 3.56); g.add(vao);
   // andaime (pra fase da construção)
   const andaime = new THREE.Group(); g.add(andaime);
   for (let i = 0; i < 7; i++) { andaime.add(em(rb(0.18, 9, 0.18, 0xb08a5a, 0.03), -10 + i * 3.4, 4.5, 4.4)); }
@@ -367,7 +370,7 @@ export function arca(THREE, kit, modo = "porta") {
   for (const [x, z] of [[-30, -30], [10, -40], [40, -25]]) root.add(em(bola(18, 7, 10, 0x8aa86a), x, 0, z));      // morros
   const A = arcaObj(THREE, kit, root, { pronta: modo === "porta" }); A.g.position.set(0, 0, -4);
   const noe = criar(THREE, kit, "noeElam"); root.add(noe.root);
-  const pares = [["elefante", 0], ["elefante", 1.2], ["ovelha", 3.6], ["ovelha", 4.2]].map(([tp, atraso]) => { const b = bicho(THREE, kit, tp); root.add(b.g); return { ...b, atraso }; });
+  const pares = [["elefante", 0], ["elefante", 0.8], ["ovelha", 2.0], ["ovelha", 2.5]].map(([tp, atraso]) => { const b = bicho(THREE, kit, tp); root.add(b.g); return { ...b, atraso }; });
   // chuva (riscos)
   const chuva = []; const r = kit.rng(51);
   if (modo === "porta") for (let i = 0; i < 160; i++) { const c = em(cil(0.012, 0.012, 0.9, 0xc8d8f0, { transparent: true, opacity: 0.55 }), 0, 0, 0); c.userData = { x: -20 + r() * 40, z: -14 + r() * 32, s: r() * 20 }; root.add(c); chuva.push(c); }
@@ -396,12 +399,12 @@ export function arca(THREE, kit, modo = "porta") {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tt = t - C0.inicio, d = Math.max(2, C0.fim - C0.inicio);
     if (modo === "porta") {
-      const tF = M.fecha ?? C0.inicio + d * 0.45, fk = S(kit.clamp01((t - tF) / 1.6));
+      const tF = M.fecha ?? C0.inicio + d * 0.45, fk = S(kit.clamp01((t - (tF - 2.0)) / 3.0));
       A.piv.rotation.x = (Math.PI / 2 - 0.22) * (1 - fk);                                       // a porta sobe sozinha
-      const gl = Math.sin(Math.PI * kit.clamp01((t - tF) / 2.2)); A.brilho.material.opacity = 0.75 * gl; luzPorta.intensity = 40 * gl;
+      const gl = Math.sin(Math.PI * kit.clamp01((t - (tF - 2.0)) / 3.6)); A.brilho.material.opacity = 0.75 * gl; luzPorta.intensity = 40 * gl;
       pares.forEach((b, i) => { const u = kit.clamp01((tt - b.atraso * 0.35) / 3.2), e = u; const x = 4.5 + (i % 2 ? 1.1 : -1.1), z = 14 - 11.5 * e, y = z < 6.5 ? (6.5 - z) * 0.32 : 0;
-        b.g.position.set(x, y, z); b.g.rotation.y = Math.PI / 2; b.g.visible = z > 4.6 && t < tF + 0.4; b.anda(t, i); });
-      noe.root.position.set(0.2, 0, 5.6); noe.root.rotation.y = 0.9; noe.root.visible = t < tF - 0.2;
+        b.g.position.set(x, y, z); b.g.rotation.y = Math.PI / 2; b.g.visible = z > 4.6 && t < tF - 1.8; b.anda(t, i); });
+      noe.root.position.set(0.2, 0, 5.6); noe.root.rotation.y = 0.9; noe.root.visible = t < tF - 2.4;
       noe.pose(t, { bracos: { lx: -1.0, lz: 0.4, le: 0.3, rx: -0.5, rz: -0.2, re: 0.3 }, cabeca: { yaw: -0.3, pitch: -0.15 }, expr: { smile: 0.5 } });
       const chov = sm(kit, C0.inicio + 0.6, C0.inicio + 2.4, t);
       chuva.forEach((c) => { const u = c.userData; c.visible = chov > 0.05 && ((u.s * 13) % 1) < chov; c.position.set(u.x, 16 - ((t * 22 + u.s * 10) % 16), u.z); });
@@ -431,9 +434,9 @@ export function arca(THREE, kit, modo = "porta") {
   atualizar(0);
   const planos = (m, fim, inicio) => { C0 = { inicio, fim }; M = { ...(m || {}) }; const d = fim - inicio;
     if (modo === "porta") { const tF = M.fecha ?? inicio + d * 0.45, tD = M.dentro ?? inicio + d * 0.72; return [
-      { inicio, fim: tF - 0.3, fn: (tt, u) => ({ pos: v3(-6 + 2 * u, 5.0, 22 - 2 * u), alvo: v3(4.5, 2.8, 3), fov: 46 }) },                      // os bichos subindo a rampa, a chuva começando
-      { inicio: tF - 0.3, fim: tD, fn: (tt, u) => ({ pos: v3(9.5 - 0.6 * u, 4.2, 17 - 1.2 * u), alvo: v3(4.5, 3.4, 2.5), fov: 42 }) },          // a porta se fechando sozinha, com a luz
-      { inicio: tD, fim, fn: (tt, u) => ({ pos: v3(200.6 - 0.4 * u, 3.6, 10.5 - 1.5 * u), alvo: v3(200, 2.0, -1.4), fov: 44 }) } ]; }         // lá dentro: seguros, quentinhos
+      { inicio, fim: tF - 3.0, fn: (tt, u) => ({ pos: v3(-6 + 2 * u, 5.0, 22 - 2 * u), alvo: v3(4.5, 2.8, 3), fov: 46 }) },                      // os bichos subindo a rampa, a chuva começando
+      { inicio: tF - 3.0, fim: tD + 0.4, fn: (tt, u) => ({ pos: v3(9.5 - 0.6 * u, 4.2, 17 - 1.2 * u), alvo: v3(4.5, 3.4, 2.5), fov: 42 }) },          // a porta se fechando sozinha, com a luz
+      { inicio: tD + 0.4, fim, fn: (tt, u) => ({ pos: v3(200.6 - 0.4 * u, 3.6, 10.5 - 1.5 * u), alvo: v3(200, 2.0, -1.4), fov: 44 }) } ]; }         // lá dentro: seguros, quentinhos
     const tAb = M.aberta ?? inicio + d * 0.4, tS = M.sete ?? inicio + d * 0.68; return [
       { inicio, fim: tAb, fn: (tt, u) => ({ pos: v3(-15 + 2.5 * u, 6.0, 23 - 1.5 * u), alvo: v3(-2, 3.2, 2), fov: 46 }) },                     // Noé martelando; os vizinhos passando e rindo
       { inicio: tAb, fim: tS, fn: (tt, u) => ({ pos: v3(12 - 1.5 * u, 3.0, 17 - 2 * u), alvo: v3(4.5, 2.4, 2), fov: 44 }) },                   // a porta aberta o tempo todo

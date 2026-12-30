@@ -2,7 +2,7 @@ titulo: I'm scared of Revelation
 idioma: en
 cenario: ilha-elam
 musica: assets/musica/cosmic-drift-loop.mp3
-gancho: I'm scared of *Revelation*
+gancho: I'm scared of *God*
 gancho_fim: 3
 marca: ELAM & GOD
 sem_livros: sim
@@ -12,6 +12,8 @@ expressivo: sim
 expressao_inicial: preocupacao
 expressao_final: comovido
 cauda: 4
+cabeca_fixa: sim
+transicao_unica: sim
 # Elam 20 (29/dez/2026): medo do Apocalipse — roteiro PT v20 aprovado (instagram/roteiros-sofrimento-medo.md). Conversa na ilha; cenas encenadas nas falas de Deus.
 
 [cena: ilha-elam]
