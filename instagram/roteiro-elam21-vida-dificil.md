@@ -327,3 +327,4 @@ Deus: [OPÇÕES p/ melhorar "Quem chama todo problema de castigo…"]
    A) Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
    B) Nem toda dor é castigo. Às vezes é o lugar exato onde Jesus vai parar.
    C) Problema nem sempre é castigo, filho. Às vezes é onde a Minha obra vai aparecer.   [Jo 9:3]
+   ✅ ESCOLHIDA (30/dez): A) "Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer."
