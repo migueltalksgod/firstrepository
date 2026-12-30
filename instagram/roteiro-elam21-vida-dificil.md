@@ -49,7 +49,7 @@ Deus: No barco de quem tinha falhado. E disse: joga a rede de novo. Ele tava can
 Elam (surpresa): Mesmo lago, mesma rede?
 Deus: Mesmo lago, mesma rede. O que mudou foi Quem estava no barco. E encheu o barco dos amigos dele também. Ninguém precisou perder pra ele ganhar.   [Lc 5:7]
 Elam (preocupacao): E se eu continuar tentando e nunca der certo?
-Deus: Um jovem fez tudo certo e foi vendido como escravo. Depois foi preso sem culpa. E sabe o que a Bíblia escreveu sobre ele, lá na prisão? "O Senhor estava com José."   [Gn 37:28; 39:20–21]
+Deus: Um jovem foi vendido como escravo pelos próprios irmãos. Depois, fez o certo e foi preso sem ter culpa. E sabe o que a Bíblia escreveu sobre ele, lá na prisão? "O Senhor estava com José."   [Gn 37:28; 39:7–12, 20–21]
 Elam (pensativo): Na prisão?
 Deus: Na prisão. E quem ele ajudou lá dentro esqueceu dele por dois anos. Eu não esqueci. No tempo certo, Eu tirei ele de lá e coloquei no palácio.   [Gn 40:23; 41:1, 14, 41]
 Elam (comovido): Então quando não dá certo… o Senhor tá ali?
