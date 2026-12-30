@@ -799,3 +799,27 @@ Elam (comovido): Mesmo num dia como hoje?
 Deus: Principalmente num dia como hoje. Um dia ruim não apaga o motivo de você ter nascido.
 Deus: Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado. Nas duas vezes.   [Sl 34:18; Hb 13:5]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v27 (30/dez) — RECONSTRUÍDO no PADRÃO do Elam 20 (confissão → contexto → mas/e se em corrente → Elam conclui sozinho → 'então…' → Deus fecha com quem Ele é: 'o Deus que te vê', Gn 16:13)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (tristeza, voz cansada): Deus… acho que o Senhor tá bravo comigo.
+Deus: Bravo com você… ou você que tá cansado de tudo dar errado?
+Elam (tristeza): Ah… primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Parece que o Senhor deixou tudo dar errado.
+Deus: Eu vi cada parte desse dia, filho. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Tá, mas então por que tá tão difícil? Parece que eu tô sendo castigado.
+Deus: Os discípulos de Jesus pensaram a mesma coisa, olhando pra um homem que nasceu cego. Perguntaram: quem pecou, ele ou os pais? E Jesus disse: ninguém. Não era castigo. Era pra obra de Deus aparecer na vida dele.   [Jo 9:1–3]
+Elam (pensativo): Então… o escuro dele ia virar o lugar onde Deus ia aparecer.
+Deus: Ia. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:6–7, 35–38]
+Elam (dúvida): Mas por que o Senhor não deixa a vida ser fácil, então?
+Deus: Eu nunca prometi uma vida fácil, filho. Jesus disse: no mundo vocês vão ter aflições. Mas tenham bom ânimo: Eu venci o mundo. Não prometi um caminho sem tempestade. Prometi que você nunca ia atravessar sozinho.   [Jo 16:33; Is 43:2]  (tela: John 16:33 (KJV))
+Elam (vergonha): Mas hoje eu nem quis orar… deu vontade de sumir de tudo. Até do Senhor.
+Deus: O Jonas também fugiu de Mim. Eu mandei uma tempestade pra trazer ele de volta, e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo. Lá do fundo, ele orou… e Eu ouvi.   [Jn 1:3–4, 15, 17; 2:1–2]
+Elam (medo): Mas e se eu já fugi demais? E se o Senhor desistir de mim?
+Deus: Quando o peixe deixou o Jonas na praia, sabe o que Eu fiz? Chamei ele de novo. Pela segunda vez. Você pode fugir de Mim, filho. Mas Eu não fujo de você.   [Jn 2:10; 3:1; Sl 139:7–10]
+Elam (tristeza): Mas às vezes eu penso… pra que eu nasci?
+Deus: Antes de você nascer, Eu já te conhecia, e escrevi cada um dos seus dias no Meu livro. Do outro lado do mar, uma cidade inteira esperava pelo Jonas. E a história daquele cego é contada até hoje… inclusive pra você, agora.   [Jr 1:5; Sl 139:16; Jn 4:11; Jo 20:31]
+Elam (comovido): Então o Senhor não tá só me deixando sofrer?
+Deus: Muita gente pensa isso. Mas Eu não sou um Deus que assiste de longe. Sou um Pai que atravessa com você. Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado.   [Sl 34:18; Hb 13:5]
+Elam (sorriso): Então… um dia ruim não quer dizer que o Senhor foi embora?
+Deus: Nunca. Você não nasceu por acaso, filho. Você é uma resposta que Eu preparei pra alguém. O dia ruim não diz quem você é. Eu digo. Porque Eu sou o Deus que te vê.   [Ef 2:10; Gn 16:13]
