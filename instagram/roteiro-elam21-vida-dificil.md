@@ -635,3 +635,32 @@ Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, v
 Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. Vi o portão aberto… e Eu sei exatamente onde o Max tá.   [Mt 10:29]
 Deus: Muita gente acha que Eu sumo quando a vida fica difícil. Mas é justamente aí que Eu chego mais perto.   [Sl 34:18]
 Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
+
+---
+## v21 (30/dez) — ORDEM LÓGICA das dúvidas: bravo? → é castigo por algo que eu fiz? (Jonas) → mas eu não fiz nada (cego) → por que deixa doer? (vacina) → não entendo (nada passa sem Mim) → peixe (risos) → verdades finais + Max. Sem "isso não é justo". ~420 palavras (~2:40)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam: Ah… primeiro a nota, depois o time… hoje até o Max fugiu. Tá tudo dando errado.
+Deus: Eu vi cada parte desse dia. E em nenhuma delas Eu tava bravo com você.
+Elam (medo): Mas então é castigo? Eu fiz alguma coisa errada?
+Deus: Às vezes o problema vem de uma escolha nossa. O Jonas fugiu de Mim de propósito. Eu mandei uma tempestade… e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo.   [Jn 1:3–4, 15, 17]
+Elam (medo): Mas lá dentro ele deve ter achado que o Senhor tinha esquecido dele…
+Deus: Achou. Ele disse: fui lançado pra longe dos Teus olhos… mas eu vou olhar pra Ti de novo. Ele orou, e Eu ouvi. E depois chamei ele de novo. Pela segunda vez.   [Jn 2:2, 4; 3:1]
+Deus (direta): O seu erro não cancela o Meu chamado, filho. Quando a culpa é sua, não foge de Mim. Corre pra Mim.   [Rm 11:29; 1Jo 1:9]
+Elam (dúvida): Mas eu não fugi de nada… e mesmo assim deu tudo errado.
+Deus: Os discípulos de Jesus fizeram essa mesma pergunta. Eles viram um homem que tinha nascido cego e perguntaram: é castigo? Quem pecou, ele ou os pais?   [Jo 9:1–2]
+Elam (curioso): E de quem era a culpa?
+Deus: De ninguém. Jesus disse: não era castigo. Era pra obra de Deus aparecer na vida dele. E ali mesmo, Ele abriu os olhos daquele homem.   [Jo 9:3, 6–7]
+Elam (tristeza): Mas ele passou a vida inteira no escuro…
+Deus: Passou. E no dia em que saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:35–38]
+Deus (direta): Nem todo problema é castigo, filho. Às vezes é o lugar onde Eu vou aparecer.
+Elam (dúvida): Mas se o Senhor pode tudo… por que deixa doer?
+Deus: Sabe quando uma criança vai tomar vacina? A mãe segura a mão dela. Ela deixa a picada acontecer… mas não solta a mão nem por um segundo.   [Is 41:13]
+Elam (pensativo): Mas a criança não entende nada.
+Deus: Não entende. Mas sabe quem tá segurando a mão dela. Nada chega em você sem passar por Mim primeiro. E o que Eu deixo passar, Eu não desperdiço.   [Jó 1:12; Rm 8:28]
+Elam (pensativo): Então… hoje eu tô meio dentro do peixe, né?
+Deus: (risos) De certa forma, tá. E fez igualzinho ao Jonas: em vez de fugir, veio falar comigo.
+Deus: Hoje você achou que Eu não tava vendo. Eu vi a nota. Vi você no banco. Vi o portão aberto… e Eu sei exatamente onde o Max tá.   [Mt 10:29]
+Deus: Muita gente acha que Eu sumo quando a vida fica difícil. Mas é justamente aí que Eu chego mais perto.   [Sl 34:18]
+Deus: O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Sl 32:8]
