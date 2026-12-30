@@ -136,3 +136,36 @@ Deus: Os dias mudam, filho. Eu não.   [Ml 3:6; Hb 13:8]
 ~310 palavras, ~2:00.
 Cenas bíblicas: Jó nas cinzas com os amigos apontando → amigos levando oferta, Jó orando por eles com as mãos pro céu → Jó com a família de novo;
 Jonas no barco fugindo → tempestade → peixe grande → Jonas na praia (praia bíblica, cena da história); Jó diante da tempestade (Deus falando).
+
+---
+## v5 (30/dez) — ajustes do usuário: gancho novo, sem o final do Max, Jonas = "no dia ruim corre pra Deus", lacunas preenchidas (castigo? propósito? por que Deus não interfere?)
+
+Gancho na tela: Por que minha vida é tão *difícil*? (Why is my life so *hard*?)
+
+Elam (preocupacao): Pai, o Senhor tá bravo comigo?
+Deus: Por que você acha isso?
+Elam (tristeza): Primeiro a nota, depois o time… hoje até o Max fugiu. Parece que o Senhor não gosta de mim.
+Deus: O seu dia tá pesado, filho. Mas o Meu amor por você não diminuiu por causa dele. Eu não tô bravo com você.
+Elam (preocupacao): Então por que tudo de errado acontece comigo? Eu tô sendo castigado?
+Deus: Sabe quem disse isso pra um homem que tava sofrendo muito? Não fui Eu. Foram os amigos dele.   [Jó 4:7–8; 8:4–6]
+Elam (curioso): Que homem?
+Deus: Jó. Ele perdeu quase tudo de uma vez. Os amigos sentaram do lado dele e disseram: você deve ter feito alguma coisa errada.   [Jó 1:13–19; 2:13]
+Elam (curioso): E era verdade?
+Deus: Não. Antes de tudo começar, Eu falava dele: não tem ninguém na terra como ele. Não era castigo.   [Jó 1:8; 2:3]
+Elam (surpresa): Então por que o Senhor deixou acontecer?
+Deus: Tinha um propósito que o Jó não via. E mesmo assim Eu coloquei um limite: até aqui, e não mais. Eu interfiro muito mais do que você vê.   [Jó 1:12; 2:6; 1Co 10:13]
+Elam (curioso): E no final?
+Deus: No final, quem precisou pedir perdão foram os amigos. E o Jó orou por eles. Foi ali que Eu virei a vida dele.   [Jó 42:7–10]
+Elam (vergonha): Mas… e se dessa vez for culpa minha?
+Deus: Um homem fugiu de Mim de propósito. Pegou um barco pro outro lado e foi parar no fundo do mar.   [Jn 1:3, 15–17]
+Elam (preocupacao): E aí?
+Deus: Lá no fundo, ele fez a coisa certa: parou de fugir e orou. E Eu ouvi.   [Jn 2:1–2, 10]
+Deus: No dia ruim, não foge de Mim, filho. Corre pra Mim. Mesmo quando a culpa é sua.
+Elam (pensativo): Mas por que o Senhor não explica tudo?
+Deus: Nem pro Jó Eu expliquei tudo. Mas Eu fui falar com ele. E ele disse: antes eu só tinha ouvido falar de Ti. Agora eu Te vejo.   [Jó 38:1; 42:5]
+Elam (comovido): Então eu fiz certo de vir falar com o Senhor hoje?
+Deus: Fez o mesmo que Jonas no fundo do mar. Em vez de fugir, veio pra Mim. Eu não te vejo como o menino que dá tudo errado. Eu te vejo como Meu filho que, no pior dia, escolheu Me procurar.
+Deus: O dia ruim não é o fim da sua história, filho. Muitas vezes, é onde você Me encontra de verdade.
+
+~330 palavras (~2:05; dá pra cortar 1–2 frases se passar de 2 min).
+Cenas: Elam no quarto (prova, chuteira, coleira do Max) + Jó (cinzas, amigos apontando, Deus elogiando Jó no céu = luz, limite, Jó orando pelos amigos, família de novo) + Jonas (barco fugindo, mar/peixe, Jonas orando no fundo, praia) + Jó diante da tempestade.
