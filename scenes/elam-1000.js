@@ -185,7 +185,7 @@ export function construir(THREE, kit) {
     const n = t < mil - 2.9 ? 998 : t < mil ? 999 : 1000;
     const k = t < mil - 2.9 ? 0.955 : t < mil ? 0.96 + 0.04 * sm(mil - 1.7, mil - 0.05, t) : 1;
     pain.desenhar(n, k, t >= mil);
-    pain.m.visible = !(t > mil + 4.2 && t < tch - 0.25) && !(t > dr && t < dr + 2.0);   // no começo do drone ele ficaria cortado no topo
+    pain.m.visible = !(t > mil + 4.2 && t < dr + 2.0);   // nos planos perto ele ficaria cortado no topo; volta visto do drone   // no começo do drone ele ficaria cortado no topo
     pain.m.scale.setScalar(1 + (t >= mil ? 0.12 * Math.max(0, 1 - (t - mil) / 0.5) : 0) + 0.02 * tens * Math.sin(t * 40));
     pain.m.position.x = 0.05 * tens * Math.sin(t * 47);
     // canhões: tranco no estouro
@@ -249,16 +249,11 @@ export function construir(THREE, kit) {
       { inicio: mil - 1.0, fim: mil, fn: (tt, u) => { const a = 0.06 + 0.14 * u; return { pos: v3(0, 3.4, 13.8 - 0.8 * u).add(treme(tt, a)), alvo: v3(0, 4.1, -0.8).add(treme(tt + 0.3, a * 0.6)), fov: 50 }; } },
       // 1.000!: confete e todo mundo pulando
       { inicio: mil, fim: mil + 3.4, fn: (tt, u) => ({ pos: v3(0, 3.0 + 0.6 * u, 16 - 2 * u), alvo: v3(0, 3.6, 0), fov: 52 }) },
-      // falas do Elam: perto dele, a turma pulando ao fundo; o ângulo muda a cada ~2,5 s e a câmera sempre se mexe
-      ...(() => { const ini = mil + 3.4, fimE = tch - 0.2, ang = [
-          (u) => ({ pos: v3(0.3 - 0.4 * u, 2.9, 8.6 - 1.0 * u), alvo: v3(0, 2.7, 0), fov: 46 }),            // de frente, chegando
-          (u) => ({ pos: v3(-1.4 + 0.5 * u, 1.7, 8.0 - 0.6 * u), alvo: v3(0, 3.1, 0), fov: 46 }),            // de baixo, um pouco à esquerda
-          (u) => ({ pos: v3(1.8 - 0.6 * u, 3.3, 8.4 - 0.5 * u), alvo: v3(0, 2.7, 0), fov: 45 }),             // à direita, deslizando
-          (u) => ({ pos: v3(-0.9 + 0.6 * u, 4.4, 10.2 - 1.0 * u), alvo: v3(0, 2.5, -0.5), fov: 47 }),        // um pouco de cima, mostrando a turma
-        ]; const n = Math.max(1, Math.round((fimE - ini) / 2.6)), d = (fimE - ini) / n;
-        return Array.from({ length: n }, (_, k) => ({ inicio: ini + k * d, fim: ini + (k + 1) * d, fn: (tt, u) => ang[k % 4](u) })); })(),
-      // "See you…": todos acenando
-      { inicio: tch - 0.2, fim: dr, fn: (tt, u) => ({ pos: v3(0, 3.6, 15 - 1.5 * u), alvo: v3(0, 3.2, -0.5), fov: 50 }) },
+      // falas do Elam (story): SÓ de frente, sempre aproximando (nunca de lado, nunca afastando e reaproximando)
+      { inicio: mil + 3.4, fim: obg - 0.3, fn: (tt, u) => ({ pos: v3(0, 3.0, 10.8 - 2.0 * u), alvo: v3(0, 2.7, 0), fov: 46 }) },
+      { inicio: obg - 0.3, fim: tch - 0.2, fn: (tt, u) => ({ pos: v3(0, 2.85, 8.4 - 1.3 * u), alvo: v3(0, 2.65, 0), fov: 44 }) },
+      // "See you…": de frente, perto dele, com a turma acenando atrás (o drone sai daqui subindo pra trás)
+      { inicio: tch - 0.2, fim: dr, fn: (tt, u) => ({ pos: v3(0, 3.1 + 0.4 * u, 8.6 - 0.8 * u), alvo: v3(0, 2.8, 0), fov: 48 }) },
       // DRONE: de cima, e sobe rápido até o céu de dia
       { inicio: dr, fim, fn: (tt) => droneCam(tt, dr) },
     ];
