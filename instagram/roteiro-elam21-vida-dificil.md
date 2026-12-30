@@ -30,3 +30,30 @@ Deus: A sua vida não é fácil, filho. Mas ela nunca foi sozinha. Às vezes o c
 
 (Bíblia: Êx 13:17–18; Êx 13:21–22; Jo 16:33 "In the world ye shall have tribulation: but be of good cheer; I have overcome the world.")
 ~240 palavras, ~1:50.
+
+---
+## v2 (30/dez) — modelo do Elam 18: a 2ª resposta de Deus já é a resposta completa; o resto reforça com exemplos bíblicos
+
+O que a pessoa precisa ouvir: "O seu esforço não é invisível nem desperdiçado. Resultado ruim não é prova de que Deus está longe ou contra você. Ele vê cada tentativa, até as que ninguém aplaude, e entra justamente no 'barco vazio'."
+
+Gancho na tela: Por que *nada* dá certo pra mim? (Why does *nothing* work out for me?)
+
+Elam (preocupacao): Pai, por que eu me esforço tanto e nada dá certo pra mim?
+Deus: Me conta. O que não deu certo?
+Elam (tristeza): Eu estudei a semana inteira e tirei nota baixa. Treinei todo dia e fiquei no banco. E o Jake nem estuda… e tira dez.
+Deus: Nota não é prova de que Eu tô longe, filho. Nada do que você faz comigo é em vão. Eu vejo cada esforço, até os que ninguém aplaude.   [1Co 15:58]
+Elam (curioso): Mas se o Senhor vê, por que não dá certo?
+Deus: Uma vez, um pescador trabalhou a noite inteira e não pegou nada. De manhã, Jesus entrou justamente no barco dele.   [Lc 5:2–5]
+Elam (curioso): No barco vazio?
+Deus: No barco de quem tinha falhado. E disse: joga a rede de novo. Ele tava cansado, mas jogou. E veio tanto peixe que a rede começou a rasgar.   [Lc 5:4–6]
+Elam (surpresa): Mesmo lago, mesma rede?
+Deus: Mesmo lago, mesma rede. O que mudou foi Quem estava no barco. E encheu o barco dos amigos dele também. Ninguém precisou perder pra ele ganhar.   [Lc 5:7]
+Elam (preocupacao): E se eu continuar tentando e nunca der certo?
+Deus: Um jovem fez tudo certo e foi vendido como escravo. Depois foi preso sem culpa. E sabe o que a Bíblia escreveu sobre ele, lá na prisão? "O Senhor estava com José."   [Gn 37:28; 39:20–21]
+Elam (pensativo): Na prisão?
+Deus: Na prisão. E quem ele ajudou lá dentro esqueceu dele por dois anos. Eu não esqueci. No tempo certo, Eu tirei ele de lá e coloquei no palácio.   [Gn 40:23; 41:1, 14, 41]
+Elam (comovido): Então quando não dá certo… o Senhor tá ali?
+Deus: Muita gente acha que Eu só apareço quando as coisas dão certo. Mas Eu entro no barco vazio. Eu desço na prisão.
+Deus: O resultado diz como foi o seu dia, filho. Eu digo quem você é. E nada do que você faz comigo se perde.
+
+~250 palavras, ~1:50. Cenas: Elam no quarto (prova, mochila do treino) + Lucas 5 (barco vazio, Jesus entra, rede rasgando, dois barcos cheios) + José (vendido, prisão com luz, copeiro indo embora, palácio).
