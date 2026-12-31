@@ -1,0 +1,1 @@
+{"texto":"[warmly] [calmly] After Jesus died, two of His friends were walking home, sad, thinking it was all over. [short pause] But Jesus had already risen… and He came and walked right beside them. The whole road. [short pause] And they didn't realize it was Him.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

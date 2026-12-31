@@ -1,0 +1,1 @@
+{"texto":"[worried] [respectfully] But if You're here… why is everything going wrong? Did I do something bad, and You're punishing me?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

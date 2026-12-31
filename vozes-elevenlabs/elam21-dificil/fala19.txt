@@ -1,0 +1,1 @@
+{"texto":"[tenderly] I don't promise you'll never go through a tunnel. [with gentle, confident strength] I promise I'll go through every single one with you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

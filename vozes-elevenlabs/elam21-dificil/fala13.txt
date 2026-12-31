@@ -1,0 +1,1 @@
+{"texto":"[warmly] So that everyone would see Me in his eyes when Jesus opened them. [short pause] And the day he came out of the dark, he didn't just get his sight. [tenderly] He got Me.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

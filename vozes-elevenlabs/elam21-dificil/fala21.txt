@@ -1,0 +1,1 @@
+{"texto":"[warmly] [like a merciful, loving father] No, son. Whoever walks with Me never stays in the dark forever. [short pause] [with gentle, confident strength] Because at the end of every tunnel… I am the light of the world.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

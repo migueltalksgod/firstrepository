@@ -1,0 +1,28 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+  },
+  "fala01": "[tired] [sad] Dad, are You mad at me?",
+  "fala02": "[warmly] [like a merciful, loving father] Why do you think that, son?",
+  "fala03": "[sad] [hesitant] Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.",
+  "fala04": "[warmly] [like a merciful, loving father] A hard day doesn't mean I'm mad at you, son. [short pause] [with gentle, confident strength] Those who are Mine go through storms too. The difference is, they never go through them without Me.",
+  "fala05": "[sad] [honestly] But I pray and nothing changes, Dad. It feels like You're not even with me…",
+  "fala06": "[warmly] [calmly] After Jesus died, two of His friends were walking home, sad, thinking it was all over. [short pause] But Jesus had already risen… and He came and walked right beside them. The whole road. [short pause] And they didn't realize it was Him.",
+  "fala07": "[warmly] Only when He broke the bread were their eyes opened… and they recognized He'd been there the whole time.",
+  "fala08": "[tenderly] You won't always notice Me, son. [with gentle, confident strength] But there isn't a single day when I'm not with you.",
+  "fala09": "[worried] [respectfully] But if You're here… why is everything going wrong? Did I do something bad, and You're punishing me?",
+  "fala10": "[warmly] [calmly] The disciples asked Jesus that same question, when they saw a man on the street who had been blind since birth. They asked: who sinned, this man or his parents, that he was born blind?",
+  "fala11": "[warmly] [with gentle, confident strength] And Jesus said: no one.",
+  "fala12": "[curious] Then why was he born like that?",
+  "fala13": "[warmly] So that everyone would see Me in his eyes when Jesus opened them. [short pause] And the day he came out of the dark, he didn't just get his sight. [tenderly] He got Me.",
+  "fala14": "[sad] [hesitant] I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…",
+  "fala15": "[warmly] [calmly] The disciples thought that too, in a boat, in the middle of a storm. Jesus was sleeping… and they thought He didn't even care about them. [short pause] [with gentle, confident strength] But Jesus didn't leave. He stayed in the boat with them… got up, and calmed the wind.",
+  "fala16": "[warmly] [reassuring] It's the same in your storm, son. The rain gets heavier, the boat rocks, the waves get bigger… [with gentle, confident strength] but I never leave you alone in the boat.",
+  "fala17": "[scared] [gently] But what if this never ends… and my life is always like this?",
+  "fala18": "[warmly] You know when a car goes into a tunnel? Everything goes dark… but nobody builds a tunnel to live in it. [with gentle, confident strength] A tunnel is for getting through.",
+  "fala19": "[tenderly] I don't promise you'll never go through a tunnel. [with gentle, confident strength] I promise I'll go through every single one with you.",
+  "fala20": "[hopeful] [gently] So… I won't stay in the dark forever?",
+  "fala21": "[warmly] [like a merciful, loving father] No, son. Whoever walks with Me never stays in the dark forever. [short pause] [with gentle, confident strength] Because at the end of every tunnel… I am the light of the world."
+}

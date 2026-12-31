@@ -1,0 +1,1 @@
+{"texto":"[tenderly] You won't always notice Me, son. [with gentle, confident strength] But there isn't a single day when I'm not with you.","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

@@ -1,0 +1,1 @@
+{"texto":"[warmly] [calmly] The disciples asked Jesus that same question, when they saw a man on the street who had been blind since birth. They asked: who sinned, this man or his parents, that he was born blind?","voice_id":"GCgFky6Q3DxI6fjURGvx","modelo":"eleven_v4","estabilidade":0.55,"similaridade":0.9}

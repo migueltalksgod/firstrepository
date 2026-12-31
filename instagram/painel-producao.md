@@ -31,3 +31,8 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - (31/dez) Elam 21 recomeçado do zero: NOVA v1 'Eu faço tudo certo… e nada dá certo' (José + Pedro) em instagram/roteiro-elam21-faco-tudo-certo.md; versões antigas (vida difícil) ficam só como histórico.
 - (31/dez) Elam 22 'Pra que eu nasci?' v1 escrito (instagram/roteiro-elam22-por-que-nasci.md), aguardando aprovação.
 - (31/dez madrugada) Elam 21 e 22 prontos para avaliação: instagram/noite/ROTEIROS-ELAM21-22-PRONTOS.md
+- ✅ (31/dez, 20h) Elam 21 APROVADO ("Por que minha vida é tão difícil?", texto final em instagram/roteiro-elam21-hoje.md)
+- ✅ Prompt da thumb: entregas/elam21-prompt-thumb.md
+- ✅ Tradução EN: episodes/elam21-dificil/roteiro.txt + falado-elevenlabs.json
+- ✅ Vozes geradas (21 falas, flow Wer4v1HSATf1I07ImFQj, ~1.460 créditos, 2:24 de fala) + tempos das palavras
+- ⏳ Cenas: conversa no quarto do Elam à noite com chuva (elam21-quarto) + Emaús, cego, barco, túnel, final na luz com o rosto de Jesus

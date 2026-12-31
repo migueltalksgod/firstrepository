@@ -1,0 +1,1 @@
+{"texto":"[sad] [hesitant] I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
