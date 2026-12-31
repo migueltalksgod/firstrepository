@@ -570,3 +570,6 @@ never says that literally: He shows it through the examples.
 
 ### 🔴 CORRENTE DO "MAS" (30/dez, regra do usuário — TODOS os roteiros do Elam)
 O Elam ouve a resposta de Deus e já devolve um "MAS…" — cada objeção válida carrega DÚVIDA, MEDO ou SENSAÇÃO DE INJUSTIÇA (sempre respeitoso). É como se quem assiste estivesse pensando o "mas" junto com ele: cada resposta abre a próxima pergunta, e isso prende a retenção. Evitar perguntas neutras ("E aí?", "E era?"): trocar por "Mas e se…?", "Mas isso não é justo…", "Mas ele deve ter achado…".
+
+### 🔴 O ELAM NUNCA JOGA A CULPA EM DEUS (31/dez, regra do usuário)
+Tom sempre muito respeitoso. Medo, dúvida, vergonha e tristeza podem aparecer no "mas…", mas nunca acusação: nada de "o Senhor deixou tudo dar errado", "o Senhor tá me deixando sofrer", "por que o Senhor não…". A dor é do dia/da vida, nunca culpa de Deus.
