@@ -19,4 +19,5 @@ Deus: Na sua tempestade é o mesmo, filho. Eu nunca deixo você sozinho no barco
 Elam (medo): Mas e se isso tudo nunca acabar… e a minha vida sempre for assim?
 Deus: Sabe quando o carro entra num túnel? Fica tudo escuro… mas ninguém faz túnel pra morar dentro. Túnel é pra atravessar. É pra achar a luz do outro lado.   [Sl 23:4]
 Deus: Eu não prometo que você nunca vai passar por um túnel. Prometo que vou atravessar cada um com você. Todos os dias.   [Mt 28:20]
-Deus: (⏳ em definição — final da luz no fim do túnel + rosto de Jesus)
+Elam (pensativo): Então… eu não vou ficar no escuro pra sempre?
+Deus: Não, filho. Quem anda Comigo nunca fica no escuro pra sempre. Porque no fim do túnel, Eu sou a luz do mundo.   [Jo 8:12]   (a tela fica branca e aparece o rosto de Jesus)
