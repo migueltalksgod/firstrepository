@@ -236,7 +236,7 @@ const durSons = garantirSons(path.join(RAIZ, "assets", "sfx"));
 const sons = [];
 cenas.forEach((c, i) => {
   // (30/dez) transicao_unica: sim → o som de transição (o "choque") só na 1ª vez
-  if (i > 0 && transBranca(c) && !(meta.transicao_unica === "sim" && sons.some((x) => x.som === "transicao"))) sons.push({ som: "transicao", t: Math.max(0, c.inicio - 0.42), vol: 0.5 });
+  if (i > 0 && meta.transicao_som !== "nao" && transBranca(c) && !(meta.transicao_unica === "sim" && sons.some((x) => x.som === "transicao"))) sons.push({ som: "transicao", t: Math.max(0, c.inicio - 0.42), vol: 0.5 });
   const mod = modsCena[c.id];
   if (mod.sons) for (const s of mod.sons(marcos, c)) if (s.t < c.fim + 2 && s.t > c.inicio - 1.5) sons.push({ ...s });
 });

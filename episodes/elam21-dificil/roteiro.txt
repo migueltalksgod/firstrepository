@@ -12,34 +12,65 @@ expressivo: sim
 expressao_inicial: tristeza
 expressao_final: comovido
 cauda: 4
+transicao_som: nao
 # Elam 21 (31/dez/2026): a vida desabando (prova, pais brigando, trabalho) — roteiro PT aprovado em instagram/roteiro-elam21-hoje.md.
 # Cenas (montagem) serão marcadas depois das vozes.
 
+[cena: elam21-quarto]
 Elam (tristeza): Dad, are You mad at me?
 Deus: Why do you think that, son?
+[cena2: elam21-vida @failed]
+[acao: pais @parents]
+[acao: caixa @lost]
+[cena3: elam21-quarto @life]
 Elam (tristeza): Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.
+[acao: raio1 @storms]
 Deus: A hard day doesn't mean I'm mad at you, son. Those who are Mine go through storms too. The difference is, they never go through them without Me.
 Elam (tristeza): But I pray and nothing changes, Dad. It feels like You're not even with me…
-[versiculo: Luke 24:15-16 | @Jesus]
+[cena: elam21-emaus]
+[acao: junta @risen]
+[versiculo: Luke 24:15 | @Jesus]
 Deus: After Jesus died, two of His friends were walking home, sad, thinking it was all over. But Jesus had already risen… and He came and walked right beside them. The whole road. And they didn't realize it was Him.
+[cena: elam21-pao]
+[acao: parte @broke]
+[acao: olhos @eyes]
 [versiculo: Luke 24:31 | @eyes]
 Deus: Only when He broke the bread were their eyes opened… and they recognized He'd been there the whole time.
+[cena: elam21-emaus-longe]
 Deus: You won't always notice Me, son. But there isn't a single day when I'm not with you.
+[cena: elam21-quarto]
 Elam (preocupacao): But if You're here… why is everything going wrong? Did I do something bad, and You're punishing me?
+[cena: elam14-cego]
 [versiculo: John 9:2 | @who]
 Deus: The disciples asked Jesus that same question, when they saw a man on the street who had been blind since birth. They asked: who sinned, this man or his parents, that he was born blind?
 [versiculo: John 9:3 | @no]
 Deus: And Jesus said: no one.
+[cena: elam21-quarto]
 Elam (curioso): Then why was he born like that?
+[cena: elam14-cego-cura]
+[acao: cura @opened]
+[cena2: elam14-cego-rosto @day]
 Deus: So that everyone would see Me in his eyes when Jesus opened them. And the day he came out of the dark, he didn't just get his sight. He got Me.
+[cena: elam21-quarto]
 Elam (tristeza): I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…
+[cena: elam-barco]
+[acao: calma @got]
 [versiculo: Mark 4:38 | @sleeping]
 Deus: The disciples thought that too, in a boat, in the middle of a storm. Jesus was sleeping… and they thought He didn't even care about them. But Jesus didn't leave. He stayed in the boat with them… got up, and calmed the wind.
+[cena: elam-barco2]
+[acao: jesus @never]
 Deus: It's the same in your storm, son. The rain gets heavier, the boat rocks, the waves get bigger… but I never leave you alone in the boat.
+[cena: elam21-quarto]
+[acao: raio2 @never]
 Elam (medo): But what if this never ends… and my life is always like this?
+[cena: elam21-tunel]
 [versiculo: Psalm 23:4 | @tunnel?]
 Deus: You know when a car goes into a tunnel? Everything goes dark… but nobody builds a tunnel to live in it. A tunnel is for getting through.
+[cena: elam21-tunel-dentro]
 Deus: I don't promise you'll never go through a tunnel. I promise I'll go through every single one with you.
+[cena: elam21-quarto]
 Elam (pensativo): So… I won't stay in the dark forever?
+[cena: elam21-luz]
+[acao: luz @light]
 [versiculo: John 8:12 | @light]
 Deus: No, son. Whoever walks with Me never stays in the dark forever. Because at the end of every tunnel… I am the light of the world.
