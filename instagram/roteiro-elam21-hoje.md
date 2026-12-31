@@ -14,7 +14,7 @@ Deus: Os discípulos também fizeram essa pergunta pra Jesus, quando viram na ru
 Discípulo: Mestre, quem pecou: ele ou os pais dele, pra ele nascer cego?
 Deus: E Jesus respondeu: ninguém. Não era castigo.   [Jo 9:1–3]
 Elam (curioso): Então por que ele nasceu assim?
-Deus: Pra que todo mundo Me visse nele. E no dia em que os olhos dele se abriram, ele não ganhou só a visão. Ganhou Jesus.   [Jo 9:3, 6–7, 35–38; Jo 12:44–45]
+Deus: Pra que todo mundo Me visse nele. E no dia em que ele saiu do escuro, ele não ganhou só a visão. Ganhou Jesus.   [Jo 9:3, 6–7, 35–38; Jo 12:44–45]
 Elam (tristeza): Eu tento não pensar nisso, mas… às vezes parece que o Senhor nem liga pro que eu tô passando…
 Deus: Os discípulos também pensaram isso, num barco, no meio de uma tempestade. E Jesus não foi embora. Ficou no barco com eles… levantou e acalmou o vento.   [Mc 4:37–39]
 Deus: Na sua tempestade é o mesmo, filho. Eu nunca deixo você sozinho no barco.
