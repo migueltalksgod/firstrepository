@@ -3,12 +3,10 @@ Gancho na tela: Por que minha vida é tão *difícil*?
 
 Elam: Pai, o Senhor tá bravo comigo?
 Deus: Por que você acha isso, filho?
-Elam: Ah… primeiro eu fui mal na prova, em casa meus pais não param de brigar e pra completar perdi meu trabalho… Minha vida tá desabando.
+Elam: Ah… primeiro eu fui mal na prova, em casa meus pais não param de brigar, perdi meu trabalho… Minha vida tá desabando.
 Deus: Dia difícil não quer dizer que Eu tô bravo e nem longe, filho. Quem é Meu também passa por tempestade. A diferença é que nunca passa sem Mim.
-Elam: Mas eu oro e nada muda, Pai. Parece que o Senhor nem me ouve…
-Deus: Você espera que Eu responda mudando o que tá lá fora… a prova, a briga, o trabalho. O Elias também esperava. Esperava Me ouvir num vento forte, num terremoto, num fogo… e Eu não tava em nada disso.   [1Rs 19:11–12]
-Deus: Eu falei com ele num sussurro, bem baixinho. Eu tava ali do lado dele o tempo todo… ele só não esperava que fosse assim.   [1Rs 19:12–13]
-Deus: Às vezes Eu não começo mudando o que tá em volta, filho. Começo falando com você por dentro.
+Elam: Mas eu oro e nada muda, Pai. Parece que o Senhor nem tá aqui…
+Deus: EM DEFINIÇÃO – PARTE 1 (Elias, presença)
 Elam: Mas se o Senhor tá aqui… por que tá tudo dando errado? Eu fiz algo ruim e o Senhor tá me castigando?
 Deus: Os discípulos também fizeram essa pergunta pra Jesus, quando viram na rua um homem que era cego desde que nasceu. Eles perguntaram: quem pecou, ele ou os pais dele, pra ele nascer cego?
 Deus: E Jesus respondeu: ninguém.
