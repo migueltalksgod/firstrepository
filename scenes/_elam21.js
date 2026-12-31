@@ -111,9 +111,15 @@ export function emaus(THREE, kit, modo = "estrada") {
   const root = new THREE.Group(); const V = (x, y, z) => new THREE.Vector3(x, y, z);
   const { rb, em, bola, cil } = pecas(THREE, kit);
   const pao = modo === "pao";
-  const jesus = criar(THREE, kit, "jesusElam"); root.add(jesus.root);
-  const cleo = criar(THREE, kit, "discipuloA"); root.add(cleo.root);
-  const amigo = criar(THREE, kit, "discipuloB"); root.add(amigo.root);
+  // (31/dez, pedido do usuário) Jesus com ROUPA COMUM de viajante (o mesmo rosto/cabelo/barba de sempre) e os dois amigos
+  // bem parecidos — mesmo rosto e mesma roupa — diferentes só na cor do cabelo
+  const jesus = criar(THREE, kit, "jesusElam", { roupa: { tunica: true, tronco: 0x9a8668, colete: 0x6e5a44, cinto: 0x5a4430, sandalia: 0x6a4a2a } }); root.add(jesus.root);
+  // (31/dez, pedido do usuário) na mesa, quando os olhos deles se abrem, um brilho sai de Jesus e a roupa comum vira a roupa
+  // tradicional dEle (o mesmo boneco com o figurino de sempre: os dois ficam no mesmo lugar e trocam no pico do brilho)
+  const jesusT = pao ? criar(THREE, kit, "jesusElam") : null; if (jesusT) { jesusT.root.visible = false; root.add(jesusT.root); }
+  const AMIGO = { semente: 371, cabelo: { estilo: "curto", cor: [0x2a1d16, 0x342418] }, barba: [0x2a1d16, 0x342418], roupa: { tunica: true, tronco: 0xc8b08a, faixa: 0x8a6a48, cinto: 0x6a4a2a, sandalia: 0x7a5030 } };
+  const cleo = criar(THREE, kit, "discipuloA", AMIGO); root.add(cleo.root);
+  const amigo = criar(THREE, kit, "discipuloA", { ...AMIGO, cabelo: { estilo: "curto", cor: [0xa8682a, 0xb8783a] }, barba: [0xa8682a, 0xb8783a] }); root.add(amigo.root);
   let mundo = null, aves = null, flash = null, brilho = null, faisca = null, paoE = null, paoD = null, chama = null;
   if (!pao) {
     ceuSol(THREE, root, { baixo: [1.0, 0.72, 0.48], alto: [0.42, 0.5, 0.82], sol: [0.0, 0.12, 1.0], corSol: [1.0, 0.78, 0.5] });
@@ -142,7 +148,16 @@ export function emaus(THREE, kit, modo = "estrada") {
     root.add(em(cil(0.42, 0.36, 0.12, 0xb87a4a), 0.9, 1.6, 0.25)); root.add(em(cil(0.12, 0.16, 0.3, 0xa86a3a), -0.95, 1.7, 0.2));   // prato e jarra
     root.add(em(bola(0.2, 0.08, 0.14, 0x8a5a2a), -1.2, 1.58, -0.2));                                         // lamparina de barro
     chama = em(bola(0.06, 0.12, 0.06, 0xffd27a, { emissive: 0xffb040, emissiveIntensity: 2.5 }), -1.08, 1.72, -0.2); root.add(chama);
-    paoE = em(bola(0.3, 0.16, 0.24, 0xc8884a), 0, 0, 0); paoD = em(bola(0.3, 0.16, 0.24, 0xc8884a), 0, 0, 0); root.add(paoE, paoD);
+    // o pão: um filão oval achatado, dourado, com três cortes em cima; parte-se em duas METADES (cada uma é meio filão)
+    const meioPao = (s) => { const g = new THREE.Group();
+      const corpo = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 14, s > 0 ? 0 : Math.PI, Math.PI), new THREE.MeshStandardMaterial({ color: 0xc8843e, roughness: 0.75 }));
+      corpo.scale.set(0.42, 0.17, 0.24); corpo.rotation.y = Math.PI / 2; g.add(corpo);
+      const miolo = new THREE.Mesh(new THREE.CircleGeometry(1, 20), new THREE.MeshStandardMaterial({ color: 0xf2dcb0, roughness: 0.9, side: THREE.DoubleSide }));
+      miolo.scale.set(0.24, 0.17, 1); miolo.rotation.y = Math.PI / 2; g.add(miolo);
+      for (const k of [0.12, 0.26]) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.02, 0.2), new THREE.MeshStandardMaterial({ color: 0x8a5424 })); c.position.set(s * k, 0.155, 0); c.rotation.y = 0.5; g.add(c); }
+      return g; };
+    paoE = meioPao(-1); paoD = meioPao(1); root.add(paoE, paoD);
+    var halo = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff4d8, transparent: true, opacity: 0, depthWrite: false, toneMapped: false })); root.add(halo);
     root.add(new THREE.HemisphereLight(0xffd8b0, 0x3a2a20, 0.55));
     const lamp = new THREE.PointLight(0xffb060, 9, 9, 1.4); lamp.position.set(-1.0, 2.2, 0.2); lamp.castShadow = true; root.add(lamp);
     const frente = new THREE.PointLight(0xffd0a0, 3.5, 12, 1.5); frente.position.set(0.5, 3.6, 5); root.add(frente);
@@ -173,16 +188,29 @@ export function emaus(THREE, kit, modo = "estrada") {
       cleo.root.position.set(-2.35, 0.7, 0.3); cleo.root.rotation.y = Math.PI / 2;
       amigo.root.position.set(2.35, 0.7, 0.3); amigo.root.rotation.y = -Math.PI / 2;
       const tp = M.parte ?? C0.inicio + D * 0.25, to = M.olhos ?? C0.inicio + D * 0.5;
-      const ergue = S((t - C0.inicio - 0.2) / 0.8), parte = S((t - tp) / 0.5), abre = S((t - to) / 0.4), some = S((t - to - 1.0) / 1.4);
-      const mY = 1.95 + 0.5 * ergue - 0.15 * parte;
-      paoE.position.set(-0.08 - 0.28 * parte, mY, -0.55); paoD.position.set(0.08 + 0.28 * parte, mY, -0.55);
-      paoE.rotation.z = 0.3 * parte; paoD.rotation.z = -0.3 * parte; paoE.scale.set(0.3 * (1 - 0.4 * parte), 0.16, 0.24); paoD.scale.set(0.3 * (1 - 0.4 * parte), 0.16, 0.24);
-      paoE.visible = paoD.visible = some < 0.98;
-      const ab = 0.6 * ergue;
-      jesus.pose(t, { sentado: true, bracos: { lx: -1.25 - ab * 0.2, lz: 0.35 - 0.25 * parte, le: 0.5, rx: -1.25 - ab * 0.2, rz: -0.35 + 0.25 * parte, re: 0.5 }, cabeca: { yaw: 0, pitch: 0.2 - 0.25 * ergue * (1 - abre) }, expr: { smile: 0.6 + 0.3 * abre, fechados: ergue * (1 - parte) } });
-      jesus.root.visible = some < 0.45;   /* Ele some num clarão de luz (Lc 24:31) */
+      const ergue = S((t - C0.inicio - 0.2) / 0.8), parte = S((t - tp) / 0.5), abre = S((t - to) / 0.4);
+      const troca = t > to + 0.35, some = S((t - to - 2.0) / 0.5);
+      // as mãos de Jesus: braços pra frente; o pão fica ENTRE as mãos (as palmas encostam nas pontas do filão)
+      const ab = 0.35 * ergue, afasta = 0.3 * parte;
+      const BR = { lx: -1.3 - ab, lz: 0.32 - 0.12 * ergue + 0.18 * afasta, le: 0.45, rx: -1.3 - ab, rz: -0.32 + 0.12 * ergue - 0.18 * afasta, re: 0.45 };
+      const J = troca ? jesusT : jesus, Jo = troca ? jesus : jesusT;
+      J.root.visible = some < 0.5; Jo.root.visible = false;
+      J.root.position.set(0, 0.7, -1.35); J.root.rotation.y = 0;
+      J.pose(t, { sentado: true, bracos: BR, cabeca: { yaw: 0, pitch: 0.2 - 0.25 * ergue * (1 - abre) }, expr: { smile: 0.6 + 0.3 * abre, fechados: ergue * (1 - parte) } });
+      // o pão acompanha as mãos (posição calculada pelas mãos do boneco)
+      const maoW = (b) => { const m = b.bracos.map((x) => x.segura || x.cotovelo); return m.map((o) => o.getWorldPosition(new THREE.Vector3())); };
+      J.root.updateMatrixWorld(true); const [mE, mD] = maoW(J); const meio = mE.clone().add(mD).multiplyScalar(0.5);
+      const gap = Math.max(0.1, mE.distanceTo(mD));
+      paoE.position.copy(meio).lerp(mE, 0.5 * parte); paoD.position.copy(meio).lerp(mD, 0.5 * parte);
+      paoE.position.y -= 0.02; paoD.position.y -= 0.02;
+      const esc = Math.min(1.25, gap / 0.84); paoE.scale.setScalar(esc); paoD.scale.setScalar(esc);
+      paoE.rotation.z = 0.25 * parte; paoD.rotation.z = -0.25 * parte;
+      paoE.visible = paoD.visible = some < 0.5;
+      // o brilho que sai dEle no instante da troca
+      const fl = Math.max(0, 1 - Math.abs(t - to - 0.35) / 0.45);
+      halo.position.set(0, 2.9, -1.35); halo.scale.setScalar(1.2 + 2.2 * fl + 1.5 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4)); halo.material.opacity = 0.75 * fl + 0.8 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4);
       for (const [p, s] of [[cleo, 1], [amigo, -1]]) p.pose(t, { sentado: true, lean: 0.08 - 0.12 * abre, bracos: abre > 0.5 ? { lx: -1.0 - 0.4 * abre, lz: 0.3, le: 0.5, rx: -1.0 - 0.4 * abre, rz: -0.3, re: 0.5 } : { lx: -0.6, lz: 0.2, le: 0.6, rx: -0.6, rz: -0.2, re: 0.6 }, cabeca: { yaw: s * 0.5, pitch: 0.12 }, expr: { smile: 0.1 + 0.7 * abre, aberta: 0.6 * abre * (1 - some * 0.5), brilho: abre } });
-      brilho.intensity = 6 * abre + 14 * Math.max(0, 1 - Math.abs(some - 0.45) / 0.25) + 1.2 * parte; faisca.mat.opacity = Math.min(1, abre * 1.2); faisca.atualizar(t, { forca: 0.6 + abre });
+      brilho.intensity = 2 * abre + 10 * fl + 1.2 * parte; faisca.mat.opacity = Math.min(1, abre * 1.2); faisca.atualizar(t, { forca: 0.6 + abre });
       chama.scale.y = 1 + 0.2 * Math.sin(t * 13);
     }
     return { miguel: { visivel: false } };
@@ -292,4 +320,225 @@ export function tunel(THREE, kit, modo = "entra") {
   }
   atualizar(0);
   return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+}
+
+// =====================================================================================================================
+// O CEGO DE NASCENÇA (João 9) — cenas NOVAS do Elam 21: uma rua de cidade com casas de pedra e toldos ao sol da tarde
+//   "rua"     : o cego sentado num banquinho junto ao muro, com a tigela; Jesus e três discípulos vêm andando, param, e um
+//               discípulo aponta pra ele perguntando ([acao: pergunta]); Jesus responde de mão aberta ([acao: ninguem])
+//   "cura"    : Jesus se inclina e passa as mãos nos olhos dele (o barro); os discípulos olham de perto
+//   "piscina" : o tanque de Siloé: ele lava o rosto, levanta a cabeça e ENXERGA; depois Jesus chega e ele põe a mão no peito
+// =====================================================================================================================
+export function cego(THREE, kit, modo = "rua") {
+  const root = new THREE.Group(); const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola, cil } = pecas(THREE, kit);
+  const r = kit.rng(2141);
+  ceuSol(THREE, root, { baixo: [1.0, 0.86, 0.66], alto: [0.5, 0.68, 0.92], sol: [-0.5, 0.35, 0.8], corSol: [1.0, 0.9, 0.7] });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "pedra", [50, 50], { corTex: "#c8b494" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
+  const piscina = modo === "piscina";
+  if (!piscina) {
+    // casas de pedra clara com portas de madeira, janelinhas e toldos listrados; muro baixo atrás do cego
+    const cores = [0xe8d8b8, 0xdcc8a4, 0xf0e2c4, 0xd8c09a];
+    for (let i = 0; i < 7; i++) { const x = -16 + i * 5.4, h = 5 + r() * 2.5;
+      root.add(em(rb(5.2, h, 4, cores[i % 4], 0.08), x, h / 2, -6.2));
+      root.add(em(rb(1.1, 2.0, 0.1, 0x7a5232, 0.04), x - 0.8, 1.0, -4.15));
+      root.add(em(rb(0.8, 0.8, 0.1, 0x3a2a22, 0.03), x + 1.2, 3.2, -4.15));
+      if (i % 2 === 0) { const toldo = em(rb(2.6, 0.08, 1.6, i % 4 ? 0xc8503a : 0x3a7ab0, 0.03), x + 0.6, 2.7, -3.5, 0.35, 0, 0); root.add(toldo); } }
+    root.add(em(rb(9, 1.0, 0.7, 0xcab490, 0.1), 3.2, 0.5, -3.4));                                  // muro onde ele encosta
+    for (let i = 0; i < 5; i++) root.add(em(bola(0.35, 0.3, 0.35, [0xb86a3a, 0xc8884a, 0x8a6a4a][i % 3]), -6 + i * 1.1, 0.3, -3.6));   // jarros
+    root.add(em(rb(1.2, 0.7, 0.8, 0x8a6a48, 0.05), -9.2, 0.35, -3.2));                               // banca de frutas
+    for (let i = 0; i < 8; i++) root.add(em(bola(0.13, 0.13, 0.13, [0xe8a030, 0xc83a2a, 0x7ab040][i % 3]), -9.6 + (i % 4) * 0.25, 0.78, -3.3 + Math.floor(i / 4) * 0.25));
+  } else {
+    // o tanque de Siloé à ESQUERDA (x < 0): borda de pedra, água, colunas com arcos no fundo
+    root.add(em(rb(0.6, 0.5, 9, 0xd8c8a8, 0.05), -0.3, 0.25, -1));                                 // borda
+    root.add(em(rb(9, 0.5, 0.6, 0xd8c8a8, 0.05), -4.8, 0.25, 3.3)); root.add(em(rb(9, 0.5, 0.6, 0xd8c8a8, 0.05), -4.8, 0.25, -5.3));
+    const agua = new THREE.Mesh(new THREE.PlaneGeometry(8.4, 8.0, 30, 30), new THREE.MeshStandardMaterial({ color: 0x5aa8c8, roughness: 0.15, metalness: 0.2 }));
+    agua.rotation.x = -Math.PI / 2; agua.position.set(-4.8, 0.35, -1); root.add(agua); root.userData.agua = agua;
+    for (const z of [-7, -3, 1]) root.add(em(cil(0.4, 0.45, 5, 0xe8dcc0), -9.6, 2.5, z));
+    root.add(em(rb(1, 0.6, 10, 0xe0d2b4, 0.05), -9.6, 5.2, -3));
+    for (let i = 0; i < 4; i++) root.add(em(rb(4, 4 + i % 2, 3, 0xe8d8b8, 0.08), 4 + i * 4.4, 2.2, -8));
+    root.add(em(rb(1.3, 0.5, 1.0, 0xcab490, 0.08), 0.9, 0.25, -0.4));                               // a pedra onde ele senta
+  }
+  luzCinema(THREE, root, { sol: 2.6, pos: [-7, 10, 9], hemi: 1.05, contra: 1.1, corSol: 0xffe0b8 });
+  const fill = new THREE.PointLight(0xffe0c0, 2.2, 12, 1.3); fill.position.set(0, 4, 7); root.add(fill);
+  const aves = passaros(THREE, kit, root, { n: 4, y: 12, z: -24 });
+
+  const jesus = criar(THREE, kit, "jesusElam"); root.add(jesus.root);
+  const homem = criar(THREE, kit, "cegoElam", { semente: 381, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x342418] }, barba: [0x2a1d16, 0x342418], roupa: { tunica: true, tronco: 0x8e7a5c, colete: 0x5a4a36, cinto: 0x4a3a28, sandalia: 0x5a4028 } }); root.add(homem.root);
+  const discs = piscina ? [] : ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const p = criar(THREE, kit, n); root.add(p.root); return p; });
+  const tigela = piscina ? null : em(cil(0.32, 0.22, 0.16, 0x9a6a3a), 3.4, 0.08, -0.9); if (tigela) root.add(tigela);
+  const banco = piscina ? null : em(rb(1.0, 0.6, 0.8, 0x8a6a48, 0.06), 2.6, 0.3, -2.4); if (banco) root.add(banco);
+  const brilho = new THREE.PointLight(0xfff2c8, 0, 6, 1.4); root.add(brilho);
+  const faisca = vagalumes(THREE, kit, root, { n: 26, centro: [1.6, 3.0, -0.6], raio: [1.0, 0.8, 0.8], cor: 0xfff0b0, tam: 0.05, semente: 63 }); faisca.mat.opacity = 0;
+  const respingos = [];
+  if (piscina) for (let i = 0; i < 14; i++) { const g = new THREE.Mesh(new THREE.SphereGeometry(0.05, 6, 4), new THREE.MeshBasicMaterial({ color: 0xc8eaff, transparent: true, opacity: 0, toneMapped: false })); g.userData = { a: r() * 6.28, v: 0.8 + r() * 0.8 }; root.add(g); respingos.push(g); }
+
+  let C0 = { inicio: 0, fim: 10 }, M = {};
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    const tt = t - C0.inicio, D = Math.max(2, C0.fim - C0.inicio);
+    aves.atualizar(t);
+    if (modo === "rua") {
+      const tp = C0.inicio + Math.min(4.2, D * 0.38), tq = M.pergunta ?? C0.inicio + D * 0.5, tn = M.ninguem ?? C0.inicio + D * 0.82;
+      const anda = 1 - S((t - tp + 0.4) / 0.6), dx = Math.min(t, tp) - C0.inicio;
+      const x0 = -5.6 + dx * 1.2;                                        // todos andam pra direita (+x) até parar
+      jesus.root.position.set(x0, 0, 0.5); jesus.root.rotation.y = Math.PI / 2 - 0.5 * S((t - tn + 0.3) / 0.5);
+      const pos = [[-2.4, 0.3], [-4.1, 1.9], [-5.6, 0.2]];
+      discs.forEach((p, i) => { p.root.position.set(x0 + pos[i][0], 0, pos[i][1]); p.root.rotation.y = Math.PI / 2; });
+      const aponta = S((t - tq) / 0.35) * (1 - S((t - tn) / 0.5));
+      jesus.pose(t, { andar: anda, fase: (t - C0.inicio) * 1.0, bracos: tt > 0 && t > tn ? { lx: 0.05, lz: 0.1, le: 0, rx: -0.9 * S((t - tn) / 0.4), rz: -0.5 * S((t - tn) / 0.4), re: 0.3 } : {}, cabeca: { yaw: t > tq ? -0.15 : 0.0, pitch: 0.05 }, expr: { smile: 0.55 } });
+      discs.forEach((p, i) => p.pose(t, { andar: anda, fase: (t - C0.inicio) * 1.0 + i * 0.3, bracos: i === 0 ? { lx: 0.05, lz: 0.1, le: 0, rx: -1.45 * aponta, rz: -0.15, re: 0 } : {}, cabeca: { yaw: i === 0 ? 0.1 : 0.2, pitch: 0 }, expr: { smile: 0.2 } }));
+      homem.root.position.set(2.6, 0.62, -2.4); homem.root.rotation.y = 0;
+      homem.pose(t, { sentado: true, lean: 0.06, bracos: { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, cabeca: { yaw: -0.4 * S((t - tp) / 0.8) + 0.05 * Math.sin(t * 1.3), pitch: -0.18 }, expr: { smile: 0.05, fechados: 1 } });
+    } else if (modo === "cura") {
+      const tc = M.cura ?? C0.inicio + D * 0.45;
+      const toca = S((t - C0.inicio - 0.5) / 0.6) * (1 - S((t - tc - 0.4) / 0.5));
+      jesus.root.position.set(0.55, 0, -0.95); jesus.root.rotation.y = 2.2;
+      jesus.pose(t, { lean: 0.18 * toca + 0.05, bracos: { lx: -1.15 * toca, lz: 0.15, le: 0.35 * toca, rx: -1.15 * toca, rz: -0.15, re: 0.35 * toca }, cabeca: { yaw: 0, pitch: 0.18 * toca }, expr: { smile: 0.7 } });
+      homem.root.position.set(2.6, 0.62, -2.4); homem.root.rotation.y = 0;
+      homem.pose(t, { sentado: true, lean: 0.02, bracos: { lx: -0.3, lz: 0.15, le: 0.5, rx: -0.3, rz: -0.15, re: 0.5 }, cabeca: { yaw: -0.55, pitch: 0.05 }, expr: { smile: 0.15 + 0.4 * S((t - tc) / 0.6), fechados: 1 } });
+      const pos = [[-2.6, -1.8], [-4.6, -0.4], [-3.4, 1.3]];
+      discs.forEach((p, i) => { p.root.position.set(pos[i][0], 0, pos[i][1]); p.root.rotation.y = 1.3; p.pose(t, { lean: 0.08, cabeca: { yaw: 0.1, pitch: 0.05 }, expr: { smile: 0.3 + 0.2 * Math.sin(t + i) } }); });
+      brilho.position.set(1.9, 3.0, -1.4); brilho.intensity = 4 * toca; faisca.centro = null; faisca.mat.opacity = Math.min(1, toca); faisca.atualizar(t, { forca: 0.5 + toca });
+    } else {
+      const tv = C0.inicio + Math.min(1.8, D * 0.35), tj = M.ve ?? C0.inicio + D * 0.66;
+      const lava = 1 - S((t - tv + 0.3) / 0.3), abre = S((t - tv) / 0.5), chega = S((t - tj) / 1.4);
+      homem.root.position.set(0.9, 0.5, -0.4);
+      homem.root.rotation.y = -Math.PI / 2 + (Math.PI / 2) * S((t - tv - 0.3) / 0.7) + 1.1 * chega;   // virado pra água → pra frente → pra Jesus
+      const mergulha = lava * (0.5 + 0.5 * Math.sin(t * 7));
+      homem.pose(t, { sentado: true, lean: 0.4 * lava, bracos: lava > 0.05 ? { lx: -1.5 - 0.5 * mergulha, lz: 0.2, le: 1.1 * mergulha, rx: -1.5 - 0.5 * mergulha, rz: -0.2, re: 1.1 * mergulha } : chega > 0.3 ? { lx: -1.2, lz: -0.35, le: 1.4, rx: -0.3, rz: -0.15, re: 0.2, soUm: 1 } : { lx: -2.4 * abre, lz: 0.4, le: 0.2, rx: -2.4 * abre, rz: -0.4, re: 0.2 }, cabeca: { yaw: 0, pitch: lava > 0.05 ? 0.35 : -0.25 * abre * (1 - chega) }, expr: { smile: 0.2 + 0.8 * abre, fechados: 1 - abre, aberta: 0.4 * abre * (1 - chega) } });
+      respingos.forEach((g, i) => { const u = ((t * g.userData.v + i * 0.13) % 1); g.position.set(-0.6 - 0.5 * u, 0.5 + 1.1 * u - 1.5 * u * u, -0.4 + Math.sin(g.userData.a) * 0.5 * u); g.material.opacity = 0.8 * lava * (1 - u); });
+      brilho.position.set(1.4, 3.4, 1.2); brilho.intensity = 5 * abre * (1 - 0.5 * chega); faisca.mat.opacity = abre * (1 - 0.6 * chega); faisca.atualizar(t, { forca: 0.7 });
+      jesus.root.visible = t > tj - 0.1;
+      jesus.root.position.set(5.6 - 1.8 * chega, 0, 0.9); jesus.root.rotation.y = -Math.PI / 2 - 0.25;
+      jesus.pose(t, { andar: chega > 0.02 && chega < 0.98 ? 1 : 0, fase: (t - tj) * 1.1, cabeca: { yaw: 0, pitch: 0.08 }, expr: { smile: 0.85 } });
+      const ag = root.userData.agua; if (ag) { const p = ag.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, 0.04 * Math.sin(x * 1.3 + t * 2) + 0.03 * Math.cos(y * 1.7 - t * 1.6)); } p.needsUpdate = true; }
+    }
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
+    if (modo === "rua") { const tq = M.pergunta ?? inicio + D * 0.5, tn = M.ninguem ?? inicio + D * 0.82; return [
+      { inicio, fim: tq - 0.2, fn: (tt, u) => ({ pos: V(-2.6 + 2.0 * u, 4.4, 14 - 1.0 * u), alvo: V(-1.6 + 1.6 * u, 2.2, -0.6), fov: 48 }) },   // a rua: eles chegando, o cego no muro
+      { inicio: tq - 0.2, fim: tn - 0.15, fn: (tt, u) => ({ pos: V(0.6 + 0.4 * u, 3.8, 11.5 - 0.8 * u), alvo: V(-1.0, 2.5, -0.4), fov: 46 }) },  // o discípulo aponta e pergunta
+      { inicio: tn - 0.15, fim, fn: (tt, u) => ({ pos: V(-1.8 + 0.4 * u, 3.6, 8.8 - 0.6 * u), alvo: V(0.4, 2.7, 0.2), fov: 42 }) },              // Jesus: "ninguém"
+    ]; }
+    if (modo === "cura") return [
+      { inicio, fim: inicio + D * 0.55, fn: (tt, u) => ({ pos: V(1.6 + 0.6 * u, 3.6, 8.6 - 0.8 * u), alvo: V(1.4, 2.5, -1.4), fov: 44 }) },         // Jesus toca os olhos dele
+      { inicio: inicio + D * 0.55, fim, fn: (tt, u) => ({ pos: V(5.8 - 0.6 * u, 3.3, 5.6 - 0.4 * u), alvo: V(2.2, 2.7, -2.0), fov: 42 }) },          // o rosto do homem
+    ];
+    const tv = inicio + Math.min(1.8, D * 0.35), tj = M.ve ?? inicio + D * 0.66;
+    return [
+      { inicio, fim: tv + 0.2, fn: (tt, u) => ({ pos: V(2.6 - 0.4 * u, 3.0, 6.4 - 0.5 * u), alvo: V(0.2, 1.6, -0.6), fov: 44 }) },                 // lavando o rosto no tanque
+      { inicio: tv + 0.2, fim: tj + 0.4, fn: (tt, u) => ({ pos: V(1.0, 3.2, 7.4 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
+      { inicio: tj + 0.4, fim, fn: (tt, u) => ({ pos: V(2.4 + 0.2 * u, 3.4, 10.4 - 0.6 * u), alvo: V(2.4, 2.4, 0.2), fov: 46 }) },                   // Jesus chega: "ganhou a Mim"
+    ];
+  }
+  atualizar(0);
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: 0xf2e2c4, densidade: 0.006 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+}
+
+// =====================================================================================================================
+// O BARCO NA TEMPESTADE (Marcos 4) — cena NOVA do Elam 21: um barco de pesca de tábuas (aberto, sem atravessar ninguém),
+// mar de ondas que se mexem de verdade, chuva e nuvens pesadas.
+//   "tempestade": Jesus dorme sentado na popa, encostado num travesseiro; os discípulos agarrados nas bordas e um tirando
+//                 água com o balde; [acao: calma] Jesus já está de pé com a mão estendida: o mar acalma, a chuva para e a lua aparece
+//   "junto"     : a tempestade de novo, de longe e de perto: o barco balança e Jesus está SENTADO entre eles, com a mão no
+//                 ombro de um discípulo, calmo
+// =====================================================================================================================
+export function barco(THREE, kit, modo = "tempestade") {
+  const root = new THREE.Group(); const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola, cil } = pecas(THREE, kit);
+  const r = kit.rng(2151);
+  const ceuM = new THREE.MeshBasicMaterial({ color: 0x2a3244, side: THREE.BackSide, fog: false }); const ceu = new THREE.Mesh(new THREE.SphereGeometry(200, 32, 16), ceuM); root.add(ceu);
+  // nuvens escuras (bolas achatadas) que se afastam na calma
+  const nuvens = new THREE.Group(); root.add(nuvens);
+  for (let i = 0; i < 16; i++) nuvens.add(em(bola(10 + r() * 8, 3 + r() * 2, 7 + r() * 5, 0x3a4252, { roughness: 1 }), -60 + r() * 120, 24 + r() * 8, -70 + r() * 60));
+  const lua = em(bola(3.2, 3.2, 1, 0xf4f0dc, { emissive: 0xfff6dc, emissiveIntensity: 1.2 }), -24, 30, -90); root.add(lua);
+  const estrelas = []; for (let i = 0; i < 60; i++) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.18, 6, 4), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, fog: false })); s.position.set(-120 + r() * 240, 30 + r() * 60, -150 + r() * 40); root.add(s); estrelas.push(s); }
+  // o mar
+  const mar = new THREE.Mesh(new THREE.PlaneGeometry(220, 220, 140, 140), new THREE.MeshStandardMaterial({ color: 0x1e4a6a, roughness: 0.35, metalness: 0.15, flatShading: false }));
+  mar.rotation.x = -Math.PI / 2; root.add(mar);
+  const espuma = []; for (let i = 0; i < 30; i++) { const e = em(bola(0.5 + r() * 0.6, 0.08, 0.3, 0xe8f0f8), -20 + r() * 40, 0, -25 + r() * 40); root.add(e); espuma.push(e); }
+  // o barco: assoalho, costados de tábua (abertos por dentro), proa em cunha, bancos, mastro com vela enrolada, remos
+  const B = new THREE.Group(); root.add(B);
+  const mad = 0x8a5a34, madE = 0x6a4428;
+  B.add(em(rb(3.4, 0.18, 8.4, madE, 0.05), 0, 0.3, 0));                                            // assoalho
+  for (const s of [-1, 1]) { B.add(em(rb(0.2, 1.1, 8.2, mad, 0.06), s * 1.8, 0.85, 0)); B.add(em(rb(0.3, 0.12, 8.4, 0x9a6a40, 0.03), s * 1.82, 1.42, 0)); }   // costados + amurada
+  B.add(em(rb(3.8, 1.1, 0.2, mad, 0.06), 0, 0.85, 4.1));                                           // popa
+  for (const s of [-1, 1]) B.add(em(rb(0.2, 1.1, 2.7, mad, 0.06), s * 0.95, 0.85, -5.05, 0, s * 0.62, 0));   // proa em cunha
+  B.add(em(rb(0.25, 1.3, 0.25, mad, 0.04), 0, 1.0, -6.1));
+  for (const z of [-2.6, 0.4]) B.add(em(rb(3.4, 0.14, 0.7, 0x9a6a40, 0.03), 0, 0.95, z));          // bancos
+  B.add(em(rb(3.4, 0.14, 1.2, 0x9a6a40, 0.03), 0, 0.95, 3.2));                                    // banco da popa
+  B.add(em(cil(0.12, 0.14, 7.5, 0x7a4e2a), 0, 4.1, -1.2));                                         // mastro
+  const travesseiro = em(bola(0.55, 0.28, 0.4, 0xb8a080), 1.25, 1.25, 3.6); B.add(travesseiro);
+  const balde = em(cil(0.22, 0.18, 0.35, 0x7a5a3a), 0, 0, 0); B.add(balde);
+  // pessoas: Jesus e quatro discípulos sentados nos bancos (afastados: ninguém encosta em ninguém)
+  const jesus = criar(THREE, kit, "jesusElam"); B.add(jesus.root);
+  const nomes = [["discipuloA", -0.85, -2.6], ["discipuloB", 0.85, -2.6], ["discipuloC", -0.85, 0.4], ["pastorElam", 0.85, 0.4]];
+  const discs = nomes.map(([n, x, z]) => { const p = criar(THREE, kit, n); p.root.position.set(x, 1.02, z - 0.1); p.root.rotation.y = Math.PI; B.add(p.root); return p; });
+  // chuva
+  const chuva = []; const cMat = new THREE.MeshBasicMaterial({ color: 0xaabbd8, transparent: true, opacity: 0.4, depthWrite: false, toneMapped: false });
+  for (let i = 0; i < 320; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.02, 0.9), cMat); m.userData = { x: -14 + r() * 28, z: -16 + r() * 30, f: r(), v: 14 + r() * 4 }; root.add(m); chuva.push(m); }
+  const hemi = new THREE.HemisphereLight(0x9aaac8, 0x2a3440, 1.4); root.add(hemi);
+  const fillB = new THREE.PointLight(0xffd8b0, 7, 14, 1.3); fillB.position.set(0.5, 5.0, -4.5); B.add(fillB);
+  const dir = new THREE.DirectionalLight(0xb8c8e8, 1.4); dir.position.set(-10, 20, 12); root.add(dir);
+  const lampiao = new THREE.PointLight(0xffb060, 6, 9, 1.4); lampiao.position.set(0, 2.6, 2.2); B.add(lampiao);
+  B.add(em(cil(0.14, 0.16, 0.3, 0xffd890, { emissive: 0xffb040, emissiveIntensity: 1.6 }), -1.5, 1.6, 2.4));
+  const luzLua = new THREE.DirectionalLight(0xc8d8ff, 0); luzLua.position.set(-24, 30, -40); root.add(luzLua);
+
+  let C0 = { inicio: 0, fim: 10 }, M = {};
+  const calmaDe = (t) => modo === "tempestade" ? S((t - (M.calma ?? C0.inicio + (C0.fim - C0.inicio) * 0.7) - 0.3) / 2.2) : 0;
+  const onda = (x, z, t, a) => a * (0.55 * Math.sin(x * 0.18 + t * 1.6) + 0.35 * Math.sin(z * 0.23 - t * 1.25 + 1.3) + 0.18 * Math.sin((x + z) * 0.5 + t * 2.4));
+  function atualizar(t, { inicio, marcos } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
+    const calma = calmaDe(t), A = 1.25 * (1 - calma) + 0.06;
+    // mar (perto do barco as ondas ficam menores: a água nunca entra no barco)
+    const p = mar.geometry.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), d = Math.hypot(x / 2.4, y / 6.0), k = Math.min(1, Math.max(0.12, (d - 0.9) / 1.6)); p.setZ(i, onda(x, -y, t, A * k)); }
+    p.needsUpdate = true; mar.geometry.computeVertexNormals();
+    espuma.forEach((e, i) => { e.position.y = onda(e.position.x, e.position.z, t, A) + 0.12; e.visible = A > 0.3; e.scale.x = 0.5 + 0.6 * (1 - calma); });
+    // o barco sobe e desce e balança
+    B.position.y = 0.05 + onda(0, 0, t, A * 0.5);
+    B.rotation.z = (0.14 * (1 - calma) + 0.01) * Math.sin(t * 1.5); B.rotation.x = (0.08 * (1 - calma) + 0.005) * Math.sin(t * 1.15 + 0.8);
+    // céu e luz: tempestade → noite limpa com lua
+    ceuM.color.setRGB(0.165 - 0.1 * calma, 0.196 - 0.08 * calma, 0.267 + 0.08 * calma);
+    nuvens.position.x = 40 * calma; nuvens.children.forEach((n) => (n.visible = calma < 0.98));
+    lua.position.y = 30; lua.visible = calma > 0.02; lua.scale.setScalar(Math.max(0.01, calma) * 1 + 0.0);
+    estrelas.forEach((s) => (s.material.opacity = calma));
+    luzLua.intensity = 1.2 * calma; hemi.intensity = 1.4 + 0.2 * calma;
+    chuva.forEach((m) => { const u = (m.userData.f + t * m.userData.v / 16) % 1; m.position.set(m.userData.x + 0.8 * u, 14 - u * 16, m.userData.z); m.material.opacity = 0.4 * (1 - calma); m.visible = calma < 0.97; });
+    // Jesus: dormindo na popa → de pé com a mão estendida (tempestade) | sentado entre eles, mão no ombro (junto)
+    if (modo === "tempestade") {
+      const tc = M.calma ?? C0.inicio + (C0.fim - C0.inicio) * 0.7, lev = S((t - tc + 0.9) / 0.8), mao = S((t - tc + 0.1) / 0.4);
+      jesus.root.position.set(0.55, 1.02 + 0.0, 3.35); jesus.root.rotation.y = Math.PI;
+      jesus.pose(t, { sentado: 1 - lev, lean: (1 - lev) * -0.05, bracos: lev < 0.5 ? { lx: -0.35, lz: 0.15, le: 0.7, rx: -0.35, rz: -0.15, re: 0.7 } : { lx: 0.05, lz: 0.1, le: 0, rx: -1.6 * mao - 0.1, rz: -0.25, re: 0.1 }, cabeca: { yaw: (1 - lev) * 0.5, pitch: (1 - lev) * 0.25 - 0.08 * lev }, expr: { smile: 0.35 + 0.3 * lev, fechados: 1 - lev } });
+      discs.forEach((d, i) => { const medo = 1 - calma; const bal = i === 3 ? Math.sin(t * 4) : 0;
+        d.pose(t, { sentado: true, lean: 0.1 * medo, bracos: i === 3 ? { lx: -1.0 - 0.5 * bal * medo, lz: 0.2, le: 0.9, rx: -1.0 - 0.5 * bal * medo, rz: -0.2, re: 0.9 } : { lx: -0.4 * medo, lz: 0.75 * medo + 0.1, le: 0.3, rx: -0.4 * medo, rz: -0.75 * medo - 0.1, re: 0.3 }, cabeca: { yaw: (i % 2 ? -0.3 : 0.3) * medo + (t > tc ? 0.0 : 0), pitch: 0.15 * medo }, expr: { smile: 0.6 * calma, susto: 0.8 * medo, aberta: 0.4 * medo } }); });
+      balde.position.set(0.85, 1.3 + 0.3 * Math.max(0, Math.sin(t * 4)) * (1 - calma), -0.35); balde.visible = true;
+    } else {
+      jesus.root.position.set(0.0, 1.02, 3.35); jesus.root.rotation.y = Math.PI;
+      jesus.pose(t, { sentado: true, bracos: { lx: -0.2, lz: 0.2, le: 0.5, rx: -0.2, rz: -0.2, re: 0.5 }, cabeca: { yaw: 0.15 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
+      discs.forEach((d, i) => d.pose(t, { sentado: true, lean: 0.08, bracos: { lx: -0.4, lz: 0.6, le: 0.3, rx: -0.4, rz: -0.6, re: 0.3 }, cabeca: { yaw: i % 2 ? -0.5 : 0.5, pitch: 0.12 }, expr: { smile: 0.25, susto: 0.3 } }));
+      balde.position.set(1.3, 0.48, -1.2);
+    }
+    return { miguel: { visivel: false } };
+  }
+  const W = (b) => b.localToWorld(new THREE.Vector3(0, 0, 0));
+  function planos(m, fim, inicio) {
+    C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
+    const segue = (p0, p1, a) => (tt, u) => { const y = B.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.6, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.8, a[2]), fov: 46 }; };
+    if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7; const t1 = inicio + (tc - inicio) * 0.5; return [
+      { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                    // o barco no meio das ondas (de frente pra eles), chuva
+      { inicio: t1, fim: tc - 0.9, fn: segue([10.5, 5.2, 4.4], [9.6, 5.0, 4.0], [0.4, 2.5, 3.0]) },     // Jesus dormindo na popa, os discípulos com medo
+      { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([-10, 5.6, 3.0], [-9.2, 5.6, 2.8], [0.4, 3.4, 3.0]) },   // Ele se levanta e estende a mão
+      { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },              // o mar vira espelho, a lua aparece
+    ]; }
+    return [
+      { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },      // a tempestade de novo, de longe
+      { inicio: inicio + D * 0.5, fim, fn: segue([10.5, 5.4, 1.6], [9.6, 5.2, 1.4], [0, 2.5, 1.6]) }, // Jesus sentado no meio deles, calmo
+    ];
+  }
+  atualizar(0);
+  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x2a3446, densidade: 0.012 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
 }
