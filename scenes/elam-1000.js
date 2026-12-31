@@ -15,7 +15,6 @@ export function sons(m, c) {
     { som: "rufar1", t: mil - 1.7, vol: 0.55 },
     { som: "linguasogra2", t: mil - 0.05, vol: 0.45, dur: 2.6 },
     { som: "festa2", t: mil + 0.1, vol: 0.3, dur: 3.2 },
-    { som: "passaro", t: c.inicio + 0.5, vol: 0.18 },
   ];
 }
 export function expressoes(m, c) {
