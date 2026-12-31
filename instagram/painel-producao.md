@@ -27,3 +27,4 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 
 ## Elam 21 — "Por que a minha vida é tão difícil?" (30/dez, tema da caixinha)
 - ⏳ Roteiro PT v1 em análise (instagram/roteiro-elam21-vida-dificil.md): varanda na chuva + cena bíblica do caminho longo no deserto
+- (31/dez) Tema guardado para outro vídeo: "Pra que eu nasci?" (propósito: Jr 1:5; Sl 139:16; Ef 2:10; Jonas e Nínive; o cego contado até hoje)

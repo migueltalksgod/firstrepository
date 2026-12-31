@@ -823,3 +823,15 @@ Elam (comovido): Então o Senhor não tá só me deixando sofrer?
 Deus: Muita gente pensa isso. Mas Eu não sou um Deus que assiste de longe. Sou um Pai que atravessa com você. Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado.   [Sl 34:18; Hb 13:5]
 Elam (sorriso): Então… um dia ruim não quer dizer que o Senhor foi embora?
 Deus: Nunca. Você não nasceu por acaso, filho. Você é uma resposta que Eu preparei pra alguém. O dia ruim não diz quem você é. Eu digo. Porque Eu sou o Deus que te vê.   [Ef 2:10; Gn 16:13]
+
+---
+## Perguntas do Elam (31/dez) — sem acusar Deus; a nº 8 ("pra que eu nasci?") saiu para outro vídeo
+1. Deus… acho que o Senhor tá bravo comigo.
+2. Ah… primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Tudo tá dando errado.
+3. Tá, mas então por que tá tão difícil? Parece que eu tô sendo castigado.
+4. Então… o escuro dele ia virar o lugar onde Deus ia aparecer.
+5. Mas por que a vida tem que ser tão pesada às vezes?
+6. Mas hoje eu nem quis orar… deu vontade de sumir de tudo. Até do Senhor.
+7. Mas e se eu já fugi demais? E se o Senhor desistir de mim?
+8. Então… mesmo nos dias ruins, o Senhor tá aqui comigo?
+9. Então… um dia ruim não quer dizer que o Senhor foi embora?
