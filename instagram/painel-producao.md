@@ -29,3 +29,4 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ⏳ Roteiro PT v1 em análise (instagram/roteiro-elam21-vida-dificil.md): varanda na chuva + cena bíblica do caminho longo no deserto
 - (31/dez) Tema guardado para outro vídeo: "Pra que eu nasci?" (propósito: Jr 1:5; Sl 139:16; Ef 2:10; Jonas e Nínive; o cego contado até hoje)
 - (31/dez) Elam 21 recomeçado do zero: NOVA v1 'Eu faço tudo certo… e nada dá certo' (José + Pedro) em instagram/roteiro-elam21-faco-tudo-certo.md; versões antigas (vida difícil) ficam só como histórico.
+- (31/dez) Elam 22 'Pra que eu nasci?' v1 escrito (instagram/roteiro-elam22-por-que-nasci.md), aguardando aprovação.
