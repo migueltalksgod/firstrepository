@@ -7,8 +7,7 @@ Deus: Por que você acha isso?
 Elam (tristeza): Primeiro eu fui mal na prova, em casa meus pais não param de brigar, perdi meu trabalho… Minha vida tá desabando.
 Deus: Dia difícil não quer dizer que Eu tô bravo, filho. Quem é Meu também passa por tempestade. A diferença é que nunca passa sozinho.   [Jo 16:33; Is 43:2]
 Elam (tristeza): Mas eu oro e nada muda. É como se o Senhor nem estivesse aqui.
-Deus: Um homem chamado Jacó fugiu de casa e dormiu no chão, sozinho, com uma pedra de travesseiro. Quando acordou, ele disse: o Senhor estava neste lugar… e eu não sabia.   [Gn 28:11, 16]
-Deus: Às vezes o lugar que parece mais vazio é justamente onde Eu tô mais perto.
+Deus: (⏳ em definição — exemplo do dia a dia)
 Elam (dúvida): Então se o Senhor tá aqui… por que tá tudo dando errado? Eu fiz algo ruim e o Senhor tá me castigando?
 Deus: Os discípulos também fizeram essa pergunta pra Jesus, quando viram na rua um homem que era cego desde que nasceu.
 Discípulo: Mestre, quem pecou: ele ou os pais dele, pra ele nascer cego?
@@ -26,4 +25,4 @@ Deus: Um homem chamado Elias cansou tanto que deitou debaixo de uma árvore e di
 Deus: Quando você cansa, Eu não chego com bronca. Chego com pão.
 Deus: A maioria dos Meus filhos atravessou túneis assim. E nenhum deles chegou sozinho do outro lado.   [Sl 34:19]
 Elam (comovido): Então… o importante não é o dia que eu tô vivendo. É o Senhor comigo.
-Deus: Isso, filho. Os seus dias mudam o tempo todo. Eu não mudo. Eu sou o mesmo ontem, hoje e amanhã.   [Hb 13:8; Ml 3:6]
+Deus: (⏳ em definição — final da luz no fim do túnel + rosto de Jesus)
