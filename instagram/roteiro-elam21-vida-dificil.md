@@ -835,3 +835,25 @@ Deus: Nunca. Você não nasceu por acaso, filho. Você é uma resposta que Eu pr
 7. Mas e se eu já fugi demais? E se o Senhor desistir de mim?
 8. Então… mesmo nos dias ruins, o Senhor tá aqui comigo?
 9. Então… um dia ruim não quer dizer que o Senhor foi embora?
+
+---
+## v28 (31/dez) — 9 perguntas aprovadas + respostas de Deus (padrão Elam 20, Elam nunca culpa Deus)
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus… acho que o Senhor tá bravo comigo.
+Deus: Bravo com você… ou você que tá cansado de tudo dar errado?
+Elam (tristeza): Ah… primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Tudo tá dando errado.
+Deus: Eu vi cada parte desse dia, filho. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Tá, mas então por que tá tão difícil? Parece que eu tô sendo castigado.
+Deus: Os discípulos de Jesus pensaram a mesma coisa, olhando pra um homem que nasceu cego. Perguntaram: quem pecou, ele ou os pais? E Jesus disse: ninguém. Não era castigo. Era pra obra de Deus aparecer na vida dele.   [Jo 9:1–3]
+Elam (pensativo): Então… o escuro dele ia virar o lugar onde Deus ia aparecer.
+Deus: Ia. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:6–7, 35–38]
+Elam (tristeza): Mas por que a vida tem que ser tão pesada às vezes?
+Deus: Eu nunca prometi uma vida fácil, filho. Jesus disse: no mundo vocês vão ter aflições. Mas tenham bom ânimo: Eu venci o mundo. Não prometi um caminho sem tempestade. Prometi que você nunca ia atravessar sozinho.   [Jo 16:33; Is 43:2]  (tela: John 16:33 (KJV))
+Elam (vergonha): Mas hoje eu nem quis orar… deu vontade de sumir de tudo. Até do Senhor.
+Deus: O Jonas também fugiu de Mim. Eu mandei uma tempestade pra trazer ele de volta, e ele foi parar no fundo do mar. Mas Eu já tinha preparado um peixe pra segurar ele vivo. Lá do fundo, ele orou… e Eu ouvi.   [Jn 1:3–4, 15, 17; 2:1–2]
+Elam (medo): Mas e se eu já fugi demais? E se o Senhor desistir de mim?
+Deus: Quando o peixe deixou o Jonas na praia, sabe o que Eu fiz? Chamei ele de novo. Pela segunda vez. Você pode fugir de Mim, filho. Mas Eu não fujo de você.   [Jn 2:10; 3:1; Sl 139:7–10]
+Elam (comovido): Então… mesmo nos dias ruins, o Senhor tá aqui comigo?
+Deus: Principalmente nos dias ruins. Eu fico perto de quem tá com o coração quebrado. Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado.   [Sl 34:18]
+Elam (sorriso): Então… um dia ruim não quer dizer que o Senhor foi embora?
+Deus: Nunca. Muita gente acha que Eu sumo quando a vida aperta. Mas Eu não sou um Deus que assiste de longe. Sou um Pai que atravessa com você. O dia ruim não diz quem você é, filho. Eu digo. Porque Eu sou o Deus que te vê.   [Hb 13:5; Gn 16:13]
