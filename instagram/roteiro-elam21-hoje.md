@@ -6,7 +6,10 @@ Elam (voz cansada): Pai, o Senhor tá bravo comigo?
 Deus: Por que você acha isso?
 Elam (tristeza): Primeiro eu fui mal na prova, em casa meus pais não param de brigar, perdi meu trabalho… Minha vida tá desabando.
 Deus: Dia difícil não quer dizer que Eu tô bravo, filho. Quem é Meu também passa por tempestade. A diferença é que nunca passa sozinho.   [Jo 16:33; Is 43:2]
-Elam (tristeza): Mas eu oro e parece que nada muda. Eu fiz algo ruim e o Senhor tá me castigando?
+Elam (tristeza): Mas eu oro e nada muda. É como se o Senhor nem estivesse aqui.
+Deus: Um homem chamado Jacó fugiu de casa e dormiu no chão, sozinho, com uma pedra de travesseiro. Quando acordou, ele disse: o Senhor estava neste lugar… e eu não sabia.   [Gn 28:11, 16]
+Deus: Às vezes o lugar que parece mais vazio é justamente onde Eu tô mais perto.
+Elam (dúvida): Então se o Senhor tá aqui… por que tá tudo dando errado? Eu fiz algo ruim e o Senhor tá me castigando?
 Deus: Os discípulos também fizeram essa pergunta pra Jesus, quando viram na rua um homem que era cego desde que nasceu.
 Discípulo: Mestre, quem pecou: ele ou os pais dele, pra ele nascer cego?
 Deus: E Jesus respondeu: ninguém. Não era castigo.   [Jo 9:1–3]
@@ -15,11 +18,9 @@ Deus: Pra que todo mundo Me visse nele. E no dia em que os olhos dele se abriram
 Elam (tristeza): Eu tento não pensar nisso, mas… às vezes parece que o Senhor nem liga pro que eu tô passando…
 Deus: Os discípulos também pensaram isso, num barco, no meio de uma tempestade. E Jesus não foi embora. Ficou no barco com eles… levantou e acalmou o vento.   [Mc 4:37–39]
 Deus: Na sua tempestade é o mesmo, filho. Eu nunca deixo você sozinho no barco.
-Elam (dúvida): Mas se o Senhor tá comigo… onde o Senhor tá? Parece que não tem ninguém aqui.
-Deus: Dois amigos de Jesus andaram com Ele uma estrada inteira, tristes, conversando… e não perceberam que era Ele. Só no fim, eles entenderam: Ele tava com a gente o caminho todo.   [Lc 24:13–16, 31–32]
-Deus: Não ver não quer dizer que Eu não tô, filho. Às vezes Eu tô tão perto que você nem percebe.
 Elam (medo): Mas e se isso tudo nunca acabar… e a minha vida sempre for assim?
 Deus: Sabe quando o carro entra num túnel? Fica tudo escuro… mas ninguém faz túnel pra morar dentro. Túnel é pra atravessar.   [Sl 23:4]
+Deus: Eu não prometo que você nunca vai passar por um túnel. Prometo que vou atravessar cada um com você. Todos os dias.   [Mt 28:20]
 Elam (vergonha): E se eu cansar no meio do túnel?
 Deus: Um homem chamado Elias cansou tanto que deitou debaixo de uma árvore e disse: chega, eu não aguento mais. Eu não briguei com ele. Mandei um anjo com pão quentinho e água, e deixei ele dormir. Depois: levanta e come, que o caminho é longo.   [1Rs 19:4–7]
 Deus: Quando você cansa, Eu não chego com bronca. Chego com pão.
