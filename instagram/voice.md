@@ -1,3 +1,5 @@
+# 🟢 REGRAS DE TEXTO ATUAIS (31/dez): ver o bloco "REGRAS DE TEXTO DO ELAM — SÓ ESTAS VALEM" no CLAUDE.md (base: Elam 18 e Elam 20). Todo o resto deste arquivo sobre TEXTO está DESCARTADO e fica só como histórico.
+
 # voice.md — ELAM & GOD (perfil atual)
 
 > Lido por todas as skills /ig-*. Elas procuram em `~/.claude/instagram/voice.md`;
