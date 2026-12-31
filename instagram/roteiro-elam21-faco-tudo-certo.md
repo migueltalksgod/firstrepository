@@ -26,3 +26,29 @@ Elam (vergonha): Então… não é porque eu sou pior que o Lucas?
 Deus: Nunca foi. Eu não te comparo com ninguém, filho. A sua história não tá atrasada. Ela é sua. E Eu tô escrevendo ela com você.   [Sl 139:16; Gl 6:4]
 Elam (sorriso): Então amanhã eu posso tentar de novo?
 Deus: Pode. O José não tava sozinho na prisão. O Pedro não tava sozinho no barco. E você nunca esteve sozinho nesse quarto. Você não é a nota que tirou. Você é Meu filho.   [Is 41:10; 1Jo 3:1]
+
+---
+## v2 (31/dez) — volta ao início aprovado (bravo? / prova, pais brigando, almoço); exemplos trocados após pesquisa: JOSÉ (dor vinda da família; 'o Senhor era com José'; Gn 50:20) e ELIAS (cansado debaixo da árvore; Deus mandou comida e descanso, sem bronca: 1Rs 19:4–7).
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Deus… acho que o Senhor tá bravo comigo.
+Deus: Bravo com você… ou você que tá cansado de tudo dar errado?
+Elam (tristeza): Ah… primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Tudo tá dando errado.
+Deus: Eu vi cada parte desse dia, filho. E em nenhuma delas Eu tava bravo com você.
+Elam (dúvida): Tá, mas então por que tá tão difícil? Parece que eu tô sendo castigado.
+Deus: Teve um rapaz chamado José que teve um dia bem pior que o seu. Os próprios irmãos dele brigaram com ele, jogaram ele num poço e venderam ele como escravo. E ele não tinha feito nada errado.   [Gn 37:4, 24, 28]
+Elam (tristeza): Pela própria família?
+Deus: Pela própria família. Depois ainda foi preso por fazer o certo. Mas a Bíblia repete uma frase em cada lugar ruim por onde ele passou: o Senhor era com José.   [Gn 39:2, 20–21, 23]
+Elam (pensativo): Mas pra que servia tudo aquilo?
+Deus: Anos depois veio uma fome enorme. E o José, que já estava no palácio, salvou a vida de muita gente… até dos irmãos que tinham vendido ele. E ele disse: vocês pensaram o mal, mas Deus transformou em bem.   [Gn 41:41; 50:20]
+Deus (direta): Eu nem sempre te conto o porquê no meio do dia ruim, filho. Mas Eu nunca desperdiço nada do que você passa.   [Rm 8:28]
+Elam (tristeza): Mas por que a vida tem que ser tão pesada às vezes?
+Deus: Eu nunca prometi uma vida fácil, filho. Jesus disse: no mundo vocês vão ter aflições. Mas tenham bom ânimo: Eu venci o mundo. Não prometi um caminho sem tempestade. Prometi que você nunca ia atravessar sozinho.   [Jo 16:33; Is 43:2]  (tela: John 16:33 (KJV))
+Elam (vergonha): Mas hoje eu tô tão cansado… nem consegui orar direito.
+Deus: Um dos maiores profetas, Elias, uma vez ficou tão cansado que sentou debaixo de uma árvore e disse: chega, eu não aguento mais.   [1Rs 19:4]
+Elam (medo): E o Senhor ficou bravo com ele?
+Deus: Não. Eu mandei um anjo tocar nele e dizer: levanta e come. Tinha pão quentinho e água do lado dele. Ele comeu, dormiu… e Eu mandei comer de novo, porque o caminho ia ser longo.   [1Rs 19:5–7]
+Deus (direta): Quando você tá cansado, Eu não chego com bronca, filho. Eu chego com cuidado.
+Elam (comovido): Então… mesmo nos dias ruins, o Senhor tá aqui comigo?
+Deus: Principalmente nos dias ruins. Eu fico perto de quem tá com o coração quebrado. Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado.   [Sl 34:18]
+Elam (sorriso): Então… um dia ruim não quer dizer que o Senhor foi embora?
+Deus: Nunca. O José descobriu isso no poço. O Elias, debaixo da árvore. E você tá descobrindo agora, aqui no seu quarto. O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Gn 39:21; 1Rs 19:7; Sl 32:8]
