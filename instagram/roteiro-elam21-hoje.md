@@ -6,16 +6,21 @@ Elam (voz cansada): Pai, o Senhor tá bravo comigo?
 Deus: Por que você acha isso?
 Elam (tristeza): Primeiro eu fui mal na prova, em casa meus pais não param de brigar, perdi meu trabalho… Minha vida tá desabando.
 Deus: Problema não é prova de que Eu tô bravo, filho. Quem é Meu também passa por tempestade. A diferença é que nunca passa sozinho.   [Jo 16:33; Is 43:2]
-Elam (tristeza): Eu oro… mas parece que nada muda. Eu fiz algo ruim e o Senhor tá me castigando?
+Elam (tristeza): Mas eu oro… e parece que nada muda. Eu fiz algo ruim e o Senhor tá me castigando?
 Deus: Os discípulos também fizeram essa mesma pergunta pra Jesus, falando de um homem que tinha nascido cego.
 Discípulo: Mestre, quem pecou: ele ou os pais dele, pra ele nascer cego?
 Deus: E Jesus respondeu: ninguém.   [Jo 9:1–3]
 Elam (curioso): Então por que ele nasceu assim?
 Deus: Pra que todo mundo Me visse nele assim que ele abrisse os olhos. E quando ele saiu do escuro, não recebeu só os olhos… recebeu a Mim.   [Jo 9:3, 6–7, 35–38; Jo 12:44–45]
+Elam (tristeza): Mas às vezes parece que o Senhor nem liga pro que eu tô passando…
+Deus: Os discípulos falaram isso pra Jesus no meio de uma tempestade: Mestre, não Te importa que a gente morra? E sabe onde Jesus tava? No mesmo barco que eles. Ele levantou e acalmou o vento com uma palavra.   [Mc 4:37–39]
+Deus: Na sua tempestade também, filho. Eu nunca fico fora do seu barco.
 Elam (medo): Mas e se isso tudo nunca acabar… e a minha vida sempre for assim?
 Deus: Sabe quando o carro entra num túnel? Fica tudo escuro… mas ninguém faz túnel pra morar dentro. Túnel é pra atravessar.   [Sl 23:4]
 Deus: Eu não prometo que você nunca vai passar por um túnel. Prometo que vou atravessar cada um com você. Todos os dias.   [Mt 28:20]
+Elam (vergonha): E se eu cansar no meio do túnel?
+Deus: Um homem chamado Elias cansou tanto que deitou debaixo de uma árvore e disse: chega, eu não aguento mais. Eu não briguei com ele. Mandei um anjo com pão quentinho e água, e deixei ele dormir. Depois: levanta e come, que o caminho é longo.   [1Rs 19:4–7]
+Deus: Quando você cansa, Eu não chego com bronca. Chego com pão.
 Deus: A maioria dos Meus filhos atravessou túneis assim. E nenhum deles chegou sozinho do outro lado.   [Sl 34:19]
-(ponto do "escuro" — opções na conversa)
 Elam (comovido): Então… o importante não é o dia que eu tô vivendo. É o Senhor comigo.
 Deus: Isso, filho. Os seus dias mudam o tempo todo. Eu não mudo. Eu sou o mesmo ontem, hoje e amanhã.   [Hb 13:8; Ml 3:6]
