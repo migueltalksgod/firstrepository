@@ -157,7 +157,7 @@ export function emaus(THREE, kit, modo = "estrada") {
       for (const k of [0.12, 0.26]) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.02, 0.2), new THREE.MeshStandardMaterial({ color: 0x8a5424 })); c.position.set(s * k, 0.155, 0); c.rotation.y = 0.5; g.add(c); }
       return g; };
     paoE = meioPao(-1); paoD = meioPao(1); root.add(paoE, paoD);
-    var halo = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff4d8, transparent: true, opacity: 0, depthWrite: false, toneMapped: false })); root.add(halo);
+    var halo = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffe8b0, transparent: true, opacity: 0, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending })); root.add(halo);
     root.add(new THREE.HemisphereLight(0xffd8b0, 0x3a2a20, 0.55));
     const lamp = new THREE.PointLight(0xffb060, 9, 9, 1.4); lamp.position.set(-1.0, 2.2, 0.2); lamp.castShadow = true; root.add(lamp);
     const frente = new THREE.PointLight(0xffd0a0, 3.5, 12, 1.5); frente.position.set(0.5, 3.6, 5); root.add(frente);
@@ -208,7 +208,7 @@ export function emaus(THREE, kit, modo = "estrada") {
       paoE.visible = paoD.visible = some < 0.5;
       // o brilho que sai dEle no instante da troca
       const fl = Math.max(0, 1 - Math.abs(t - to - 0.35) / 0.45);
-      halo.position.set(0, 2.9, -1.35); halo.scale.setScalar(1.2 + 2.2 * fl + 1.5 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4)); halo.material.opacity = 0.75 * fl + 0.8 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4);
+      halo.position.set(0, 2.9, -1.35); halo.scale.setScalar(0.9 + 0.7 * fl + 0.5 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4)); halo.material.opacity = 0.45 * fl + 0.45 * Math.max(0, 1 - Math.abs(t - to - 2.25) / 0.4); halo.visible = halo.material.opacity > 0.01;
       for (const [p, s] of [[cleo, 1], [amigo, -1]]) p.pose(t, { sentado: true, lean: 0.08 - 0.12 * abre, bracos: abre > 0.5 ? { lx: -1.0 - 0.4 * abre, lz: 0.3, le: 0.5, rx: -1.0 - 0.4 * abre, rz: -0.3, re: 0.5 } : { lx: -0.6, lz: 0.2, le: 0.6, rx: -0.6, rz: -0.2, re: 0.6 }, cabeca: { yaw: s * 0.5, pitch: 0.12 }, expr: { smile: 0.1 + 0.7 * abre, aberta: 0.6 * abre * (1 - some * 0.5), brilho: abre } });
       brilho.intensity = 2 * abre + 10 * fl + 1.2 * parte; faisca.mat.opacity = Math.min(1, abre * 1.2); faisca.atualizar(t, { forca: 0.6 + abre });
       chama.scale.y = 1 + 0.2 * Math.sin(t * 13);
@@ -226,7 +226,7 @@ export function emaus(THREE, kit, modo = "estrada") {
     const tp = M.parte ?? inicio + D * 0.25, to = M.olhos ?? inicio + D * 0.5;
     return [
       { inicio, fim: to - 0.15, fn: (tt, u) => ({ pos: V(0.6 - 0.6 * u, 3.8, 9.5 - 0.8 * u), alvo: V(0, 2.3, -0.6), fov: 46 }) },                       // Jesus parte o pão
-      { inicio: to - 0.15, fim: to + 1.6, fn: (tt, u) => ({ pos: V(-5.6 + 0.4 * u, 3.0, 4.0), alvo: V(1.8, 2.5, 0.2), fov: 44 }) },                        // os olhos deles se abrem
+      { inicio: to - 0.15, fim: to + 1.6, fn: (tt, u) => ({ pos: V(0.0, 3.4, 7.6 - 0.5 * u), alvo: V(0, 2.5, -0.6), fov: 48 }) },                        // os olhos deles se abrem
       { inicio: to + 1.6, fim, fn: (tt, u) => ({ pos: V(0, 3.8, 9.8 - 0.8 * u), alvo: V(0, 2.4, -0.8), fov: 46 }) },                                       // Ele some na luz
     ];
   }
@@ -393,7 +393,7 @@ export function cego(THREE, kit, modo = "rua") {
     } else if (modo === "cura") {
       const tc = M.cura ?? C0.inicio + D * 0.45;
       const toca = S((t - C0.inicio - 0.5) / 0.6) * (1 - S((t - tc - 0.4) / 0.5));
-      jesus.root.position.set(0.55, 0, -0.95); jesus.root.rotation.y = 2.2;
+      jesus.root.position.set(0.2, 0, -0.6); jesus.root.rotation.y = 2.25;
       jesus.pose(t, { lean: 0.18 * toca + 0.05, bracos: { lx: -1.15 * toca, lz: 0.15, le: 0.35 * toca, rx: -1.15 * toca, rz: -0.15, re: 0.35 * toca }, cabeca: { yaw: 0, pitch: 0.18 * toca }, expr: { smile: 0.7 } });
       homem.root.position.set(2.6, 0.62, -2.4); homem.root.rotation.y = 0;
       homem.pose(t, { sentado: true, lean: 0.02, bracos: { lx: -0.3, lz: 0.15, le: 0.5, rx: -0.3, rz: -0.15, re: 0.5 }, cabeca: { yaw: -0.55, pitch: 0.05 }, expr: { smile: 0.15 + 0.4 * S((t - tc) / 0.6), fechados: 1 } });
@@ -482,6 +482,7 @@ export function barco(THREE, kit, modo = "tempestade") {
   for (let i = 0; i < 320; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.02, 0.9), cMat); m.userData = { x: -14 + r() * 28, z: -16 + r() * 30, f: r(), v: 14 + r() * 4 }; root.add(m); chuva.push(m); }
   const hemi = new THREE.HemisphereLight(0x9aaac8, 0x2a3440, 1.4); root.add(hemi);
   const fillB = new THREE.PointLight(0xffd8b0, 7, 14, 1.3); fillB.position.set(0.5, 5.0, -4.5); B.add(fillB);
+  for (const sx of [-1, 1]) { const f = new THREE.PointLight(0xffe0c0, 6, 12, 1.3); f.position.set(sx * 5.5, 5.0, 2.8); B.add(f); }
   const dir = new THREE.DirectionalLight(0xb8c8e8, 1.4); dir.position.set(-10, 20, 12); root.add(dir);
   const lampiao = new THREE.PointLight(0xffb060, 6, 9, 1.4); lampiao.position.set(0, 2.6, 2.2); B.add(lampiao);
   B.add(em(cil(0.14, 0.16, 0.3, 0xffd890, { emissive: 0xffb040, emissiveIntensity: 1.6 }), -1.5, 1.6, 2.4));
@@ -511,7 +512,7 @@ export function barco(THREE, kit, modo = "tempestade") {
     // Jesus: dormindo na popa → de pé com a mão estendida (tempestade) | sentado entre eles, mão no ombro (junto)
     if (modo === "tempestade") {
       const tc = M.calma ?? C0.inicio + (C0.fim - C0.inicio) * 0.7, lev = S((t - tc + 0.9) / 0.8), mao = S((t - tc + 0.1) / 0.4);
-      jesus.root.position.set(0.55, 1.02 + 0.0, 3.35); jesus.root.rotation.y = Math.PI;
+      jesus.root.position.set(0.55, 1.02 + 0.0, 3.35); jesus.root.rotation.y = -Math.PI / 2 - (Math.PI / 2) * lev;
       jesus.pose(t, { sentado: 1 - lev, lean: (1 - lev) * -0.05, bracos: lev < 0.5 ? { lx: -0.35, lz: 0.15, le: 0.7, rx: -0.35, rz: -0.15, re: 0.7 } : { lx: 0.05, lz: 0.1, le: 0, rx: -1.6 * mao - 0.1, rz: -0.25, re: 0.1 }, cabeca: { yaw: (1 - lev) * 0.5, pitch: (1 - lev) * 0.25 - 0.08 * lev }, expr: { smile: 0.35 + 0.3 * lev, fechados: 1 - lev } });
       discs.forEach((d, i) => { const medo = 1 - calma; const bal = i === 3 ? Math.sin(t * 4) : 0;
         d.pose(t, { sentado: true, lean: 0.1 * medo, bracos: i === 3 ? { lx: -1.0 - 0.5 * bal * medo, lz: 0.2, le: 0.9, rx: -1.0 - 0.5 * bal * medo, rz: -0.2, re: 0.9 } : { lx: -0.4 * medo, lz: 0.75 * medo + 0.1, le: 0.3, rx: -0.4 * medo, rz: -0.75 * medo - 0.1, re: 0.3 }, cabeca: { yaw: (i % 2 ? -0.3 : 0.3) * medo + (t > tc ? 0.0 : 0), pitch: 0.15 * medo }, expr: { smile: 0.6 * calma, susto: 0.8 * medo, aberta: 0.4 * medo } }); });
@@ -530,13 +531,13 @@ export function barco(THREE, kit, modo = "tempestade") {
     const segue = (p0, p1, a) => (tt, u) => { const y = B.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.6, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.8, a[2]), fov: 46 }; };
     if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7; const t1 = inicio + (tc - inicio) * 0.5; return [
       { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                    // o barco no meio das ondas (de frente pra eles), chuva
-      { inicio: t1, fim: tc - 0.9, fn: segue([10.5, 5.2, 4.4], [9.6, 5.0, 4.0], [0.4, 2.5, 3.0]) },     // Jesus dormindo na popa, os discípulos com medo
-      { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([-10, 5.6, 3.0], [-9.2, 5.6, 2.8], [0.4, 3.4, 3.0]) },   // Ele se levanta e estende a mão
+      { inicio: t1, fim: tc - 0.9, fn: segue([-10.5, 5.2, 3.8], [-9.6, 5.0, 3.6], [0.2, 2.4, 3.2]) },     // Jesus dormindo na popa, os discípulos com medo
+      { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },   // Ele se levanta e estende a mão
       { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },              // o mar vira espelho, a lua aparece
     ]; }
     return [
       { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },      // a tempestade de novo, de longe
-      { inicio: inicio + D * 0.5, fim, fn: segue([10.5, 5.4, 1.6], [9.6, 5.2, 1.4], [0, 2.5, 1.6]) }, // Jesus sentado no meio deles, calmo
+      { inicio: inicio + D * 0.5, fim, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.2, 2.8, 2.8]) }, // Jesus sentado no meio deles, calmo
     ];
   }
   atualizar(0);

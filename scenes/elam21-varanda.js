@@ -23,7 +23,7 @@ export function construir(THREE, kit) {
   // poças que refletem a luz da casa (com anéis de gota)
   const pocas = [];
   for (const [x, z, s] of [[-1.8, 3.2, 1.0], [1.2, 4.6, 0.8], [3.4, 2.6, 0.7], [-3.4, 5.4, 1.2]]) {
-    const p = new THREE.Mesh(new THREE.CircleGeometry(s, 32), new THREE.MeshStandardMaterial({ color: 0x2a3448, roughness: 0.05, metalness: 0.6 }));
+    const p = new THREE.Mesh(new THREE.CircleGeometry(s, 32), new THREE.MeshStandardMaterial({ color: 0x8ab0d0, roughness: 0.2, metalness: 0.1 }));
     p.rotation.x = -Math.PI / 2; p.position.set(x, 0.015, z); p.scale.y = 0.6; root.add(p); pocas.push(p);
   }
   const aneis = [];
@@ -33,7 +33,7 @@ export function construir(THREE, kit) {
   // frente; aparecem nos planos laterais)
   for (let x = -12; x <= 12; x += 1.2) root.add(em(rb(0.14, 1.1, 0.12, 0x5a5048, 0.03), x, 0.55, 14));
   root.add(em(rb(25, 0.1, 0.08, 0x5a5048, 0.02), 0, 0.85, 14));
-  for (const [x, z, s] of [[-9, 6, 1.6], [9.5, 7, 1.9], [-7, -6, 2.2], [8, -6, 2.0]]) { root.add(em(cil(0.22, 0.28, 3.2, 0x2a2018), x, 1.6, z)); root.add(em(bola(1.6 * s, 1.4 * s, 1.6 * s, 0x1e3424), x, 3.4 + s, z)); }
+  for (const [x, z, s] of [[-9, 6, 1.6], [9.5, 7, 1.9], [-7, -6, 2.2], [8, -6, 2.0]]) { root.add(em(cil(0.22, 0.28, 3.2, 0x6a4a30), x, 1.6, z)); root.add(em(bola(1.6 * s, 1.4 * s, 1.6 * s, 0x5a9a4a), x, 3.4 + s, z)); }
 
   // ---- a casa: parede de madeira (tábuas horizontais) ----
   const tabua = matTex(THREE, "madeira", [2, 8], { corTex: "#9a8a7a" });
