@@ -13,8 +13,14 @@ Deus: E Jesus disse: ninguém. Não era castigo.   [Jo 9:1–3]
 Elam (curioso): Então por que ele nasceu assim?
 Deus: Pra que todo mundo Me visse nele quando ele abrisse os olhos. E no dia em que ele saiu do escuro, ele não ganhou só os olhos. Ele ganhou Jesus.   [Jo 9:3, 6–7, 35–38]
 Elam (tristeza): Mas eu oro… e parece que nada muda.
-Deus: O Daniel orou e ficou três semanas sem resposta. Aí um anjo apareceu e disse: desde o primeiro dia, as suas palavras foram ouvidas.   [Dn 10:2, 12]
+Deus: Um homem chamado Daniel orou e ficou três semanas sem resposta. Aí um anjo apareceu e disse: desde o primeiro dia, as suas palavras foram ouvidas.   [Dn 10:2, 12]
 Elam (curioso): E por que demorou tanto?
 Deus: Tinha uma batalha acontecendo que ele não via. Mas a resposta tava a caminho desde o primeiro dia.   [Dn 10:13]
 Deus: Silêncio não quer dizer que Eu não ouvi, filho. Às vezes quer dizer que a resposta já tá vindo.
-(continua…)
+Elam (vergonha): Hoje eu só queria deitar… e dormir até esse dia acabar.
+Deus: Um homem chamado Elias também ficou assim. Logo depois da maior vitória da vida dele, deitou debaixo de uma árvore e disse: chega, eu não aguento mais.   [1Rs 18:38–39; 19:4]
+Elam (medo): E o Senhor brigou com ele?
+Deus: Não. Mandei um anjo com pão quentinho e água… e deixei ele dormir. Depois o anjo voltou: levanta e come, que o caminho é longo.   [1Rs 19:5–7]
+Deus: Quando você cansa, Eu não chego com bronca. Chego com pão.
+Elam (comovido): Então… o Senhor tava comigo o dia inteiro.
+Deus: O dia inteiro. Na prova, na briga, no trabalho que você perdeu… Eu tava do seu lado. O dia ruim não diz quem você é, filho. Eu digo: você é Meu. Eu sou o Deus que te vê.   [Sl 34:18; Is 43:1; Gn 16:13]
