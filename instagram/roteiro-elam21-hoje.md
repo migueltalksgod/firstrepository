@@ -18,7 +18,7 @@ Elam (curioso): E por que demorou tanto?
 Deus: Tinha uma batalha acontecendo que ele não via. Mas a resposta tava a caminho desde o primeiro dia.   [Dn 10:13]
 Deus: Silêncio não quer dizer que Eu não ouvi, filho. Às vezes quer dizer que a resposta já tá vindo.
 Elam (tristeza): E se demorar muito pra passar? Eu perdi meu trabalho…
-Deus: Um homem chamado José também perdeu tudo. Foi vendido pelos irmãos, virou escravo… e quando já cuidava da casa inteira do patrão, perdeu até isso. Foi preso por fazer o certo.   [Gn 37:28; 39:4, 20]
+Deus: Um homem também perdeu tudo. Foi vendido pelos irmãos, virou escravo… e quando já cuidava da casa inteira do patrão, perdeu até isso. Foi preso por fazer o certo.   [Gn 37:28; 39:4, 20]
 Elam (curioso): E o Senhor tava lá com ele?
 Deus: Tava. A Bíblia repete: o Senhor era com José. Até na prisão.   [Gn 39:21, 23]
 Elam (dúvida): E ele saiu logo?
