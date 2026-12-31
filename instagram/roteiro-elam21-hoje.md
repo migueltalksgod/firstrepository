@@ -17,10 +17,12 @@ Deus: Um homem chamado Daniel orou e ficou três semanas sem resposta. Aí um an
 Elam (curioso): E por que demorou tanto?
 Deus: Tinha uma batalha acontecendo que ele não via. Mas a resposta tava a caminho desde o primeiro dia.   [Dn 10:13]
 Deus: Silêncio não quer dizer que Eu não ouvi, filho. Às vezes quer dizer que a resposta já tá vindo.
-Elam (vergonha): Hoje eu só queria deitar… e dormir até esse dia acabar.
-Deus: Um homem chamado Elias também ficou assim. Logo depois da maior vitória da vida dele, deitou debaixo de uma árvore e disse: chega, eu não aguento mais.   [1Rs 18:38–39; 19:4]
-Elam (medo): E o Senhor brigou com ele?
-Deus: Não. Mandei um anjo com pão quentinho e água… e deixei ele dormir. Depois o anjo voltou: levanta e come, que o caminho é longo.   [1Rs 19:5–7]
-Deus: Quando você cansa, Eu não chego com bronca. Chego com pão.
+Elam (tristeza): E se demorar muito pra passar? Eu perdi meu trabalho…
+Deus: Um homem chamado José também perdeu tudo. Foi vendido pelos irmãos, virou escravo… e quando já cuidava da casa inteira do patrão, perdeu até isso. Foi preso por fazer o certo.   [Gn 37:28; 39:4, 20]
+Elam (curioso): E o Senhor tava lá com ele?
+Deus: Tava. A Bíblia repete: o Senhor era com José. Até na prisão.   [Gn 39:21, 23]
+Elam (dúvida): E ele saiu logo?
+Deus: Não. Um homem prometeu ajudar… e esqueceu dele por dois anos. Mas Eu não esqueci. Num só dia, ele saiu da prisão e virou o segundo homem do Egito.   [Gn 40:14, 23; 41:1, 14, 41]
+Deus: Quem te tirou de um lugar não decide onde você vai parar, filho. Eu decido.
 Elam (comovido): Então… o Senhor tava comigo o dia inteiro.
 Deus: O dia inteiro. Na prova, na briga, no trabalho que você perdeu… Eu tava do seu lado. O dia ruim não diz quem você é, filho. Eu digo: você é Meu. Eu sou o Deus que te vê.   [Sl 34:18; Is 43:1; Gn 16:13]
