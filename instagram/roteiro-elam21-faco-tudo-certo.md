@@ -52,3 +52,23 @@ Elam (comovido): Então… mesmo nos dias ruins, o Senhor tá aqui comigo?
 Deus: Principalmente nos dias ruins. Eu fico perto de quem tá com o coração quebrado. Quando a briga começou em casa… e quando ninguém sentou com você no almoço… Eu tava do seu lado.   [Sl 34:18]
 Elam (sorriso): Então… um dia ruim não quer dizer que o Senhor foi embora?
 Deus: Nunca. O José descobriu isso no poço. O Elias, debaixo da árvore. E você tá descobrindo agora, aqui no seu quarto. O dia ruim não diz quem você é, filho. Eu digo. E Eu nunca tirei os olhos de você.   [Gn 39:21; 1Rs 19:7; Sl 32:8]
+
+---
+## v3 (31/dez) — perguntas do Elam baseadas em PERGUNTAS REAIS (instagram/estudos/perguntas-reais-elam21-22.md). José + Daniel + Elias.
+Gancho na tela: Por que minha vida é tão *difícil*?
+Elam (voz cansada): Pai… por que é uma coisa atrás da outra? Eu amo o Senhor.   [real 1]
+Deus: E o que foi hoje, filho?
+Elam (tristeza): Ah… primeiro eu fui mal na prova, depois em casa meus pais estavam brigando… e no almoço ninguém quis sentar comigo. Eu achei que o Senhor gostava de mim.   [real 2, 5]
+Deus: Eu gosto. Nada disso aconteceu porque Eu parei de gostar de você. Eu vi cada parte desse dia… e em nenhuma delas Eu tava longe.
+Elam (medo): Então é castigo? Eu fiz alguma coisa… e agora não passa?   [real 3]
+Deus: Teve um rapaz, José, que também não tinha feito nada de errado. Os próprios irmãos jogaram ele num poço e venderam ele. Depois ele foi preso por fazer o certo. Mas em cada lugar ruim, a Bíblia repete: o Senhor era com José.   [Gn 37:24, 28; 39:2, 20–21]
+Elam (dúvida): E quem fez mal pra ele ficou numa boa?   [real 4]
+Deus: Por um tempo, parecia que sim. Anos depois, o José tava no palácio… e os irmãos chegaram com fome, se curvando, pedindo comida pra ele. E ele disse: vocês pensaram o mal, mas Deus transformou em bem.   [Gn 42:6; 50:20]
+Deus (direta): Quem te machucou não fica com a última palavra, filho. Eu fico.
+Elam (tristeza): Mas eu oro… e parece que nada muda.   [real 7, 8]
+Deus: Uma vez, o Daniel orou e passou vinte e um dias sem resposta. Aí um anjo apareceu e disse: desde o primeiro dia, as suas palavras foram ouvidas.   [Dn 10:2, 12–13]
+Deus (direta): Silêncio não quer dizer que Eu não ouvi. Às vezes quer dizer que a resposta tá a caminho.
+Elam (vergonha): Hoje eu só queria deitar… e não levantar mais da cama.   [real 6]
+Deus: O Elias, um dos maiores profetas, deitou debaixo de uma árvore e disse: chega, eu não aguento mais. E Eu não dei bronca. Mandei um anjo tocar nele, com pão quentinho e água: levanta e come, porque o caminho é longo.   [1Rs 19:4–7]
+Elam (comovido): Então… o Senhor não foi embora?
+Deus: Nunca. Quando ninguém sentou com você no almoço… Eu tava sentado do seu lado. O dia ruim não diz quem você é, filho. Eu digo. Porque Eu sou o Deus que te vê.   [Sl 34:18; Gn 16:13]

@@ -30,3 +30,23 @@ Elam (medo): E se eu demorar muito pra descobrir pra que eu nasci?
 Deus: Você não tá atrasado, filho. Antes de você estar na barriga da sua mãe, Eu já te conhecia. E Eu nunca perdi a hora de nada.   [Jr 1:5; Ec 3:11]
 Elam (comovido): Então… eu não nasci por acaso?
 Deus: Você nasceu porque Eu quis você. A sua folha pode estar em branco hoje… mas o seu nome já tá escrito na palma da Minha mão.   [Is 49:16]
+
+---
+## v2 (31/dez) — perguntas do Elam baseadas em PERGUNTAS REAIS (instagram/estudos/perguntas-reais-elam21-22.md). Moisés + menino dos pães + ovelha perdida.
+Gancho na tela: Pra que eu *nasci*?
+Elam (tristeza): Pai… por que o Senhor me criou?   [real 1]
+Deus: Você acha que Eu faço alguma coisa sem motivo?
+Elam (tristeza): Ah… a professora pediu pra escrever o que a gente quer ser quando crescer. Todo mundo escreveu. Eu fiquei olhando a folha… Parece que eu tô vivendo só por viver.   [real 2, 3]
+Deus: Ninguém nasce por acaso, filho. Antes de você existir, Eu já tinha visto você e escrito cada um dos seus dias.   [Sl 139:16; Jr 1:5]
+Elam (vergonha): Mas eu não sou bom em nada. Eu me sinto inútil.   [real 5, 6]
+Deus: Um homem que Eu chamei pra uma missão enorme disse: quem sou eu? Eu nem sei falar direito. E Eu respondi: quem fez a sua boca? Eu vou estar com a sua boca. Eu não falei das qualidades dele. Falei de Quem ia com ele.   [Êx 3:11–12; 4:10–12]
+Elam (dúvida): Mas e se eu nunca descobrir pra que eu sirvo?   [real 7]
+Deus: Uma vez, mais de cinco mil pessoas estavam com fome perto de Jesus. E quem tinha comida era um menino. Cinco pãezinhos e dois peixes. Ele não sabia o que ia acontecer. Ele só entregou.   [Jo 6:9–11]
+Elam (pensativo): E deu pra todo mundo?
+Deus: Deu. E ainda sobraram doze cestos.   [Jo 6:13]
+Elam (pensativo): Então… eu não preciso saber tudo agora. Só entregar o que eu tenho.
+Deus: Isso. Pouco nas Minhas mãos nunca é pouco.
+Elam (tristeza): Mas às vezes parece que tanto faz se eu tô aqui ou não.   [real 3]
+Deus: Pra Mim, nunca tanto faz. Quando uma ovelha se perdeu, o pastor deixou as noventa e nove e foi atrás dela. E quando achou, fez festa.   [Lc 15:4–6]
+Elam (comovido): Então… eu não nasci por acaso?
+Deus: Você nasceu porque Eu quis você. A sua folha pode estar em branco hoje… mas o seu nome tá escrito na palma da Minha mão. Eu sou o Pastor que vai atrás de você.   [Is 49:16; Jo 10:11]
