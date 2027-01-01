@@ -25,7 +25,7 @@ Deus: Why do you think that, son?
 [cena3: elam21-varanda @life]
 Elam (tristeza): Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.
 [cena2: elam21-paulo @Those]
-[cena3: elam21-paulo-anjo @never]
+[cena3: elam21-paulo-anjo @difference]
 [versiculo: Acts 27:24 | @never]
 Deus: A hard day doesn't mean I'm mad at you, son. Those who are Mine go through storms too. The difference is, they never go through them without Me.
 [cena: elam21-varanda]
