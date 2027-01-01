@@ -322,7 +322,7 @@ export async function iniciar(ep, canvas, base) {
     if (est) {
       const c = new EffectComposer(renderer); c.setPixelRatio(1); c.setSize(W, H);
       c.addPass(new RenderPass(m.scene, camera));
-      c.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.4, 0.5, 0.9));
+      c.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), est.bloom?.forca ?? 0.4, est.bloom?.raio ?? 0.5, est.bloom?.limiar ?? 0.9));   // (31/dez) bloom por cena (ex.: o final em branco sem 'névoa' sobre Jesus)
       const extra = passesEstilo(THREE, c, m.scene, camera, W, H, est);
       c.addPass(new OutputPass());
       K = { c, bokeh: extra.bokeh };

@@ -285,9 +285,9 @@ export function tunel(THREE, kit, modo = "entra") {
   const jesus = criar(THREE, kit, "jesusElam"); jesus.root.position.set(0, 0, Z1 + 22); jesus.root.rotation.y = Math.PI; root.add(jesus.root);
   // (v2, pedido do usuário) a luz em Jesus: aura dourada suave atrás dEle (visível no branco), raios dourados e contraluz
   const aura = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
-    const gr = g.createRadialGradient(128, 128, 20, 128, 128, 128); gr.addColorStop(0, "rgba(255,214,120,0.75)"); gr.addColorStop(0.45, "rgba(255,226,150,0.35)"); gr.addColorStop(1, "rgba(255,240,200,0)");
+    const gr = g.createRadialGradient(128, 128, 20, 128, 128, 128); gr.addColorStop(0, "rgba(255,200,90,0.95)"); gr.addColorStop(0.45, "rgba(255,214,120,0.5)"); gr.addColorStop(1, "rgba(255,240,200,0)");
     g.fillStyle = gr; g.fillRect(0, 0, 256, 256); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, toneMapped: false, fog: false })); return sp; })();
-  aura.scale.setScalar(7.5); aura.position.set(0, 3.2, Z1 + 23.2); root.add(aura);
+  aura.scale.setScalar(8.5); aura.position.set(0, 3.0, Z1 + 23.2); root.add(aura);
   const raiosJ = []; for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 7), new THREE.MeshBasicMaterial({ color: 0xffd890, transparent: true, opacity: 0.22, depthWrite: false, toneMapped: false, fog: false, side: THREE.DoubleSide })); m.geometry.translate(0, 3.5, 0); m.position.set(0, 3.2, Z1 + 23.4); m.rotation.z = (i / 12) * Math.PI * 2; root.add(m); raiosJ.push(m); }
   const contraJ = new THREE.DirectionalLight(0xffe8b0, 2.2); contraJ.position.set(0, 6, Z1 + 30); contraJ.target.position.set(0, 2.5, Z1 + 22); root.add(contraJ, contraJ.target);
   const jLuz = new THREE.PointLight(0xfff0d8, 2.2, 14, 1.3); jLuz.position.set(0, 3.5, Z1 + 17); root.add(jLuz);
@@ -332,8 +332,8 @@ export function tunel(THREE, kit, modo = "entra") {
     flash.position.copy(camPos).add(camAlvo.clone().sub(camPos).normalize().multiplyScalar(1.2)); flash.lookAt(camPos);
     jesus.pose(t, { bracos: { lx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), lz: 0.35 + 0.25 * S((t - tl - 1.0) / 1.0), le: 0.4, rx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), rz: -0.35 - 0.25 * S((t - tl - 1.0) / 1.0), re: 0.4 }, cabeca: { yaw: 0, pitch: 0.05 + 0.03 * Math.sin(t * 1.2) }, expr: { smile: 0.9 } });
     jHemi.intensity = modo === "luz" && t > tl ? 0.55 : 0;
-    raiosJ.forEach((m, i) => { m.rotation.z = (i / 12) * Math.PI * 2 + t * 0.08; m.material.opacity = 0.16 + 0.06 * Math.sin(t * 1.5 + i); });
-    aura.scale.setScalar(7.5 + 0.3 * Math.sin(t * 1.2));
+    raiosJ.forEach((m, i) => { m.rotation.z = (i / 12) * Math.PI * 2 + t * 0.08; m.material.opacity = 0.3 + 0.08 * Math.sin(t * 1.5 + i); });
+    aura.scale.setScalar(8.5 + 0.35 * Math.sin(t * 1.2));
     faisca.atualizar(t, { forca: 0.7 });
     return { miguel: { visivel: false } };
   }
@@ -352,7 +352,7 @@ export function tunel(THREE, kit, modo = "entra") {
     ];
   }
   atualizar(0);
-  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+  return { root, atualizar, planos, estilo: modo === "luz" ? { ...ESTILO_NOITE, grade: { contraste: 1.08, saturacao: 1.05, vinheta: 0.12 }, bloom: { forca: 0.28, raio: 0.3, limiar: 0.97 } } : ESTILO_NOITE, nevoa: modo === "luz" ? { cor: 0xffffff, densidade: 0.002 } : { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
 }
 
 // =====================================================================================================================
