@@ -35,4 +35,4 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ Prompt da thumb: entregas/elam21-prompt-thumb.md
 - ✅ Tradução EN: episodes/elam21-dificil/roteiro.txt + falado-elevenlabs.json
 - ✅ Vozes geradas (21 falas, flow Wer4v1HSATf1I07ImFQj, ~1.460 créditos, 2:24 de fala) + tempos das palavras
-- ⏳ Cenas: conversa no quarto do Elam à noite com chuva (elam21-quarto) + Emaús, cego, barco, túnel, final na luz com o rosto de Jesus
+- ✅ (31/dez, 22h15) Elam 21 ENTREGUE: entregas/elam21-dificil.mp4 (2:36). Varanda de dia + cenas novas: vida (prova/pais/caixa), Emaús (roupa comum → troca no pão), cego (rua, cura, Siloé), barco, túnel, Jesus na luz.
