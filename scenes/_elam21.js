@@ -427,7 +427,7 @@ export function cego(THREE, kit, modo = "rua") {
   const homem = criar(THREE, kit, "cegoElam", { semente: 381, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x342418] }, barba: [0x2a1d16, 0x342418], roupa: { tunica: true, tronco: 0x8e7a5c, colete: 0x5a4a36, cinto: 0x4a3a28, sandalia: 0x5a4028 } }); root.add(homem.root);
   const discs = piscina ? [] : ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const p = criar(THREE, kit, n); root.add(p.root); return p; });
   const passantes = piscina ? [] : [3.4, 4.6, 3.4, 4.6].map((z, i) => { const f = ["discipuloA", "discipuloB", "discipuloC", "pastorElam"][i]; const p = criar(THREE, kit, f, { semente: 401 + i, roupa: { tunica: true, tronco: [0xb86a4a, 0x4a7ab0, 0xc8a050, 0x6a8a4a][i], cinto: 0x5a3a20, sandalia: 0x6a4a2a } }); root.add(p.root); p.root.visible = false; return Object.assign(p, { userData: { z } }); });
-  const tigela = piscina ? null : em(cil(0.32, 0.22, 0.16, 0x9a6a3a), 3.4, 0.08, -0.9); if (tigela) root.add(tigela);
+  const tigela = piscina ? null : em(cil(0.44, 0.28, 0.16, 0x9a6a3a), 3.4, 0.08, -0.9); if (tigela) root.add(tigela);
   const banco = piscina ? null : em(rb(1.0, 0.6, 0.8, 0x8a6a48, 0.06), 2.6, 0.3, -2.4); if (banco) root.add(banco);
   const brilho = new THREE.PointLight(0xfff2c8, 0, 6, 1.4); root.add(brilho);
   const faisca = vagalumes(THREE, kit, root, { n: 26, centro: [1.6, 3.0, -0.6], raio: [1.0, 0.8, 0.8], cor: 0xfff0b0, tam: 0.05, semente: 63 }); faisca.mat.opacity = 0;
@@ -454,8 +454,8 @@ export function cego(THREE, kit, modo = "rua") {
       discs.forEach((p, i) => p.pose(t, { andar: andando, fase: x0 * 0.9 + i * 0.3, bracos: i === 0 ? { lx: 0.05, lz: 0.1, le: 0, rx: -1.45 * aponta, rz: -0.15, re: 0 } : {}, cabeca: { yaw: i === 0 ? 0.1 + 0.1 * aponta : 0.2 + 0.1 * Math.sin(t + i), pitch: 0 }, expr: { smile: 0.2 } }));
       homem.root.position.set(2.6, 0.62, -2.4); homem.root.rotation.y = 0;
       const pede = modo === "pede" ? 0.5 + 0.5 * Math.sin(t * 2.2) : 0;
-      homem.pose(t, { sentado: true, lean: 0.06 + 0.06 * pede, bracos: modo === "pede" ? { lx: -1.2 - 0.2 * pede, lz: 0.15, le: 0.3, rx: -1.2 - 0.2 * pede, rz: -0.15, re: 0.3 } : { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, cabeca: { yaw: (modo === "pergunta" ? -0.4 : 0.15 * Math.sin(t * 0.9)), pitch: -0.18 }, expr: { smile: 0.05, fechados: 1 } });
-      if (tigela) { if (modo === "pede") { homem.root.updateMatrixWorld(true); const hs = homem.bracos.map((b) => (b.segura || b.cotovelo).getWorldPosition(new THREE.Vector3())); tigela.position.copy(hs[0].add(hs[1]).multiplyScalar(0.5)).add(V(0, -0.05, 0)); } else tigela.position.set(3.4, 0.08, -0.9); }
+      homem.pose(t, { sentado: true, lean: 0.06 + 0.06 * pede, bracos: modo === "pede" ? { lx: -1.1 - 0.1 * pede, lz: -0.38, le: 0.5, rx: -1.1 - 0.1 * pede, rz: 0.38, re: 0.5 } : { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, cabeca: { yaw: (modo === "pergunta" ? -0.4 : 0.15 * Math.sin(t * 0.9)), pitch: -0.18 }, expr: { smile: 0.05, fechados: 1 } });
+      if (tigela) { if (modo === "pede") { homem.root.updateMatrixWorld(true); const hs = homem.bracos.map((b) => (b.segura || b.cotovelo).getWorldPosition(new THREE.Vector3())); tigela.position.copy(hs[0].add(hs[1]).multiplyScalar(0.5)).add(V(0, 0.04, 0)); /* as duas mãos encostando na borda */ } else tigela.position.set(3.4, 0.08, -0.9); }
       passantes.forEach((q, i) => { const dir = i % 2 ? -1 : 1, x = dir * (-13 + ((t * 1.0 + i * 7) % 26)); q.root.position.set(x, 0, q.userData.z); q.root.rotation.y = dir * Math.PI / 2; q.root.visible = modo !== "pergunta"; q.pose(t, { andar: 1, fase: t * 0.9 + i, cabeca: { yaw: 0, pitch: 0 }, expr: { smile: 0.3 } }); });
     } else if (modo === "cura") {
       const tc = M.cura ?? C0.inicio + D * 0.45;
@@ -493,7 +493,7 @@ export function cego(THREE, kit, modo = "rua") {
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
     if (modo === "rua") return [{ inicio, fim, fn: (tt, u) => { const x = -9.5 + 1.1 * (tt - inicio); return { pos: V(x + 2.5, 4.2, 13.5 - 1.0 * u), alvo: V(x - 1.5, 2.4, 0), fov: 46 }; } }];    // eles andando pela rua cheia
-    if (modo === "pede") return [{ inicio, fim, fn: (tt, u) => ({ pos: V(4.6 - 0.8 * u, 3.2, 6.6 - 0.8 * u), alvo: V(2.4, 2.2, -2.0), fov: 42 }) }];          // o cego pedindo, gente passando
+    if (modo === "pede") return [{ inicio, fim, fn: (tt, u) => ({ pos: V(3.6 - 0.4 * u, 3.1, 2.9 - 0.3 * u), alvo: V(2.6, 1.9, -2.2), fov: 60 }) }];   // (v3) câmera à frente das pessoas que passam (ninguém cruza na frente)          // o cego pedindo, gente passando
     if (modo === "pergunta") { const tn = M.ninguem ?? inicio + D * 0.75; return [
       { inicio, fim: tn - 0.15, fn: (tt, u) => ({ pos: V(0.6 + 0.4 * u, 3.8, 11.5 - 0.8 * u), alvo: V(-1.0, 2.5, -0.4), fov: 46 }) },  // o discípulo aponta e pergunta
       { inicio: tn - 0.15, fim, fn: (tt, u) => ({ pos: V(-1.8 + 0.4 * u, 3.6, 8.8 - 0.6 * u), alvo: V(0.4, 2.7, 0.2), fov: 42 }) },    // Jesus: "ninguém"
@@ -666,6 +666,7 @@ export function tumulo(THREE, kit, modo = "fechado") {
   // a câmara lá dentro (paredes vistas por dentro), com a luz quente
   const matDentro = matTex(THREE, "pedra", [2, 1], { corTex: "#8a7458" }); matDentro.side = THREE.BackSide;
   const camara = new THREE.Mesh(new THREE.BoxGeometry(4.6, 3.2, 2.2), matDentro); camara.position.set(0, 1.6, -3.75); camara.receiveShadow = true; root.add(camara);
+  const pisoC = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 2.1), matTex(THREE, "pedra", [2, 1], { corTex: "#7a6650" })); pisoC.rotation.x = -Math.PI / 2; pisoC.position.set(0, 0.05, -3.75); root.add(pisoC);   // chão de pedra lá dentro (sem grama aparecendo)
   const banco = em(rb(1.5, 0.75, 1.9, 0xb09a7a, 0.06), 1.35, 0.38, -3.8); root.add(banco);           // o banco de pedra onde o corpo foi posto
   const linho = 0xf6f2e6;
   root.add(em(rb(0.5, 0.14, 1.3, linho, 0.05), 1.35, 0.83, -3.95));                                  // os lençóis de linho dobrados
@@ -715,7 +716,8 @@ export function paulo(THREE, kit, modo = "navio") {
   const paul = criar(THREE, kit, "discipuloC", { semente: 391, cabelo: { estilo: "curto", cor: [0x4a3424, 0x5a4030] }, barba: [0x4a3424, 0x5a4030], roupa: { tunica: true, tronco: 0x8a4a3a, colete: 0x5a3a2a, cinto: 0x3a2a1a, sandalia: 0x5a3a20 } });
   paul.root.position.set(0.6, 1.1, -5.6); paul.root.rotation.y = 1.1; N.add(paul.root);
   const anjo = criar(THREE, kit, "discipuloB", { semente: 392, cabelo: { estilo: "curto", cor: [0xe8d8b0, 0xf0e2c0] }, barba: null, roupa: { tunica: true, tronco: 0xf8f4ea, faixa: 0xe8c860, cinto: 0xe8c860, sandalia: 0xe8d8b0 } });
-  anjo.root.position.set(-1.0, 1.1, -7.2); anjo.root.rotation.y = 1.0; anjo.root.visible = modo === "anjo"; N.add(anjo.root);
+  anjo.root.position.set(-1.0, 1.1, -7.2); anjo.root.rotation.y = 1.0; anjo.root.visible = false; N.add(anjo.root);   // (v3, usuário) no lugar do anjo: só a BOLA DE LUZ que representa Deus
+  const orbP = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); orbP.position.set(-1.0, 3.0, -7.0); orbP.visible = modo === "anjo"; N.add(orbP);
   const halo = brilhoSprite(THREE); halo.scale.setScalar(5.5); halo.position.set(-1.0, 3.0, -7.0); N.add(halo);
   const luzAnjo = new THREE.PointLight(0xfff0c8, 0, 10, 1.3); luzAnjo.position.set(0.5, 3.6, -6.5); N.add(luzAnjo);
   const marujos = [[-1.3, -1.0, 0.3], [1.4, 0.4, -0.5], [-1.2, 2.2, 2.6], [1.3, 5.2, 3.0]].map(([x, z, ry], i) => { const p = criar(THREE, kit, ["discipuloA", "pastorElam", "discipuloB", "discipuloA"][i], { semente: 393 + i }); p.root.position.set(x, 1.1, z); p.root.rotation.y = ry; N.add(p.root); return p; });
@@ -746,7 +748,7 @@ export function paulo(THREE, kit, modo = "navio") {
     const anj = modo === "anjo" ? 1 : 0;
     paul.pose(t, { lean: 0.02, bracos: anj ? { lx: -0.3, lz: 0.2, le: 0.5, rx: -0.3, rz: -0.2, re: 0.5 } : { lx: -1.6, lz: -0.1, le: 1.5, rx: -1.6, rz: 0.1, re: 1.5 }, cabeca: { yaw: anj ? -0.5 : 0, pitch: anj ? 0.15 : 0.35 }, expr: { smile: anj ? 0.6 : 0.2, fechados: anj ? 0 : 1 } });
     anjo.pose(t, { bracos: { lx: -0.6, lz: 0.3, le: 0.3, rx: -0.9, rz: -0.35, re: 0.2 }, cabeca: { yaw: 0.2, pitch: 0.05 }, expr: { smile: 0.8 } });
-    halo.material.opacity = 0.55 * anj + 0.08 * anj * Math.sin(t * 2); luzAnjo.intensity = 6 * anj;
+    halo.material.opacity = 0.75 * anj + 0.08 * anj * Math.sin(t * 2); halo.scale.setScalar(3.2 * (1 + 0.06 * Math.sin(t * 2.5))); orbP.position.y = 3.0 + 0.12 * Math.sin(t * 1.6); halo.position.copy(orbP.position); luzAnjo.intensity = 6 * anj;
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim };

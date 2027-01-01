@@ -45,7 +45,7 @@ Deus: After Jesus died, two of His friends were walking home, sad, thinking it w
 [acao: troca @time +0.5]
 [versiculo: Luke 24:31 | @eyes]
 Deus: Only when He broke the bread were their eyes opened… and they recognized He'd been there the whole time.
-[pausa: 2.2]
+
 [acao: some @single]
 Deus: You won't always notice Me, son. But there isn't a single day when I'm not with you.
 [cena: elam21-varanda]

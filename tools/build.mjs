@@ -397,11 +397,16 @@ const musIni = meta.musica_inicio !== undefined ? (parseFloat(meta.musica_inicio
   // começa ~1,1 s antes do 1º tom forte (v2 aprovada pelo usuário, 29/dez: um instante de entrada suave e já vem o tom)
   return k > 0 ? Math.max(0, +(k * 0.05 - 1.1).toFixed(2)) : 0;
 })();
-if (musIni) console.log(`▸ Música: pulando ${musIni}s do começo (~1 s antes do 1º tom forte)`);
+// (01/jan, usuário) se a faixa fosse "dar a volta" no fim do vídeo (recomeçar no último segundo), alinha o FIM da música
+// com o fim do vídeo: começa um pouco mais adiante e termina na melodia final da própria faixa, sem fade cortando
+const musDur = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", musicaSrc]).toString()) || 0;
+let musIniF = musIni, fimNatural = false;
+if (meta.musica_final !== "nao" && musDur > 0 && musDur >= duracao && (musIni + duracao > musDur - 0.05 || musDur - duracao < 20)) { musIniF = +(musDur - duracao).toFixed(2); fimNatural = true; console.log(`▸ Música: alinhada pra TERMINAR junto com o vídeo (começa em ${musIniF}s)`); }
+else if (musIni) console.log(`▸ Música: pulando ${musIni}s do começo (~1 s antes do 1º tom forte)`);
 execFileSync("ffmpeg", [
   "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", musicaSrc, "-i", path.join(OUT, "assets/audio/vozes.wav"), "-i", sfxWav,
   "-filter_complex",
-  `[0:a]atrim=${musIni}:${musIni + duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=${musIni > 0 ? 0.12 : 1.2},afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6[m];` +
+  `[0:a]atrim=${musIniF}:${musIniF + duracao},asetpts=N/SR/TB,aresample=48000,volume=${volMusica},afade=t=in:d=${musIniF > 0 ? (fimNatural ? 0.6 : 0.12) : 1.2}${fimNatural ? '' : `,afade=t=out:st=${(duracao - 2.6).toFixed(2)}:d=2.6`}[m];` +
     `[1:a]asplit=2[sc][vz];[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=80:release=900:makeup=1[md];` +
     `[md]asplit=2[mo][mm];[mm][vz][2:a]amix=inputs=3:normalize=0[mix]`,
   "-map", "[mo]", path.join(OUT, "assets/audio/musica.wav"),
