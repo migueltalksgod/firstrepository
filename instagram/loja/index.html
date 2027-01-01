@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elam and God shop</title>
+<meta name="claude:search" content="A storefront page for Elam & God, an animated faith series where a boy named Elam talks with God. Visitors pick a pack of short video conversations for anxiety, depression, loneliness or grief and buy it. Night-sky design with voxel character art, rounded type and purple buttons. Also called a link-in-bio shop or product landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1330;--bg2:#151d45;--ink:#f4f2ff;--soft:#c7c4e6;--lil:#8f6bff;--lil2:#b9a4ff;--sun:#ffd45c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+header{background:radial-gradient(circle at 75% 30%,#24306b 0,var(--bg) 60%);position:relative;overflow:hidden}
+#stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{font-family:Fredoka,sans-serif;font-weight:600;font-size:15px;color:var(--sun);margin-bottom:18px}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero p{color:var(--soft);font-size:18px;max-width:34em;margin:18px 0 28px}
+.hero img{width:100%;border-radius:32px;box-shadow:0 30px 80px #0008;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--lil);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn:hover{background:#7a52ff}.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.off{background:#2b3366;color:var(--soft);cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin-top:34px}
+.card{background:var(--bg2);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.card .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tag{font-size:14px;font-weight:700;color:var(--lil2)}
+.card h3{font-size:25px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.card ul{margin:0;padding-left:18px;font-size:15px;color:var(--ink)}
+.card li{margin:3px 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:8px}
+.price{font-family:Fredoka,sans-serif;font-size:28px;color:var(--sun)}
+h2{font-size:clamp(30px,4.4vw,44px)}
+.lead{color:var(--soft);max-width:40em;margin:12px 0 0}
+.how{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:26px;margin-top:30px}
+.steps b{display:block;font-family:Fredoka,sans-serif;font-size:22px;color:var(--sun);margin-bottom:6px}
+.steps p{margin:0;color:var(--soft)}
+details{border-bottom:1px solid #2b3366;padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}
+details p{color:var(--soft);margin:10px 0 0}
+footer{font-size:14px;color:var(--soft)}
+footer p{max-width:60em;margin:0 0 10px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-width:380px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){#stars{display:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="wrap hero">
+ <div>
+  <div class="brand">ELAM &amp; GOD</div>
+  <h1>What are you carrying right now?</h1>
+  <p>Pick what hurts. Watch Elam ask God the questions you only ask in silence, and hear what God answers. Short video conversations you won't find on Instagram.</p>
+  <a class="btn" href="#packs">Find your conversation</a>
+ </div>
+ <img src="img/elam.jpg" alt="Elam, a boy in a purple hoodie, smiling under a starry sky">
+</div>
+</header>
+
+<section class="band" id="packs">
+ <div class="wrap">
+  <h2>Choose your pack</h2>
+  <p class="lead">Each pack has 5 exclusive conversations between Elam and God (2–3 minutes each) and a short PDF with the verse, a reflection and a prayer for every video.</p>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="band how">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+   <div><b>Pick a pack</b><p>Choose the one that fits what you're going through today.</p></div>
+   <div><b>Pay once</b><p>Secure checkout by card or PayPal. No subscription.</p></div>
+   <div><b>Watch right away</b><p>You get instant access by email: the videos and the PDF, yours to keep and rewatch.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Are these videos on Instagram?</summary><p>No. Every video in the packs is made only for the pack, in the same style as the Elam &amp; God reels.</p></details>
+  <details><summary>How do I watch?</summary><p>After checkout you get a download page by email with private video links and the PDF. They play on any phone or computer.</p></details>
+  <details><summary>Is this Bible-based?</summary><p>Yes. Every answer God gives in the videos is grounded in Scripture, and the verse references (KJV) are shown on screen and in the PDF.</p></details>
+  <details><summary>Is this therapy?</summary><p>No. These are devotional videos meant to bring comfort and point you to God. They don't replace a doctor, counselor or pastor.</p></details>
+ </div>
+</section>
+
+<footer class="band how">
+ <div class="wrap">
+  <p>If you are thinking about hurting yourself, please reach out now. In the US, call or text 988 (Suicide &amp; Crisis Lifeline). Elsewhere, contact your local emergency number.</p>
+  <p>Elam &amp; God · @elamandgod · AI-assisted animation.</p>
+ </div>
+</footer>
+
+<script>
+{
+ /* Put each Payhip product link in "link" when the product is live. Empty = "Available soon". */
+ const packs = [
+  { img:"img/ansiedade.jpg", tag:"Anxiety", title:"Dad, I Can't Stop Worrying",
+    text:"For the mind that won't shut off, the what-ifs at 2 AM and the fear of tomorrow.",
+    items:["What if something bad happens?","Why can't my mind just stop?","Are You tired of me asking?","What if I'm not enough?","What if the fear comes back?"],
+    price:"$10", link:"" },
+  { img:"img/depressao.jpg", tag:"Depression", title:"Dad, It's Dark in Here",
+    text:"For when the sadness won't leave and you're scared it means your faith is weak.",
+    items:["Is it a sin to feel this way?","Why don't I feel You anymore?","Will I always be like this?","Why can't I just be happy?","Do You still want me like this?"],
+    price:"$10", link:"" },
+  { img:"img/solidao.jpg", tag:"Loneliness", title:"Dad, Does Anyone See Me?",
+    text:"For when you're alone even in a crowd, and nobody texts first.",
+    items:["Why do I feel so alone?","Does anyone even notice me?","Why did they leave?","Am I hard to love?","Are You really here?"],
+    price:"$10", link:"" },
+  { img:"img/luto.jpg", tag:"Grief", title:"Dad, I Miss Them",
+    text:"For the first nights after losing someone, and the questions no one knows how to answer.",
+    items:["Why didn't You stop it?","Are they with You now?","Is it wrong to be angry?","Will I ever stop hurting?","Will I see them again?"],
+    price:"$10", link:"" }
+ ];
+ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ document.getElementById("grid").innerHTML = packs.map(p => `
+  <article class="card">
+   <img src="${esc(p.img)}" alt="" loading="lazy">
+   <div class="in">
+    <span class="tag">${esc(p.tag)}</span>
+    <h3>${esc(p.title)}</h3>
+    <p>${esc(p.text)}</p>
+    <ul>${p.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+    <div class="foot">
+     <span class="price">${esc(p.price)}</span>
+     ${p.link ? `<a class="btn" href="${esc(p.link)}">Get the pack</a>` : `<span class="btn off">Available soon</span>`}
+    </div>
+   </div>
+  </article>`).join("");
+
+ const cv = document.getElementById("stars"), cx = cv.getContext("2d");
+ const draw = () => {
+  const w = cv.width = cv.clientWidth, h = cv.height = cv.clientHeight;
+  let s = 7;
+  const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  cx.clearRect(0, 0, w, h);
+  for (let i = 0; i < Math.round(w * h / 2600); i++) {
+   cx.fillStyle = `rgba(255,255,255,${0.25 + r() * 0.6})`;
+   cx.beginPath(); cx.arc(r() * w, r() * h, r() * 1.4 + 0.3, 0, 7); cx.fill();
+  }
+ };
+ const ro = new ResizeObserver(draw); ro.observe(cv);
+}
+</script>
+</body>
+</html>
