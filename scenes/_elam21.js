@@ -206,7 +206,7 @@ export function emaus(THREE, kit, modo = "estrada") {
       J.root.position.set(0, 0.7, -1.35); J.root.rotation.y = 0;
       const frente = { lx: -1.3 - 0.35 * ergue, lz: 0.32 - 0.12 * ergue + 0.1 * parte, le: 0.45, rx: -1.3 - 0.35 * ergue, rz: -0.32 + 0.12 * ergue - 0.1 * parte, re: 0.45 };
       const entrega = { lx: -1.25, lz: 0.95, le: 0.15, rx: -1.25, rz: -0.95, re: 0.15 };
-      const palmas = { lx: -1.0, lz: 0.55, le: 0.35, rx: -1.0, rz: -0.55, re: 0.35 };
+      const palmas = { lx: -1.45, lz: 0.5, le: 0.95, rx: -1.45, rz: -0.5, re: 0.95 };   // mãos erguidas, palmas pra frente: as marcas à mostra
       const mix = (A, B, k) => Object.fromEntries(Object.keys(A).map((q) => [q, A[q] + (B[q] - A[q]) * k]));
       const BR = mostra > 0 ? mix(entrega, palmas, mostra) : mix(frente, entrega, da);
       J.pose(t, { sentado: true, bracos: BR, cabeca: { yaw: 0.35 * Math.sin(Math.PI * da) * (t < te + 0.6 ? -1 : 1), pitch: 0.18 - 0.28 * ergue }, expr: { smile: 0.6 + 0.3 * abre, fechados: ergue } });
@@ -242,7 +242,7 @@ export function emaus(THREE, kit, modo = "estrada") {
     return [
       { inicio, fim: te, fn: (tt, u) => ({ pos: V(0.5 - 0.5 * u, 3.6, 8.6 - 0.9 * u), alvo: V(0, 2.4, -0.7), fov: 44 }) },                 // Jesus agradece e parte o pão
       { inicio: te, fim: tm, fn: (tt, u) => ({ pos: V(-4.8 + 0.8 * u, 4.0, 6.8 - 0.6 * u), alvo: V(0.2, 2.2, -0.2), fov: 46 }) },           // entrega o pão aos dois
-      { inicio: tm, fim: to, fn: (tt, u) => ({ pos: V(0.2, 4.3, 3.4 - 0.4 * u), alvo: V(0, 2.0, -0.8), fov: 38 }) },   // de cima: as mãos dEle com as MARCAS DOS PREGOS
+      { inicio: tm, fim: to, fn: (tt, u) => ({ pos: V(0.2, 3.3, 6.4 - 0.6 * u), alvo: V(0, 2.7, -1.0), fov: 40 }) },   // de cima: as mãos dEle com as MARCAS DOS PREGOS
       { inicio: to, fim: tr, fn: (tt, u) => ({ pos: V(-5.4 + 0.5 * u, 3.0, 3.6), alvo: V(1.6, 2.6, 0.1), fov: 42 }) },                       // os olhos deles se abrem
       { inicio: tr, fim: ts, fn: (tt, u) => ({ pos: V(0, 3.2, 7.4 - 0.9 * u), alvo: V(0, 2.7, -1.2), fov: 44 }) },                           // o brilho: a roupa se transforma (devagar)
       { inicio: ts, fim, fn: (tt, u) => ({ pos: V(0, 4.2, 9.6 + 0.6 * u), alvo: V(0, 2.2, -0.6), fov: 46 }) },                              // Ele some na luz; os dois com o pão na mão
@@ -562,9 +562,9 @@ export function barco(THREE, kit, modo = "tempestade") {
     } else {
       // (v2) a tempestade de novo: o barco balança, e Jesus está SENTADO no meio deles, com a mão no ombro de um discípulo, calmo
       jesus.root.position.set(0.0, 1.02, 0.3); jesus.root.rotation.y = Math.PI;
-      discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.2, 1.02, 0.2); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
-      jesus.pose(t, { sentado: true, bracos: { lx: -0.2, lz: 0.2, le: 0.5, rx: -0.55, rz: -1.05, re: 0.15 }, cabeca: { yaw: 0.25 + 0.1 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
-      discs.forEach((d, i) => { const pan = Math.sin(t * 4 + i); d.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.5, lz: 0.85, le: 0.3, rx: -0.5, rz: -0.85, re: 0.3 }, cabeca: { yaw: i === 3 ? -0.5 : 0.35 * pan, pitch: 0.15 }, expr: { smile: i === 3 ? 0.35 : 0, susto: i === 3 ? 0.2 : 0.7, aberta: i === 3 ? 0 : 0.4 } }); });
+      discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.0, 1.02, 2.9); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
+      jesus.pose(t, { sentado: true, bracos: { lx: -0.55, lz: 1.05, le: 0.15, rx: -0.2, rz: -0.2, re: 0.5 }, cabeca: { yaw: -0.3 + 0.1 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
+      discs.forEach((d, i) => { const pan = Math.sin(t * 4 + i); d.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.5, lz: 0.85, le: 0.3, rx: -0.5, rz: -0.85, re: 0.3 }, cabeca: { yaw: i === 2 ? 0.5 : 0.35 * pan, pitch: 0.15 }, expr: { smile: i === 2 ? 0.35 : 0, susto: i === 2 ? 0.2 : 0.7, aberta: i === 2 ? 0 : 0.4 } }); });
       balde.position.set(1.3, 0.48, -1.2);
     }
     return { miguel: { visivel: false } };
@@ -575,14 +575,14 @@ export function barco(THREE, kit, modo = "tempestade") {
     const segue = (p0, p1, a) => (tt, u) => { const y = B.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.6, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.8, a[2]), fov: 46 }; };
     if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7, ta = M.acorda ?? inicio + (tc - inicio) * 0.55, t1 = M.dorme ?? inicio + (ta - inicio) * 0.5; return [
       { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                                                  // o barco nas ondas, os discípulos desesperados
-      { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-5.6, 3.9, 0.4], [-5.0, 3.8, 0.8], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
-      { inicio: ta, fim: tc - 0.9, fn: segue([-3.4, 9.2, -10.5], [-3.0, 8.8, -9.8], [0.5, 2.7, 2.6]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
+      { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-6.4, 3.7, 3.7], [-5.8, 3.6, 3.6], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
+      { inicio: ta, fim: tc - 0.9, fn: segue([9.0, 4.2, 1.9], [8.2, 4.1, 1.9], [0.3, 2.6, 1.9]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
       { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },                      // Ele se levanta e estende a mão
       { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },                                           // o mar vira espelho, a lua aparece
     ]; }
     return [
       { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },                                  // a tempestade de novo, de longe
-      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([3.0, 9.6, -9.5], [2.7, 9.3, -8.9], [0.0, 2.9, 0.3])(tt, u); o.fov = 38; return o; } },   // Jesus no meio deles, a mão no ombro de um
+      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([6.8, 4.8, -5.6], [6.2, 4.6, -5.0], [-0.3, 2.7, 0.3])(tt, u); o.fov = 40; return o; } },   // Jesus no meio deles, a mão no ombro de um
     ];
   }
   atualizar(0);
