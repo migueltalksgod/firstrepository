@@ -1,0 +1,31 @@
+titulo: Was I an accident?
+idioma: en
+cenario: elam21-varanda
+musica: assets/musica/cosmic-drift-loop.mp3
+gancho: Was I an *accident*?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+abertura: frGanchoRapido
+expressivo: sim
+expressao_inicial: curioso
+expressao_final: comovido
+cauda: 4
+transicao_som: nao
+legenda_adianta: 0.2
+# Elam 22 (01/jan/2027): "fui um acidente?" — roteiro PT v2 aprovado em instagram/roteiro-elam22-nasci.md.
+# Cenário provisório (elam21-varanda) só para gerar vozes; a sala nova (elam22-sala) e as cenas entram depois.
+
+Elam (curioso): Dad… was I an accident?
+Deus: An accident? Who told you that?
+Elam (tristeza): Ah… I found this photo inside my mom's Bible. It's me. I look like a bean. Then I heard her on the phone saying: "he wasn't planned."
+Deus: (risos) A very handsome bean. Son, to her you were a surprise. To Me, you never were.
+Elam (preocupacao): But… if I was a surprise, did I mess up her life?
+Deus: Once, a very old woman heard she was going to have a son. She laughed. She thought it was impossible, way too late. You know what name I told them to give the boy? "Laughter." What was a shock to her became the joy of the whole house.
+Elam (pensativo): Okay… but what if I grow up and never do anything important?
+Deus: There was a baby who wasn't even born yet. When a woman carrying Jesus walked into the house, he leaped for joy inside his mother. He hadn't done anything. He didn't even have a name. And he already brought Me joy.
+Elam (surpresa): Wait… so he didn't have to do anything to be worth it.
+Deus: No one does. When people brought little children to Jesus, His friends tried to send them away. Jesus got upset with them. He took each child in His arms and blessed them, one by one.
+Elam (comovido): So… I wasn't a mistake?
+Deus: Nobody keeps a mistake inside their Bible, son. You know what page that photo was on? The psalm that says: "You knit me together in my mother's womb." Your mom prayed for you over that page. And who led her there… was Me. Before I formed you, I already knew you.

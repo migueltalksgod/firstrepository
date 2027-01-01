@@ -1,0 +1,19 @@
+{
+  "_padrao": {
+    "modelo": "eleven_v4",
+    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
+    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+  },
+  "fala01": "[curious] [a little hesitant] Dad… was I an accident?",
+  "fala02": "[warmly] [like a merciful, loving father] An accident? Who told you that?",
+  "fala03": "[sad] [honestly] Ah… I found this photo inside my mom's Bible. It's me. [a little embarrassed] I look like a bean. [short pause] [sad] Then I heard her on the phone saying: \"he wasn't planned.\"",
+  "fala04": "[chuckles softly] [warmly] A very handsome bean. [short pause] [tenderly] Son, to her you were a surprise. [with gentle, confident strength] To Me, you never were.",
+  "fala05": "[worried] [hesitant] But… if I was a surprise, did I mess up her life?",
+  "fala06": "[warmly] [calmly] Once, a very old woman heard she was going to have a son. She laughed. She thought it was impossible, way too late. [short pause] You know what name I told them to give the boy? [warmly] \"Laughter.\" [tenderly] What was a shock to her became the joy of the whole house.",
+  "fala07": "[thoughtful] [hesitant] Okay… but what if I grow up and never do anything important?",
+  "fala08": "[warmly] [calmly] There was a baby who wasn't even born yet. When a woman carrying Jesus walked into the house, he leaped for joy inside his mother. [short pause] He hadn't done anything. He didn't even have a name. [tenderly] And he already brought Me joy.",
+  "fala09": "[surprised] [realizing] Wait… so he didn't have to do anything to be worth it.",
+  "fala10": "[warmly] [with gentle, confident strength] No one does. [short pause] [calmly] When people brought little children to Jesus, His friends tried to send them away. Jesus got upset with them. [tenderly] He took each child in His arms and blessed them, one by one.",
+  "fala11": "[emotional] [hopeful] So… I wasn't a mistake?",
+  "fala12": "[tenderly] [like a merciful, loving father] Nobody keeps a mistake inside their Bible, son. [short pause] You know what page that photo was on? The psalm that says: \"You knit me together in my mother's womb.\" [short pause] [warmly] Your mom prayed for you over that page. And who led her there… was Me. [with gentle, confident strength] Before I formed you, I already knew you."
+}
