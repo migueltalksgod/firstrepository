@@ -69,7 +69,7 @@ Deus: So that everyone would see Me in his eyes when Jesus opened them. And the 
 Elam (tristeza): I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…
 [cena: elam21-barco]
 [acao: dorme @Jesus]
-[acao: acorda @thought]
+[acao: acorda @thought#2]
 [acao: abre @But]
 [acao: calma @got]
 [versiculo: Mark 4:38 | @sleeping]

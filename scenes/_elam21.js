@@ -309,7 +309,8 @@ export function tunel(THREE, kit, modo = "entra") {
   const jGlow = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
     const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, "rgba(255,255,255,0)"); gr.addColorStop(0.3, "rgba(255,255,255,0)"); gr.addColorStop(0.5, "rgba(255,255,255,0.85)"); gr.addColorStop(0.75, "rgba(255,255,255,0.35)"); gr.addColorStop(1, "rgba(255,255,255,0)");
     g.fillStyle = gr; g.fillRect(0, 0, 256, 256); return new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, depthTest: false, toneMapped: false, fog: false })); })();
-  jGlow.position.set(0, 3.1, Z1 + 21.0); jGlow.renderOrder = 5; root.add(jGlow);   // anel de luz branca por cima das BORDAS dEle: Jesus emitindo a luz (o rosto fica limpo)   // a luz saindo dEle (por cima das bordas)
+  jGlow.position.set(0, 3.1, Z1 + 21.0); jGlow.renderOrder = 5; root.add(jGlow);
+  const veu = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, toneMapped: false, fog: false, depthWrite: false })); veu.position.set(0, 3, Z1 + 18.6); veu.rotation.y = Math.PI; veu.renderOrder = 6; root.add(veu);   // véu de luz branca na frente dEle: o FADE sem transparência nos blocos   // anel de luz branca por cima das BORDAS dEle: Jesus emitindo a luz (o rosto fica limpo)   // a luz saindo dEle (por cima das bordas)
   const jLuz = new THREE.PointLight(0xfff0d8, 2.2, 14, 1.3); jLuz.position.set(0, 3.5, Z1 + 17); root.add(jLuz);
   const jHemi = new THREE.HemisphereLight(0xffffff, 0xffe8c8, 0); root.add(jHemi);
   const faisca = vagalumes(THREE, kit, root, { n: 40, centro: [0, 3, Z1 + 21], raio: [3, 2.2, 1.5], cor: 0xfff0b0, tam: 0.05, semente: 88 });
@@ -319,9 +320,9 @@ export function tunel(THREE, kit, modo = "entra") {
   const C = carro(THREE, kit, { interior: false, cor: 0x3a6ab0 }); const carroG = new THREE.Group(); carroG.add(C.root); carroG.scale.setScalar(0.55); carroG.visible = false; root.add(carroG);   /* POV: a câmera é o carro */
   const farolCam = new THREE.PointLight(0xfff0c8, 0, 30, 1.4); root.add(farolCam);
   // (v2) "Eu atravesso cada túnel com você": uma luz quente (a presença de Deus) vai do lado do carro, dentro do túnel
-  const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); root.add(orbe);
-  const orbeHalo = brilhoSprite(THREE, "255,246,220"); orbeHalo.material.opacity = 1; root.add(orbeHalo);
-  const orbeHalo2 = brilhoSprite(THREE, "255,226,160"); orbeHalo2.material.opacity = 0.55; root.add(orbeHalo2);   // (v2) halo grande em volta: a luz bem aparente
+  const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.4, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, fog: false })); root.add(orbe);
+  const orbeHalo = brilhoSprite(THREE, "255,214,120"); orbeHalo.material.opacity = 1; root.add(orbeHalo);
+  const orbeHalo2 = brilhoSprite(THREE, "255,160,40"); orbeHalo2.material.opacity = 1; orbeHalo2.material.fog = false; orbeHalo.material.fog = false; root.add(orbeHalo2);   // (v2) halo grande em volta: a luz bem aparente
   const orbeLuz = new THREE.PointLight(0xffd890, 0, 9, 1.4); root.add(orbeLuz);
   root.add(new THREE.HemisphereLight(0x7a8ac8, 0x2a2a30, 1.0));
   for (const sx of [-1, 1]) { root.add(em(rb(0.25, 6, 0.25, 0x5a5a62, 0.05), sx * 6.5, 3, Z0 - 6)); const lp = new THREE.PointLight(0xffd890, 12, 14, 1.4); lp.position.set(sx * 5.8, 6, Z0 - 6); root.add(lp); root.add(em(rb(1.2, 0.2, 0.5, 0xfff0c8, 0.03, { emissive: 0xffd890, emissiveIntensity: 2 }), sx * 6.0, 6, Z0 - 6)); }
@@ -345,15 +346,15 @@ export function tunel(THREE, kit, modo = "entra") {
     const perto = S((z - (Z1 - 60)) / 50); halo.intensity = (modo === "luz" && t > (M.luz ?? 1e9)) ? 0 : 40 * perto;
     farolCam.position.set(0, 2.0, z + 6); farolCam.intensity = dentro ? 2 : 6;
     const vo = modo === "dentro" ? S((t - (M.junto ?? C0.inicio + (C0.fim - C0.inicio) * 0.4)) / 1.2) : 0;
-    orbe.visible = orbeHalo.visible = orbeHalo2.visible = vo > 0.01; orbe.position.set(0.15 + 0.12 * Math.sin(t * 1.7), 2.55 + 0.15 * Math.sin(t * 2.3), z + 6.2 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbeHalo2.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 3.2 * (1 + 0.08 * Math.sin(t * 3))); orbeHalo2.scale.setScalar(Math.max(0.01, vo) * 7.5 * (1 + 0.05 * Math.sin(t * 2))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 16 * vo;
+    orbe.visible = orbeHalo.visible = orbeHalo2.visible = vo > 0.01; orbe.position.set(-1.75 + 0.1 * Math.sin(t * 1.7), 3.0 + 0.12 * Math.sin(t * 2.3), z + 6.5 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbeHalo2.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 3.2 * (1 + 0.08 * Math.sin(t * 3))); orbeHalo2.scale.setScalar(Math.max(0.01, vo) * 3.6 * (1 + 0.06 * Math.sin(t * 2))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 16 * vo;
     // o flash e Jesus
     const tl = M.luz ?? C0.inicio + (C0.fim - C0.inicio) * 0.62;
     let fl = 0; if (modo === "luz") fl = t < tl - 0.05 ? S((t - tl + 0.6) / 0.5) : 0;   // (v2) o clarão cobre a estrada; no corte Jesus já aparece perto e nítido (sem clarão por cima = nada piscando)
     { const jv = modo !== "luz" || t >= tl - 0.05; jesus.root.visible = jv;
       // (v2, pedido do usuário) Jesus aparece com FADE e EMITE a mesma luz branca do fim do túnel
-      const fa = modo === "luz" ? S((t - tl + 0.05) / 0.9) : 1;
-      jMats.forEach((mt) => { mt.opacity = fa; mt.transparent = fa < 0.999; mt.depthWrite = fa > 0.5; mt.emissiveIntensity = 0.18 + 0.06 * Math.sin(t * 2); });
-      jGlow.visible = modo === "luz" && jv; jGlow.material.opacity = 0.55 * fa; jGlow.scale.setScalar(6.2 + 0.25 * Math.sin(t * 1.5)); }
+      const fa = modo === "luz" ? S((t - tl + 0.05) / 1.1) : 1;   // fade: Ele surge de dentro da luz branca
+      jMats.forEach((mt) => { mt.emissiveIntensity = 0.08 + 0.03 * Math.sin(t * 2); });   // a roupa e o rosto brilhando de leve (luz saindo dEle)
+      jGlow.visible = false; veu.visible = modo === "luz" && jv && fa < 0.999; veu.material.opacity = 1 - fa; }
     flash.material.opacity = fl; flash.visible = fl > 0.01;
     flash.position.copy(camPos).add(camAlvo.clone().sub(camPos).normalize().multiplyScalar(1.2)); flash.lookAt(camPos);
     jesus.pose(t, { bracos: { lx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), lz: 0.35 + 0.25 * S((t - tl - 1.0) / 1.0), le: 0.4, rx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), rz: -0.35 - 0.25 * S((t - tl - 1.0) / 1.0), re: 0.4 }, cabeca: { yaw: 0, pitch: 0.05 + 0.03 * Math.sin(t * 1.2) }, expr: { smile: 0.9 } });
@@ -378,7 +379,7 @@ export function tunel(THREE, kit, modo = "entra") {
     ];
   }
   atualizar(0);
-  return { root, atualizar, planos, estilo: modo === "luz" ? { ...ESTILO_NOITE, quente: 0, grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0 }, bloom: { forca: 0.4, raio: 0.35, limiar: 0.96 } } : ESTILO_NOITE, nevoa: modo === "luz" ? { cor: 0xffffff, densidade: 0.002 } : { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+  return { root, atualizar, planos, estilo: modo === "luz" ? { ...ESTILO_NOITE, quente: 0, grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0 }, bloom: { forca: 0.28, raio: 0.3, limiar: 0.97 } } : ESTILO_NOITE, nevoa: modo === "luz" ? { cor: 0xffffff, densidade: 0.002 } : { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
 }
 
 // =====================================================================================================================
@@ -480,7 +481,7 @@ export function cego(THREE, kit, modo = "rua") {
         cabeca: { yaw: 0.12 * (vira - 0.5) * mv, pitch: lava > 0.05 ? 0.35 : -0.25 * abre * (1 - mv) + 0.32 * mv }, expr: { smile: 0.2 + 0.8 * abre, fechados: 1 - abre, aberta: 0.4 * abre * (1 - mv) + 0.25 * mv, lagrima: 0.7 * mv } });
       respingos.forEach((g, i) => { const u = ((t * g.userData.v + i * 0.13) % 1);
         if (lava > 0.05) { g.position.set(-0.6 - 0.5 * u, 0.5 + 1.1 * u - 1.5 * u * u, -0.4 + Math.sin(g.userData.a) * 0.5 * u); g.material.opacity = 0.8 * lava * (1 - u); g.scale.setScalar(1); }
-        else { const uu = ((t * 0.55 * g.userData.v + i * 0.29) % 1); g.position.set(0.9 + 0.5 * Math.sin(g.userData.a), 2.55 - 0.15 * Math.cos(g.userData.a) - 1.6 * uu * uu, -0.05 + 0.18 * Math.cos(g.userData.a * 2)); g.material.opacity = 0.85 * (1 - uu) * abre; g.scale.setScalar(0.7); } });   // a água ainda pingando do rosto e do cabelo
+        else { const uu = ((t * 0.55 * g.userData.v + i * 0.29) % 1); g.position.set(0.9 + 0.5 * Math.sin(g.userData.a), 2.55 - 0.15 * Math.cos(g.userData.a) - 1.6 * uu * uu, -0.05 + 0.18 * Math.cos(g.userData.a * 2)); g.material.opacity = 0.95 * (1 - uu) * abre; g.scale.setScalar(1.1); } });   // a água ainda pingando do rosto e do cabelo
       brilho.position.set(1.4, 3.4, 1.2); brilho.intensity = 5 * abre * (1 - 0.5 * chega); faisca.mat.opacity = abre * (1 - 0.6 * chega); faisca.atualizar(t, { forca: 0.7 });
       jesus.root.visible = false;
       jesus.root.position.set(5.6 - 1.8 * chega, 0, 0.9); jesus.root.rotation.y = -Math.PI / 2 - 0.25;
@@ -505,7 +506,7 @@ export function cego(THREE, kit, modo = "rua") {
     return [
       { inicio, fim: tv + 0.2, fn: (tt, u) => ({ pos: V(-3.4 + 0.4 * u, 3.4, 7.6 - 0.5 * u), alvo: V(0.6, 1.9, -0.4), fov: 44 }) },                 // lavando o rosto no tanque
       { inicio: tv + 0.2, fim: tj, fn: (tt, u) => ({ pos: V(1.0, 3.3, 8.6 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
-      { inicio: tj, fim, fn: (tt, u) => ({ pos: V(1.2 + 0.15 * u, 2.8, 3.6 - 0.45 * u), alvo: V(0.9, 2.35, -0.3), fov: 40 }) },                   // (v2) CLOSE: ele olhando as mãos, a água pingando, emocionado: "ganhou a Mim"
+      { inicio: tj, fim, fn: (tt, u) => ({ pos: V(1.3 + 0.12 * u, 3.35, 5.3 - 0.4 * u), alvo: V(0.9, 2.8, -0.3), fov: 40 }) },                   // (v2) CLOSE: ele olhando as mãos, a água pingando, emocionado: "ganhou a Mim"
     ];
   }
   atualizar(0);
@@ -623,10 +624,11 @@ export function barco(THREE, kit, modo = "tempestade") {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
     const segue = (p0, p1, a) => (tt, u) => { const y = B.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.6, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.8, a[2]), fov: 46 }; };
     if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7, ta = M.acorda ?? inicio + (tc - inicio) * 0.55, t1 = M.dorme ?? inicio + (ta - inicio) * 0.5; return [
-      { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                                                  // o barco nas ondas, os discípulos desesperados
-      { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-6.4, 3.7, 3.7], [-5.8, 3.6, 3.6], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
-      { inicio: ta, fim: (ta + tc - 0.9) / 2, fn: segue([9.0, 4.2, 1.9], [8.2, 4.1, 1.9], [0.3, 2.6, 1.9]) },
-      { inicio: (ta + tc - 0.9) / 2, fim: tc - 0.9, fn: (tt, u) => { const o = segue([2.4, 4.7, 0.6], [2.1, 4.4, 1.0], [0.55, 2.7, 3.35])(tt, u); o.fov = 40; return o; } },   // (v2) outro ângulo: o rosto de Jesus abrindo os olhos                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
+      { inicio, fim: inicio + (t1 - inicio) * 0.5, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },
+      { inicio: inicio + (t1 - inicio) * 0.5, fim: t1, fn: (tt, u) => { const o = segue([-7.5, 5.2, -7.0], [-6.8, 4.9, -6.2], [0, 2.3, -1.2])(tt, u); o.fov = 42; return o; } },   // (v2) de perto: eles tirando água, desesperados                                                  // o barco nas ondas, os discípulos desesperados
+      { inicio: t1, fim: ta - 0.35, fn: (tt, u) => { const o = segue([-2.2, 7.4, -2.8], [-1.9, 7.1, -2.2], [0.55, 2.5, 3.35])(tt, u); o.fov = 36; return o; } },   // Jesus dormindo na popa
+      { inicio: ta - 0.35, fim: (ta + tc - 0.9) / 2, fn: segue([9.0, 4.2, 1.9], [8.2, 4.1, 1.9], [0.3, 2.6, 1.9]) },
+      { inicio: (ta + tc - 0.9) / 2, fim: tc - 0.9, fn: (tt, u) => { const o = segue([3.4, 5.0, -1.6], [3.0, 4.8, -1.1], [0.55, 2.8, 3.35])(tt, u); o.fov = 38; return o; } },   // (v2) outro ângulo: o rosto de Jesus abrindo os olhos                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
       { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },                      // Ele se levanta e estende a mão
       { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },                                           // o mar vira espelho, a lua aparece
     ]; }
