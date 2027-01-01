@@ -384,6 +384,7 @@ export function cego(THREE, kit, modo = "rua") {
   const jesus = criar(THREE, kit, "jesusElam"); root.add(jesus.root);
   const homem = criar(THREE, kit, "cegoElam", { semente: 381, cabelo: { estilo: "cacheado", cor: [0x2a1d16, 0x342418] }, barba: [0x2a1d16, 0x342418], roupa: { tunica: true, tronco: 0x8e7a5c, colete: 0x5a4a36, cinto: 0x4a3a28, sandalia: 0x5a4028 } }); root.add(homem.root);
   const discs = piscina ? [] : ["discipuloA", "discipuloB", "discipuloC"].map((n) => { const p = criar(THREE, kit, n); root.add(p.root); return p; });
+  const passantes = piscina ? [] : [3.4, 4.6, 3.4, 4.6].map((z, i) => { const f = ["discipuloA", "discipuloB", "discipuloC", "pastorElam"][i]; const p = criar(THREE, kit, f, { semente: 401 + i, roupa: { tunica: true, tronco: [0xb86a4a, 0x4a7ab0, 0xc8a050, 0x6a8a4a][i], cinto: 0x5a3a20, sandalia: 0x6a4a2a } }); root.add(p.root); p.root.visible = false; return Object.assign(p, { userData: { z } }); });
   const tigela = piscina ? null : em(cil(0.32, 0.22, 0.16, 0x9a6a3a), 3.4, 0.08, -0.9); if (tigela) root.add(tigela);
   const banco = piscina ? null : em(rb(1.0, 0.6, 0.8, 0x8a6a48, 0.06), 2.6, 0.3, -2.4); if (banco) root.add(banco);
   const brilho = new THREE.PointLight(0xfff2c8, 0, 6, 1.4); root.add(brilho);
@@ -396,18 +397,24 @@ export function cego(THREE, kit, modo = "rua") {
     if (inicio !== undefined) C0 = { ...C0, inicio }; if (marcos) M = { ...M, ...marcos };
     const tt = t - C0.inicio, D = Math.max(2, C0.fim - C0.inicio);
     aves.atualizar(t);
-    if (modo === "rua") {
-      const tp = C0.inicio + Math.min(4.2, D * 0.38), tq = M.pergunta ?? C0.inicio + D * 0.5, tn = M.ninguem ?? C0.inicio + D * 0.82;
-      const anda = 1 - S((t - tp + 0.4) / 0.6), dx = Math.min(t, tp) - C0.inicio;
-      const x0 = -5.6 + dx * 1.2;                                        // todos andam pra direita (+x) até parar
-      jesus.root.position.set(x0, 0, 0.5); jesus.root.rotation.y = Math.PI / 2 - 0.5 * S((t - tn + 0.3) / 0.5);
+    if (modo === "rua" || modo === "pede" || modo === "pergunta") {
+      // (v2) três momentos: "rua" = Jesus e os discípulos andando pela rua cheia; "pede" = o cego pedindo esmola com a tigela,
+      // gente passando sem olhar; "pergunta" = eles param, um discípulo aponta e pergunta, e Jesus responde ([acao: ninguem])
+      const tn = M.ninguem ?? C0.inicio + D * 0.75, tq = C0.inicio + 0.5;
+      const andando = modo === "rua" ? 1 : modo === "pede" ? 1 - S((tt - Math.max(1.2, D - 1.6)) / 0.8) : 0;
+      const x0 = modo === "rua" ? -9.5 + 1.1 * tt : modo === "pede" ? -5.2 + 1.1 * Math.min(tt, Math.max(1.2, D - 1.2)) : -0.56;
+      jesus.root.position.set(x0, 0, 0.5); jesus.root.rotation.y = Math.PI / 2 - (modo === "pergunta" ? 1.3 * S((t - tn + 0.3) / 0.7) : 0);
       const pos = [[-2.4, 0.3], [-4.1, 1.9], [-5.6, 0.2]];
       discs.forEach((p, i) => { p.root.position.set(x0 + pos[i][0], 0, pos[i][1]); p.root.rotation.y = Math.PI / 2; });
-      const aponta = S((t - tq) / 0.35) * (1 - S((t - tn) / 0.5));
-      jesus.pose(t, { andar: anda, fase: (t - C0.inicio) * 1.0, bracos: tt > 0 && t > tn ? { lx: 0.05, lz: 0.1, le: 0, rx: -0.9 * S((t - tn) / 0.4), rz: -0.5 * S((t - tn) / 0.4), re: 0.3 } : {}, cabeca: { yaw: t > tq ? -0.15 : 0.0, pitch: 0.05 }, expr: { smile: 0.55 } });
-      discs.forEach((p, i) => p.pose(t, { andar: anda, fase: (t - C0.inicio) * 1.0 + i * 0.3, bracos: i === 0 ? { lx: 0.05, lz: 0.1, le: 0, rx: -1.45 * aponta, rz: -0.15, re: 0 } : {}, cabeca: { yaw: i === 0 ? 0.1 : 0.2, pitch: 0 }, expr: { smile: 0.2 } }));
+      const aponta = modo === "pergunta" ? S((t - tq) / 0.5) * (1 - S((t - tn) / 0.6)) : 0;
+      const responde = modo === "pergunta" ? S((t - tn) / 0.5) : 0;
+      jesus.pose(t, { andar: andando, fase: x0 * 0.9, bracos: responde > 0 ? { lx: 0.05, lz: 0.1, le: 0, rx: -0.9 * responde, rz: -0.55 * responde, re: 0.3 } : {}, cabeca: { yaw: modo === "pergunta" ? -0.15 - 0.1 * Math.sin(Math.PI * responde) : 0.05 * Math.sin(t), pitch: 0.05 }, expr: { smile: 0.55 } });
+      discs.forEach((p, i) => p.pose(t, { andar: andando, fase: x0 * 0.9 + i * 0.3, bracos: i === 0 ? { lx: 0.05, lz: 0.1, le: 0, rx: -1.45 * aponta, rz: -0.15, re: 0 } : {}, cabeca: { yaw: i === 0 ? 0.1 + 0.1 * aponta : 0.2 + 0.1 * Math.sin(t + i), pitch: 0 }, expr: { smile: 0.2 } }));
       homem.root.position.set(2.6, 0.62, -2.4); homem.root.rotation.y = 0;
-      homem.pose(t, { sentado: true, lean: 0.06, bracos: { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, cabeca: { yaw: -0.4 * S((t - tp) / 0.8) + 0.05 * Math.sin(t * 1.3), pitch: -0.18 }, expr: { smile: 0.05, fechados: 1 } });
+      const pede = modo === "pede" ? 0.5 + 0.5 * Math.sin(t * 2.2) : 0;
+      homem.pose(t, { sentado: true, lean: 0.06 + 0.06 * pede, bracos: modo === "pede" ? { lx: -1.2 - 0.2 * pede, lz: 0.15, le: 0.3, rx: -1.2 - 0.2 * pede, rz: -0.15, re: 0.3 } : { lx: -0.5, lz: 0.2, le: 0.6, rx: -0.5, rz: -0.2, re: 0.6 }, cabeca: { yaw: (modo === "pergunta" ? -0.4 : 0.15 * Math.sin(t * 0.9)), pitch: -0.18 }, expr: { smile: 0.05, fechados: 1 } });
+      if (tigela) { if (modo === "pede") { homem.root.updateMatrixWorld(true); const hs = homem.bracos.map((b) => (b.segura || b.cotovelo).getWorldPosition(new THREE.Vector3())); tigela.position.copy(hs[0].add(hs[1]).multiplyScalar(0.5)).add(V(0, -0.05, 0)); } else tigela.position.set(3.4, 0.08, -0.9); }
+      passantes.forEach((q, i) => { const dir = i % 2 ? -1 : 1, x = dir * (-13 + ((t * 1.0 + i * 7) % 26)); q.root.position.set(x, 0, q.userData.z); q.root.rotation.y = dir * Math.PI / 2; q.root.visible = modo !== "pergunta"; q.pose(t, { andar: 1, fase: t * 0.9 + i, cabeca: { yaw: 0, pitch: 0 }, expr: { smile: 0.3 } }); });
     } else if (modo === "cura") {
       const tc = M.cura ?? C0.inicio + D * 0.45;
       const toca = S((t - C0.inicio - 0.5) / 0.6) * (1 - S((t - tc - 0.4) / 0.5));
@@ -436,19 +443,20 @@ export function cego(THREE, kit, modo = "rua") {
   }
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
-    if (modo === "rua") { const tq = M.pergunta ?? inicio + D * 0.5, tn = M.ninguem ?? inicio + D * 0.82; return [
-      { inicio, fim: tq - 0.2, fn: (tt, u) => ({ pos: V(-2.6 + 2.0 * u, 4.4, 14 - 1.0 * u), alvo: V(-1.6 + 1.6 * u, 2.2, -0.6), fov: 48 }) },   // a rua: eles chegando, o cego no muro
-      { inicio: tq - 0.2, fim: tn - 0.15, fn: (tt, u) => ({ pos: V(0.6 + 0.4 * u, 3.8, 11.5 - 0.8 * u), alvo: V(-1.0, 2.5, -0.4), fov: 46 }) },  // o discípulo aponta e pergunta
-      { inicio: tn - 0.15, fim, fn: (tt, u) => ({ pos: V(-1.8 + 0.4 * u, 3.6, 8.8 - 0.6 * u), alvo: V(0.4, 2.7, 0.2), fov: 42 }) },              // Jesus: "ninguém"
+    if (modo === "rua") return [{ inicio, fim, fn: (tt, u) => { const x = -9.5 + 1.1 * (tt - inicio); return { pos: V(x + 2.5, 4.2, 13.5 - 1.0 * u), alvo: V(x - 1.5, 2.4, 0), fov: 46 }; } }];    // eles andando pela rua cheia
+    if (modo === "pede") return [{ inicio, fim, fn: (tt, u) => ({ pos: V(4.6 - 0.8 * u, 3.2, 6.6 - 0.8 * u), alvo: V(2.4, 2.2, -2.0), fov: 42 }) }];          // o cego pedindo, gente passando
+    if (modo === "pergunta") { const tn = M.ninguem ?? inicio + D * 0.75; return [
+      { inicio, fim: tn - 0.15, fn: (tt, u) => ({ pos: V(0.6 + 0.4 * u, 3.8, 11.5 - 0.8 * u), alvo: V(-1.0, 2.5, -0.4), fov: 46 }) },  // o discípulo aponta e pergunta
+      { inicio: tn - 0.15, fim, fn: (tt, u) => ({ pos: V(-1.8 + 0.4 * u, 3.6, 8.8 - 0.6 * u), alvo: V(0.4, 2.7, 0.2), fov: 42 }) },    // Jesus: "ninguém"
     ]; }
     if (modo === "cura") return [
-      { inicio, fim: inicio + D * 0.55, fn: (tt, u) => ({ pos: V(1.6 + 0.6 * u, 3.6, 8.6 - 0.8 * u), alvo: V(1.4, 2.5, -1.4), fov: 44 }) },         // Jesus toca os olhos dele
+      { inicio, fim: inicio + D * 0.55, fn: (tt, u) => ({ pos: V(0.6 + 0.6 * u, 3.6, 9.2 - 0.8 * u), alvo: V(1.2, 2.5, -1.4), fov: 46 }) },         // Jesus toca os olhos dele
       { inicio: inicio + D * 0.55, fim, fn: (tt, u) => ({ pos: V(5.8 - 0.6 * u, 3.3, 5.6 - 0.4 * u), alvo: V(2.2, 2.7, -2.0), fov: 42 }) },          // o rosto do homem
     ];
     const tv = inicio + Math.min(1.8, D * 0.35), tj = M.ve ?? inicio + D * 0.66;
     return [
-      { inicio, fim: tv + 0.2, fn: (tt, u) => ({ pos: V(2.6 - 0.4 * u, 3.0, 6.4 - 0.5 * u), alvo: V(0.2, 1.6, -0.6), fov: 44 }) },                 // lavando o rosto no tanque
-      { inicio: tv + 0.2, fim: tj + 0.4, fn: (tt, u) => ({ pos: V(1.0, 3.2, 7.4 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
+      { inicio, fim: tv + 0.2, fn: (tt, u) => ({ pos: V(-3.4 + 0.4 * u, 3.4, 7.6 - 0.5 * u), alvo: V(0.6, 1.9, -0.4), fov: 44 }) },                 // lavando o rosto no tanque
+      { inicio: tv + 0.2, fim: tj + 0.4, fn: (tt, u) => ({ pos: V(1.0, 3.3, 8.6 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
       { inicio: tj + 0.4, fim, fn: (tt, u) => ({ pos: V(2.4 + 0.2 * u, 3.4, 10.4 - 0.6 * u), alvo: V(2.4, 2.4, 0.2), fov: 46 }) },                   // Jesus chega: "ganhou a Mim"
     ];
   }
