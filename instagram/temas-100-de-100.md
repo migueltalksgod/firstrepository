@@ -7,7 +7,7 @@ Critério (vindo do Elam 18 "não sinto Deus" e do Elam 20 "medo do Apocalipse",
 4. A 1ª fala é uma verdade coletiva que causa desconforto: quem ouve valida na hora ("eu também").
 5. As pessoas PESQUISAM a resposta (gera comentário tipo "the timing, I was just reading Revelation").
 
-Fila (ordem = força estimada):
+Fila (ordem = força estimada). ✅ Usuário gostou de TODOS menos o 11 e o 12 (01/jan). Começar pelo 4 (+ arrebatamento).
 1. E se Jesus voltar e eu não estiver pronto? (arrebatamento / ficar pra trás)
 2. Eu oro e parece que ninguém tá ouvindo. (silêncio de Deus)
 3. Eu tenho medo de morrer. / O que acontece quando eu morrer?
@@ -18,5 +18,5 @@ Fila (ordem = força estimada):
 8. Às vezes eu duvido que o Senhor existe.
 9. O céu não vai ser chato? / Eu tenho medo da eternidade.
 10. E se o anticristo me enganar? / Como eu sei que não tô sendo enganado?
-11. Por que o Senhor não responde como respondia na Bíblia? (Deus fala hoje?)
-12. Eu não consigo ler a Bíblia / orar. Eu sou um cristão ruim?
+11. ❌ (descartado) Por que o Senhor não responde como respondia na Bíblia? (Deus fala hoje?)
+12. ❌ (descartado) Eu não consigo ler a Bíblia / orar. Eu sou um cristão ruim?
