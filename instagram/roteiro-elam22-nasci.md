@@ -1,49 +1,52 @@
-# Elam 22 — "Por que eu nasci?" (v1, para aprovação — 01/jan/2027)
+# Elam 22 — "Por que eu nasci?" (v2, para aprovação — 01/jan/2027)
 
-Gancho na tela: **Why was I *born*?**
-Local: cozinha de casa, à noite, no aniversário do Elam (cenário novo). Um cupcake com uma vela só.
-1º segundo: ele sopra a vela sozinho na cozinha escura.
-
----
-
-**Elam:** Pai… eu nasci por acaso?
-
-**Deus:** Por acaso? Quem te disse isso?
-
-**Elam:** Ah… hoje é meu aniversário. Minha mãe tá trabalhando até tarde, ninguém da escola mandou mensagem… Eu comprei esse bolinho sozinho. E fiquei pensando: se eu nem tivesse nascido, ia fazer diferença pra alguém?
-
-**Deus:** Faria diferença pra Mim. Ninguém lembrou hoje… mas Eu pensei em você antes do primeiro dia do mundo existir.
-
-**Elam:** Mas eu não tenho nada de especial. Eu erro muito. Por que o Senhor ia querer alguém assim?
-
-**Deus:** Teve um homem que prendia quem Me seguia. Arrastava gente de casa. E sabe o que ele escreveu anos depois? Que Eu tinha separado ele antes mesmo de ele nascer. O propósito chegou antes dos erros dele… e ficou maior que eles.
-
-**Elam:** E se eu nunca descobrir pra que eu nasci?
-
-**Deus:** Teve uma menina órfã. Perdeu o pai e a mãe, foi criada pelo primo. Ninguém apostava nela. Um dia, ela estava no palácio, no único lugar onde um povo inteiro precisava de alguém. E o primo disse: "Quem sabe se não foi pra um momento como este que você chegou aqui?"
-
-**Elam:** Espera… ela não chegou lá por acaso. O lugar já tava esperando ela.
-
-**Deus:** Isso. Ninguém faz uma chave e depois sai procurando uma porta. A porta existe primeiro. Você é a chave, filho. Tem uma porta que só você abre.
-
-**Elam:** Mas e se eu não souber qual é?
-
-**Deus:** Quem fez a chave sabe onde ela encaixa. Você não precisa achar sozinho. Semana passada, quando ninguém sentou com o menino novo no recreio, você sentou. Aquilo já foi uma porta abrindo.
-
-**Elam:** Então… eu não nasci por acaso?
-
-**Deus:** Você nasceu porque Eu quis você. Antes de você nascer, Eu já te conhecia. Feliz aniversário, filho. Eu não esqueci.
+Gancho na tela: **Was I an *accident*?**
+Local: a sala de casa (cenário novo). O Elam no sofá, a Bíblia da mãe aberta no colo, segurando contra a luz a foto do ultrassom dele.
+1º segundo: ele levanta a foto do ultrassom contra a luz e pergunta (ação + objeto que todo mundo reconhece + pergunta aberta).
 
 ---
 
-Palavras: ~300 (≈ 1:55).
-Versículos (só a referência na tela, KJV): Gálatas 1:15 (o homem que prendia cristãos = Paulo, At 8:3) · Ester 2:7 e 4:14 (a órfã) · Jeremias 1:5 (final).
+**Elam:** Pai… eu fui um acidente?
 
-## Por que assim
-- **Ângulo do conceito (item 14):** o Elam já chega achando que nasceu "por acaso", e Deus responde com uma pergunta curta que desmonta isso.
-- **Dor concreta do adulto:** a versão criança de "ninguém lembrou de mim / se eu sumisse, faria diferença?".
-- **Detalhes bíblicos pouco conhecidos:** Ester era órfã; Paulo escreveu que foi separado "desde o ventre" mesmo depois de perseguir a Igreja.
-- **O Elam conclui sozinho (item 10):** "O lugar já tava esperando ela."
-- **Imagem simples:** a chave feita para uma porta que já existia.
-- **"Como Eu te vejo":** Deus lembra um gesto pequeno dele (sentar com o menino novo no recreio), que serve para qualquer adulto.
-- **O final volta ao começo:** ninguém lembrou do aniversário, e Deus diz "Eu não esqueci". É a frase que dá vontade de mandar pra alguém.
+**Deus:** Acidente? Quem te falou isso?
+
+**Elam:** Ah… eu achei essa foto dentro da Bíblia da minha mãe. Sou eu. Parece um feijão. Aí ouvi ela no telefone falando: "ele não foi planejado".
+
+**Deus:** *(risinho)* Um feijão muito bonito. Filho, pra ela você foi uma surpresa. Pra Mim, nunca foi.
+
+**Elam:** Mas… se eu fui surpresa, eu atrapalhei a vida dela?
+
+**Deus:** Uma vez, uma senhora bem velhinha ouviu que ia ter um filho. Ela riu. Achou impossível, fora de hora. Sabe que nome Eu mandei dar pro menino? "Riso". O que pra ela foi susto virou a alegria da casa.
+
+**Elam:** Tá… mas e se eu crescer e nunca fizer nada importante?
+
+**Deus:** Teve um bebê que nem tinha nascido ainda. Quando uma mulher grávida de Jesus entrou na casa, ele pulou de alegria na barriga da mãe. Ele não tinha feito nada. Nem tinha nome. E já Me alegrava.
+
+**Elam:** Espera… então ele não precisou fazer nada pra valer a pena.
+
+**Deus:** Ninguém precisa. Quando levaram umas crianças até Jesus, os amigos dele quiseram mandar elas embora. Jesus ficou bravo com eles. Pegou cada criança no colo e abençoou uma por uma.
+
+**Elam:** Então… eu não fui um erro?
+
+**Deus:** Ninguém guarda um erro dentro da Bíblia, filho. Sabe em que página tava essa foto? No salmo que diz: "Tu me teceste no ventre da minha mãe." Sua mãe orava por você em cima dessa página. E quem levou ela até ali… fui Eu. Antes de te formar, Eu já te conhecia.
+
+---
+
+Palavras: ~290 (≈ 1:50).
+Versículos na tela (só a referência, KJV): Gênesis 18:12 / 21:3 (a senhora que riu = Sara; o menino Isaque, "ele ri") · Lucas 1:41 (o bebê que pulou = João Batista) · Marcos 10:14–16 (Jesus indignado, as crianças no colo) · Salmo 139:13 · Jeremias 1:5 (fecho).
+
+## O que veio das suas instruções
+- **Premissa no 1º segundo:** a primeira fala já entrega o vídeo inteiro: "eu fui um acidente?". É a versão criança de uma dor adulta muito comum (filho não planejado, se sentir um peso).
+- **Conceito formado, desmontado com uma pergunta (item 14):** "Acidente? Quem te falou isso?"
+- **Deus mostra que já sabe:** o risinho do "feijão" e a frase "pra ela foi surpresa, pra Mim nunca foi". É a frase-recado do vídeo, a que dá vontade de mandar pra alguém.
+- **Elemento simples do mundo da criança que volta no final com sentido maior (técnica do Nilo):** a foto do ultrassom. No começo ela é só "um feijão" e um mistério ("por que tava dentro da Bíblia?"). No final descobrimos a página, que a mãe orava em cima dela e que foi Deus quem levou a mãe até ali: Ele agia desde antes.
+- **Ciclos de perguntas que nascem da resposta anterior:** acidente → atrapalhei? → e se eu não fizer nada importante? → não fui um erro?
+- **Personagens sem nome, exceto Jesus**, cada um com um detalhe fiel e pouco conhecido:
+  - Sara riu, e Deus mandou o menino se chamar "Riso".
+  - João pulou na barriga antes de ter nome.
+  - Jesus ficou bravo com os discípulos por causa das crianças.
+- **O Elam conclui sozinho:** "Ele não precisou fazer nada pra valer a pena."
+- **Como Deus vê quem assiste:** "nunca foi surpresa pra Mim", "já Me alegrava antes de fazer qualquer coisa" e "ninguém guarda um erro".
+- **Humor leve no lugar certo:** o feijão, e o menino chamado "Riso".
+- **Final "Então…" + quem Deus é, numa frase curta:** "Antes de te formar, Eu já te conhecia."
+- **Cenas encenadas:** só a sala dele e as cenas bíblicas (Sara rindo na tenda, Isabel e o bebê, Jesus com as crianças), com a foto do ultrassom aparecendo de novo no final.
