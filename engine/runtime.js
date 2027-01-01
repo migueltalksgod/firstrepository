@@ -384,7 +384,8 @@ export async function iniciar(ep, canvas, base) {
         };
         // (25/dez) story de Natal: o Elam olha DIRETO pra pessoa (pra lente), com um leve balanço vivo
         if (window.ELAM_OLHA_CAMERA) { const cab = ator.ancoras?.cabeca ? ator.ancoras.cabeca() : ator.root.position.clone().add(new THREE.Vector3(0, 2.4, 0));
-          const d = camera.position.clone().sub(cab), ry = ator.root.rotation.y;
+          const camAgora = camDe(t).c.pos;   // a câmera deste quadro (não a do quadro anterior)
+          const d = camAgora.clone().sub(cab), ry = ator.root.rotation.y;
           const yw = Math.atan2(d.x, d.z) - ry, pt = -Math.atan2(d.y, Math.hypot(d.x, d.z));
           olhar = { yaw: Math.max(-0.6, Math.min(0.6, yw)) + Math.sin(t * 0.9) * 0.04, pitch: Math.max(-0.5, Math.min(0.4, pt)) + Math.sin(t * 0.7 + 1) * 0.03, ex: 0, ey: 0, mao: o.mao }; }
         // (25/dez) só olha pra outro lugar quando MOSTRA um elemento (a cena diz pra onde e quanto): ex.: os comentários, a luz
@@ -495,7 +496,8 @@ export async function iniciar(ep, canvas, base) {
     // (21/dez) a cena pode reagir DEPOIS da pose dos atores (ex.: o livro preso na mão do Elam)
     if (m.cena.depois) { m.scene.updateMatrixWorld(true); m.cena.depois(t, m.atores); }
 
-    // câmera
+    // câmera (01/jan: em função, pra o olhar 'pra lente' usar a câmera DESTE quadro — no corte ele já aparece olhando a câmera nova)
+    function camDe(t) {
     let p = tr.planos[0];
     for (const q of tr.planos) if (t >= q.inicio) p = q;
     const u = kit.clamp01((t - p.inicio) / Math.max(0.01, p.fim - p.inicio));
@@ -523,6 +525,9 @@ export async function iniciar(ep, canvas, base) {
       c.pos = c.alvo.clone().add(d);
     }
     const tre = tremor(t, m.tipo === "acao" ? 1.6 : 1);
+      return { c, tre, p, u };
+    }
+    const { c, tre, p, u } = camDe(t);
     camera.position.copy(c.pos).add(new THREE.Vector3(tre.x, tre.y, 0));
     camera.fov = c.fov;
     camera.updateProjectionMatrix();
