@@ -1,0 +1,1 @@
+{"texto":"[warmly] [sincerely] If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

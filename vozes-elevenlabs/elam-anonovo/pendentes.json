@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fala01",
+    "personagem": "miguel",
+    "texto": "[excited] [counting down] Three… two… one…",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala01.mp3",
+    "assinatura": "{\"texto\":\"[excited] [counting down] Three… two… one…\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala02",
+    "personagem": "miguel",
+    "texto": "[excited] [joyfully] HAPPY NEW YEAR!",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala02.mp3",
+    "assinatura": "{\"texto\":\"[excited] [joyfully] HAPPY NEW YEAR!\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala03",
+    "personagem": "miguel",
+    "texto": "[warmly] [sincerely] If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala03.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [sincerely] If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala04",
+    "personagem": "miguel",
+    "texto": "[warmly] [smiling] And you know the best part? God isn't waiting for you in twenty twenty-seven.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala04.mp3",
+    "assinatura": "{\"texto\":\"[warmly] [smiling] And you know the best part? God isn't waiting for you in twenty twenty-seven.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala05",
+    "personagem": "miguel",
+    "texto": "[tenderly] He's already there… ahead of you.",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala05.mp3",
+    "assinatura": "{\"texto\":\"[tenderly] He's already there… ahead of you.\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  },
+  {
+    "id": "fala06",
+    "personagem": "miguel",
+    "texto": "[cheerfully] So step in without fear. Happy New Year!",
+    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "estabilidade": 0.45,
+    "similaridade": 0.85,
+    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam-anonovo/fala06.mp3",
+    "assinatura": "{\"texto\":\"[cheerfully] So step in without fear. Happy New Year!\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+  }
+]

@@ -1,0 +1,1 @@
+{"texto":"[warmly] [smiling] And you know the best part? God isn't waiting for you in twenty twenty-seven.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

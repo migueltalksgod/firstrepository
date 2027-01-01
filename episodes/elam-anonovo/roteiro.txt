@@ -1,0 +1,31 @@
+titulo: Happy New Year from Elam
+idioma: en
+cenario: elam-anonovo
+musica: assets/musica/cosmic-drift-loop.mp3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+olha_camera: sim
+expressivo: sim
+sem_costas: sim
+transicao_som: nao
+legenda_adianta: 0.2
+expressao_inicial: curioso
+expressao_final: alegria
+final: HAPPY NEW YEAR
+cauda: 3.5
+# Story de Ano Novo (01/jan/2027): o Elam numa colina à noite sobre a cidade, fogos no céu. Texto aprovado em instagram/roteiro-story-ano-novo.md
+
+[acao: conta @Three]
+Elam (curioso): Three… two… one…
+[acao: fogos @HAPPY]
+[acao: g_el_vitoria @HAPPY]
+Elam (alegria): HAPPY NEW YEAR!
+Elam (comovido): If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.
+Elam (sorriso): And you know the best part? God isn't waiting for you in 2027.
+[gesto: el_coracao]
+[versiculo: Deuteronomy 31:8 | @ahead]
+Elam (comovido): He's already there… ahead of you.
+[acao: tchau @Happy]
+[acao: g_el_oi @Happy]
+Elam (alegria): So step in without fear. Happy New Year!

@@ -1,0 +1,9 @@
+{
+  "_padrao": { "modelo": "eleven_v4", "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" } },
+  "fala01": "[excited] [counting down] Three… two… one…",
+  "fala02": "[excited] [joyfully] HAPPY NEW YEAR!",
+  "fala03": "[warmly] [sincerely] If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.",
+  "fala04": "[warmly] [smiling] And you know the best part? God isn't waiting for you in twenty twenty-seven.",
+  "fala05": "[tenderly] He's already there… ahead of you.",
+  "fala06": "[cheerfully] So step in without fear. Happy New Year!"
+}
