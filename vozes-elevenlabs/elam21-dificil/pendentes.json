@@ -2,25 +2,13 @@
   {
     "id": "fala01",
     "personagem": "miguel",
-    "texto": "[sincerely] Dad, are You mad at me?",
+    "texto": "[sincerely] God, are You mad at me?",
     "voice_id": "DHeSUVQvhhYeIxNUbtj3",
     "modelo": "eleven_v4",
     "idioma": "en",
     "estabilidade": 0.45,
     "similaridade": 0.85,
     "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam21-dificil/fala01.mp3",
-    "assinatura": "{\"texto\":\"[sincerely] Dad, are You mad at me?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
-  },
-  {
-    "id": "fala17",
-    "personagem": "miguel",
-    "texto": "[worried] [clearly] But what if this never ends… and my life is always like this?",
-    "voice_id": "DHeSUVQvhhYeIxNUbtj3",
-    "modelo": "eleven_v4",
-    "idioma": "en",
-    "estabilidade": 0.45,
-    "similaridade": 0.85,
-    "arquivo": "/home/user/firstrepository/vozes-elevenlabs/elam21-dificil/fala17.mp3",
-    "assinatura": "{\"texto\":\"[worried] [clearly] But what if this never ends… and my life is always like this?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
+    "assinatura": "{\"texto\":\"[sincerely] God, are You mad at me?\",\"voice_id\":\"DHeSUVQvhhYeIxNUbtj3\",\"modelo\":\"eleven_v4\",\"estabilidade\":0.45,\"similaridade\":0.85}"
   }
 ]

@@ -18,7 +18,7 @@ legenda_adianta: 0.2
 # Cenas (montagem) serão marcadas depois das vozes.
 
 [cena: elam21-varanda]
-Elam (tristeza): Dad, are You mad at me?
+Elam (tristeza): God, are You mad at me?
 Deus: Why do you think that, son?
 [cena2: elam21-vida @failed]
 [acao: pais @parents]
