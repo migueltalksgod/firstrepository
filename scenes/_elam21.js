@@ -322,7 +322,7 @@ export function tunel(THREE, kit, modo = "entra") {
   // (v2) "Eu atravesso cada túnel com você": uma luz quente (a presença de Deus) vai do lado do carro, dentro do túnel
   const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.4, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, fog: false })); root.add(orbe);
   const orbeHalo = brilhoSprite(THREE, "255,214,120"); orbeHalo.material.opacity = 1; root.add(orbeHalo);
-  const orbeHalo2 = brilhoSprite(THREE, "255,160,40"); orbeHalo2.material.opacity = 1; orbeHalo2.material.fog = false; orbeHalo.material.fog = false; root.add(orbeHalo2);   // (v2) halo grande em volta: a luz bem aparente
+  const orbeHalo2 = brilhoSprite(THREE, "255,236,200"); orbeHalo2.material.opacity = 0.55; orbeHalo2.material.fog = false; orbeHalo.material.fog = false; root.add(orbeHalo2);   // (v2) halo grande em volta: a luz bem aparente
   const orbeLuz = new THREE.PointLight(0xffd890, 0, 9, 1.4); root.add(orbeLuz);
   root.add(new THREE.HemisphereLight(0x7a8ac8, 0x2a2a30, 1.0));
   for (const sx of [-1, 1]) { root.add(em(rb(0.25, 6, 0.25, 0x5a5a62, 0.05), sx * 6.5, 3, Z0 - 6)); const lp = new THREE.PointLight(0xffd890, 12, 14, 1.4); lp.position.set(sx * 5.8, 6, Z0 - 6); root.add(lp); root.add(em(rb(1.2, 0.2, 0.5, 0xfff0c8, 0.03, { emissive: 0xffd890, emissiveIntensity: 2 }), sx * 6.0, 6, Z0 - 6)); }
@@ -346,7 +346,7 @@ export function tunel(THREE, kit, modo = "entra") {
     const perto = S((z - (Z1 - 60)) / 50); halo.intensity = (modo === "luz" && t > (M.luz ?? 1e9)) ? 0 : 40 * perto;
     farolCam.position.set(0, 2.0, z + 6); farolCam.intensity = dentro ? 2 : 6;
     const vo = modo === "dentro" ? S((t - (M.junto ?? C0.inicio + (C0.fim - C0.inicio) * 0.4)) / 1.2) : 0;
-    orbe.visible = orbeHalo.visible = orbeHalo2.visible = vo > 0.01; orbe.position.set(-1.75 + 0.1 * Math.sin(t * 1.7), 3.0 + 0.12 * Math.sin(t * 2.3), z + 6.5 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbeHalo2.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 3.2 * (1 + 0.08 * Math.sin(t * 3))); orbeHalo2.scale.setScalar(Math.max(0.01, vo) * 3.6 * (1 + 0.06 * Math.sin(t * 2))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 16 * vo;
+    orbe.visible = orbeHalo.visible = orbeHalo2.visible = vo > 0.01; orbe.position.set(-1.75 + 0.1 * Math.sin(t * 1.7), 3.0 + 0.12 * Math.sin(t * 2.3), z + 6.5 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbeHalo2.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 1.5 * (1 + 0.08 * Math.sin(t * 3))); orbeHalo2.scale.setScalar(Math.max(0.01, vo) * 2.2 * (1 + 0.06 * Math.sin(t * 2)));   // (v3, usuário) halo pequeno: a bolinha com só um pouco de brilho em volta orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 6 * vo;
     // o flash e Jesus
     const tl = M.luz ?? C0.inicio + (C0.fim - C0.inicio) * 0.62;
     let fl = 0; if (modo === "luz") fl = t < tl - 0.05 ? S((t - tl + 0.6) / 0.5) : 0;   // (v2) o clarão cobre a estrada; no corte Jesus já aparece perto e nítido (sem clarão por cima = nada piscando)
