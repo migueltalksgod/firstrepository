@@ -327,7 +327,8 @@ export function tunel(THREE, kit, modo = "entra") {
     orbe.visible = orbeHalo.visible = vo > 0.01; orbe.position.set(0.4 + 0.15 * Math.sin(t * 1.7), 2.6 + 0.2 * Math.sin(t * 2.3), z + 7 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 2.4 * (1 + 0.08 * Math.sin(t * 3))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 7 * vo;
     // o flash e Jesus
     const tl = M.luz ?? C0.inicio + (C0.fim - C0.inicio) * 0.62;
-    let fl = 0; if (modo === "luz") fl = S((t - tl + 0.5) / 0.5) * (1 - S((t - tl - 0.4) / 1.2));
+    let fl = 0; if (modo === "luz") fl = t < tl - 0.05 ? S((t - tl + 0.6) / 0.5) : 0;   // (v2) o clarão cobre a estrada; no corte Jesus já aparece perto e nítido (sem clarão por cima = nada piscando)
+    { const jv = modo !== "luz" || t >= tl - 0.05; jesus.root.visible = jv; aura.visible = jv; raiosJ.forEach((m) => (m.visible = jv)); }
     flash.material.opacity = fl; flash.visible = fl > 0.01;
     flash.position.copy(camPos).add(camAlvo.clone().sub(camPos).normalize().multiplyScalar(1.2)); flash.lookAt(camPos);
     jesus.pose(t, { bracos: { lx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), lz: 0.35 + 0.25 * S((t - tl - 1.0) / 1.0), le: 0.4, rx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), rz: -0.35 - 0.25 * S((t - tl - 1.0) / 1.0), re: 0.4 }, cabeca: { yaw: 0, pitch: 0.05 + 0.03 * Math.sin(t * 1.2) }, expr: { smile: 0.9 } });
@@ -347,8 +348,8 @@ export function tunel(THREE, kit, modo = "entra") {
     if (modo === "dentro") return [{ inicio, fim, fn: segue() }];
     const tl = M.luz ?? inicio + D * 0.62;
     return [
-      { inicio, fim: tl + 0.3, fn: segue() },                                                                                                  // chegando na saída de luz
-      { inicio: tl + 0.3, fim, fn: reg((tt, u) => ({ pos: V(0.1 * u, 2.95, Z1 + 15.2 - 0.6 * u), alvo: V(0, 2.75, Z1 + 22), fov: 40 })) },   // (v2) o ROSTO de Jesus desde o 1º instante: do peito pra cima, perto mas sem colar                                          // JESUS na luz
+      { inicio, fim: tl - 0.05, fn: segue() },                                                                                                // chegando na saída de luz
+      { inicio: tl - 0.05, fim, fn: reg((tt, u) => ({ pos: V(0.1 * u, 2.95, Z1 + 15.2 - 0.6 * u), alvo: V(0, 2.75, Z1 + 22), fov: 40 })) },   // (v2) o ROSTO de Jesus desde o 1º instante: do peito pra cima, perto mas sem colar                                          // JESUS na luz
     ];
   }
   atualizar(0);
