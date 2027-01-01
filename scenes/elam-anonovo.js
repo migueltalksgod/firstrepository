@@ -45,32 +45,7 @@ export function construir(THREE, kit) {
   const janelaMat = [0xffd89a, 0xffc070, 0xfff0c8, 0x9ad0ff].map((c) => new THREE.MeshBasicMaterial({ color: c, toneMapped: false, fog: false }));
   const vale = new THREE.Mesh(new THREE.CircleGeometry(320, 64), new THREE.MeshBasicMaterial({ color: 0x0a0e1e, fog: false })); vale.rotation.x = -Math.PI / 2; vale.position.set(0, -10.5, -40); cidade.add(vale);   // o chão escuro do vale, onde a cidade fica
   for (let i = 0; i < 1100; i++) { const a = -1.25 + r() * 2.5, R = 110 + r() * 150; const l = new THREE.Mesh(new THREE.SphereGeometry(0.3 + r() * 0.35, 6, 4), janelaMat[i % 4]); l.position.set(Math.sin(a) * R, -10.2 + r() * 1.2, -Math.cos(a) * R); cidade.add(l); }
-  // ---- FOGOS ----
-  const brilhoTex = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 64; const g = cv.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.35, "rgba(255,255,255,0.7)"); gr.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(cv); })();
-  const CORES = [[1.0, 0.82, 0.35], [1.0, 1.0, 1.0], [1.0, 0.45, 0.7], [0.45, 0.75, 1.0], [0.6, 1.0, 0.6], [1.0, 0.55, 0.3]];
-  const NP = 90, POOL = 16, dirs = [];
-  for (let i = 0; i < NP; i++) { const u = r() * 2 - 1, a = r() * Math.PI * 2, s = Math.sqrt(1 - u * u); dirs.push([s * Math.cos(a), u, s * Math.sin(a), 0.75 + r() * 0.35]); }
-  const pool = [];
-  for (let k = 0; k < POOL; k++) {
-    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
-    const m = new THREE.PointsMaterial({ size: 1.1, map: brilhoTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false });
-    const pts = new THREE.Points(g, m); pts.visible = false; pts.frustumCulled = false; root.add(pts);
-    const fog = new THREE.Sprite(new THREE.SpriteMaterial({ map: brilhoTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false })); fog.visible = false; root.add(fog);
-    pool.push({ pts, fog });
-  }
-  const foguetes = []; for (let k = 0; k < POOL; k++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: brilhoTex, color: 0xffe8b0, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false })); s.scale.setScalar(0.9); s.visible = false; root.add(s); foguetes.push(s); }
-  const luzFogo = new THREE.PointLight(0xffffff, 0, 60, 1.2); luzFogo.position.set(0, 14, -18); root.add(luzFogo);
-
-  let agenda = null;
-  function montaAgenda(M) {
-    const ev = [], rr = kit.rng(77), add = (t0, grande) => ev.push({ t0, x: -22 + rr() * 44, y: 16 + rr() * 12, z: -42 - rr() * 14, cor: CORES[Math.floor(rr() * CORES.length)], R: grande ? 9 + rr() * 4 : 6 + rr() * 3 });
-    const tf = M.fogos ?? 3.0;
-    add(0.2, false); add(1.3, false);                                             // alguns antes da contagem
-    for (let i = 0; i < 7; i++) add(tf - 0.05 + i * 0.18, true);                 // o céu enche no "HAPPY NEW YEAR"
-    for (let t = tf + 1.6; t < 40; t += 0.9 + rr() * 0.9) add(t, rr() < 0.4);   // e continua até o fim
-    return ev;
-  }
+  const fogos = fogosNoCeu(THREE, kit, root);
   const poeira = vagalumes(THREE, kit, root, { n: 26, centro: [0, 0.8, 0.5], raio: [4.5, 0.8, 2.5], cor: 0xffe89a, tam: 0.035, semente: 2027 });
 
   // ---- luz: fria da lua/céu + quente de frente no rosto ----
@@ -79,22 +54,7 @@ export function construir(THREE, kit) {
   const contra = new THREE.DirectionalLight(0x9ab0ff, 1.1); contra.position.set(-4, 8, -10); root.add(contra);
 
   function atualizar(t, ctx = {}) {
-    if (!agenda || ctx?.marcos) agenda = montaAgenda(ctx?.marcos || {});
-    let brilho = 0, cor = [1, 1, 1];
-    const ativos = agenda.filter((e) => t >= e.t0 - 1.0 && t < e.t0 + 2.6);
-    pool.forEach((p, k) => { p.pts.visible = false; p.fog.visible = false; foguetes[k].visible = false; });
-    ativos.slice(-POOL).forEach((e, k) => {
-      const p = pool[k], d = t - e.t0;
-      if (d < 0) { const u = 1 + d / 1.0; const f = foguetes[k]; f.visible = true; f.position.set(e.x + 0.5 * Math.sin(u * 3), -6 + (e.y + 6) * (1 - (1 - u) * (1 - u)), e.z); return; }   // subindo
-      const a = p.pts.geometry.attributes.position, q = a.array, ex = d * (1.35 - 0.35 * Math.min(1, d / 1.6));
-      for (let i = 0; i < NP; i++) { const di = dirs[i]; q[i * 3] = e.x + di[0] * e.R * di[3] * Math.min(1, ex); q[i * 3 + 1] = e.y + di[1] * e.R * di[3] * Math.min(1, ex) - 1.6 * d * d; q[i * 3 + 2] = e.z + di[2] * e.R * di[3] * Math.min(1, ex) * 0.6; }
-      a.needsUpdate = true; p.pts.visible = true;
-      const fade = Math.max(0, 1 - Math.max(0, d - 0.6) / 2.0);
-      p.pts.material.color.setRGB(e.cor[0], e.cor[1], e.cor[2]); p.pts.material.opacity = fade; p.pts.material.size = 1.1 * (0.7 + 0.5 * fade);
-      p.fog.visible = d < 0.9; p.fog.position.set(e.x, e.y, e.z); p.fog.scale.setScalar(e.R * 1.6); p.fog.material.color.setRGB(e.cor[0], e.cor[1], e.cor[2]); p.fog.material.opacity = 0.35 * Math.max(0, 1 - d / 0.9);
-      const b = Math.max(0, 1 - d / 0.7); if (b > brilho) { brilho = b; cor = e.cor; }
-    });
-    luzFogo.intensity = 14 * brilho; luzFogo.color.setRGB(cor[0], cor[1], cor[2]);
+    fogos.atualizar(t, ctx);
     vapor.forEach((v, i) => { const u = ((t * 0.5 + i / 3) % 1); v.position.set(-0.85 + 0.04 * Math.sin(t * 2 + i), ASSENTO + 0.22 + u * 0.35, -0.3); v.material.opacity = 0.3 * (1 - u); v.scale.setScalar(0.8 + u); });
     poeira.atualizar(t, { forca: 0.7 });
   }
@@ -109,3 +69,53 @@ export function construir(THREE, kit) {
 }
 
 export function sons() { return []; }
+
+// FOGOS DE ARTIFÍCIO reutilizáveis (story de Ano Novo): poucos antes da contagem, o céu enche no [acao: fogos] e continuam
+export function fogosNoCeu(THREE, kit, root, { centro = [0, 0, -42] } = {}) {
+  const r = kit.rng(4027);
+  const brilhoTex = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 64; const g = cv.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.35, "rgba(255,255,255,0.7)"); gr.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(cv); })();
+  const CORES = [[1.0, 0.82, 0.35], [1.0, 1.0, 1.0], [1.0, 0.45, 0.7], [0.45, 0.75, 1.0], [0.6, 1.0, 0.6], [1.0, 0.55, 0.3]];
+  const NP = 90, POOL = 16, dirs = [];
+  for (let i = 0; i < NP; i++) { const u = r() * 2 - 1, a = r() * Math.PI * 2, s = Math.sqrt(1 - u * u); dirs.push([s * Math.cos(a), u, s * Math.sin(a), 0.75 + r() * 0.35]); }
+  const pool = [];
+  for (let k = 0; k < POOL; k++) {
+    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(new Float32Array(NP * 3), 3));
+    const m = new THREE.PointsMaterial({ size: 1.1, map: brilhoTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false });
+    const pts = new THREE.Points(g, m); pts.visible = false; pts.frustumCulled = false; root.add(pts);
+    const fog = new THREE.Sprite(new THREE.SpriteMaterial({ map: brilhoTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false })); fog.visible = false; root.add(fog);
+    pts.renderOrder = 20; fog.renderOrder = 20;   // desenhados por último: nada de quadrado escuro em volta
+    pool.push({ pts, fog });
+  }
+  const foguetes = []; for (let k = 0; k < POOL; k++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: brilhoTex, color: 0xffe8b0, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, fog: false })); s.scale.setScalar(0.9); s.visible = false; s.renderOrder = 20; root.add(s); foguetes.push(s); }
+  const luzFogo = new THREE.PointLight(0xffffff, 0, 60, 1.2); luzFogo.position.set(0, 14, -18); root.add(luzFogo);
+
+  let agenda = null;
+  function montaAgenda(M) {
+    const ev = [], rr = kit.rng(77), add = (t0, grande) => ev.push({ t0, x: centro[0] - 22 + rr() * 44, y: 16 + rr() * 12, z: centro[2] - rr() * 14, cor: CORES[Math.floor(rr() * CORES.length)], R: grande ? 9 + rr() * 4 : 6 + rr() * 3 });
+    const tf = M.fogos ?? 3.0;
+    add(0.2, false); add(1.3, false);                                             // alguns antes da contagem
+    for (let i = 0; i < 7; i++) add(tf - 0.05 + i * 0.18, true);                 // o céu enche no "HAPPY NEW YEAR"
+    for (let t = tf + 1.6; t < 40; t += 0.9 + rr() * 0.9) add(t, rr() < 0.4);   // e continua até o fim
+    return ev;
+  }
+  function atualizar(t, ctx = {}) {
+    if (!agenda || ctx?.marcos) agenda = montaAgenda(ctx?.marcos || {});
+    let brilho = 0, cor = [1, 1, 1];
+    const ativos = agenda.filter((e) => t >= e.t0 - 1.0 && t < e.t0 + 2.6);
+    pool.forEach((p, k) => { p.pts.visible = false; p.fog.visible = false; foguetes[k].visible = false; });
+    ativos.slice(-POOL).forEach((e, k) => {
+      const p = pool[k], d = t - e.t0;
+      if (d < 0) { const u = 1 + d / 1.0; const f = foguetes[k]; f.visible = true; f.position.set(e.x + 0.5 * Math.sin(u * 3), -6 + (e.y + 6) * (1 - (1 - u) * (1 - u)), e.z); return; }   // subindo
+      const a = p.pts.geometry.attributes.position, q = a.array, ex = d * (1.35 - 0.35 * Math.min(1, d / 1.6));
+      for (let i = 0; i < NP; i++) { const di = dirs[i]; q[i * 3] = e.x + di[0] * e.R * di[3] * Math.min(1, ex); q[i * 3 + 1] = e.y + di[1] * e.R * di[3] * Math.min(1, ex) - 1.6 * d * d; q[i * 3 + 2] = e.z + di[2] * e.R * di[3] * Math.min(1, ex) * 0.6; }
+      a.needsUpdate = true; p.pts.visible = true;
+      const fade = Math.max(0, 1 - Math.max(0, d - 0.6) / 2.0);
+      p.pts.material.color.setRGB(e.cor[0], e.cor[1], e.cor[2]); p.pts.material.opacity = fade; p.pts.material.size = 1.1 * (0.7 + 0.5 * fade);
+      p.fog.visible = false && d < 0.9; p.fog.position.set(e.x, e.y, e.z); p.fog.scale.setScalar(e.R * 1.6); p.fog.material.color.setRGB(e.cor[0], e.cor[1], e.cor[2]); p.fog.material.opacity = 0.35 * Math.max(0, 1 - d / 0.9);
+      const b = Math.max(0, 1 - d / 0.7); if (b > brilho) { brilho = b; cor = e.cor; }
+    });
+    luzFogo.intensity = 14 * brilho; luzFogo.color.setRGB(cor[0], cor[1], cor[2]);
+  }
+  return { atualizar };
+}
