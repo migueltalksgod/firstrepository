@@ -13,6 +13,13 @@ import { criar } from "../engine/lib/elenco.js";
 import { matTex, ceuSol, luzCinema, arvoreLisa, passaros, vagalumes, ESTILO_DIA, ESTILO_NOITE } from "./_elam-mundos.js";
 import { carro } from "./_elam-carro.js";
 
+// brilho suave (sprite com degradê radial): nunca vira uma "bolha" sólida
+function brilhoSprite(THREE, cor = "255,240,200") {
+  const cv = document.createElement("canvas"); cv.width = cv.height = 128; const g = cv.getContext("2d");
+  const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, `rgba(${cor},1)`); gr.addColorStop(0.35, `rgba(${cor},0.45)`); gr.addColorStop(1, `rgba(${cor},0)`);
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128); const tx = new THREE.CanvasTexture(cv);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, opacity: 0, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending })); return sp;
+}
 const S = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
 
 function texto(THREE, w, h, desenha) {
@@ -542,4 +549,107 @@ export function barco(THREE, kit, modo = "tempestade") {
   }
   atualizar(0);
   return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x2a3446, densidade: 0.012 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+}
+
+// =====================================================================================================================
+// O TÚMULO — "aberto": o amanhecer, a pedra rolada pro lado, luz saindo lá de dentro e os lençóis dobrados (Ele ressuscitou);
+// "fechado": o jardim ao entardecer com a pedra fechando o túmulo (reserva)
+// =====================================================================================================================
+export function tumulo(THREE, kit, modo = "fechado") {
+  const root = new THREE.Group(); const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola, cil } = pecas(THREE, kit);
+  const aberto = modo === "aberto";
+  ceuSol(THREE, root, aberto ? { baixo: [1.0, 0.84, 0.62], alto: [0.55, 0.7, 0.95], sol: [0.3, 0.12, -0.9], corSol: [1.0, 0.9, 0.7] } : { baixo: [0.95, 0.6, 0.45], alto: [0.32, 0.36, 0.62], sol: [-0.6, 0.06, -0.8], corSol: [1.0, 0.65, 0.4] });
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "grama", [50, 50], { corTex: aberto ? "#8aa860" : "#6a7a4a" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
+  const caminho = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 20), matTex(THREE, "areia", [1, 8], { corTex: "#c8b08a" })); caminho.rotation.x = -Math.PI / 2; caminho.position.set(0.4, 0.01, 4); root.add(caminho);
+  const rocha = 0xa89a84;
+  root.add(em(bola(6.5, 4.6, 3.6, rocha, { roughness: 1 }), 0, 1.6, -5.2));
+  root.add(em(bola(3.6, 3.0, 2.6, 0x9a8c76, { roughness: 1 }), -5.2, 1.0, -4.6)); root.add(em(bola(3.2, 2.6, 2.4, 0x9a8c76, { roughness: 1 }), 5.0, 0.9, -4.8));
+  const boca = new THREE.Mesh(new THREE.CircleGeometry(1.25, 32), new THREE.MeshBasicMaterial({ color: aberto ? 0xe8d2a8 : 0x1a1410, toneMapped: false })); boca.position.set(0, 1.35, -1.72); root.add(boca);
+  root.add(em(rb(3.2, 0.3, 0.8, 0x8a7c66, 0.08), 0, 0.15, -1.4));
+  const pedra = em(cil(1.5, 1.5, 0.5, 0xb8aa92, { roughness: 1 }), 0, 1.5, -1.3, Math.PI / 2, 0, 0); root.add(pedra);
+  if (aberto) { pedra.position.set(2.9, 1.5, -1.25); pedra.rotation.set(Math.PI / 2, 0, 0.3);
+    root.add(em(rb(1.0, 0.12, 0.5, 0xf6f2e6, 0.04), -0.3, 0.42, -2.0)); root.add(em(rb(0.5, 0.1, 0.4, 0xf6f2e6, 0.04), 0.5, 0.42, -2.0)); }
+  for (const [x, z, s2] of [[-7, 1, 1.0], [7.5, 0.5, 1.1], [-9, -2, 0.9], [9, 3, 0.8]]) arvoreLisa(THREE, kit, root, x, z, s2, [0x7a8a5a, 0x8a9a62, 0x6a7a4a]);
+  const r = kit.rng(2161); for (let i = 0; i < 30; i++) root.add(em(bola(0.08, 0.08, 0.08, [0xf2e6a0, 0xffffff, 0xe8a0b8][i % 3]), -6 + r() * 12, 0.08, 0 + r() * 6));
+  const raios = []; if (aberto) for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 6), new THREE.MeshBasicMaterial({ color: 0xfff0c8, transparent: true, opacity: 0.08, depthWrite: false, toneMapped: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending })); m.geometry.translate(0, 3, 0); m.position.set(0, 1.3, -1.6); m.rotation.set(Math.PI / 2 - 0.2, 0, -0.9 + i * 0.36); root.add(m); raios.push(m); }
+  const luz = new THREE.PointLight(0xfff0c8, aberto ? 4 : 0, 9, 1.4); luz.position.set(0, 1.5, -0.6); root.add(luz);
+  luzCinema(THREE, root, aberto ? { sol: 2.4, pos: [6, 8, 10], hemi: 1.05, contra: 1.2, corSol: 0xffe2b8 } : { sol: 1.8, pos: [-8, 5, 8], hemi: 0.8, contra: 1.0, corSol: 0xffa870 });
+  const aves = passaros(THREE, kit, root, { n: 4, y: 12, z: -26 });
+  const poeira = vagalumes(THREE, kit, root, { n: aberto ? 30 : 10, centro: [0, 1.6, -0.6], raio: [1.6, 1.2, 1.0], cor: 0xfff0c0, tam: 0.03, semente: 71 });
+  let C0 = { inicio: 0, fim: 4 };
+  function atualizar(t, { inicio } = {}) { if (inicio !== undefined) C0 = { ...C0, inicio }; aves.atualizar(t); poeira.atualizar(t, { forca: 0.6 }); raios.forEach((m, i) => (m.material.opacity = 0.06 + 0.03 * Math.sin(t * 1.2 + i))); return { miguel: { visivel: false } }; }
+  function planos(m, fim, inicio) { C0 = { inicio, fim };
+    return aberto ? [{ inicio, fim, fn: (tt, u) => ({ pos: V(3.6 - 1.4 * u, 3.2, 13.0 - 1.8 * u), alvo: V(0.8, 1.8, -1.5), fov: 46 }) }]
+                  : [{ inicio, fim, fn: (tt, u) => ({ pos: V(-3.0 + 2.2 * u, 3.0, 10.5 - 1.6 * u), alvo: V(0, 1.6, -1.6), fov: 46 }) }]; }
+  atualizar(0);
+  return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: aberto ? 0xf2e6cc : 0xc89a80, densidade: 0.008 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+}
+
+// =====================================================================================================================
+// PAULO NA TEMPESTADE (Atos 27) — "navio": o navio grande na tempestade à noite, marinheiros desesperados jogando a carga no
+// mar; "anjo": Paulo de pé, calmo, e ao lado dele o anjo de Deus com uma luz suave ("Não temas", At 27:23-24)
+// =====================================================================================================================
+export function paulo(THREE, kit, modo = "navio") {
+  const root = new THREE.Group(); const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const { rb, em, bola, cil } = pecas(THREE, kit);
+  const r = kit.rng(2171);
+  const ceu = new THREE.Mesh(new THREE.SphereGeometry(200, 32, 16), new THREE.MeshBasicMaterial({ color: 0x2a3244, side: THREE.BackSide, fog: false })); root.add(ceu);
+  for (let i = 0; i < 14; i++) root.add(em(bola(10 + r() * 8, 3 + r() * 2, 7 + r() * 5, 0x3a4252, { roughness: 1 }), -60 + r() * 120, 22 + r() * 8, -70 + r() * 60));
+  const mar = new THREE.Mesh(new THREE.PlaneGeometry(220, 220, 120, 120), new THREE.MeshStandardMaterial({ color: 0x1e4258, roughness: 0.35, metalness: 0.15 })); mar.rotation.x = -Math.PI / 2; root.add(mar);
+  const N = new THREE.Group(); root.add(N);
+  const mad = 0x7a4e2e, madC = 0x9a6a40;
+  N.add(em(rb(5.2, 0.2, 14, 0x6a4428, 0.05), 0, 1.0, 0));
+  for (const sx of [-1, 1]) { N.add(em(rb(0.25, 1.9, 14, mad, 0.06), sx * 2.7, 1.0, 0)); N.add(em(rb(0.35, 0.14, 14.2, madC, 0.03), sx * 2.72, 2.0, 0)); }
+  N.add(em(rb(5.6, 1.9, 0.25, mad, 0.06), 0, 1.0, 7.0));
+  for (const sx of [-1, 1]) N.add(em(rb(0.25, 1.9, 4.4, mad, 0.06), sx * 1.4, 1.0, -8.6, 0, sx * 0.62, 0));
+  N.add(em(cil(0.18, 0.22, 11, 0x6a4428), 0, 6.5, -1.5));
+  const vela = new THREE.Mesh(new THREE.PlaneGeometry(5, 4.2, 12, 8), new THREE.MeshStandardMaterial({ color: 0xe0d2b0, roughness: 0.9, side: THREE.DoubleSide })); vela.position.set(0, 7.8, -1.35); N.add(vela);
+  N.add(em(cil(0.1, 0.1, 5.6, 0x6a4428), 0, 9.9, -1.35, 0, 0, Math.PI / 2));
+  const caixas = []; for (const [x, z] of [[-1.6, -4.2], [1.5, -3.6], [-1.7, 3.8], [1.6, 4.4]]) { const c = em(rb(0.9, 0.8, 0.9, 0x8a6a40, 0.05), x, 1.5, z); N.add(c); caixas.push(c); }
+  const voando = em(rb(0.8, 0.7, 0.8, 0x8a6a40, 0.05), 0, 0, 0); root.add(voando);
+  const paul = criar(THREE, kit, "discipuloC", { semente: 391, cabelo: { estilo: "curto", cor: [0x4a3424, 0x5a4030] }, barba: [0x4a3424, 0x5a4030], roupa: { tunica: true, tronco: 0x8a4a3a, colete: 0x5a3a2a, cinto: 0x3a2a1a, sandalia: 0x5a3a20 } });
+  paul.root.position.set(0.6, 1.1, -5.6); paul.root.rotation.y = 1.1; N.add(paul.root);
+  const anjo = criar(THREE, kit, "discipuloB", { semente: 392, cabelo: { estilo: "curto", cor: [0xe8d8b0, 0xf0e2c0] }, barba: null, roupa: { tunica: true, tronco: 0xf8f4ea, faixa: 0xe8c860, cinto: 0xe8c860, sandalia: 0xe8d8b0 } });
+  anjo.root.position.set(-1.0, 1.1, -7.2); anjo.root.rotation.y = 1.0; anjo.root.visible = modo === "anjo"; N.add(anjo.root);
+  const halo = brilhoSprite(THREE); halo.scale.setScalar(5.5); halo.position.set(-1.0, 3.0, -7.0); N.add(halo);
+  const luzAnjo = new THREE.PointLight(0xfff0c8, 0, 10, 1.3); luzAnjo.position.set(0.5, 3.6, -6.5); N.add(luzAnjo);
+  const marujos = [[-1.3, -1.0, 0.3], [1.4, 0.4, -0.5], [-1.2, 2.2, 2.6], [1.3, 5.2, 3.0]].map(([x, z, ry], i) => { const p = criar(THREE, kit, ["discipuloA", "pastorElam", "discipuloB", "discipuloA"][i], { semente: 393 + i }); p.root.position.set(x, 1.1, z); p.root.rotation.y = ry; N.add(p.root); return p; });
+  const chuva = []; const cMat = new THREE.MeshBasicMaterial({ color: 0xaabbd8, transparent: true, opacity: 0.4, depthWrite: false, toneMapped: false });
+  for (let i = 0; i < 320; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.02, 0.9), cMat); m.userData = { x: -16 + r() * 32, z: -18 + r() * 34, f: r(), v: 14 + r() * 4 }; root.add(m); chuva.push(m); }
+  root.add(new THREE.HemisphereLight(0x9aaac8, 0x2a3440, 1.3));
+  const dir = new THREE.DirectionalLight(0xb8c8e8, 1.3); dir.position.set(-10, 20, 12); root.add(dir);
+  const lamp = new THREE.PointLight(0xffb060, 7, 12, 1.4); lamp.position.set(0, 3.2, 1.0); N.add(lamp);
+  N.add(em(cil(0.16, 0.18, 0.34, 0xffd890, { emissive: 0xffb040, emissiveIntensity: 1.6 }), -2.3, 2.3, 1.0));
+  const fillF = new THREE.PointLight(0xffe0c0, 10, 18, 1.3); fillF.position.set(2.5, 5.5, -10); N.add(fillF); const fillL = new THREE.PointLight(0xffe0c0, 8, 14, 1.3); fillL.position.set(6, 4.5, 1); N.add(fillL);
+  const onda = (x, z, t) => 1.3 * (0.55 * Math.sin(x * 0.16 + t * 1.5) + 0.35 * Math.sin(z * 0.21 - t * 1.2 + 1.3) + 0.18 * Math.sin((x + z) * 0.45 + t * 2.3));
+  let C0 = { inicio: 0, fim: 6 };
+  function atualizar(t, { inicio } = {}) {
+    if (inicio !== undefined) C0 = { ...C0, inicio };
+    const p = mar.geometry.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), d = Math.hypot(x / 3.4, y / 9.5), k = Math.min(1, Math.max(0.12, (d - 0.9) / 1.6)); p.setZ(i, onda(x, -y, t) * k); }
+    p.needsUpdate = true; mar.geometry.computeVertexNormals();
+    N.position.y = 0.1 + 0.5 * onda(0, 0, t) * 0.5; N.rotation.z = 0.12 * Math.sin(t * 1.4); N.rotation.x = 0.06 * Math.sin(t * 1.1 + 0.7);
+    const vp = vela.geometry.attributes.position; for (let i = 0; i < vp.count; i++) { const x = vp.getX(i), y = vp.getY(i); vp.setZ(i, 0.35 * Math.sin(x * 1.5 + t * 6) * (0.5 + 0.5 * (y + 2.1) / 4.2)); } vp.needsUpdate = true;
+    chuva.forEach((m) => { const u = (m.userData.f + t * m.userData.v / 16) % 1; m.position.set(m.userData.x + 0.8 * u, 15 - u * 17, m.userData.z); });
+    const ciclo = ((t - C0.inicio) % 3.0) / 3.0;
+    marujos.forEach((m, i) => { const pan = Math.sin(t * 5 + i * 1.7);
+      const joga = i === 1 ? Math.sin(Math.PI * Math.min(1, ciclo / 0.5)) : 0;
+      m.pose(t, { lean: 0.15 + 0.05 * pan, bracos: i === 1 ? { lx: -2.2 * joga - 0.3, lz: 0.3, le: 0.3, rx: -2.2 * joga - 0.3, rz: -0.3, re: 0.3 } : { lx: -1.2 - 0.3 * pan, lz: 0.5, le: 0.6, rx: -1.0 + 0.3 * pan, rz: -0.5, re: 0.6 }, cabeca: { yaw: 0.6 * Math.sin(t * 2.2 + i), pitch: 0.2 }, expr: { smile: 0, triste: 0.5, susto: 1, aberta: 0.6 } }); });
+    const uj = ciclo < 0.5 ? -1 : (ciclo - 0.5) / 0.5;
+    voando.visible = uj >= 0; if (uj >= 0) { const w = marujos[1].root.localToWorld(V(0, 0, 0)); voando.position.set(w.x + 3.2 * uj, w.y + 2.4 + 2.0 * uj - 5.0 * uj * uj, w.z); voando.rotation.set(uj * 3, uj * 2, 0); }
+    caixas[1].visible = ciclo < 0.35;
+    const anj = modo === "anjo" ? 1 : 0;
+    paul.pose(t, { lean: 0.02, bracos: anj ? { lx: -0.3, lz: 0.2, le: 0.5, rx: -0.3, rz: -0.2, re: 0.5 } : { lx: -1.6, lz: -0.1, le: 1.5, rx: -1.6, rz: 0.1, re: 1.5 }, cabeca: { yaw: anj ? -0.5 : 0, pitch: anj ? 0.15 : 0.35 }, expr: { smile: anj ? 0.6 : 0.2, fechados: anj ? 0 : 1 } });
+    anjo.pose(t, { bracos: { lx: -0.6, lz: 0.3, le: 0.3, rx: -0.9, rz: -0.35, re: 0.2 }, cabeca: { yaw: 0.2, pitch: 0.05 }, expr: { smile: 0.8 } });
+    halo.material.opacity = 0.55 * anj + 0.08 * anj * Math.sin(t * 2); luzAnjo.intensity = 6 * anj;
+    return { miguel: { visivel: false } };
+  }
+  function planos(m, fim, inicio) { C0 = { inicio, fim };
+    const segue = (p0, p1, a) => (tt, u) => { const y = N.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.5, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.7, a[2]), fov: 46 }; };
+    if (modo === "anjo") return [{ inicio, fim, fn: segue([7.8, 4.4, -4.2], [7.0, 4.2, -4.6], [-0.2, 2.9, -6.4]) }];   // de lado: Paulo calmo e o anjo
+    return [{ inicio, fim, fn: segue([11.5, 6.5, 6.5], [9.5, 6.0, 5.0], [0, 2.6, 0.5]) }];
+  }
+  atualizar(0);
+  return { root, atualizar, planos, estilo: ESTILO_NOITE, nevoa: { cor: 0x2a3446, densidade: 0.011 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
 }
