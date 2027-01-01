@@ -338,6 +338,9 @@ falas.forEach((f, fi) => {
 // - o fim da palavra é limitado ao fim real do áudio da fala (o Scribe costuma esticar ~0,25 s);
 // - depois da última palavra o bloco fica só ~0,4 s (tempo de leitura sem "sobrar" na tela).
 const fimDaFala = Object.fromEntries(falas.map((f) => [f.id, f.fim]));
+// (01/jan, usuário: "legendas um pouco atrasadas") legenda_adianta: X no roteiro acende cada palavra X s antes
+const ADIANTA = parseFloat(meta.legenda_adianta || "0");
+if (ADIANTA) legendas.forEach((g) => g.palavras.forEach((w) => { w.inicio = +Math.max(0.05, w.inicio - ADIANTA).toFixed(3); w.fim = +Math.max(w.inicio + 0.05, w.fim - ADIANTA).toFixed(3); }));
 legendas.forEach((g) => {
   const fimAudio = fimDaFala[g.fala] ?? Infinity;
   g.palavras.forEach((w, k) => {

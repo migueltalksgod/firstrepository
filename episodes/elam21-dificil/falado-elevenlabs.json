@@ -1,10 +1,18 @@
 {
   "_padrao": {
     "modelo": "eleven_v4",
-    "miguel": { "estabilidade": 0.45, "similaridade": 0.85, "voice_id": "DHeSUVQvhhYeIxNUbtj3" },
-    "deus": { "estabilidade": 0.55, "similaridade": 0.9, "voice_id": "GCgFky6Q3DxI6fjURGvx" }
+    "miguel": {
+      "estabilidade": 0.45,
+      "similaridade": 0.85,
+      "voice_id": "DHeSUVQvhhYeIxNUbtj3"
+    },
+    "deus": {
+      "estabilidade": 0.55,
+      "similaridade": 0.9,
+      "voice_id": "GCgFky6Q3DxI6fjURGvx"
+    }
   },
-  "fala01": "[tired] [sad] Dad, are You mad at me?",
+  "fala01": "[sincerely] Dad, are You mad at me?",
   "fala02": "[warmly] [like a merciful, loving father] Why do you think that, son?",
   "fala03": "[sad] [hesitant] Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.",
   "fala04": "[warmly] [like a merciful, loving father] A hard day doesn't mean I'm mad at you, son. [short pause] [with gentle, confident strength] Those who are Mine go through storms too. The difference is, they never go through them without Me.",
@@ -20,7 +28,7 @@
   "fala14": "[sad] [hesitant] I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…",
   "fala15": "[warmly] [calmly] The disciples thought that too, in a boat, in the middle of a storm. Jesus was sleeping… and they thought He didn't even care about them. [short pause] [with gentle, confident strength] But Jesus didn't leave. He stayed in the boat with them… got up, and calmed the wind.",
   "fala16": "[warmly] [reassuring] It's the same in your storm, son. The rain gets heavier, the boat rocks, the waves get bigger… [with gentle, confident strength] but I never leave you alone in the boat.",
-  "fala17": "[scared] [gently] But what if this never ends… and my life is always like this?",
+  "fala17": "[worried] [clearly] But what if this never ends… and my life is always like this?",
   "fala18": "[warmly] You know when a car goes into a tunnel? Everything goes dark… but nobody builds a tunnel to live in it. [with gentle, confident strength] A tunnel is for getting through.",
   "fala19": "[tenderly] I don't promise you'll never go through a tunnel. [with gentle, confident strength] I promise I'll go through every single one with you.",
   "fala20": "[hopeful] [gently] So… I won't stay in the dark forever?",

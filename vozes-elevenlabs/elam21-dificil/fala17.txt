@@ -1,1 +1,1 @@
-{"texto":"[scared] [gently] But what if this never ends… and my life is always like this?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
+{"texto":"[worried] [clearly] But what if this never ends… and my life is always like this?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -78,7 +78,21 @@ export function vida(THREE, kit) {
   const cracha = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.34), new THREE.MeshBasicMaterial({ map: texto(THREE, 200, 136, (g, w, h) => { g.fillStyle = "#ffffff"; g.fillRect(0, 0, w, h); g.fillStyle = "#2a6a4a"; g.fillRect(0, 0, w, 34); g.fillStyle = "#ffffff"; g.font = "bold 22px Arial"; g.fillText("STAFF", 64, 25); g.fillStyle = "#2a2a2a"; g.font = "bold 30px Arial"; g.fillText("ELAM", 58, 90); }) }));
   cracha.position.set(CX + 0.25, 1.08, -0.95); cracha.rotation.x = -1.1; root.add(cracha);
   root.add(em(cil(0.13, 0.11, 0.28, 0xf2f2f2), CX - 0.45, 1.12, -1.0));                              // caneca
-  root.add(em(rb(0.7, 0.04, 0.5, 0xf6f2e6, 0.01), CX + 0.5, 0.06, -0.25, 0, 0.5, 0));                 // um papel caído no chão
+  // (v2, pedido do usuário) o emprego perdido com mais detalhe: a carta de demissão no chão, a plaquinha com o nome, a foto da equipe
+  const carta = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 1.25), new THREE.MeshStandardMaterial({ roughness: 0.9, map: texto(THREE, 400, 526, (g, w, h) => {
+    g.fillStyle = "#fbf8ee"; g.fillRect(0, 0, w, h); g.fillStyle = "#2a6a4a"; g.fillRect(0, 0, w, 60); g.fillStyle = "#ffffff"; g.font = "bold 30px Arial"; g.fillText("CORNER MARKET", 30, 42);
+    g.fillStyle = "#1a1a1a"; g.font = "bold 40px Arial"; g.fillText("We're sorry.", 30, 130);
+    g.font = "28px Arial"; g.fillText("Your last day", 30, 190); g.fillText("is today.", 30, 228);
+    g.fillStyle = "#7a7a7a"; for (let i = 0; i < 5; i++) g.fillRect(30, 290 + i * 34, 300 - (i * 41) % 110, 8);
+    g.fillStyle = "#1a1a1a"; g.font = "italic 26px Arial"; g.fillText("— The Manager", 30, 480);
+  }) }));
+  carta.rotation.x = -Math.PI / 2; carta.rotation.z = 0.35; carta.position.set(CX + 0.75, 0.06, -0.05); root.add(carta);
+  const placa = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.2), new THREE.MeshBasicMaterial({ map: texto(THREE, 248, 80, (g, w, h) => { g.fillStyle = "#c8a040"; g.fillRect(0, 0, w, h); g.fillStyle = "#1a1a1a"; g.font = "bold 40px Arial"; g.fillText("ELAM", 74, 54); }) }));
+  placa.position.set(CX - 0.15, 1.2, -1.72); placa.rotation.x = -0.35; root.add(placa);
+  const foto = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.38), new THREE.MeshBasicMaterial({ map: texto(THREE, 200, 152, (g, w, h) => { g.fillStyle = "#6a4a30"; g.fillRect(0, 0, w, h); g.fillStyle = "#bfe0f0"; g.fillRect(10, 10, w - 20, h - 20);
+    for (let i = 0; i < 4; i++) { g.fillStyle = ["#e8b890", "#c88a60", "#f0c8a0", "#a86a48"][i]; g.beginPath(); g.arc(44 + i * 38, 70, 14, 0, Math.PI * 2); g.fill(); g.fillStyle = "#2a6a4a"; g.fillRect(30 + i * 38, 86, 28, 44); } }) }));
+  foto.position.set(CX + 0.45, 1.14, -1.45); foto.rotation.set(-0.5, -0.25, 0); root.add(foto);
+  root.add(em(cil(0.16, 0.12, 0.24, 0xb86a40), CX - 0.5, 1.1, -1.55)); root.add(em(bola(0.24, 0.2, 0.24, 0x4a8a4a), CX - 0.5, 1.33, -1.55));   // a plantinha da mesa dele
   // ---- luz ----
   root.add(new THREE.HemisphereLight(0x7a8ad8, 0x3a2a2a, 0.7));
   const ab = new THREE.PointLight(0xffb868, 8, 8, 1.4); ab.position.set(-2.2, 2.6, -1.8); ab.castShadow = true; root.add(ab);
@@ -100,11 +114,12 @@ export function vida(THREE, kit) {
   }
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
-    const t1 = M.pais ?? inicio + D * 0.36, t2 = M.caixa ?? inicio + D * 0.68;
+    const t1 = M.pais ?? inicio + D * 0.36, t2 = M.caixa ?? inicio + D * 0.68, t3 = t2 + (fim - t2) * 0.5;
     return [
       { inicio, fim: t1, fn: (tt, u) => ({ pos: V(-3.1 + 0.3 * u, 4.1 - 0.4 * u, 1.2 - 0.4 * u), alvo: V(-3.1, 1.6, -1.75), fov: 40 }) },            // a prova com o F
       { inicio: t1, fim: t2, fn: (tt, u) => { const k = S(u * 2.2); return { pos: V(-2.6 + 4.0 * k, 3.0, 3.6 - 0.5 * u), alvo: V(-2.9 + 4.3 * k, 1.8 + 0.5 * k, -2.4 - 0.8 * k), fov: 44 }; } },   // vai até a porta: as sombras discutindo
-      { inicio: t2, fim, fn: (tt, u) => { const k = S(u * 2.2); return { pos: V(1.6 + 2.8 * k, 3.2 + 0.3 * k, 3.4 - 0.9 * u), alvo: V(1.4 + 3.2 * k, 2.2 - 1.3 * k, -3.0 + 1.7 * k), fov: 42 }; } },  // e a caixa do trabalho
+      { inicio: t2, fim: t3, fn: (tt, u) => ({ pos: V(CX - 0.6 + 0.4 * u, 3.1 - 0.3 * u, 1.9 - 0.4 * u), alvo: V(CX - 0.05, 0.95, -1.35), fov: 40 }) },   // a caixa com as coisas dele (plaquinha ELAM, avental, foto da equipe)
+      { inicio: t3, fim, fn: (tt, u) => ({ pos: V(CX + 0.75, 2.7 - 0.3 * u, 1.5 - 0.3 * u), alvo: V(CX + 0.65, 0.06, -0.2), fov: 38 }) },   // a carta no chão: "We're sorry. Your last day is today." 
     ];
   }
   atualizar(0);
@@ -287,9 +302,14 @@ export function tunel(THREE, kit, modo = "entra") {
   const aura = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
     const gr = g.createRadialGradient(128, 128, 20, 128, 128, 128); gr.addColorStop(0, "rgba(255,200,90,0.95)"); gr.addColorStop(0.45, "rgba(255,214,120,0.5)"); gr.addColorStop(1, "rgba(255,240,200,0)");
     g.fillStyle = gr; g.fillRect(0, 0, 256, 256); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, toneMapped: false, fog: false })); return sp; })();
-  aura.scale.setScalar(8.5); aura.position.set(0, 3.0, Z1 + 23.2); root.add(aura);
-  const raiosJ = []; for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 7), new THREE.MeshBasicMaterial({ color: 0xffd890, transparent: true, opacity: 0.22, depthWrite: false, toneMapped: false, fog: false, side: THREE.DoubleSide })); m.geometry.translate(0, 3.5, 0); m.position.set(0, 3.2, Z1 + 23.4); m.rotation.z = (i / 12) * Math.PI * 2; root.add(m); raiosJ.push(m); }
+  aura.scale.setScalar(8.5); aura.position.set(0, 3.0, Z1 + 23.2); aura.visible = false;   // (v2) sem dourado: o fundo fica o MESMO branco brilhante do túnel
+  const raiosJ = []; for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 7), new THREE.MeshBasicMaterial({ color: 0xffd890, transparent: true, opacity: 0.22, depthWrite: false, toneMapped: false, fog: false, side: THREE.DoubleSide })); m.geometry.translate(0, 3.5, 0); m.position.set(0, 3.2, Z1 + 23.4); m.rotation.z = (i / 12) * Math.PI * 2; m.visible = false; root.add(m); raiosJ.push(m); }
   const contraJ = new THREE.DirectionalLight(0xffe8b0, 2.2); contraJ.position.set(0, 6, Z1 + 30); contraJ.target.position.set(0, 2.5, Z1 + 22); root.add(contraJ, contraJ.target);
+  const jMats = []; jesus.root.traverse((o) => { if (o.isMesh && o.material && o.material.emissive) { o.material = o.material.clone(); o.material.emissive = new THREE.Color(0xffffff); o.material.emissiveIntensity = 0.18; jMats.push(o.material); } });
+  const jGlow = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
+    const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, "rgba(255,255,255,0)"); gr.addColorStop(0.3, "rgba(255,255,255,0)"); gr.addColorStop(0.5, "rgba(255,255,255,0.85)"); gr.addColorStop(0.75, "rgba(255,255,255,0.35)"); gr.addColorStop(1, "rgba(255,255,255,0)");
+    g.fillStyle = gr; g.fillRect(0, 0, 256, 256); return new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, depthTest: false, toneMapped: false, fog: false })); })();
+  jGlow.position.set(0, 3.1, Z1 + 21.0); jGlow.renderOrder = 5; root.add(jGlow);   // anel de luz branca por cima das BORDAS dEle: Jesus emitindo a luz (o rosto fica limpo)   // a luz saindo dEle (por cima das bordas)
   const jLuz = new THREE.PointLight(0xfff0d8, 2.2, 14, 1.3); jLuz.position.set(0, 3.5, Z1 + 17); root.add(jLuz);
   const jHemi = new THREE.HemisphereLight(0xffffff, 0xffe8c8, 0); root.add(jHemi);
   const faisca = vagalumes(THREE, kit, root, { n: 40, centro: [0, 3, Z1 + 21], raio: [3, 2.2, 1.5], cor: 0xfff0b0, tam: 0.05, semente: 88 });
@@ -299,8 +319,9 @@ export function tunel(THREE, kit, modo = "entra") {
   const C = carro(THREE, kit, { interior: false, cor: 0x3a6ab0 }); const carroG = new THREE.Group(); carroG.add(C.root); carroG.scale.setScalar(0.55); carroG.visible = false; root.add(carroG);   /* POV: a câmera é o carro */
   const farolCam = new THREE.PointLight(0xfff0c8, 0, 30, 1.4); root.add(farolCam);
   // (v2) "Eu atravesso cada túnel com você": uma luz quente (a presença de Deus) vai do lado do carro, dentro do túnel
-  const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.32, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff0c0, toneMapped: false })); root.add(orbe);
-  const orbeHalo = brilhoSprite(THREE, "255,216,144"); orbeHalo.material.opacity = 0.9; root.add(orbeHalo);
+  const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); root.add(orbe);
+  const orbeHalo = brilhoSprite(THREE, "255,246,220"); orbeHalo.material.opacity = 1; root.add(orbeHalo);
+  const orbeHalo2 = brilhoSprite(THREE, "255,226,160"); orbeHalo2.material.opacity = 0.55; root.add(orbeHalo2);   // (v2) halo grande em volta: a luz bem aparente
   const orbeLuz = new THREE.PointLight(0xffd890, 0, 9, 1.4); root.add(orbeLuz);
   root.add(new THREE.HemisphereLight(0x7a8ac8, 0x2a2a30, 1.0));
   for (const sx of [-1, 1]) { root.add(em(rb(0.25, 6, 0.25, 0x5a5a62, 0.05), sx * 6.5, 3, Z0 - 6)); const lp = new THREE.PointLight(0xffd890, 12, 14, 1.4); lp.position.set(sx * 5.8, 6, Z0 - 6); root.add(lp); root.add(em(rb(1.2, 0.2, 0.5, 0xfff0c8, 0.03, { emissive: 0xffd890, emissiveIntensity: 2 }), sx * 6.0, 6, Z0 - 6)); }
@@ -324,11 +345,15 @@ export function tunel(THREE, kit, modo = "entra") {
     const perto = S((z - (Z1 - 60)) / 50); halo.intensity = (modo === "luz" && t > (M.luz ?? 1e9)) ? 0 : 40 * perto;
     farolCam.position.set(0, 2.0, z + 6); farolCam.intensity = dentro ? 2 : 6;
     const vo = modo === "dentro" ? S((t - (M.junto ?? C0.inicio + (C0.fim - C0.inicio) * 0.4)) / 1.2) : 0;
-    orbe.visible = orbeHalo.visible = vo > 0.01; orbe.position.set(0.4 + 0.15 * Math.sin(t * 1.7), 2.6 + 0.2 * Math.sin(t * 2.3), z + 7 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 2.4 * (1 + 0.08 * Math.sin(t * 3))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 7 * vo;
+    orbe.visible = orbeHalo.visible = orbeHalo2.visible = vo > 0.01; orbe.position.set(0.15 + 0.12 * Math.sin(t * 1.7), 2.55 + 0.15 * Math.sin(t * 2.3), z + 6.2 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbeHalo2.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 3.2 * (1 + 0.08 * Math.sin(t * 3))); orbeHalo2.scale.setScalar(Math.max(0.01, vo) * 7.5 * (1 + 0.05 * Math.sin(t * 2))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 16 * vo;
     // o flash e Jesus
     const tl = M.luz ?? C0.inicio + (C0.fim - C0.inicio) * 0.62;
     let fl = 0; if (modo === "luz") fl = t < tl - 0.05 ? S((t - tl + 0.6) / 0.5) : 0;   // (v2) o clarão cobre a estrada; no corte Jesus já aparece perto e nítido (sem clarão por cima = nada piscando)
-    { const jv = modo !== "luz" || t >= tl - 0.05; jesus.root.visible = jv; aura.visible = jv; raiosJ.forEach((m) => (m.visible = jv)); }
+    { const jv = modo !== "luz" || t >= tl - 0.05; jesus.root.visible = jv;
+      // (v2, pedido do usuário) Jesus aparece com FADE e EMITE a mesma luz branca do fim do túnel
+      const fa = modo === "luz" ? S((t - tl + 0.05) / 0.9) : 1;
+      jMats.forEach((mt) => { mt.opacity = fa; mt.transparent = fa < 0.999; mt.depthWrite = fa > 0.5; mt.emissiveIntensity = 0.18 + 0.06 * Math.sin(t * 2); });
+      jGlow.visible = modo === "luz" && jv; jGlow.material.opacity = 0.55 * fa; jGlow.scale.setScalar(6.2 + 0.25 * Math.sin(t * 1.5)); }
     flash.material.opacity = fl; flash.visible = fl > 0.01;
     flash.position.copy(camPos).add(camAlvo.clone().sub(camPos).normalize().multiplyScalar(1.2)); flash.lookAt(camPos);
     jesus.pose(t, { bracos: { lx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), lz: 0.35 + 0.25 * S((t - tl - 1.0) / 1.0), le: 0.4, rx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), rz: -0.35 - 0.25 * S((t - tl - 1.0) / 1.0), re: 0.4 }, cabeca: { yaw: 0, pitch: 0.05 + 0.03 * Math.sin(t * 1.2) }, expr: { smile: 0.9 } });
@@ -353,7 +378,7 @@ export function tunel(THREE, kit, modo = "entra") {
     ];
   }
   atualizar(0);
-  return { root, atualizar, planos, estilo: modo === "luz" ? { ...ESTILO_NOITE, grade: { contraste: 1.08, saturacao: 1.05, vinheta: 0.12 }, bloom: { forca: 0.28, raio: 0.3, limiar: 0.97 } } : ESTILO_NOITE, nevoa: modo === "luz" ? { cor: 0xffffff, densidade: 0.002 } : { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
+  return { root, atualizar, planos, estilo: modo === "luz" ? { ...ESTILO_NOITE, quente: 0, grade: { contraste: 1.05, saturacao: 1.05, vinheta: 0 }, bloom: { forca: 0.4, raio: 0.35, limiar: 0.96 } } : ESTILO_NOITE, nevoa: modo === "luz" ? { cor: 0xffffff, densidade: 0.002 } : { cor: 0x0c1020, densidade: 0.01 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };
 }
 
 // =====================================================================================================================
@@ -445,12 +470,19 @@ export function cego(THREE, kit, modo = "rua") {
       const tv = C0.inicio + Math.min(1.8, D * 0.35), tj = M.ve ?? C0.inicio + D * 0.66;
       const lava = 1 - S((t - tv + 0.3) / 0.3), abre = S((t - tv) / 0.5), chega = S((t - tj) / 1.4);
       homem.root.position.set(0.9, 0.5, -0.4);
-      homem.root.rotation.y = -Math.PI / 2 + (Math.PI / 2) * S((t - tv - 0.3) / 0.7) + 1.1 * chega;   // virado pra água → pra frente → pra Jesus
+      homem.root.rotation.y = -Math.PI / 2 + (Math.PI / 2) * S((t - tv - 0.3) / 0.7);   // virado pra água → pra frente
+      const mv = S((t - tj) / 0.7);   // (v2, pedido do usuário) "he got Me": ele olha as próprias MÃOS, emocionado por estar vendo
       const mergulha = lava * (0.5 + 0.5 * Math.sin(t * 7));
-      homem.pose(t, { sentado: true, lean: 0.4 * lava, bracos: lava > 0.05 ? { lx: -1.5 - 0.5 * mergulha, lz: 0.2, le: 1.1 * mergulha, rx: -1.5 - 0.5 * mergulha, rz: -0.2, re: 1.1 * mergulha } : chega > 0.3 ? { lx: -1.2, lz: -0.35, le: 1.4, rx: -0.3, rz: -0.15, re: 0.2, soUm: 1 } : { lx: -2.4 * abre, lz: 0.4, le: 0.2, rx: -2.4 * abre, rz: -0.4, re: 0.2 }, cabeca: { yaw: 0, pitch: lava > 0.05 ? 0.35 : -0.25 * abre * (1 - chega) }, expr: { smile: 0.2 + 0.8 * abre, fechados: 1 - abre, aberta: 0.4 * abre * (1 - chega) } });
-      respingos.forEach((g, i) => { const u = ((t * g.userData.v + i * 0.13) % 1); g.position.set(-0.6 - 0.5 * u, 0.5 + 1.1 * u - 1.5 * u * u, -0.4 + Math.sin(g.userData.a) * 0.5 * u); g.material.opacity = 0.8 * lava * (1 - u); });
+      const vira = 0.5 + 0.5 * Math.sin(t * 1.7);   // vira as mãos devagar, olhando uma e outra
+      homem.pose(t, { sentado: true, lean: 0.4 * lava + 0.08 * mv, bracos: lava > 0.05 ? { lx: -1.5 - 0.5 * mergulha, lz: 0.2, le: 1.1 * mergulha, rx: -1.5 - 0.5 * mergulha, rz: -0.2, re: 1.1 * mergulha }
+        : mv > 0.02 ? { lx: -2.4 * abre * (1 - mv) - 1.15 * mv - 0.12 * vira * mv, lz: 0.4 * (1 - mv) + 0.32 * mv, le: 0.2 * (1 - mv) + 1.35 * mv, rx: -2.4 * abre * (1 - mv) - 1.15 * mv - 0.12 * (1 - vira) * mv, rz: -0.4 * (1 - mv) - 0.32 * mv, re: 0.2 * (1 - mv) + 1.35 * mv }
+        : { lx: -2.4 * abre, lz: 0.4, le: 0.2, rx: -2.4 * abre, rz: -0.4, re: 0.2 },
+        cabeca: { yaw: 0.12 * (vira - 0.5) * mv, pitch: lava > 0.05 ? 0.35 : -0.25 * abre * (1 - mv) + 0.32 * mv }, expr: { smile: 0.2 + 0.8 * abre, fechados: 1 - abre, aberta: 0.4 * abre * (1 - mv) + 0.25 * mv, lagrima: 0.7 * mv } });
+      respingos.forEach((g, i) => { const u = ((t * g.userData.v + i * 0.13) % 1);
+        if (lava > 0.05) { g.position.set(-0.6 - 0.5 * u, 0.5 + 1.1 * u - 1.5 * u * u, -0.4 + Math.sin(g.userData.a) * 0.5 * u); g.material.opacity = 0.8 * lava * (1 - u); g.scale.setScalar(1); }
+        else { const uu = ((t * 0.55 * g.userData.v + i * 0.29) % 1); g.position.set(0.9 + 0.5 * Math.sin(g.userData.a), 2.55 - 0.15 * Math.cos(g.userData.a) - 1.6 * uu * uu, -0.05 + 0.18 * Math.cos(g.userData.a * 2)); g.material.opacity = 0.85 * (1 - uu) * abre; g.scale.setScalar(0.7); } });   // a água ainda pingando do rosto e do cabelo
       brilho.position.set(1.4, 3.4, 1.2); brilho.intensity = 5 * abre * (1 - 0.5 * chega); faisca.mat.opacity = abre * (1 - 0.6 * chega); faisca.atualizar(t, { forca: 0.7 });
-      jesus.root.visible = t > tj - 0.1;
+      jesus.root.visible = false;
       jesus.root.position.set(5.6 - 1.8 * chega, 0, 0.9); jesus.root.rotation.y = -Math.PI / 2 - 0.25;
       jesus.pose(t, { andar: chega > 0.02 && chega < 0.98 ? 1 : 0, fase: (t - tj) * 1.1, cabeca: { yaw: 0, pitch: 0.08 }, expr: { smile: 0.85 } });
       const ag = root.userData.agua; if (ag) { const p = ag.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, 0.04 * Math.sin(x * 1.3 + t * 2) + 0.03 * Math.cos(y * 1.7 - t * 1.6)); } p.needsUpdate = true; }
@@ -472,8 +504,8 @@ export function cego(THREE, kit, modo = "rua") {
     const tv = inicio + Math.min(1.8, D * 0.35), tj = M.ve ?? inicio + D * 0.66;
     return [
       { inicio, fim: tv + 0.2, fn: (tt, u) => ({ pos: V(-3.4 + 0.4 * u, 3.4, 7.6 - 0.5 * u), alvo: V(0.6, 1.9, -0.4), fov: 44 }) },                 // lavando o rosto no tanque
-      { inicio: tv + 0.2, fim: tj + 0.4, fn: (tt, u) => ({ pos: V(1.0, 3.3, 8.6 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
-      { inicio: tj + 0.4, fim, fn: (tt, u) => ({ pos: V(2.4 + 0.2 * u, 3.4, 10.4 - 0.6 * u), alvo: V(2.4, 2.4, 0.2), fov: 46 }) },                   // Jesus chega: "ganhou a Mim"
+      { inicio: tv + 0.2, fim: tj, fn: (tt, u) => ({ pos: V(1.0, 3.3, 8.6 - 0.8 * u), alvo: V(0.9, 2.3, -0.4), fov: 42 }) },                 // ENXERGA
+      { inicio: tj, fim, fn: (tt, u) => ({ pos: V(1.2 + 0.15 * u, 2.8, 3.6 - 0.45 * u), alvo: V(0.9, 2.35, -0.3), fov: 40 }) },                   // (v2) CLOSE: ele olhando as mãos, a água pingando, emocionado: "ganhou a Mim"
     ];
   }
   atualizar(0);
@@ -517,6 +549,9 @@ export function barco(THREE, kit, modo = "tempestade") {
   const balde = em(cil(0.22, 0.18, 0.35, 0x7a5a3a), 0, 0, 0); B.add(balde);
   // pessoas: Jesus e quatro discípulos sentados nos bancos (afastados: ninguém encosta em ninguém)
   const jesus = criar(THREE, kit, "jesusElam"); B.add(jesus.root);
+  const orbB = new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); B.add(orbB);
+  const orbBHalo = brilhoSprite(THREE, "255,244,214"); B.add(orbBHalo); const orbBLuz = new THREE.PointLight(0xfff0d0, 0, 9, 1.3); B.add(orbBLuz);
+  orbB.visible = orbBHalo.visible = false;
   const nomes = [["discipuloA", -0.85, -2.6], ["discipuloB", 0.85, -2.6], ["discipuloC", -0.85, 0.4], ["pastorElam", 0.85, 0.4]];
   const discs = nomes.map(([n, x, z]) => { const p = criar(THREE, kit, n); p.root.position.set(x, 1.02, z - 0.1); p.root.rotation.y = Math.PI; B.add(p.root); return p; });
   // chuva
@@ -571,10 +606,14 @@ export function barco(THREE, kit, modo = "tempestade") {
       balde.position.set(0.85, 1.3 + 0.3 * Math.max(0, Math.sin(t * 4)) * (1 - calma), -2.95); balde.visible = true;
     } else {
       // (v2) a tempestade de novo: o barco balança, e Jesus está SENTADO no meio deles, com a mão no ombro de um discípulo, calmo
+      // (v2, pedido do usuário) Deus no barco = um PONTO DE LUZ no meio deles (não o Jesus de branco)
+      jesus.root.visible = false; orbB.visible = orbBHalo.visible = true; orbBLuz.intensity = 9;
+      orbB.position.set(0.0, 2.95 + 0.12 * Math.sin(t * 1.6), 0.25); orbBHalo.position.copy(orbB.position); orbBLuz.position.copy(orbB.position);
+      orbBHalo.material.opacity = 1; orbBHalo.scale.setScalar(2.6 * (1 + 0.07 * Math.sin(t * 3)));
       jesus.root.position.set(0.0, 1.02, 0.3); jesus.root.rotation.y = Math.PI;
-      discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.0, 1.02, 2.9); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
+      discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.2, 1.02, 0.2); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
       jesus.pose(t, { sentado: true, bracos: { lx: -0.55, lz: 1.05, le: 0.15, rx: -0.2, rz: -0.2, re: 0.5 }, cabeca: { yaw: -0.3 + 0.1 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
-      discs.forEach((d, i) => { const pan = Math.sin(t * 4 + i); d.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.5, lz: 0.85, le: 0.3, rx: -0.5, rz: -0.85, re: 0.3 }, cabeca: { yaw: i === 2 ? 0.5 : 0.35 * pan, pitch: 0.15 }, expr: { smile: i === 2 ? 0.35 : 0, susto: i === 2 ? 0.2 : 0.7, aberta: i === 2 ? 0 : 0.4 } }); });
+      discs.forEach((d, i) => { const pan = Math.sin(t * 4 + i); d.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.5, lz: 0.85, le: 0.3, rx: -0.5, rz: -0.85, re: 0.3 }, cabeca: { yaw: i === 2 ? 0.6 : i === 3 ? -0.6 : 0.35 * pan, pitch: i >= 2 ? -0.15 : 0.15 }, expr: { smile: i >= 2 ? 0.4 : 0, susto: i >= 2 ? 0.25 : 0.7, aberta: i >= 2 ? 0 : 0.4, lagrima: 0 } }); });   // os dois do lado olham pra luz
       balde.position.set(1.3, 0.48, -1.2);
     }
     return { miguel: { visivel: false } };
@@ -586,7 +625,8 @@ export function barco(THREE, kit, modo = "tempestade") {
     if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7, ta = M.acorda ?? inicio + (tc - inicio) * 0.55, t1 = M.dorme ?? inicio + (ta - inicio) * 0.5; return [
       { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                                                  // o barco nas ondas, os discípulos desesperados
       { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-6.4, 3.7, 3.7], [-5.8, 3.6, 3.6], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
-      { inicio: ta, fim: tc - 0.9, fn: segue([9.0, 4.2, 1.9], [8.2, 4.1, 1.9], [0.3, 2.6, 1.9]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
+      { inicio: ta, fim: (ta + tc - 0.9) / 2, fn: segue([9.0, 4.2, 1.9], [8.2, 4.1, 1.9], [0.3, 2.6, 1.9]) },
+      { inicio: (ta + tc - 0.9) / 2, fim: tc - 0.9, fn: (tt, u) => { const o = segue([2.4, 4.7, 0.6], [2.1, 4.4, 1.0], [0.55, 2.7, 3.35])(tt, u); o.fov = 40; return o; } },   // (v2) outro ângulo: o rosto de Jesus abrindo os olhos                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
       { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },                      // Ele se levanta e estende a mão
       { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },                                           // o mar vira espelho, a lua aparece
     ]; }
@@ -610,25 +650,39 @@ export function tumulo(THREE, kit, modo = "fechado") {
   ceuSol(THREE, root, aberto ? { baixo: [1.0, 0.84, 0.62], alto: [0.55, 0.7, 0.95], sol: [0.3, 0.12, -0.9], corSol: [1.0, 0.9, 0.7] } : { baixo: [0.95, 0.6, 0.45], alto: [0.32, 0.36, 0.62], sol: [-0.6, 0.06, -0.8], corSol: [1.0, 0.65, 0.4] });
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), matTex(THREE, "grama", [50, 50], { corTex: aberto ? "#8aa860" : "#6a7a4a" })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; root.add(chao);
   const caminho = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 20), matTex(THREE, "areia", [1, 8], { corTex: "#c8b08a" })); caminho.rotation.x = -Math.PI / 2; caminho.position.set(0.4, 0.01, 4); root.add(caminho);
-  const rocha = 0xa89a84;
-  root.add(em(bola(6.5, 4.6, 3.6, rocha, { roughness: 1 }), 0, 1.6, -5.2));
-  root.add(em(bola(3.6, 3.0, 2.6, 0x9a8c76, { roughness: 1 }), -5.2, 1.0, -4.6)); root.add(em(bola(3.2, 2.6, 2.4, 0x9a8c76, { roughness: 1 }), 5.0, 0.9, -4.8));
-  const boca = new THREE.Mesh(new THREE.CircleGeometry(1.25, 32), new THREE.MeshBasicMaterial({ color: aberto ? 0xe8d2a8 : 0x1a1410, toneMapped: false })); boca.position.set(0, 1.35, -1.72); root.add(boca);
-  root.add(em(rb(3.2, 0.3, 0.8, 0x8a7c66, 0.08), 0, 0.15, -1.4));
+  // (v2, pedido do usuário) TÚMULO DE VERDADE: paredão de rocha com a ENTRADA em arco (com profundidade), a câmara lá dentro
+  // com o banco de pedra, os lençóis dobrados e o lenço da cabeça à parte (Jo 20:5-7), e a luz quente saindo de dentro
+  const rocha = 0xa89a84, matRocha = matTex(THREE, "pedra", [3, 2], { corTex: "#b0a28a" });
+  root.add(em(bola(7.5, 5.2, 3.6, rocha, { roughness: 1 }), 0, 1.6, -8.2));
+  root.add(em(bola(3.6, 3.0, 2.6, 0x9a8c76, { roughness: 1 }), -5.6, 1.0, -3.6)); root.add(em(bola(3.2, 2.6, 2.4, 0x9a8c76, { roughness: 1 }), 5.4, 0.9, -3.8));
+  const PW = 1.05, PH = 2.5;   // meia-largura e altura da porta
+  const fachadaSh = new THREE.Shape(); fachadaSh.moveTo(-4.4, 0); fachadaSh.lineTo(4.4, 0); fachadaSh.lineTo(4.0, 3.6); fachadaSh.quadraticCurveTo(2.5, 4.9, 0, 5.0); fachadaSh.quadraticCurveTo(-2.5, 4.9, -4.0, 3.6); fachadaSh.lineTo(-4.4, 0);
+  const furo = new THREE.Path(); furo.moveTo(-PW, 0); furo.lineTo(PW, 0); furo.lineTo(PW, PH - PW); furo.absarc(0, PH - PW, PW, 0, Math.PI, false); furo.lineTo(-PW, 0); fachadaSh.holes.push(furo);
+  const fachada = new THREE.Mesh(new THREE.ExtrudeGeometry(fachadaSh, { depth: 0.9, bevelEnabled: true, bevelSize: 0.18, bevelThickness: 0.18, bevelSegments: 3, curveSegments: 24 }), matRocha);
+  fachada.position.set(0, 0, -2.6); fachada.castShadow = fachada.receiveShadow = true; root.add(fachada);
+  for (const [x, y, sx, sy] of [[-2.4, 4.6, 2.6, 1.0], [1.9, 4.7, 2.8, 1.1], [0, 5.2, 2.0, 0.8]]) root.add(em(bola(sx, sy, 1.6, 0x9e907a, { roughness: 1 }), x, y, -2.6));
+  // a câmara lá dentro (paredes vistas por dentro), com a luz quente
+  const matDentro = matTex(THREE, "pedra", [2, 1], { corTex: "#8a7458" }); matDentro.side = THREE.BackSide;
+  const camara = new THREE.Mesh(new THREE.BoxGeometry(4.6, 3.2, 2.2), matDentro); camara.position.set(0, 1.6, -3.75); camara.receiveShadow = true; root.add(camara);
+  const banco = em(rb(1.5, 0.75, 1.9, 0xb09a7a, 0.06), 1.35, 0.38, -3.8); root.add(banco);           // o banco de pedra onde o corpo foi posto
+  const linho = 0xf6f2e6;
+  root.add(em(rb(0.5, 0.14, 1.3, linho, 0.05), 1.35, 0.83, -3.95));                                  // os lençóis de linho dobrados
+  root.add(em(rb(0.42, 0.1, 0.5, linho, 0.04), 1.4, 0.82, -3.1, 0, 0.3, 0));                           // o lenço da cabeça, dobrado à parte
+  const luzDentro = new THREE.PointLight(0xffe2a8, aberto ? 6 : 0, 6, 1.3); luzDentro.position.set(0.3, 2.2, -3.6); root.add(luzDentro);
+  root.add(em(rb(3.0, 0.3, 0.9, 0x8a7c66, 0.08), 0, 0.15, -1.2));                                     // soleira
   const pedra = em(cil(1.5, 1.5, 0.5, 0xb8aa92, { roughness: 1 }), 0, 1.5, -1.3, Math.PI / 2, 0, 0); root.add(pedra);
-  if (aberto) { pedra.position.set(2.9, 1.5, -1.25); pedra.rotation.set(Math.PI / 2, 0, 0.3);
-    root.add(em(rb(1.0, 0.12, 0.5, 0xf6f2e6, 0.04), -0.3, 0.42, -2.0)); root.add(em(rb(0.5, 0.1, 0.4, 0xf6f2e6, 0.04), 0.5, 0.42, -2.0)); }
+  if (aberto) { pedra.position.set(2.85, 1.5, -1.2); pedra.rotation.set(Math.PI / 2, 0, 0.3); }
   for (const [x, z, s2] of [[-7, 1, 1.0], [7.5, 0.5, 1.1], [-9, -2, 0.9], [9, 3, 0.8]]) arvoreLisa(THREE, kit, root, x, z, s2, [0x7a8a5a, 0x8a9a62, 0x6a7a4a]);
   const r = kit.rng(2161); for (let i = 0; i < 30; i++) root.add(em(bola(0.08, 0.08, 0.08, [0xf2e6a0, 0xffffff, 0xe8a0b8][i % 3]), -6 + r() * 12, 0.08, 0 + r() * 6));
-  const raios = []; if (aberto) for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 6), new THREE.MeshBasicMaterial({ color: 0xfff0c8, transparent: true, opacity: 0.08, depthWrite: false, toneMapped: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending })); m.geometry.translate(0, 3, 0); m.position.set(0, 1.3, -1.6); m.rotation.set(Math.PI / 2 - 0.2, 0, -0.9 + i * 0.36); root.add(m); raios.push(m); }
+  const raios = []; if (aberto) for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 6), new THREE.MeshBasicMaterial({ color: 0xfff0c8, transparent: true, opacity: 0.08, depthWrite: false, toneMapped: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending })); m.geometry.translate(0, 3, 0); m.position.set(0, 1.3, -2.4); m.rotation.set(Math.PI / 2 - 0.2, 0, -0.9 + i * 0.36); root.add(m); raios.push(m); }
   const luz = new THREE.PointLight(0xfff0c8, aberto ? 4 : 0, 9, 1.4); luz.position.set(0, 1.5, -0.6); root.add(luz);
   luzCinema(THREE, root, aberto ? { sol: 2.4, pos: [6, 8, 10], hemi: 1.05, contra: 1.2, corSol: 0xffe2b8 } : { sol: 1.8, pos: [-8, 5, 8], hemi: 0.8, contra: 1.0, corSol: 0xffa870 });
   const aves = passaros(THREE, kit, root, { n: 4, y: 12, z: -26 });
-  const poeira = vagalumes(THREE, kit, root, { n: aberto ? 30 : 10, centro: [0, 1.6, -0.6], raio: [1.6, 1.2, 1.0], cor: 0xfff0c0, tam: 0.03, semente: 71 });
+  const poeira = vagalumes(THREE, kit, root, { n: aberto ? 30 : 10, centro: [0, 1.6, -2.2], raio: [1.6, 1.2, 1.0], cor: 0xfff0c0, tam: 0.03, semente: 71 });
   let C0 = { inicio: 0, fim: 4 };
   function atualizar(t, { inicio } = {}) { if (inicio !== undefined) C0 = { ...C0, inicio }; aves.atualizar(t); poeira.atualizar(t, { forca: 0.6 }); raios.forEach((m, i) => (m.material.opacity = 0.06 + 0.03 * Math.sin(t * 1.2 + i))); return { miguel: { visivel: false } }; }
   function planos(m, fim, inicio) { C0 = { inicio, fim };
-    return aberto ? [{ inicio, fim, fn: (tt, u) => ({ pos: V(3.6 - 1.4 * u, 3.2, 13.0 - 1.8 * u), alvo: V(0.8, 1.8, -1.5), fov: 46 }) }]
+    return aberto ? [{ inicio, fim, fn: (tt, u) => ({ pos: V(-1.6 + 1.0 * u, 2.5, 9.0 - 2.2 * u), alvo: V(0.5, 1.5, -3.0), fov: 44 }) }]   // de frente pra ENTRADA: dá pra ver lá dentro o banco e os lençóis
                   : [{ inicio, fim, fn: (tt, u) => ({ pos: V(-3.0 + 2.2 * u, 3.0, 10.5 - 1.6 * u), alvo: V(0, 1.6, -1.6), fov: 46 }) }]; }
   atualizar(0);
   return { root, atualizar, planos, estilo: ESTILO_DIA, nevoa: { cor: aberto ? 0xf2e6cc : 0xc89a80, densidade: 0.008 }, lugares: { principal: { pos: [0, -60, 0], rotY: 0 } } };

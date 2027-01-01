@@ -13,6 +13,7 @@ expressao_inicial: tristeza
 expressao_final: comovido
 cauda: 4
 transicao_som: nao
+legenda_adianta: 0.2
 # Elam 21 (31/dez/2026): a vida desabando (prova, pais brigando, trabalho) — roteiro PT aprovado em instagram/roteiro-elam21-hoje.md.
 # Cenas (montagem) serão marcadas depois das vozes.
 
@@ -22,8 +23,8 @@ Deus: Why do you think that, son?
 [cena2: elam21-vida @failed]
 [acao: pais @parents]
 [acao: caixa @lost]
-[cena3: elam21-varanda @life]
 Elam (tristeza): Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.
+[cena: elam21-varanda]
 [cena2: elam21-paulo @Those]
 [cena3: elam21-paulo-anjo @difference]
 [versiculo: Acts 27:24 | @never]
