@@ -36,3 +36,4 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ Tradução EN: episodes/elam21-dificil/roteiro.txt + falado-elevenlabs.json
 - ✅ Vozes geradas (21 falas, flow Wer4v1HSATf1I07ImFQj, ~1.460 créditos, 2:24 de fala) + tempos das palavras
 - ✅ (31/dez, 22h15) Elam 21 ENTREGUE: entregas/elam21-dificil.mp4 (2:36). Varanda de dia + cenas novas: vida (prova/pais/caixa), Emaús (roupa comum → troca no pão), cego (rua, cura, Siloé), barco, túnel, Jesus na luz.
+- ✅ (01/jan, 00h20) Elam 21 v2 ENTREGUE (substitui a v1): entregas/elam21-dificil.mp4 (2:38). Montagem densa estilo Elam 18; novas: navio de Paulo + anjo, túmulo aberto; Emaús andando de verdade; pão entregue + marcas dos pregos + troca de roupa lenta; cego em 3 momentos; barco com discípulos desesperados; Jesus junto no barco; luz no túnel; final em branco brilhante com aura dourada e Jesus já perto.
