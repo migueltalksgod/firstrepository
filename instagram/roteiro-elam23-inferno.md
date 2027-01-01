@@ -1,19 +1,17 @@
-# Elam 23 — "Deus vai me mandar pro inferno?" (v1, para aprovação — 01/jan/2027)
+# Elam 23 — "Deus vai me mandar pro inferno?" (v2 NA ILHA, para aprovação — 01/jan/2027)
 
 Gancho na tela: **Am I going to *hell*?**
-Local: o banco de trás do carro, à noite, voltando do culto (cenário novo). A mãe dirige na frente (só de costas, sem fala).
-Na mão do Elam, o folheto do culto: "ARE YOU READY?".
-1º segundo: o GPS do carro diz "Recalculating…" (a mãe errou a saída), e o Elam aperta o folheto e olha pela janela, assustado.
+Local: a ILHA do Elam (pedido do usuário, 01/jan). À noite, sentado na pedra, com o folheto do culto na mão: "ARE YOU READY?".
+Só a ilha + cenas bíblicas (a fogueira da negação, a fogueira na praia, a cruz). O GPS fica só na FALA (lembrança do caminho de volta), sem cena.
+1º segundo: o Elam amassa o folheto "ARE YOU READY?" nas mãos, olha pra cima e pergunta.
 
 ---
-
-*(GPS: "Recalculating…")*
 
 **Elam:** Pai… o Senhor vai me mandar pro inferno?
 
 **Deus:** Inferno? Foi isso que você ouviu hoje?
 
-**Elam:** Ah… o pregador falou que quem vive no pecado vai pro inferno. E eu prometi pra Você que nunca mais ia fazer aquilo… e fiz de novo. Já perdi a conta. O Senhor deve estar cansado de mim.
+**Elam:** Ah… hoje no culto o pregador falou que quem vive no pecado vai pro inferno. E eu prometi pra Você que nunca mais ia fazer aquilo… e fiz de novo. Já perdi a conta. O Senhor deve estar cansado de mim.
 
 **Deus:** Eu sei. Você pediu perdão ontem, debaixo da coberta, bem baixinho. Sabe pra quem o inferno foi preparado, filho? Pro diabo e pros anjos dele. Não foi feito pra você.
 
@@ -29,9 +27,7 @@ Na mão do Elam, o folheto do culto: "ARE YOU READY?".
 
 **Deus:** Teve um homem pendurado numa cruz do lado de Jesus. Não dava mais tempo de consertar nada. Ele só disse: "Lembra de mim." E Jesus respondeu: "Hoje você vai estar comigo no paraíso."
 
-*(GPS: "Recalculating…")*
-
-**Deus:** Ouviu? Sua mãe errou a saída de novo. O GPS desligou? Gritou com ela? Ele só recalculou a rota. Eu não desisto de você, filho. Eu recalculo.
+**Deus:** Lembra hoje, voltando do culto? Sua mãe errou a saída três vezes. O GPS desligou? Gritou com ela? Ele só dizia: "recalculando". Eu não desisto de você, filho. Eu recalculo.
 
 **Elam:** Mas o GPS não cansa?
 
@@ -50,7 +46,7 @@ Versículos na tela (só a referência, KJV): Mateus 25:41 · João 18:18 e 21:9
 - **Premissa no 1º segundo:** o medo do inferno por cair sempre no mesmo erro, que é o que juntou as quatro perguntas da caixinha. O "aquilo" fica vago de propósito, para cada adulto colocar ali o pecado dele.
 - **Conceito formado (item 14):** "o Senhor deve estar cansado de mim". Deus mostra que já sabia, com o detalhe do pedido de perdão debaixo da coberta, e desmonta a ideia com uma informação nova e fiel: o inferno foi preparado pro diabo, não pra ele.
 - **Elemento do mundo da criança que volta com sentido maior (Nilo):** o GPS "recalculando".
-  - No 1º segundo é só um barulho de fundo.
+  - Aparece primeiro como lembrança do caminho de volta do culto.
   - No meio vira a imagem de como Deus age.
   - No final, a virada: foi Deus quem deixou a mãe errar a saída, "só pra você ouvir essa palavra".
 - **Ciclos de perguntas que nascem da resposta anterior:** vai me mandar pro inferno? → quantas vezes perdoa? → e se eu morrer no meio do erro? → o GPS não cansa? → não tá procurando um jeito de me deixar de fora?
@@ -61,4 +57,4 @@ Versículos na tela (só a referência, KJV): Mateus 25:41 · João 18:18 e 21:9
 - **Humor leve:** "Mas o GPS não cansa?" / *(risinho)* "Eu também não."
 - **Frase-recado (para mandar a quem vive com medo):** "Eu dei a minha vida pra te deixar entrar."
 - **Fecho:** "Então…" + quem Deus é, numa frase curta: "Eu sou o caminho."
-- **Cenas:** o carro dele à noite e as cenas bíblicas (a fogueira da negação, a fogueira na praia com o peixe, a cruz com o ladrão).
+- **Cenas:** a ilha do Elam à noite e as cenas bíblicas (a fogueira da negação, a fogueira na praia com o peixe, a cruz com o ladrão).
