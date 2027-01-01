@@ -208,14 +208,16 @@ falas.forEach((f) => {
   }
   for (const marcoTx of (f.marco || "").split(";").filter(Boolean)) {
     // (20/dez) [acao: x @Palavra] -> o marco cai na sílaba inicial dessa palavra
-    let [nomeM, palM] = marcoTx.split("@").map((x) => x.trim()); let tM = f.inicio;
+    let [nomeM, palM] = marcoTx.split("@").map((x) => x.trim()); let tM = f.inicio, offM = 0;
+    // (31/dez) "@palavra +0.4" = deslocamento em segundos depois da palavra
+    if (palM) { const mo = palM.match(/^(.*?)\s+([+-]\d+(?:\.\d+)?)$/); if (mo) { palM = mo[1].trim(); offM = parseFloat(mo[2]); } }
     if (palM) {
       const nz = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
       const [palMB, nOcM] = palM.split("#"); let ocM = parseInt(nOcM || "1"); // "@Palavra#2" = 2ª ocorrência
       const w = (f.palavrasTx || []).find((x) => nz(x.texto) === nz(palMB) && --ocM === 0);
       if (w) tM = f.inicio + w.inicio - f.corte - 0.04; else log(`⚠ palavra "${palM}" não encontrada na ${f.id}; o marco fica no começo da fala`);
     }
-    marcos[nomeM] = +tM.toFixed(3);
+    marcos[nomeM] = +(tM + offM).toFixed(3);
   }
 });
 if (meta.cena_final) cenas.push({ id: meta.cena_final, inicio: +(falas[falas.length - 1].fim + 0.45).toFixed(3) });
