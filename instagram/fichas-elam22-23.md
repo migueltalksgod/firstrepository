@@ -38,3 +38,17 @@
 - **Local (cenário novo, escolher):** (a) a escada de casa de madrugada, depois de um pesadelo; (b) o banco de trás do carro voltando de um culto à noite; (c) o quintal de madrugada, olhando o céu.
 - **1º segundo:** ele acorda assustado do pesadelo (todo mundo sumiu) e pergunta: "God… are You going to send me to hell?"
 - **Fecho de Deus (item 12):** "Eu sou o caminho." (Jo 14:6)
+
+---
+## (01/jan, usuário) O que dá mais certo no perfil: temas ESPECIFICAMENTE sobre Deus e a relação da pessoa com Ele
+Exemplos que funcionaram: medo do Apocalipse (Elam 20), não sentir Deus (Elam 18). O Elam 21 (vida difícil) deu sinais de flop.
+Fila de temas nesse sentido (caixinha + dores mais buscadas):
+1. **Deus vai me mandar pro inferno?** (Elam 23, roteiro v1 pronto)
+2. **E se eu ficar pra trás no arrebatamento?** (caixinha: sonho que não fui junto) — mesma família do Elam 20
+3. **Será que eu cometi o pecado imperdoável?** (medo muito buscado por jovens cristãos)
+4. **Deus está bravo comigo?** (caixinha: "sitting in sin")
+5. **Deus ainda me ama depois do que eu fiz?**
+6. **Deus me ouve quando eu oro? / Por que Ele fica em silêncio?**
+7. **Eu sou cristão de verdade se ainda peco?**
+8. **Deus se cansa de mim?**
+(Elam 22 "fui um acidente?" fica guardado: é mais sobre a pessoa do que sobre a relação com Deus.)
