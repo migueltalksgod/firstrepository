@@ -748,12 +748,12 @@ export function paulo(THREE, kit, modo = "navio") {
     const anj = modo === "anjo" ? 1 : 0;
     paul.pose(t, { lean: 0.02, bracos: anj ? { lx: -0.3, lz: 0.2, le: 0.5, rx: -0.3, rz: -0.2, re: 0.5 } : { lx: -1.6, lz: -0.1, le: 1.5, rx: -1.6, rz: 0.1, re: 1.5 }, cabeca: { yaw: anj ? -0.5 : 0, pitch: anj ? 0.15 : 0.35 }, expr: { smile: anj ? 0.6 : 0.2, fechados: anj ? 0 : 1 } });
     anjo.pose(t, { bracos: { lx: -0.6, lz: 0.3, le: 0.3, rx: -0.9, rz: -0.35, re: 0.2 }, cabeca: { yaw: 0.2, pitch: 0.05 }, expr: { smile: 0.8 } });
-    halo.material.opacity = 0.75 * anj + 0.08 * anj * Math.sin(t * 2); halo.scale.setScalar(3.2 * (1 + 0.06 * Math.sin(t * 2.5))); orbP.position.y = 3.0 + 0.12 * Math.sin(t * 1.6); halo.position.copy(orbP.position); luzAnjo.intensity = 6 * anj;
+    halo.material.opacity = 0.75 * anj + 0.08 * anj * Math.sin(t * 2); halo.scale.setScalar(3.2 * (1 + 0.06 * Math.sin(t * 2.5))); { const k = S((t - C0.inicio - 0.9) / 1.4), ch = V(1.9, 5.3 + 0.12 * Math.sin(t * 1.6), -0.9), de = V(-7, 12, -15); orbP.position.copy(de.lerp(ch, k)); orbP.visible = anj > 0 && k > 0.001; halo.visible = orbP.visible; } halo.position.copy(orbP.position);   // (v4) a luz vem do céu e pousa no MEIO do navio luzAnjo.intensity = 6 * anj;
     return { miguel: { visivel: false } };
   }
   function planos(m, fim, inicio) { C0 = { inicio, fim };
     const segue = (p0, p1, a) => (tt, u) => { const y = N.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.5, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.7, a[2]), fov: 46 }; };
-    if (modo === "anjo") return [{ inicio, fim, fn: segue([7.8, 4.4, -4.2], [7.0, 4.2, -4.6], [-0.2, 2.9, -6.4]) }];   // de lado: Paulo calmo e o anjo
+    if (modo === "anjo") return [{ inicio, fim, fn: (tt, u) => { const o = segue([10.5, 7.6, 6.2], [9.2, 6.9, 5.0], [0, 2.6, -1.0])(tt, u); o.fov = 48; return o; } }];   // (v4) de cima/de lado: os homens no navio e a luz chegando no meio   // de lado: Paulo calmo e o anjo
     return [{ inicio, fim, fn: segue([11.5, 6.5, 6.5], [9.5, 6.0, 5.0], [0, 2.6, 0.5]) }];
   }
   atualizar(0);

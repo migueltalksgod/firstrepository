@@ -288,6 +288,10 @@ export async function iniciar(ep, canvas, base) {
         { inicio: c.inicio, abertura: i === (ep.teaser ? 1 : 0), ultimaGeral: falas[falas.length - 1].id }
       );
     }
+    // (01/jan, usuário) nada de troca de ângulo de milissegundos logo antes do corte de cena: um plano que começa a menos de
+    // 0,7 s do fim do trecho (ou que dura menos de 0,5 s) é juntado ao plano anterior — o corte de cena vem limpo
+    for (let k = planos.length - 1; k > 0; k--) { const q = planos[k], fimQ = q.fim ?? c.fim;
+      if (c.fim - q.inicio < 0.7 || fimQ - q.inicio < 0.5) { planos[k - 1] = { ...planos[k - 1], fim: fimQ }; planos.splice(k, 1); } }
     return { ...c, mundo, planos };
   });
 
