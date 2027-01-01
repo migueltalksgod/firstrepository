@@ -291,6 +291,10 @@ export function tunel(THREE, kit, modo = "entra") {
   // o carro
   const C = carro(THREE, kit, { interior: false, cor: 0x3a6ab0 }); const carroG = new THREE.Group(); carroG.add(C.root); carroG.scale.setScalar(0.55); carroG.visible = false; root.add(carroG);   /* POV: a câmera é o carro */
   const farolCam = new THREE.PointLight(0xfff0c8, 0, 30, 1.4); root.add(farolCam);
+  // (v2) "Eu atravesso cada túnel com você": uma luz quente (a presença de Deus) vai do lado do carro, dentro do túnel
+  const orbe = new THREE.Mesh(new THREE.SphereGeometry(0.32, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfff0c0, toneMapped: false })); root.add(orbe);
+  const orbeHalo = brilhoSprite(THREE, "255,216,144"); orbeHalo.material.opacity = 0.9; root.add(orbeHalo);
+  const orbeLuz = new THREE.PointLight(0xffd890, 0, 9, 1.4); root.add(orbeLuz);
   root.add(new THREE.HemisphereLight(0x7a8ac8, 0x2a2a30, 1.0));
   for (const sx of [-1, 1]) { root.add(em(rb(0.25, 6, 0.25, 0x5a5a62, 0.05), sx * 6.5, 3, Z0 - 6)); const lp = new THREE.PointLight(0xffd890, 12, 14, 1.4); lp.position.set(sx * 5.8, 6, Z0 - 6); root.add(lp); root.add(em(rb(1.2, 0.2, 0.5, 0xfff0c8, 0.03, { emissive: 0xffd890, emissiveIntensity: 2 }), sx * 6.0, 6, Z0 - 6)); }
   const luar = new THREE.DirectionalLight(0x9ab0ff, 1.2); luar.position.set(-30, 40, -10); root.add(luar);
@@ -312,6 +316,8 @@ export function tunel(THREE, kit, modo = "entra") {
     luzT.forEach((l, i) => { const lz = Math.floor((z - 6 + i * 6 - Z0) / 6) * 6 + Z0 + 4; l.position.set(0, R - 0.8, lz); l.intensity = dentro ? 9 : 0; });
     const perto = S((z - (Z1 - 60)) / 50); halo.intensity = (modo === "luz" && t > (M.luz ?? 1e9)) ? 0 : 40 * perto;
     farolCam.position.set(0, 2.0, z + 6); farolCam.intensity = dentro ? 2 : 6;
+    const vo = modo === "dentro" ? S((t - (M.junto ?? C0.inicio + (C0.fim - C0.inicio) * 0.4)) / 1.2) : 0;
+    orbe.visible = orbeHalo.visible = vo > 0.01; orbe.position.set(0.4 + 0.15 * Math.sin(t * 1.7), 2.6 + 0.2 * Math.sin(t * 2.3), z + 7 - 3 * (1 - vo)); orbeHalo.position.copy(orbe.position); orbe.scale.setScalar(Math.max(0.01, vo)); orbeHalo.scale.setScalar(Math.max(0.01, vo) * 2.4 * (1 + 0.08 * Math.sin(t * 3))); orbeLuz.position.copy(orbe.position); orbeLuz.intensity = 7 * vo;
     // o flash e Jesus
     const tl = M.luz ?? C0.inicio + (C0.fim - C0.inicio) * 0.62;
     let fl = 0; if (modo === "luz") fl = S((t - tl + 0.5) / 0.5) * (1 - S((t - tl - 0.4) / 1.2));
@@ -333,7 +339,7 @@ export function tunel(THREE, kit, modo = "entra") {
     const tl = M.luz ?? inicio + D * 0.62;
     return [
       { inicio, fim: tl + 0.3, fn: segue() },                                                                                                  // chegando na saída de luz
-      { inicio: tl + 0.3, fim, fn: reg((tt, u) => ({ pos: V(0, 3.0, Z1 + 13.5 - 1.2 * u), alvo: V(0, 2.7, Z1 + 22), fov: 40 })) },                                          // JESUS na luz
+      { inicio: tl + 0.3, fim, fn: reg((tt, u) => ({ pos: V(0.1 * u, 2.95, Z1 + 15.2 - 0.6 * u), alvo: V(0, 2.75, Z1 + 22), fov: 40 })) },   // (v2) o ROSTO de Jesus desde o 1º instante: do peito pra cima, perto mas sem colar                                          // JESUS na luz
     ];
   }
   atualizar(0);
@@ -497,7 +503,7 @@ export function barco(THREE, kit, modo = "tempestade") {
   for (const z of [-2.6, 0.4]) B.add(em(rb(3.4, 0.14, 0.7, 0x9a6a40, 0.03), 0, 0.95, z));          // bancos
   B.add(em(rb(3.4, 0.14, 1.2, 0x9a6a40, 0.03), 0, 0.95, 3.2));                                    // banco da popa
   B.add(em(cil(0.12, 0.14, 7.5, 0x7a4e2a), 0, 4.1, -1.2));                                         // mastro
-  const travesseiro = em(bola(0.55, 0.28, 0.4, 0xb8a080), 1.25, 1.25, 3.6); B.add(travesseiro);
+  const travesseiro = em(bola(0.5, 0.26, 0.4, 0xb8a080), 1.35, 1.25, 3.4); B.add(travesseiro);
   const balde = em(cil(0.22, 0.18, 0.35, 0x7a5a3a), 0, 0, 0); B.add(balde);
   // pessoas: Jesus e quatro discípulos sentados nos bancos (afastados: ninguém encosta em ninguém)
   const jesus = criar(THREE, kit, "jesusElam"); B.add(jesus.root);
@@ -537,16 +543,28 @@ export function barco(THREE, kit, modo = "tempestade") {
     chuva.forEach((m) => { const u = (m.userData.f + t * m.userData.v / 16) % 1; m.position.set(m.userData.x + 0.8 * u, 14 - u * 16, m.userData.z); m.material.opacity = 0.4 * (1 - calma); m.visible = calma < 0.97; });
     // Jesus: dormindo na popa → de pé com a mão estendida (tempestade) | sentado entre eles, mão no ombro (junto)
     if (modo === "tempestade") {
-      const tc = M.calma ?? C0.inicio + (C0.fim - C0.inicio) * 0.7, lev = S((t - tc + 0.9) / 0.8), mao = S((t - tc + 0.1) / 0.4);
-      jesus.root.position.set(0.55, 1.02 + 0.0, 3.35); jesus.root.rotation.y = -Math.PI / 2 - (Math.PI / 2) * lev;
-      jesus.pose(t, { sentado: 1 - lev, lean: (1 - lev) * -0.05, bracos: lev < 0.5 ? { lx: -0.35, lz: 0.15, le: 0.7, rx: -0.35, rz: -0.15, re: 0.7 } : { lx: 0.05, lz: 0.1, le: 0, rx: -1.6 * mao - 0.1, rz: -0.25, re: 0.1 }, cabeca: { yaw: (1 - lev) * 0.5, pitch: (1 - lev) * 0.25 - 0.08 * lev }, expr: { smile: 0.35 + 0.3 * lev, fechados: 1 - lev } });
-      discs.forEach((d, i) => { const medo = 1 - calma; const bal = i === 3 ? Math.sin(t * 4) : 0;
-        d.pose(t, { sentado: true, lean: 0.1 * medo, bracos: i === 3 ? { lx: -1.0 - 0.5 * bal * medo, lz: 0.2, le: 0.9, rx: -1.0 - 0.5 * bal * medo, rz: -0.2, re: 0.9 } : { lx: -0.4 * medo, lz: 0.75 * medo + 0.1, le: 0.3, rx: -0.4 * medo, rz: -0.75 * medo - 0.1, re: 0.3 }, cabeca: { yaw: (i % 2 ? -0.3 : 0.3) * medo + (t > tc ? 0.0 : 0), pitch: 0.15 * medo }, expr: { smile: 0.6 * calma, susto: 0.8 * medo, aberta: 0.4 * medo } }); });
-      balde.position.set(0.85, 1.3 + 0.3 * Math.max(0, Math.sin(t * 4)) * (1 - calma), -0.35); balde.visible = true;
+      // (v2) DESESPERO de verdade: agarrados nas bordas, olhando as ondas, um tirando água; em [acao: acorda] os dois do meio se
+      // viram pra Jesus e estendem os braços gritando "Mestre!"; em [acao: abre] Ele abre os olhos, calmo; em [acao: calma] se
+      // levanta e estende a mão — o mar acalma e os rostos passam do medo ao espanto
+      const tc = M.calma ?? C0.inicio + (C0.fim - C0.inicio) * 0.7, ta = M.acorda ?? C0.inicio + (tc - C0.inicio) * 0.55, tb = M.abre ?? C0.inicio + (tc - C0.inicio) * 0.8;
+      const lev = S((t - tc + 0.9) / 0.9), mao = S((t - tc + 0.1) / 0.5), acorda = S((t - ta) / 0.8), olha = S((t - tb) / 0.5);
+      jesus.root.position.set(0.55, 1.02, 3.35); jesus.root.rotation.y = Math.PI;
+      jesus.pose(t, { sentado: 1 - lev, lean: (1 - lev) * -0.05, bracos: lev < 0.5 ? { lx: -0.35, lz: 0.15, le: 0.7, rx: -0.35, rz: -0.15, re: 0.7 } : { lx: 0.05, lz: 0.1, le: 0, rx: -1.6 * mao - 0.1, rz: -0.25, re: 0.1 }, cabeca: { yaw: (1 - lev) * (0.35 - 0.3 * olha), pitch: (1 - lev) * (0.3 - 0.25 * olha) - 0.08 * lev }, expr: { smile: 0.2 + 0.4 * olha, fechados: 1 - olha } });
+      discs.forEach((d, i) => { const medo = 1 - calma, pan = Math.sin(t * 5.5 + i * 1.9), bal = i === 1 ? Math.sin(t * 4) : 0;
+        const vira = i >= 2 ? acorda : 0;
+        d.root.rotation.y = Math.PI - Math.PI * vira;
+        const grita = i >= 2 ? vira * (1 - calma) : 0;
+        const br = grita > 0.05 ? { lx: -1.5 - 0.25 * Math.sin(t * 6 + i), lz: 0.25, le: 0.25, rx: -1.5 - 0.25 * Math.sin(t * 6 + i + 1), rz: -0.25, re: 0.25 }
+          : i === 1 ? { lx: -1.0 - 0.5 * bal * medo, lz: 0.2, le: 0.9, rx: -1.0 - 0.5 * bal * medo, rz: -0.2, re: 0.9 }
+          : { lx: -0.5 * medo - 0.1, lz: 0.95 * medo + 0.1, le: 0.35, rx: -0.5 * medo - 0.1, rz: -0.95 * medo - 0.1, re: 0.35 };
+        d.pose(t, { sentado: true, lean: (0.18 + 0.06 * pan) * medo, bracos: br, cabeca: { yaw: grita > 0.05 ? 0.1 * pan : (0.55 * Math.sin(t * 2.0 + i * 1.3)) * medo, pitch: (0.2 + 0.1 * pan) * medo - 0.1 * calma }, expr: { smile: 0.15 * calma, triste: 0.5 * medo, susto: 1.0 * medo + 0.5 * calma * (1 - S((t - tc - 3) / 2)), aberta: 0.55 * medo + 0.5 * calma } }); });
+      balde.position.set(0.85, 1.3 + 0.3 * Math.max(0, Math.sin(t * 4)) * (1 - calma), -2.95); balde.visible = true;
     } else {
-      jesus.root.position.set(0.0, 1.02, 3.35); jesus.root.rotation.y = Math.PI;
-      jesus.pose(t, { sentado: true, bracos: { lx: -0.2, lz: 0.2, le: 0.5, rx: -0.2, rz: -0.2, re: 0.5 }, cabeca: { yaw: 0.15 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
-      discs.forEach((d, i) => d.pose(t, { sentado: true, lean: 0.08, bracos: { lx: -0.4, lz: 0.6, le: 0.3, rx: -0.4, rz: -0.6, re: 0.3 }, cabeca: { yaw: i % 2 ? -0.5 : 0.5, pitch: 0.12 }, expr: { smile: 0.25, susto: 0.3 } }));
+      // (v2) a tempestade de novo: o barco balança, e Jesus está SENTADO no meio deles, com a mão no ombro de um discípulo, calmo
+      jesus.root.position.set(0.0, 1.02, 0.3); jesus.root.rotation.y = Math.PI;
+      discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.2, 1.02, 0.2); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
+      jesus.pose(t, { sentado: true, bracos: { lx: -0.2, lz: 0.2, le: 0.5, rx: -0.55, rz: -1.05, re: 0.15 }, cabeca: { yaw: 0.25 + 0.1 * Math.sin(t * 0.6), pitch: 0.05 }, expr: { smile: 0.75 } });
+      discs.forEach((d, i) => { const pan = Math.sin(t * 4 + i); d.pose(t, { sentado: true, lean: 0.12, bracos: { lx: -0.5, lz: 0.85, le: 0.3, rx: -0.5, rz: -0.85, re: 0.3 }, cabeca: { yaw: i === 3 ? -0.5 : 0.35 * pan, pitch: 0.15 }, expr: { smile: i === 3 ? 0.35 : 0, susto: i === 3 ? 0.2 : 0.7, aberta: i === 3 ? 0 : 0.4 } }); });
       balde.position.set(1.3, 0.48, -1.2);
     }
     return { miguel: { visivel: false } };
@@ -555,15 +573,16 @@ export function barco(THREE, kit, modo = "tempestade") {
   function planos(m, fim, inicio) {
     C0 = { inicio, fim }; M = { ...(m || {}) }; const D = fim - inicio;
     const segue = (p0, p1, a) => (tt, u) => { const y = B.position.y; return { pos: V(p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u + y * 0.6, p0[2] + (p1[2] - p0[2]) * u), alvo: V(a[0], a[1] + y * 0.8, a[2]), fov: 46 }; };
-    if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7; const t1 = inicio + (tc - inicio) * 0.5; return [
-      { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                    // o barco no meio das ondas (de frente pra eles), chuva
-      { inicio: t1, fim: tc - 0.9, fn: segue([-10.5, 5.2, 3.8], [-9.6, 5.0, 3.6], [0.2, 2.4, 3.2]) },     // Jesus dormindo na popa, os discípulos com medo
-      { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },   // Ele se levanta e estende a mão
-      { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },              // o mar vira espelho, a lua aparece
+    if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7, ta = M.acorda ?? inicio + (tc - inicio) * 0.55, t1 = M.dorme ?? inicio + (ta - inicio) * 0.5; return [
+      { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                                                  // o barco nas ondas, os discípulos desesperados
+      { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-5.6, 3.9, 0.4], [-5.0, 3.8, 0.8], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
+      { inicio: ta, fim: tc - 0.9, fn: segue([2.6, 9.2, -10.5], [2.3, 8.8, -9.8], [0.3, 2.7, 2.4]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
+      { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },                      // Ele se levanta e estende a mão
+      { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },                                           // o mar vira espelho, a lua aparece
     ]; }
     return [
-      { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },      // a tempestade de novo, de longe
-      { inicio: inicio + D * 0.5, fim, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.2, 2.8, 2.8]) }, // Jesus sentado no meio deles, calmo
+      { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },                                  // a tempestade de novo, de longe
+      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([2.8, 6.4, -10.5], [2.5, 6.2, -9.8], [0.0, 2.9, 0.3])(tt, u); o.fov = 40; return o; } },   // Jesus no meio deles, a mão no ombro de um
     ];
   }
   atualizar(0);
