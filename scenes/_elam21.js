@@ -280,9 +280,16 @@ export function tunel(THREE, kit, modo = "entra") {
   const saida = new THREE.Mesh(new THREE.CircleGeometry(R, 40, 0, Math.PI), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, fog: false })); saida.position.set(0, 0, Z1 - 0.3); saida.rotation.y = Math.PI; root.add(saida);
   const halo = new THREE.PointLight(0xfff4e0, 0, 60, 1.2); halo.position.set(0, 4, Z1 - 4); root.add(halo);
   // o mundo de luz depois da saída: esfera branca + Jesus
-  const luzMundo = new THREE.Mesh(new THREE.SphereGeometry(30, 32, 16), new THREE.MeshBasicMaterial({ color: 0xf2e6cc, side: THREE.BackSide, toneMapped: false, fog: false })); luzMundo.position.set(0, 4, Z1 + 26); root.add(luzMundo);
-  const chaoLuz = new THREE.Mesh(new THREE.CircleGeometry(40, 40), new THREE.MeshBasicMaterial({ color: 0xeadcc0, toneMapped: false, fog: false })); chaoLuz.rotation.x = -Math.PI / 2; chaoLuz.position.set(0, 0.08, Z1 + 26); root.add(chaoLuz);
+  const luzMundo = new THREE.Mesh(new THREE.SphereGeometry(30, 32, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.BackSide, toneMapped: false, fog: false })); luzMundo.position.set(0, 4, Z1 + 26); root.add(luzMundo);
+  const chaoLuz = new THREE.Mesh(new THREE.CircleGeometry(40, 40), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, fog: false })); chaoLuz.rotation.x = -Math.PI / 2; chaoLuz.position.set(0, 0.08, Z1 + 26); root.add(chaoLuz);
   const jesus = criar(THREE, kit, "jesusElam"); jesus.root.position.set(0, 0, Z1 + 22); jesus.root.rotation.y = Math.PI; root.add(jesus.root);
+  // (v2, pedido do usuário) a luz em Jesus: aura dourada suave atrás dEle (visível no branco), raios dourados e contraluz
+  const aura = (() => { const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
+    const gr = g.createRadialGradient(128, 128, 20, 128, 128, 128); gr.addColorStop(0, "rgba(255,214,120,0.75)"); gr.addColorStop(0.45, "rgba(255,226,150,0.35)"); gr.addColorStop(1, "rgba(255,240,200,0)");
+    g.fillStyle = gr; g.fillRect(0, 0, 256, 256); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, toneMapped: false, fog: false })); return sp; })();
+  aura.scale.setScalar(7.5); aura.position.set(0, 3.2, Z1 + 23.2); root.add(aura);
+  const raiosJ = []; for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 7), new THREE.MeshBasicMaterial({ color: 0xffd890, transparent: true, opacity: 0.22, depthWrite: false, toneMapped: false, fog: false, side: THREE.DoubleSide })); m.geometry.translate(0, 3.5, 0); m.position.set(0, 3.2, Z1 + 23.4); m.rotation.z = (i / 12) * Math.PI * 2; root.add(m); raiosJ.push(m); }
+  const contraJ = new THREE.DirectionalLight(0xffe8b0, 2.2); contraJ.position.set(0, 6, Z1 + 30); contraJ.target.position.set(0, 2.5, Z1 + 22); root.add(contraJ, contraJ.target);
   const jLuz = new THREE.PointLight(0xfff0d8, 2.2, 14, 1.3); jLuz.position.set(0, 3.5, Z1 + 17); root.add(jLuz);
   const jHemi = new THREE.HemisphereLight(0xffffff, 0xffe8c8, 0); root.add(jHemi);
   const faisca = vagalumes(THREE, kit, root, { n: 40, centro: [0, 3, Z1 + 21], raio: [3, 2.2, 1.5], cor: 0xfff0b0, tam: 0.05, semente: 88 });
@@ -325,6 +332,8 @@ export function tunel(THREE, kit, modo = "entra") {
     flash.position.copy(camPos).add(camAlvo.clone().sub(camPos).normalize().multiplyScalar(1.2)); flash.lookAt(camPos);
     jesus.pose(t, { bracos: { lx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), lz: 0.35 + 0.25 * S((t - tl - 1.0) / 1.0), le: 0.4, rx: -0.5 - 0.35 * S((t - tl - 1.0) / 1.0), rz: -0.35 - 0.25 * S((t - tl - 1.0) / 1.0), re: 0.4 }, cabeca: { yaw: 0, pitch: 0.05 + 0.03 * Math.sin(t * 1.2) }, expr: { smile: 0.9 } });
     jHemi.intensity = modo === "luz" && t > tl ? 0.55 : 0;
+    raiosJ.forEach((m, i) => { m.rotation.z = (i / 12) * Math.PI * 2 + t * 0.08; m.material.opacity = 0.16 + 0.06 * Math.sin(t * 1.5 + i); });
+    aura.scale.setScalar(7.5 + 0.3 * Math.sin(t * 1.2));
     faisca.atualizar(t, { forca: 0.7 });
     return { miguel: { visivel: false } };
   }
