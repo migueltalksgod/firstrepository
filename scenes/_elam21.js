@@ -80,7 +80,7 @@ export function vida(THREE, kit) {
   root.add(em(cil(0.13, 0.11, 0.28, 0xf2f2f2), CX - 0.45, 1.12, -1.0));                              // caneca
   // (v2, pedido do usuário) o emprego perdido com mais detalhe: a carta de demissão no chão, a plaquinha com o nome, a foto da equipe
   const carta = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 1.25), new THREE.MeshStandardMaterial({ roughness: 0.9, map: texto(THREE, 400, 526, (g, w, h) => {
-    g.fillStyle = "#fbf8ee"; g.fillRect(0, 0, w, h); g.fillStyle = "#2a6a4a"; g.fillRect(0, 0, w, 60); g.fillStyle = "#ffffff"; g.font = "bold 30px Arial"; g.fillText("CORNER MARKET", 30, 42);
+    g.fillStyle = "#fbf8ee"; g.fillRect(0, 0, w, h); g.fillStyle = "#2a6a4a"; g.fillRect(0, 0, w, 60); g.fillStyle = "#ffffff"; g.font = "bold 30px Arial"; g.fillText("SUPERMARKET", 30, 42);
     g.fillStyle = "#1a1a1a"; g.font = "bold 40px Arial"; g.fillText("We're sorry.", 30, 130);
     g.font = "28px Arial"; g.fillText("Your last day", 30, 190); g.fillText("is today.", 30, 228);
     g.fillStyle = "#7a7a7a"; for (let i = 0; i < 5; i++) g.fillRect(30, 290 + i * 34, 300 - (i * 41) % 110, 8);
@@ -609,7 +609,7 @@ export function barco(THREE, kit, modo = "tempestade") {
       // (v2) a tempestade de novo: o barco balança, e Jesus está SENTADO no meio deles, com a mão no ombro de um discípulo, calmo
       // (v2, pedido do usuário) Deus no barco = um PONTO DE LUZ no meio deles (não o Jesus de branco)
       jesus.root.visible = false; orbB.visible = orbBHalo.visible = true; orbBLuz.intensity = 9;
-      orbB.position.set(0.0, 2.95 + 0.12 * Math.sin(t * 1.6), 0.25); orbBHalo.position.copy(orbB.position); orbBLuz.position.copy(orbB.position);
+      orbB.position.set(0.0, 3.75 + 0.12 * Math.sin(t * 1.6), 0.25);   // (v3) um pouco acima do barco, destacada orbBHalo.position.copy(orbB.position); orbBLuz.position.copy(orbB.position);
       orbBHalo.material.opacity = 1; orbBHalo.scale.setScalar(2.6 * (1 + 0.07 * Math.sin(t * 3)));
       jesus.root.position.set(0.0, 1.02, 0.3); jesus.root.rotation.y = Math.PI;
       discs[2].root.position.set(-1.2, 1.02, 0.2); discs[3].root.position.set(1.2, 1.02, 0.2); discs[0].root.position.set(-1.35, 1.02, -2.7); discs[1].root.position.set(1.35, 1.02, -2.7);
@@ -634,7 +634,7 @@ export function barco(THREE, kit, modo = "tempestade") {
     ]; }
     return [
       { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },                                  // a tempestade de novo, de longe
-      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([6.8, 4.8, -5.6], [6.2, 4.6, -5.0], [-0.3, 2.7, 0.3])(tt, u); o.fov = 40; return o; } },   // Jesus no meio deles, a mão no ombro de um
+      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([6.8, 5.0, -5.6], [6.2, 4.8, -5.0], [-0.3, 3.0, 0.3])(tt, u); o.fov = 40; return o; } },   // Jesus no meio deles, a mão no ombro de um
     ];
   }
   atualizar(0);
