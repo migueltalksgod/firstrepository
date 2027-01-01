@@ -1,4 +1,4 @@
-# Story de Ano Novo — Elam (v2, para aprovação, 01/jan/2027)
+# Story de Ano Novo — Elam (v3, fala 3 = opção B escolhida pelo usuário, 01/jan/2027)
 
 Formato: story de vídeo, ~20 s, 9:16. O Elam fala com quem assiste (`olha_camera: sim`), sempre sorrindo.
 Voz do Elam: Christopher. Sem voz de Deus. Música: cosmic-drift-loop.
@@ -11,8 +11,8 @@ cobertor nos ombros, vaga-lumes, fogos no céu refletindo no rosto dele.
    *Three… two… one…*
 2. (braços pra cima) **FELIZ ANO NOVO!**
    *HAPPY NEW YEAR!*
-3. (senta, mais calmo) **Se o ano passado foi pesado… olha: você chegou até aqui. E não passou um dia sequer sozinho.**
-   *If last year was heavy… look: you made it. And you didn't spend a single day alone.*
+3. (senta, mais calmo) **Se o ano passado doeu… você ainda tá aqui. E nas noites em que achou que tava sozinho… Deus tava bem do seu lado.**
+   *If last year hurt… you're still here. And on the nights you thought you were alone… God was right there beside you.*
 4. (olha o céu, depois volta pra câmera) **E sabe o mais bonito? Deus não tá te esperando lá em 2027.**
    *And you know the best part? God isn't waiting for you in 2027.*
 5. (sorriso, mão no peito) **Ele já chegou lá antes de você.**
