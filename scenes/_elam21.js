@@ -242,7 +242,7 @@ export function emaus(THREE, kit, modo = "estrada") {
     return [
       { inicio, fim: te, fn: (tt, u) => ({ pos: V(0.5 - 0.5 * u, 3.6, 8.6 - 0.9 * u), alvo: V(0, 2.4, -0.7), fov: 44 }) },                 // Jesus agradece e parte o pão
       { inicio: te, fim: tm, fn: (tt, u) => ({ pos: V(-4.8 + 0.8 * u, 4.0, 6.8 - 0.6 * u), alvo: V(0.2, 2.2, -0.2), fov: 46 }) },           // entrega o pão aos dois
-      { inicio: tm, fim: to, fn: (tt, u) => { jesus.root.updateMatrixWorld(true); const h = (jesus.bracos[1].segura || jesus.bracos[1].cotovelo).getWorldPosition(new THREE.Vector3()); return { pos: h.clone().add(V(0.5 - 0.2 * u, 0.9, 2.6 - 0.3 * u)), alvo: h.clone().add(V(-0.2, 0.15, 0)), fov: 34 }; } },   // as MARCAS DOS PREGOS (a câmera acha a mão)
+      { inicio: tm, fim: to, fn: (tt, u) => { jesus.root.updateMatrixWorld(true); const h = (jesus.bracos[1].segura || jesus.bracos[1].cotovelo).getWorldPosition(new THREE.Vector3()); return { pos: h.clone().add(V(1.1 - 0.2 * u, 1.0, 3.2 - 0.3 * u)), alvo: h.clone().add(V(-0.1, 0.15, 0)), fov: 34 }; } },   // as MARCAS DOS PREGOS (a câmera acha a mão)
       { inicio: to, fim: tr, fn: (tt, u) => ({ pos: V(-5.4 + 0.5 * u, 3.0, 3.6), alvo: V(1.6, 2.6, 0.1), fov: 42 }) },                       // os olhos deles se abrem
       { inicio: tr, fim: ts, fn: (tt, u) => ({ pos: V(0, 3.2, 7.4 - 0.9 * u), alvo: V(0, 2.7, -1.2), fov: 44 }) },                           // o brilho: a roupa se transforma (devagar)
       { inicio: ts, fim, fn: (tt, u) => ({ pos: V(0, 4.2, 9.6 + 0.6 * u), alvo: V(0, 2.2, -0.6), fov: 46 }) },                              // Ele some na luz; os dois com o pão na mão
