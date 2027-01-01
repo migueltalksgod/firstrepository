@@ -24,23 +24,34 @@ Deus: Why do you think that, son?
 [acao: caixa @lost]
 [cena3: elam21-varanda @life]
 Elam (tristeza): Ah… first I failed my test, at home my parents won't stop fighting, I lost my job… My life is falling apart.
+[cena2: elam21-paulo @Those]
+[cena3: elam21-paulo-anjo @never]
+[versiculo: Acts 27:24 | @never]
 Deus: A hard day doesn't mean I'm mad at you, son. Those who are Mine go through storms too. The difference is, they never go through them without Me.
+[cena: elam21-varanda]
 Elam (tristeza): But I pray and nothing changes, Dad. It feels like You're not even with me…
 [cena: elam21-emaus]
-[acao: junta @risen]
-[versiculo: Luke 24:15 | @Jesus]
+[cena2: elam21-tumulo-aberto @But]
+[cena3: elam21-emaus @came]
+[acao: junta @came]
+[versiculo: Luke 24:15 | @came]
 Deus: After Jesus died, two of His friends were walking home, sad, thinking it was all over. But Jesus had already risen… and He came and walked right beside them. The whole road. And they didn't realize it was Him.
 [cena: elam21-pao]
 [acao: parte @broke]
-[acao: olhos @eyes]
+[acao: entrega @eyes]
+[acao: marcas @recognized]
+[acao: olhos @whole]
+[acao: troca @time +0.5]
 [versiculo: Luke 24:31 | @eyes]
 Deus: Only when He broke the bread were their eyes opened… and they recognized He'd been there the whole time.
-[cena: elam21-emaus-longe]
+[pausa: 2.2]
+[acao: some @single]
 Deus: You won't always notice Me, son. But there isn't a single day when I'm not with you.
 [cena: elam21-varanda]
 Elam (preocupacao): But if You're here… why is everything going wrong? Did I do something bad, and You're punishing me?
 [cena: elam21-cego]
-[acao: pergunta @who]
+[cena2: elam21-cego-pede @man]
+[cena3: elam21-cego-pergunta @sinned]
 [versiculo: John 9:2 | @who]
 Deus: The disciples asked Jesus that same question, when they saw a man on the street who had been blind since birth. They asked: who sinned, this man or his parents, that he was born blind?
 [acao: ninguem @no]
@@ -56,6 +67,9 @@ Deus: So that everyone would see Me in his eyes when Jesus opened them. And the 
 [cena: elam21-varanda]
 Elam (tristeza): I try not to think about it, but… sometimes it feels like You don't even care what I'm going through…
 [cena: elam21-barco]
+[acao: dorme @Jesus]
+[acao: acorda @thought]
+[acao: abre @But]
 [acao: calma @got]
 [versiculo: Mark 4:38 | @sleeping]
 Deus: The disciples thought that too, in a boat, in the middle of a storm. Jesus was sleeping… and they thought He didn't even care about them. But Jesus didn't leave. He stayed in the boat with them… got up, and calmed the wind.
@@ -67,6 +81,7 @@ Elam (medo): But what if this never ends… and my life is always like this?
 [versiculo: Psalm 23:4 | @tunnel?]
 Deus: You know when a car goes into a tunnel? Everything goes dark… but nobody builds a tunnel to live in it. A tunnel is for getting through.
 [cena: elam21-tunel-dentro]
+[acao: junto @promise]
 Deus: I don't promise you'll never go through a tunnel. I promise I'll go through every single one with you.
 [cena: elam21-varanda]
 Elam (pensativo): So… I won't stay in the dark forever?
