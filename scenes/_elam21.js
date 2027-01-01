@@ -242,7 +242,7 @@ export function emaus(THREE, kit, modo = "estrada") {
     return [
       { inicio, fim: te, fn: (tt, u) => ({ pos: V(0.5 - 0.5 * u, 3.6, 8.6 - 0.9 * u), alvo: V(0, 2.4, -0.7), fov: 44 }) },                 // Jesus agradece e parte o pão
       { inicio: te, fim: tm, fn: (tt, u) => ({ pos: V(-4.8 + 0.8 * u, 4.0, 6.8 - 0.6 * u), alvo: V(0.2, 2.2, -0.2), fov: 46 }) },           // entrega o pão aos dois
-      { inicio: tm, fim: to, fn: (tt, u) => { jesus.root.updateMatrixWorld(true); const h = (jesus.bracos[1].segura || jesus.bracos[1].cotovelo).getWorldPosition(new THREE.Vector3()); return { pos: h.clone().add(V(1.1 - 0.2 * u, 1.0, 3.2 - 0.3 * u)), alvo: h.clone().add(V(-0.1, 0.15, 0)), fov: 34 }; } },   // as MARCAS DOS PREGOS (a câmera acha a mão)
+      { inicio: tm, fim: to, fn: (tt, u) => ({ pos: V(0.2, 4.3, 3.4 - 0.4 * u), alvo: V(0, 2.0, -0.8), fov: 38 }) },   // de cima: as mãos dEle com as MARCAS DOS PREGOS
       { inicio: to, fim: tr, fn: (tt, u) => ({ pos: V(-5.4 + 0.5 * u, 3.0, 3.6), alvo: V(1.6, 2.6, 0.1), fov: 42 }) },                       // os olhos deles se abrem
       { inicio: tr, fim: ts, fn: (tt, u) => ({ pos: V(0, 3.2, 7.4 - 0.9 * u), alvo: V(0, 2.7, -1.2), fov: 44 }) },                           // o brilho: a roupa se transforma (devagar)
       { inicio: ts, fim, fn: (tt, u) => ({ pos: V(0, 4.2, 9.6 + 0.6 * u), alvo: V(0, 2.2, -0.6), fov: 46 }) },                              // Ele some na luz; os dois com o pão na mão
@@ -576,13 +576,13 @@ export function barco(THREE, kit, modo = "tempestade") {
     if (modo === "tempestade") { const tc = M.calma ?? inicio + D * 0.7, ta = M.acorda ?? inicio + (tc - inicio) * 0.55, t1 = M.dorme ?? inicio + (ta - inicio) * 0.5; return [
       { inicio, fim: t1, fn: segue([13, 7, -15], [10, 6, -12], [0, 1.8, 0.5]) },                                                  // o barco nas ondas, os discípulos desesperados
       { inicio: t1, fim: ta, fn: (tt, u) => { const o = segue([-5.6, 3.9, 0.4], [-5.0, 3.8, 0.8], [0.5, 2.4, 3.3])(tt, u); o.fov = 40; return o; } },   // Jesus dormindo na popa
-      { inicio: ta, fim: tc - 0.9, fn: segue([2.6, 9.2, -10.5], [2.3, 8.8, -9.8], [0.3, 2.7, 2.4]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
+      { inicio: ta, fim: tc - 0.9, fn: segue([-3.4, 9.2, -10.5], [-3.0, 8.8, -9.8], [0.5, 2.7, 2.6]) },                             // eles se viram e gritam "Mestre!"; Ele abre os olhos
       { inicio: tc - 0.9, fim: tc + 1.4, fn: segue([4.4, 11.5, -8.5], [4.0, 11.2, -8.0], [0.4, 3.2, 3.0]) },                      // Ele se levanta e estende a mão
       { inicio: tc + 1.4, fim, fn: segue([12, 9, -16], [16, 12, -21], [0, 1.6, 0.5]) },                                           // o mar vira espelho, a lua aparece
     ]; }
     return [
       { inicio, fim: inicio + D * 0.5, fn: segue([-14, 8, -13], [-11, 7, -11], [0, 1.8, 0.5]) },                                  // a tempestade de novo, de longe
-      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([2.8, 6.4, -10.5], [2.5, 6.2, -9.8], [0.0, 2.9, 0.3])(tt, u); o.fov = 40; return o; } },   // Jesus no meio deles, a mão no ombro de um
+      { inicio: inicio + D * 0.5, fim, fn: (tt, u) => { const o = segue([3.0, 9.6, -9.5], [2.7, 9.3, -8.9], [0.0, 2.9, 0.3])(tt, u); o.fov = 38; return o; } },   // Jesus no meio deles, a mão no ombro de um
     ];
   }
   atualizar(0);
