@@ -116,6 +116,8 @@ export async function iniciar(ep, canvas, base) {
         if (elam) { const gm = Object.entries(marcos).filter(([k, tm]) => k.startsWith("g_") && tm >= f.inicio - 0.05 && tm <= f.fim + 0.05).sort((a, b) => a[1] - b[1]);
           gm.forEach(([k, tm]) => tg.push({ t: Math.max(0.001, tm - 0.2), v: gesto(k.slice(2)), transicao: 0.4 }));
           if (gm.length && !f.gesto) tg.push({ t: f.fim + 0.5, v: gesto("repouso"), transicao: 0.7 }); }
+        // (02/jan) EXPRESSÃO no meio da fala, no tempo da palavra: [acao: e_<expressao> @Palavra]
+        if (elam) Object.entries(marcos).filter(([k, tm]) => k.startsWith("e_") && tm >= f.inicio - 0.05 && tm <= f.fim + 0.05).forEach(([k, tm]) => te.push({ t: Math.max(0.001, tm - 0.1), v: expressao(nomeExpressao(k.slice(2)) || k.slice(2)), transicao: 0.15 }));
         // (24/dez) MODO EXPRESSIVO (expressivo: sim no roteiro): o rosto troca no meio das falas longas, como gente de verdade
         if (window.ELAM_EXPRESSIVO && e && f.fim - f.inicio > 4.0) {
           const VARX = { curioso: ["pensativo", "surpresa"], surpresa: ["curioso", "alegria"], sorriso: ["alegria", "vergonha"], alegria: ["sorriso", "risada"],
@@ -393,6 +395,12 @@ export async function iniciar(ep, canvas, base) {
           const yw = Math.atan2(d.x, d.z) - ry, pt = -Math.atan2(d.y, Math.hypot(d.x, d.z));
           olhar = { yaw: Math.max(-0.6, Math.min(0.6, yw)) + Math.sin(t * 0.9) * 0.04, pitch: Math.max(-0.5, Math.min(0.4, pt)) + Math.sin(t * 0.7 + 1) * 0.03, ex: 0, ey: 0, mao: o.mao }; }
         // (25/dez) só olha pra outro lugar quando MOSTRA um elemento (a cena diz pra onde e quanto): ex.: os comentários, a luz
+        // (02/jan) a CENA pode pedir que ele olhe pra lente só num trecho (ex.: "E se eu for uma delas?"): w 0..1
+        if (!window.ELAM_OLHA_CAMERA && m.cena.olhaCamera) { const w = m.cena.olhaCamera(t, marcos) || 0;
+          if (w > 0) { const cab = ator.ancoras?.cabeca ? ator.ancoras.cabeca() : ator.root.position.clone().add(new THREE.Vector3(0, 2.4, 0));
+            const d = camDe(t).c.pos.clone().sub(cab), ry = ator.root.rotation.y;
+            const yw = Math.max(-0.6, Math.min(0.6, Math.atan2(d.x, d.z) - ry)), pt = Math.max(-0.5, Math.min(0.4, -Math.atan2(d.y, Math.hypot(d.x, d.z))));
+            olhar = { ...olhar, yaw: olhar.yaw + (yw - olhar.yaw) * w, pitch: olhar.pitch + (pt - olhar.pitch) * w, ex: olhar.ex * (1 - w), ey: olhar.ey * (1 - w) }; } }
         if (window.ELAM_OLHA_CAMERA && m.cena.olharExtra) { const x = m.cena.olharExtra(t, marcos); if (x && x.w > 0) { olhar.yaw += (x.yaw - olhar.yaw) * x.w; olhar.pitch += (x.pitch - olhar.pitch) * x.w; } }
         if (window.ELAM_MOV) {
           // ELAM (12/dez/2026): quando ELE fala, levanta a cabeça meio de lado e olha para o lado (sem esticar o pescoço);

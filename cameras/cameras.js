@@ -19,6 +19,9 @@ export const PLANOS_FRENTE = {
   frGancho: (THREE, a, u) => { const k = u * (0.6 + 0.4 * u * (3 - 2 * u));
     return { pos: R(THREE, a, 0.15 + 0.2 * k, -0.55 + 0.6 * k, 11.5 - 6.2 * k), alvo: R(THREE, a, 0, -0.75 + 0.35 * k, 0), fov: 40 - 2 * k }; },
   // (26/dez) abertura um pouco MAIS RÁPIDA (Elam 18): mesma distância, mas o zoom sai mais depressa e chega perto mais cedo
+  // (02/jan, Elam 24, ref. do usuário) abertura de LONGE com o Elam BAIXO no quadro (céu e ilha em cima) e zoom contínuo até perto
+  frAbreBaixo: (THREE, a, u) => { const k = u * u * (3 - 2 * u) * 0.75 + u * 0.25;
+    return { pos: R(THREE, a, 0.1 + 0.15 * k, -0.2 + 0.0 * k, 16.5 - 11.0 * k), alvo: R(THREE, a, 0, 1.9 - 2.45 * k, 0), fov: 44 - 5 * k }; },
   frGanchoRapido: (THREE, a, u) => { const k = 1 - Math.pow(1 - Math.min(1, u * 1.15), 2.2);
     return { pos: R(THREE, a, 0.15 + 0.2 * k, -0.55 + 0.6 * k, 11.5 - 6.6 * k), alvo: R(THREE, a, 0, -0.75 + 0.35 * k, 0), fov: 40 - 2 * k }; },
   // (20/dez) abertura FRONTAL reta (referência do usuário): câmera bem de frente, na altura do peito, olhando reto;
