@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v7, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v8, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -31,15 +31,17 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** Mas então por que Jesus vai dizer que não conhece aquelas pessoas?
 
-**Deus:** Lê o versículo de antes. O que eles falam pra Jesus?
+**Deus:** Lê o versículo de antes. O que eles falam pra Jesus? *(aqui o Elam já começa a abrir a Bíblia e a tela mostra a página que ele está vendo)*
 
-**Elam:** *(abre a Bíblia de novo e mostra o versículo 22)* "Nós profetizamos… expulsamos demônios… fizemos maravilh—" *(para no meio)* Espera… *(arregala os olhos, olhando pra câmera)* eles só falaram do que fizeram.
+**Elam:** *(lendo o versículo 22)* "Nós profetizamos… expulsamos demônios… fizemos maravilh—" *(para no meio)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso o meu Filho veio. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram porque confiaram no que Jesus fez.
+**Deus:** Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso o meu Filho veio.
 
 **Elam:** E o que Jesus fez?
 
-**Deus:** Tudo o que eles tentaram fazer pra entrar… e não conseguiram. Jesus viveu a vida sem nenhum pecado que ninguém consegue viver. Depois subiu na cruz e levou sobre Ele os pecados do mundo. Os seus também. Pagou a conta inteira. E no terceiro dia saiu do túmulo, vivo. É por isso que os meus entram. Não chegam com uma lista do que fizeram… chegam com o nome de Jesus.
+**Deus:** Tudo o que eles tentaram fazer pra entrar e não conseguiram.
+
+**Deus:** Jesus viveu a vida inteira sem nenhum pecado, e assumiu os pecados de todos que confiam nEle. Morreu na cruz pagando a conta inteira… e no terceiro dia saiu do túmulo, vivo. E é por isso que os meus entram. Eles não chegam com uma lista do que fizeram… chegam com o nome de Jesus.
 
 **Elam:** Mas e se Jesus voltar bem quando eu tiver pecando muito?
 
