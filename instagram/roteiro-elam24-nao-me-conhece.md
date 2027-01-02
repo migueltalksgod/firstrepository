@@ -55,8 +55,8 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 ---
 
-Palavras: ~330 (≈ 2:00).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
+Palavras: ~360 (≈ 2:10).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
 
 ## Observações
 - Trindade (pedido do usuário): Deus nunca se inclui entre os pecadores ("o que vocês deviam", nunca "a gente"); quando fala de Jesus diz "o meu Filho", deixa claro que Jesus é Deus ("Jesus é Deus, como Eu", Jo 1:1,14) e que os dois são um (Jo 10:30), por isso Deus pode dizer "Eu vou olhar pra você" no dia da volta de Jesus.
