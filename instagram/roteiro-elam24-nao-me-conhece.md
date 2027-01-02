@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v2, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v3, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -22,7 +22,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Deus:** *(risinho)* Deixa Eu adivinhar… Mateus 7.
 
-**Elam:** É. *(abre a Bíblia e mostra o versículo, Matthew 7:23)* Tá escrito que muita gente vai dizer "Senhor, Senhor"… e Ele vai responder "nunca te conheci".
+**Elam:** É. *(abre a Bíblia e mostra o versículo, Matthew 7:23)* Tá escrito: muita gente vai dizer "Senhor, Senhor"… e Ele vai responder "nunca te conheci".
 
 **Elam:** E se eu for uma delas? *(close de frente, olhando para a câmera, triste, olhos brilhando)*
 
@@ -37,6 +37,16 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 **Deus:** Isso. Eles queriam entrar pelo que fizeram. Os meus entram pelo que Jesus fez.
 
 **Elam:** E se eu me entreguei… e depois errei de novo? E me afastei?
+
+**Deus:** Quando Jesus morreu na cruz, quantos erros seus ainda estavam no futuro?
+
+**Elam:** *(pensa)* …Todos. Eu nem tinha nascido.
+
+**Deus:** Então Ele pagou por todos. Os de ontem, os de hoje… e os que você ainda nem fez. Na cruz, Ele disse: "Está consumado." A palavra que Ele usou também servia pra dizer: "está pago".
+
+**Elam:** Então quando eu erro de novo… não é uma conta nova?
+
+**Deus:** Não é uma conta nova, filho. É uma ovelha que se perdeu. E ovelha perdida não se manda embora. Se vai buscar.
 
 **Deus:** Um pastor tinha cem ovelhas e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela. Quando achou, não brigou. Colocou ela nos ombros… e voltou pra casa feliz.
 
@@ -54,8 +64,8 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 ---
 
-Palavras: ~320 (≈ 2:00).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · 2 Timothy 2:19 · Matthew 7:22 · Luke 15:5 · John 14:3 · John 10:28 (fecho).
+Palavras: ~390 (≈ 2:25). Acima do limite de ~330 / 2 min: se precisar, dá pra encurtar o pedaço da saída da escola.
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · 2 Timothy 2:19 · Matthew 7:22 · John 19:30 ("It is finished") · Hebrews 10:14 · Luke 15:5 · John 14:3 · John 10:28 (fecho).
 
 ## Observações
 - O close do Elam olhando para a câmera no "E se eu for uma delas?" é uma exceção pedida pelo usuário à regra de nunca olhar na lente.
