@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v3, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v4, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -26,46 +26,36 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** E se eu for uma delas? *(close de frente, olhando para a câmera, triste, olhos brilhando)*
 
-**Deus:** Filho, ninguém que um dia se entregou a Mim fica de fora. Eu conheço os que são meus… e Eu mesmo guardo cada um.
+**Deus:** Ninguém que um dia confiou em Mim fica de fora, filho. Eu conheço os que são meus… e ninguém tira eles da minha mão.
 
-**Elam:** Mas então por que Ele disse aquilo pra eles?
+**Elam:** Mas então por que Jesus vai dizer isso pra eles?
 
 **Deus:** Lê o versículo de antes. O que eles falam pra Jesus?
 
-**Elam:** *(lendo)* "Nós profetizamos… expulsamos demônios… fizemos maravilhas…" *(para)* Espera… eles só falaram do que fizeram. Nunca deram o coração pra Ele.
+**Elam:** *(lendo)* "Nós profetizamos… expulsamos demônios… fizemos maravilhas…" *(para)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Isso. Eles queriam entrar pelo que fizeram. Os meus entram pelo que Jesus fez.
-
-**Elam:** E se eu me entreguei… e depois errei de novo? E me afastei?
-
-**Deus:** Quando Jesus morreu na cruz, quantos erros seus ainda estavam no futuro?
-
-**Elam:** *(pensa)* …Todos. Eu nem tinha nascido.
-
-**Deus:** Então Ele pagou por todos. Os de ontem, os de hoje… e os que você ainda nem fez. Na cruz, Ele disse: "Está consumado." A palavra que Ele usou também servia pra dizer: "está pago".
-
-**Elam:** Então quando eu erro de novo… não é uma conta nova?
-
-**Deus:** Não é uma conta nova, filho. É uma ovelha que se perdeu. E ovelha perdida não se manda embora. Se vai buscar.
-
-**Deus:** Um pastor tinha cem ovelhas e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela. Quando achou, não brigou. Colocou ela nos ombros… e voltou pra casa feliz.
+**Deus:** Isso. Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso Jesus veio. Viveu sem nenhum pecado, morreu na cruz no lugar de cada um e pagou tudo o que a gente devia. E no terceiro dia, ressuscitou. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram porque confiaram no que Jesus fez.
 
 **Elam:** E se Jesus voltar bem quando eu tiver longe?
 
-**Deus:** Na saída da escola, cem crianças gritam "mãe!". Pra qual a sua mãe olha?
+**Deus:** Um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Repara: não foi a ovelha que achou o caminho de volta. Foi o pastor que carregou ela até em casa.
 
-**Elam:** Pra mim. Ela conhece a minha voz.
+**Elam:** Mas como Ele vai me achar no meio de tanta gente?
+
+**Deus:** Se na saída da escola cem crianças gritam "pai!", pra qual o seu pai olha?
+
+**Elam:** Pra mim. Ele conhece a minha voz.
 
 **Deus:** Quando Jesus voltar, não vai ser você procurando Ele no meio da multidão. É Ele que vem buscar os dEle. Ele mesmo prometeu.
 
 **Elam:** Então… eu não vou ficar de fora?
 
-**Deus:** No dia em que Ele voltar, no meio de bilhões de pessoas, Jesus vai olhar pra você. E não vai dizer "nunca te conheci". Vai dizer: "Elam… vem." Porque Eu conheço os meus. E nenhum deles fica pra trás.
+**Deus:** Nesse dia, no meio de bilhões de pessoas, Eu vou olhar pra você… e chamar o seu nome. Do mesmo jeito que Eu te chamo desde antes de você nascer: "Elam… vem." Eu te chamei pelo nome. Você é meu. E nenhum dos meus fica pra trás.
 
 ---
 
-Palavras: ~390 (≈ 2:25). Acima do limite de ~330 / 2 min: se precisar, dá pra encurtar o pedaço da saída da escola.
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · 2 Timothy 2:19 · Matthew 7:22 · John 19:30 ("It is finished") · Hebrews 10:14 · Luke 15:5 · John 14:3 · John 10:28 (fecho).
+Palavras: ~360 (≈ 2:10).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho: "I have called thee by thy name; thou art mine").
 
 ## Observações
 - O close do Elam olhando para a câmera no "E se eu for uma delas?" é uma exceção pedida pelo usuário à regra de nunca olhar na lente.
