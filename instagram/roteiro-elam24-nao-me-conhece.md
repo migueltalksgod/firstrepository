@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v10 com a porta estreita, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v11, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -19,7 +19,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 ---
 
-**Elam:** Pai, deixa eu te fazer uma pergunta hipotética… *(sobrancelha franzida, olhando pro canto esquerdo, como quem pensa)* Será que tem chance de Jesus não me reconhecer no céu? *(na pergunta: braços em V, rosto meio triste, SEM olhos brilhando)*
+**Elam:** Pai… *(sobrancelha franzida, olhando pro canto esquerdo, como quem pensa)* será que tem chance de Jesus não me reconhecer no céu? *(na pergunta: braços em V, rosto meio triste, SEM olhos brilhando)*
 
 **Deus:** *(risinho)* Deixa Eu adivinhar… Mateus 7.
 
@@ -35,27 +35,25 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** *(lendo o versículo 22)* "Nós profetizamos… expulsamos demônios… fizemos maravilh—" *(para no meio)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Volta um pouquinho no mesmo capítulo. O que Jesus fala antes?
+**Deus:** Volta um pouquinho no mesmo capítulo.
 
-**Elam:** *(folheia para trás)* "Entrai pela porta estreita…"
+**Elam:** *(folheia de novo para trás e lê)* "Entrai pela porta estreita…"
 
-**Deus:** Aquelas pessoas chegaram com os braços cheios: "eu profetizei, eu fiz milagre, eu fiz maravilhas". Tanta coisa… que não passaram pela porta. E esqueceram que a porta era o mais importante. A porta é Jesus. Ele mesmo disse: "Eu sou a porta."
+**Deus:** Aquelas pessoas chegaram com os braços cheios: "eu profetizei, eu fiz milagre, eu fiz maravilhas". Tanta coisa… que não passaram pela porta. E esqueceram que a porta era o mais importante. Jesus.
 
 **Elam:** Então… não é sobre o que eu carrego. É sobre por onde eu entro.
 
-**Deus:** Isso. Os meus não entram carregando o que fizeram. Entram por Jesus.
+**Elam:** Mas o que Jesus fez pra Ele ser a porta?
 
-**Elam:** E o que Jesus fez?
+**Deus:** Tudo o que os que ficaram do lado de fora tentaram fazer pra entrar e não conseguiram.
 
-**Deus:** Tudo o que eles tentaram fazer pra entrar e não conseguiram.
-
-**Deus:** Jesus viveu a vida inteira sem nenhum pecado, e assumiu os pecados de todos que confiam nEle. Morreu na cruz pagando a conta inteira… e no terceiro dia saiu do túmulo, vivo. E é por isso que os meus entram. Eles não chegam com uma lista do que fizeram… chegam com o nome de Jesus.
+**Deus:** Jesus viveu a vida inteira sem nenhum pecado, e assumiu os pecados de todos que confiam nEle quando morreu na cruz pagando a conta inteira. E no terceiro dia ressuscitou. E é por isso que os meus entram. Eles não chegam com uma lista do que fizeram… chegam com o nome de Jesus.
 
 **Elam:** Mas e se Jesus voltar bem quando eu tiver pecando muito?
 
-**Deus:** Uma vez, um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e foi atrás da perdida, até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Não foi a ovelha que achou o caminho de volta, filho. Foi o pastor que carregou ela até em casa.
+**Deus:** Uma vez, um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e foi atrás da perdida, até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Não foi a ovelha que achou o caminho de volta, filho. Foi o pastor que carregou ela até em casa. E o que Eu começo em alguém, Eu termino. A obra que Eu comecei em você… Eu mesmo vou completar.
 
-**Elam:** Mas como Ele vai me achar no meio de tanta gente?
+**Elam:** Mas como o Senhor vai me achar no meio de tanta gente?
 
 **Deus:** Se na saída da escola cem crianças gritam "pai!" junto com você, pra qual criança seu pai olharia?
 
@@ -66,7 +64,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 ---
 
 Palavras: ~360 (≈ 2:10).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Matthew 7:13 · John 10:9 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Matthew 7:13 · John 10:9 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · Luke 15:5 · Philippians 1:6 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
 
 ## Observações
 - Trindade (pedido do usuário): Deus nunca se inclui entre os pecadores ("o que vocês deviam", nunca "a gente"); quando fala de Jesus diz "o meu Filho", deixa claro que Jesus é Deus ("Jesus é Deus, como Eu", Jo 1:1,14) e que os dois são um (Jo 10:30), por isso Deus pode dizer "Eu vou olhar pra você" no dia da volta de Jesus.
