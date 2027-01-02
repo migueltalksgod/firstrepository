@@ -27,7 +27,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** E se eu for uma delas? *(close de frente, olhando para a câmera, triste, olhos brilhando)*
 
-**Deus:** Ninguém que um dia confiou em Mim fica de fora, filho. Eu conheço os que são meus… e ninguém tira eles da minha mão.
+**Deus:** Ninguém que um dia confiou em Mim fica de fora, filho. Eu conheço cada um dos que são meus… e ninguém tira eles da minha mão.
 
 **Elam:** Mas então por que Jesus vai dizer que não conhece aquelas pessoas?
 
