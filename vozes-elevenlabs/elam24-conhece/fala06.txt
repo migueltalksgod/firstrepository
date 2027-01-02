@@ -1,0 +1,1 @@
+{"texto":"[curious] [hesitant] But then why will Jesus say He doesn't know those people?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

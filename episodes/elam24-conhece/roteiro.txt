@@ -1,0 +1,39 @@
+titulo: What if I'm left behind?
+idioma: en
+cenario: ilha-elam
+musica: assets/musica/cosmic-drift-loop.mp3
+gancho: Is God sending me to *hell*?
+gancho_fim: 3
+marca: ELAM & GOD
+sem_livros: sim
+frente: sim
+abertura: frGanchoRapido
+expressivo: sim
+expressao_inicial: pensativo
+expressao_final: comovido
+cauda: 4
+transicao_som: nao
+legenda_adianta: 0.2
+# Elam 24 (02/jan/2027): "será que Jesus não vai me reconhecer no céu?" + arrebatamento — roteiro PT aprovado em instagram/roteiro-elam24-nao-me-conhece.md.
+
+Elam (pensativo): Dad… is there any chance Jesus won't recognize me in heaven?
+Deus: (risos) Let Me guess… Matthew 7.
+Elam (preocupacao): Yeah. It says many people will say "Lord, Lord"… and He'll answer, "I never knew you."
+Elam (tristeza): What if I'm one of them?
+Deus: No one who ever trusted in Me is left outside, son. I know every single one who is Mine… and no one can snatch them out of My hand.
+Elam (curioso): But then why will Jesus say He doesn't know those people?
+Deus: Read the verse right before it. What do they say to Jesus?
+Elam (pensativo): "We prophesied… we cast out devils… we did many wonderful wor—" Wait… they only talked about what they did.
+Deus: Go back a little in the same chapter.
+Elam (curioso): "Enter in at the narrow gate…"
+Deus: Those people showed up with their arms full: "I prophesied, I did miracles, I did wonders." So much stuff… they couldn't fit through the gate. And they forgot the gate was the most important thing. Jesus.
+Elam (surpresa): So… it's not about what I carry. It's about which gate I walk through.
+Elam (curioso): But what did Jesus do to be the gate?
+Deus: Everything the ones left outside tried to do to get in… and couldn't.
+Deus: Jesus lived His whole life without a single sin, and He took on the sins of everyone who trusts in Him when He died on the cross, paying the whole debt. And on the third day, He rose again. That's why Mine get in. They don't show up with a list of what they did… they show up with the name of Jesus.
+Elam (preocupacao): But what if Jesus comes back right when I'm sinning a lot?
+Deus: Once, a shepherd had a hundred sheep, and one got lost. He left the ninety-nine and went after the lost one until he found it. And when he found it, he didn't scold it. He put it on his shoulders and went home happy. It wasn't the sheep that found its way back, son. It was the shepherd who carried it all the way home. And what I start in someone, I finish. The work I began in you… I Myself will complete.
+Elam (pensativo): But how will You find me in the middle of so many people?
+Deus: If at school pickup a hundred kids shout "Dad!" along with you, which kid would your father look at?
+Elam (sorriso): At me. Because he knows my voice.
+Deus: It's the same with Me. When I come back, it won't be you looking for Me in the crowd. I'm the One who comes for you. Even among billions of people, I know you, I call you by name… and I take you home.

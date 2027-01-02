@@ -1,0 +1,1 @@
+{"texto":"[realizing] [amazed] So… it's not about what I carry. It's about which gate I walk through.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

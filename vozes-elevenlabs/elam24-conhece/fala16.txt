@@ -1,0 +1,1 @@
+{"texto":"[worried] [hesitant] But what if Jesus comes back right when I'm sinning a lot?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

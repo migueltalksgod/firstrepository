@@ -1,0 +1,1 @@
+{"texto":"[reading slowly] \"We prophesied… we cast out devils… we did many wonderful wor—\" [realizing] Wait… they only talked about what they did.","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}

@@ -1,0 +1,1 @@
+{"texto":"[thoughtful] [hesitant] But how will You find me in the middle of so many people?","voice_id":"DHeSUVQvhhYeIxNUbtj3","modelo":"eleven_v4","estabilidade":0.45,"similaridade":0.85}
