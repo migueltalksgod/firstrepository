@@ -40,3 +40,10 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ (01/jan, 02h45) Elam 21 v3 ENTREGUE: voz normal na 1ª pergunta e fala 17 sem sussurro; emprego com mais detalhe (carta "SUPERMARKET"); túmulo com entrada e câmara; close do cego olhando as mãos; Deus no barco = ponto de luz; luz pequena no túnel; final branco com fade; legenda 0,2 s adiantada. Story de Ano Novo (ilha, fogos, contagem 3-2-1-2027) renderizando.
 - ✅ (01/jan, 05h20) Elam 21 FINAL (v4, 2:35) entregue para postar às 11h: sem pausa depois de "whole time", bola de luz no lugar do anjo (Paulo), piso no túmulo, tigela nas mãos do cego, música terminando junto com o vídeo. Story de Ano Novo entregue (ilha, contagem 3-2-1-2027, fogos 3,5 s, sem giro de cabeça nos cortes) — postar 12h–13h.
 - ✅ (01/jan, 10h26) Elam 21 v5 ENTREGUE (substitui a v4): sem troca de ângulo de milissegundos antes do corte de cena (regra nova na engine: plano < 0,7 s do corte é juntado ao anterior); navio de Paulo com ângulo novo e a luz pousando num espaço livre do convés.
+
+## Elam 24 — "Will Jesus recognize me?" (02/jan/2027)
+- ✅ Roteiro PT aprovado (instagram/roteiro-elam24-nao-me-conhece.md, v11) — "APROVADO pode gerar tudo enquanto eu durmo"
+- ✅ Tradução EN + vozes (flow PdBgGnnkiWLhst72OQLL, ~3 mil créditos) — episodes/elam24-conhece
+- ✅ Cenas novas (scenes/_elam24.js): Bíblia em Mateus 7 (destaque nos v. 23/22/13), porta estreita (multidão de braços cheios, Jesus na porta, os de fora, os que entram), pastor e ovelhas (curral, conta, busca, acha, volta, chega, a voz), evangelho (vida, cruz, vivo), a volta (Terra com bilhões de luzes); ilha com olhar pra lente no "What if I'm one of them?" e luz final
+- ⏳ Render em fatias (02:31 Brasília)
+- Obs.: "ninety-nine" na tradução (fiel a Lc 15:4; no PT o usuário escreveu "noventa")
