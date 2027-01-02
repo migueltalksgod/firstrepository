@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v6, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v7, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -37,6 +37,10 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Deus:** Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso o meu Filho veio. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram porque confiaram no que Jesus fez.
 
+**Elam:** E o que Jesus fez?
+
+**Deus:** Tudo o que eles tentaram fazer pra entrar… e não conseguiram. Jesus viveu a vida sem nenhum pecado que ninguém consegue viver. Depois subiu na cruz e levou sobre Ele os pecados do mundo. Os seus também. Pagou a conta inteira. E no terceiro dia saiu do túmulo, vivo. É por isso que os meus entram. Não chegam com uma lista do que fizeram… chegam com o nome de Jesus.
+
 **Elam:** Mas e se Jesus voltar bem quando eu tiver pecando muito?
 
 **Deus:** Uma vez, um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e foi atrás da perdida, até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Não foi a ovelha que achou o caminho de volta, filho. Foi o pastor que carregou ela até em casa.
@@ -49,14 +53,10 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Deus:** Quando Eu voltar, não vai ser você Me procurando no meio da multidão. Sou Eu que te busco. Mesmo no meio de bilhões de pessoas, Eu te conheço e te chamo pelo nome.
 
-**Elam:** Então… eu não vou ficar de fora?
-
-**Deus:** Nesse dia, Eu vou olhar pra você e dizer: "Elam… vem." Eu te chamei pelo nome. Você é meu. E nenhum dos meus fica pra trás.
-
 ---
 
 Palavras: ~330 (≈ 2:00).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho: "I have called thee by thy name; thou art mine").
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
 
 ## Observações
 - Trindade (pedido do usuário): Deus nunca se inclui entre os pecadores ("o que vocês deviam", nunca "a gente"); quando fala de Jesus diz "o meu Filho", deixa claro que Jesus é Deus ("Jesus é Deus, como Eu", Jo 1:1,14) e que os dois são um (Jo 10:30), por isso Deus pode dizer "Eu vou olhar pra você" no dia da volta de Jesus.
