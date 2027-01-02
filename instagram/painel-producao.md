@@ -45,5 +45,5 @@ Roteiros: `instagram/roteiros-fila-27dez.md`.
 - ✅ Roteiro PT aprovado (instagram/roteiro-elam24-nao-me-conhece.md, v11) — "APROVADO pode gerar tudo enquanto eu durmo"
 - ✅ Tradução EN + vozes (flow PdBgGnnkiWLhst72OQLL, ~3 mil créditos) — episodes/elam24-conhece
 - ✅ Cenas novas (scenes/_elam24.js): Bíblia em Mateus 7 (destaque nos v. 23/22/13), porta estreita (multidão de braços cheios, Jesus na porta, os de fora, os que entram), pastor e ovelhas (curral, conta, busca, acha, volta, chega, a voz), evangelho (vida, cruz, vivo), a volta (Terra com bilhões de luzes); ilha com olhar pra lente no "What if I'm one of them?" e luz final
-- ⏳ Render em fatias (02:31 Brasília)
+- ✅ (02/jan, 04:36) ENTREGUE: entregas/elam24-conhece.mp4 (2:40)
 - Obs.: "ninety-nine" na tradução (fiel a Lc 15:4; no PT o usuário escreveu "noventa")
