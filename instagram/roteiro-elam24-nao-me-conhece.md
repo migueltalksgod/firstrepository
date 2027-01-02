@@ -1,60 +1,63 @@
-# Elam 24 — "E se Jesus voltar e disser que não me conhece?" (v1, para aprovação — 01/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v2, para aprovação — 02/jan/2027)
 
-Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento (pedido do usuário).
+Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
 ## Ficha
-- **Dor:** medo de ficar para trás no arrebatamento e de ouvir "nunca te conheci" (Mt 7:23). De 100 cristãos, os 100 já tiveram esse medo. A cena de chegar em casa, não achar ninguém e pensar "foi o arrebatamento" é muito contada por quem cresceu na igreja.
-- **Por que esse tema:** é da mesma família do Elam 20 (Apocalipse, o vídeo que mais deu certo), fala do futuro e de algo fora do controle humano, e veio da caixinha ("sonhei que não fui junto").
+- **Dor:** medo de estar entre os de fora quando Jesus disser "nunca te conheci" (Mt 7:23), e de ficar para trás quando Ele voltar. De 100 cristãos, os 100 já leram esse versículo com um frio na barriga.
 - **Informação nova:**
-  - Quem ouviu "nunca te conheci" respondeu com uma LISTA do que fez. Ninguém falou de Jesus.
-  - Na parábola das dez moças, TODAS dormiram (Mt 25:5).
-  - Jesus chamou Zaqueu pelo nome antes de ele dizer uma palavra.
+  - No versículo anterior (Mt 7:22), os de fora chegam listando o que FIZERAM. Ninguém fala de Jesus.
+  - "O Senhor conhece os que são seus" (2Tm 2:19).
+  - O pastor volta com a ovelha perdida nos ombros, alegre, sem bronca (Lc 15:5).
+  - Jesus disse que Ele mesmo vem buscar os seus (Jo 14:3).
 - **Imagem simples:** na saída da escola, cem crianças gritam "mãe!", e a mãe vira para uma só.
-- **Frase-recado:** "Quem tem medo de não ser conhecido… é porque quer ser conhecido. Isso já é voz de ovelha."
+- **Frase-recado:** "Ninguém que um dia se entregou a Mim fica de fora."
 - **Thumb:** **What if I'm left *behind*?**
-- **Gancho na tela:** **Is God sending me to *hell*?** (pedido do usuário)
-- **Local:** a ilha do Elam à noite, como no Elam 23. Cenas bíblicas: Jesus no monte falando "Senhor, Senhor", Zaqueu na árvore, as dez moças com as lamparinas, Jesus pastor com as ovelhas.
-- **1º segundo:** o Elam olha para o céu estrelado, assustado com uma estrela cadente, e pergunta.
+- **Gancho na tela:** **Is God sending me to *hell*?**
+- **Local:** a ilha do Elam à noite, com a Bíblia no colo. Cenas bíblicas: o "Senhor, Senhor" com gente mostrando o que fez, a ovelha nos ombros do pastor e a volta de Jesus com a multidão.
+- **1º segundo:** o Elam folheia a Bíblia rápido e para numa página.
 
 ---
 
-**Elam:** Pai… e se Jesus voltar e disser que não me conhece?
+**Elam:** Pai, deixa eu te fazer uma pergunta. Será que Jesus não vai saber quem eu sou no céu?
 
-**Deus:** Não te conhecer? Quem te deixou com esse medo?
+**Deus:** *(risinho)* Deixa Eu adivinhar… Mateus 7.
 
-**Elam:** Ah… ontem eu cheguei da escola e a casa tava vazia. Chamei minha mãe, ninguém respondeu. O celular dela em cima da mesa… Eu gelei. Pensei: foi o arrebatamento. E eu fiquei.
+**Elam:** É. *(abre a Bíblia e mostra o versículo, Matthew 7:23)* Tá escrito que muita gente vai dizer "Senhor, Senhor"… e Ele vai responder "nunca te conheci".
 
-**Deus:** *(risinho)* Ela tava na vizinha. Eu sei, filho. E sei que você quase não dormiu depois. Mas ter medo de ficar pra trás não quer dizer que você vai ficar.
+**Elam:** E se eu for uma delas? *(close de frente, olhando para a câmera, triste, olhos brilhando)*
 
-**Elam:** Mas Jesus falou que muita gente vai dizer "Senhor, Senhor"… e Ele vai responder "nunca te conheci". E se for eu?
+**Deus:** Filho, ninguém que um dia se entregou a Mim fica de fora. Eu conheço os que são meus… e Eu mesmo guardo cada um.
 
-**Deus:** Sabe o que essas pessoas falaram pra Ele? Uma lista. "Eu fiz isso. Fiz aquilo. Fiz milagre no Teu nome." Só falaram do que fizeram. Nenhuma falou dEle.
+**Elam:** Mas então por que Ele disse aquilo pra eles?
 
-**Elam:** Mas como eu sei que Ele me conhece?
+**Deus:** Lê o versículo de antes. O que eles falam pra Jesus?
 
-**Deus:** Um homem baixinho subiu numa árvore só pra ver Jesus passar. Ninguém gostava dele. Jesus parou bem embaixo, olhou pra cima… e chamou ele pelo nome.
+**Elam:** *(lendo)* "Nós profetizamos… expulsamos demônios… fizemos maravilhas…" *(para)* Espera… eles só falaram do que fizeram. Nunca deram o coração pra Ele.
 
-**Elam:** Espera… ele nem se apresentou. Jesus já sabia quem ele era.
+**Deus:** Isso. Eles queriam entrar pelo que fizeram. Os meus entram pelo que Jesus fez.
+
+**Elam:** E se eu me entreguei… e depois errei de novo? E me afastei?
+
+**Deus:** Um pastor tinha cem ovelhas e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela. Quando achou, não brigou. Colocou ela nos ombros… e voltou pra casa feliz.
+
+**Elam:** E se Jesus voltar bem quando eu tiver longe?
 
 **Deus:** Na saída da escola, cem crianças gritam "mãe!". Pra qual a sua mãe olha?
 
 **Elam:** Pra mim. Ela conhece a minha voz.
 
-**Deus:** Jesus disse: "As minhas ovelhas ouvem a minha voz, e Eu as conheço." Quem tem medo de não ser conhecido… é porque quer ser conhecido. Isso já é voz de ovelha.
+**Deus:** Quando Jesus voltar, não vai ser você procurando Ele no meio da multidão. É Ele que vem buscar os dEle. Ele mesmo prometeu.
 
-**Elam:** Mas e se Ele voltar de noite… e eu estiver dormindo?
+**Elam:** Então… eu não vou ficar de fora?
 
-**Deus:** Numa história que Jesus contou, dez moças esperavam o noivo. Todas dormiram. Todas. Estar pronto não é nunca dormir, filho. É estar com Ele.
-
-**Elam:** Então… eu não preciso viver com medo de ficar pra trás?
-
-**Deus:** Quando Jesus voltar, Ele não vai procurar quem fez mais. Vai chamar os Dele, pelo nome. E ninguém tira da minha mão quem é meu. Eu sou o Bom Pastor. E Eu conheço os meus.
+**Deus:** No dia em que Ele voltar, no meio de bilhões de pessoas, Jesus vai olhar pra você. E não vai dizer "nunca te conheci". Vai dizer: "Elam… vem." Porque Eu conheço os meus. E nenhum deles fica pra trás.
 
 ---
 
 Palavras: ~320 (≈ 2:00).
-Versículos na tela (só a referência, KJV): Mateus 7:22–23 · Lucas 19:5 (Zaqueu) · João 10:27 · Mateus 25:5 · João 10:28 · João 10:14 (fecho).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · 2 Timothy 2:19 · Matthew 7:22 · Luke 15:5 · John 14:3 · John 10:28 (fecho).
 
 ## Observações
-- O Elam 23 (inferno) e este falam de medos parecidos. Sugiro produzir **este primeiro**, porque junta o medo do inferno (no gancho) com o arrebatamento (na história), e deixar o Elam 23 para depois ou unir os dois.
-- O gancho "Is God sending me to hell?" é diferente da 1ª fala, que é sobre "não me conhecer". As duas se ligam porque "nunca te conheci" é justamente a frase que leva ao medo do inferno.
+- O close do Elam olhando para a câmera no "E se eu for uma delas?" é uma exceção pedida pelo usuário à regra de nunca olhar na lente.
+- A imagem da ovelha perdida é conhecida, mas o detalhe fiel e pouco lembrado é a ALEGRIA do pastor, que volta sem bronca.
+- Final épico: o vídeo começa com a frase que dá medo ("nunca te conheci") e termina com a mesma cena ao contrário ("Elam… vem"). A pessoa que assiste ouve o próprio nome no lugar do do Elam.
