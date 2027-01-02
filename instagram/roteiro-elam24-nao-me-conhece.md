@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v8, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v9, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -35,7 +35,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** *(lendo o versículo 22)* "Nós profetizamos… expulsamos demônios… fizemos maravilh—" *(para no meio)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso o meu Filho veio.
+**Deus:** Eles queriam entrar no céu pelo que fizeram. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram por Jesus.
 
 **Elam:** E o que Jesus fez?
 
@@ -49,11 +49,11 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** Mas como Ele vai me achar no meio de tanta gente?
 
-**Deus:** Se na saída da escola cem crianças gritam "pai!", pra qual o seu pai olha?
+**Deus:** Se na saída da escola cem crianças gritam "pai!" junto com você, pra qual criança seu pai olharia?
 
-**Elam:** Pra mim. Ele conhece a minha voz.
+**Elam:** Pra mim. Porque ele conhece a minha voz.
 
-**Deus:** Quando Eu voltar, não vai ser você Me procurando no meio da multidão. Sou Eu que te busco. Mesmo no meio de bilhões de pessoas, Eu te conheço e te chamo pelo nome.
+**Deus:** É também assim comigo. Quando Eu voltar, não vai ser você Me procurando no meio da multidão. Sou Eu que te busco. Mesmo no meio de bilhões de pessoas, Eu te conheço, te chamo pelo nome e te levo pra casa.
 
 ---
 
