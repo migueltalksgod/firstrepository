@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v4, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v5, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -15,10 +15,11 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 - **Gancho na tela:** **Is God sending me to *hell*?**
 - **Local:** a ilha do Elam à noite, com a Bíblia no colo. Cenas bíblicas: o "Senhor, Senhor" com gente mostrando o que fez, a ovelha nos ombros do pastor e a volta de Jesus com a multidão.
 - **1º segundo:** o Elam folheia a Bíblia rápido e para numa página.
+- **Câmera de abertura (pedido do usuário, ref. print do Nilo):** começa MAIS LONGE, com o Elam mais BAIXO no quadro (céu e ilha aparecendo em cima, gancho no alto) e vai num zoom lento até ele durante a 1ª fala.
 
 ---
 
-**Elam:** Pai, deixa eu te fazer uma pergunta. Será que Jesus não vai saber quem eu sou no céu?
+**Elam:** Pai, deixa eu te fazer uma pergunta. Será que tem chance de Jesus não me reconhecer no céu?
 
 **Deus:** *(risinho)* Deixa Eu adivinhar… Mateus 7.
 
@@ -34,11 +35,11 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** *(lendo)* "Nós profetizamos… expulsamos demônios… fizemos maravilhas…" *(para)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Isso. Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso Jesus veio. Viveu sem nenhum pecado, morreu na cruz no lugar de cada um e pagou tudo o que a gente devia. E no terceiro dia, ressuscitou. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram porque confiaram no que Jesus fez.
+**Deus:** Isso. Eles queriam entrar no céu pelo que fizeram. Mas ninguém consegue fazer o bastante. Por isso o meu Filho veio. Jesus é Deus, como Eu, e se fez homem. Viveu sem nenhum pecado, morreu na cruz no lugar de cada um e pagou tudo o que vocês deviam. E no terceiro dia, ressuscitou. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram porque confiaram no que Jesus fez.
 
-**Elam:** E se Jesus voltar bem quando eu tiver longe?
+**Elam:** Mas e se Jesus voltar bem quando eu tiver longe?
 
-**Deus:** Um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Repara: não foi a ovelha que achou o caminho de volta. Foi o pastor que carregou ela até em casa.
+**Deus:** Um pastor tinha cem ovelhas, e uma se perdeu. Ele deixou as noventa e nove e foi atrás dela até achar. E quando achou, não brigou. Colocou ela nos ombros e voltou pra casa feliz. Não foi a ovelha que achou o caminho de volta. Foi o pastor que carregou ela até em casa.
 
 **Elam:** Mas como Ele vai me achar no meio de tanta gente?
 
@@ -46,7 +47,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** Pra mim. Ele conhece a minha voz.
 
-**Deus:** Quando Jesus voltar, não vai ser você procurando Ele no meio da multidão. É Ele que vem buscar os dEle. Ele mesmo prometeu.
+**Deus:** Quando o meu Filho voltar, não vai ser você procurando Ele no meio da multidão. É Ele que vem buscar os dEle. Ele mesmo prometeu. E Eu e Ele somos um.
 
 **Elam:** Então… eu não vou ficar de fora?
 
@@ -54,10 +55,11 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 ---
 
-Palavras: ~360 (≈ 2:10).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho: "I have called thee by thy name; thou art mine").
+Palavras: ~370 (≈ 2:15).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · John 1:14 · 1 Corinthians 15:3–4 · Luke 15:5 · John 10:3 · John 14:3 · John 10:30 · Isaiah 43:1 (fecho: "I have called thee by thy name; thou art mine").
 
 ## Observações
+- Trindade (pedido do usuário): Deus nunca se inclui entre os pecadores ("o que vocês deviam", nunca "a gente"); quando fala de Jesus diz "o meu Filho", deixa claro que Jesus é Deus ("Jesus é Deus, como Eu", Jo 1:1,14) e que os dois são um (Jo 10:30), por isso Deus pode dizer "Eu vou olhar pra você" no dia da volta de Jesus.
 - O close do Elam olhando para a câmera no "E se eu for uma delas?" é uma exceção pedida pelo usuário à regra de nunca olhar na lente.
 - A imagem da ovelha perdida é conhecida, mas o detalhe fiel e pouco lembrado é a ALEGRIA do pastor, que volta sem bronca.
 - Final épico: o vídeo começa com a frase que dá medo ("nunca te conheci") e termina com a mesma cena ao contrário ("Elam… vem"). A pessoa que assiste ouve o próprio nome no lugar do do Elam.
