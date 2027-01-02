@@ -1,4 +1,4 @@
-# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v9, para aprovação — 02/jan/2027)
+# Elam 24 — "Será que Jesus não vai saber quem eu sou?" (v10 com a porta estreita, para aprovação — 02/jan/2027)
 
 Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e resposta de Deus escritas pelo usuário.
 
@@ -35,7 +35,15 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 
 **Elam:** *(lendo o versículo 22)* "Nós profetizamos… expulsamos demônios… fizemos maravilh—" *(para no meio)* Espera… eles só falaram do que fizeram.
 
-**Deus:** Eles queriam entrar no céu pelo que fizeram. Os que Eu conheço e são meus não entraram pelo que fizeram. Entraram por Jesus.
+**Deus:** Volta um pouquinho no mesmo capítulo. O que Jesus fala antes?
+
+**Elam:** *(folheia para trás)* "Entrai pela porta estreita…"
+
+**Deus:** Aquelas pessoas chegaram com os braços cheios: "eu profetizei, eu fiz milagre, eu fiz maravilhas". Tanta coisa… que não passaram pela porta. E esqueceram que a porta era o mais importante. A porta é Jesus. Ele mesmo disse: "Eu sou a porta."
+
+**Elam:** Então… não é sobre o que eu carrego. É sobre por onde eu entro.
+
+**Deus:** Isso. Os meus não entram carregando o que fizeram. Entram por Jesus.
 
 **Elam:** E o que Jesus fez?
 
@@ -58,7 +66,7 @@ Tema nº 4 da fila `instagram/temas-100-de-100.md` + arrebatamento. Abertura e r
 ---
 
 Palavras: ~360 (≈ 2:10).
-Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
+Versículos na tela (só a referência, KJV): Matthew 7:23 (a página da Bíblia) · John 10:28 · Matthew 7:22 · Matthew 7:13 · John 10:9 · Ephesians 2:8 · 1 Peter 2:24 · 1 Corinthians 15:4 · Luke 15:5 · John 10:3 · John 14:3 · Isaiah 43:1 (fecho).
 
 ## Observações
 - Trindade (pedido do usuário): Deus nunca se inclui entre os pecadores ("o que vocês deviam", nunca "a gente"); quando fala de Jesus diz "o meu Filho", deixa claro que Jesus é Deus ("Jesus é Deus, como Eu", Jo 1:1,14) e que os dois são um (Jo 10:30), por isso Deus pode dizer "Eu vou olhar pra você" no dia da volta de Jesus.
